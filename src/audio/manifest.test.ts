@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { applyClip, serializeLike } from './attach';
+import { canonicalJson, sha256Hex } from './config';
 import { attachableClip, missingClipFiles, parseManifest, serializeManifest, staleClipFiles, type ClipManifest } from './manifest';
 import { sourceHash, type AudioItem } from './scope';
 
@@ -13,6 +14,18 @@ describe('attachableClip', () => {
 
     it('attaches nothing to an item edited since its clip was made', () => {
         expect(attachableClip(manifest, 'cfg', { ...item, text: '今日も雨。' })).toBeUndefined();
+    });
+
+    it("attaches nothing to a word whose accent changed since its clip was made (gokan-srs#269)", () => {
+        const word: AudioItem = { id: 'w:1', text: '箸', readings: [{ start: 0, length: 1, reading: 'はし' }], accent: { downstep: 1, morae: 2 } };
+        const made: ClipManifest = { ...manifest, clips: { 'w:1': { clip: 'hashi', src: sourceHash(word) } } };
+        expect(attachableClip(made, 'cfg', word)).toBe('hashi');
+        expect(attachableClip(made, 'cfg', { ...word, accent: { downstep: 2, morae: 2 } })).toBeUndefined();
+        expect(attachableClip(made, 'cfg', { id: word.id, text: word.text, readings: word.readings })).toBeUndefined();
+    });
+
+    it('hashes an item without an accent as before accents were read, so its clip stays attached', () => {
+        expect(sourceHash(item)).toBe(sha256Hex(canonicalJson({ text: item.text, readings: item.readings })).slice(0, 16));
     });
 
     it('attaches nothing from a manifest made with another voice', () => {

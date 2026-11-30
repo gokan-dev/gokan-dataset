@@ -1,6 +1,8 @@
+import { decideAccent, withAccent, type AccentDecision } from './accent';
 import { toKatakana, pronunciationKey } from './kana';
 import type { InputVariant } from './config';
 import type { AudioItem, ReadingSpan } from './scope';
+import type { AudioQuery } from './voicevox';
 
 /** The engine's pronunciation of a text, in kana (VOICEVOX: the morae of its audio query). */
 export type Pronounce = (text: string) => Promise<string>;
@@ -47,4 +49,28 @@ export function inputFor(plan: InputPlan, variant: InputVariant): string {
         case 'written': return plan.written;
         case 'forced': return plan.forced;
     }
+}
+
+/** What a clip is made from: the text sent to the engine, and the query to synthesize. */
+export interface ClipPlan {
+    input: string;
+    query: AudioQuery;
+    /** For a word with an accent in the dataset, what was done with it. */
+    decision?: AccentDecision;
+    /** The accent written over the engine's, also in the clip's key; absent when none is. */
+    accent?: number;
+}
+
+/**
+ * Plans an item's clip: its input (planInput), then, for a word with an accent, the engine's
+ * query with the dataset's accent written where the engine says another (decideAccent).
+ */
+export async function planClip(item: AudioItem, variant: InputVariant, analysis: { pronounce: Pronounce; query: (text: string) => Promise<AudioQuery> }): Promise<ClipPlan> {
+    const input = inputFor(await planInput(item, analysis.pronounce), variant);
+    const query = await analysis.query(input);
+    if (!item.accent) return { input, query };
+    const decision = decideAccent(query, item.accent);
+    return decision.kind === 'written'
+        ? { input, query: withAccent(query, decision.accent), decision, accent: decision.accent }
+        : { input, query, decision };
 }

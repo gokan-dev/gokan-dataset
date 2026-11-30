@@ -1,11 +1,12 @@
 import fs from 'fs';
 import path from 'path';
 import { AUDIO_FORMATS, configHash, parseVoiceConfig } from '../src/audio/config';
-import { loadCompiled, readJson } from '../src/audio/compiled';
+import type { AccentDecision } from '../src/audio/accent';
+import { COMMITTED_DIR, loadCompiled, readJson } from '../src/audio/compiled';
 import { encode } from '../src/audio/encode';
 import { clipKey } from '../src/audio/key';
 import { BUILD_STATE_DIR, CLIPS_DIR, MANIFEST_PATH, VOICE_PATH, clipPath, parseManifest, serializeManifest, staleClipFiles, type ClipManifest } from '../src/audio/manifest';
-import { inputFor, planInput } from '../src/audio/plan';
+import { planClip } from '../src/audio/plan';
 import { formatProgressLine, Progress } from '../src/audio/progress';
 import { generationOrder, selectScope, sourceHash, type AudioItem } from '../src/audio/scope';
 import { cachedAnalysis, DEFAULT_ENGINE_URL, Voicevox } from '../src/audio/voicevox';
@@ -15,8 +16,12 @@ import { cachedAnalysis, DEFAULT_ENGINE_URL, Voicevox } from '../src/audio/voice
  * data/audio/clips.json, both committed (the clips in Git LFS). gokan-srs's deploy uploads
  * them, the only writer of the bucket. Run by hand, with the VOICEVOX engine running:
  *
- *   bun run build:audio -- --engine http://127.0.0.1:50021 [--minutes 600] [--workers 2]
+ *   bun run build:audio -- --engine http://127.0.0.1:50021 [--minutes 600] [--workers 2] [--data compiled]
  *
+ * - Reads the committed compiled/ (CI's build), or the folder `--data` names.
+ * - A word's clip says the dataset's accent (gokan-srs#269): where the engine's analysis
+ *   drops elsewhere, the dataset's downstep is written into the query and into the key, so
+ *   only those words get a new clip. Sentences and grammar examples keep the engine's.
  * - Progress: one line every 10 seconds (done, clips per second over the last 5 minutes,
  *   time left at that rate, space used), also in data/audio/.build/progress.json.
  * - Stopping: Ctrl+C (or a file data/audio/.build/STOP) finishes the clips in progress,
@@ -64,7 +69,7 @@ async function main(): Promise<void> {
     }
 
     console.log('Loading the compiled dataset...');
-    const data = loadCompiled();
+    const data = loadCompiled(arg('data') ?? COMMITTED_DIR);
     const input = { vocab: data.vocab, sentencesByVocab: data.sentencesByVocab, grammarExamples: data.grammarExamples, topSentences };
     const rank = new Map(data.vocab.map(v => [v.id, v.usuallyKana ? v.frequency.kanaRank ?? v.frequency.kanjiRank : v.frequency.kanjiRank]));
     const scope = generationOrder(selectScope(input), input, id => rank.get(id) ?? Infinity);
@@ -111,13 +116,18 @@ async function main(): Promise<void> {
     // Counted from the first clip, not from loading the dataset (about 30 s).
     const deadline = arg('minutes') ? Date.now() + Number(arg('minutes')) * 60_000 : Infinity;
 
+    const decisions: Record<AccentDecision['kind'], number> = { agrees: 0, written: 0, split: 0, morae: 0 };
     const makeClip = async (item: AudioItem, worker: number): Promise<void> => {
-        const clipInput = inputFor(await planInput(item, analysis.pronounce), config.variant);
-        const key = clipKey({ engine: config.engine, engineVersion: config.engineVersion, styleId: config.styleId, params: config.params, format: config.format, input: clipInput });
+        const plan = await planClip(item, config.variant, analysis);
+        if (plan.decision) decisions[plan.decision.kind]++;
+        const key = clipKey({
+            engine: config.engine, engineVersion: config.engineVersion, styleId: config.styleId, params: config.params, format: config.format, input: plan.input,
+            ...(plan.accent !== undefined ? { accent: plan.accent } : {}),
+        });
         const file = fileOf(key);
-        // Two items with the same text share one clip.
+        // Two items with the same text (and accent) share one clip.
         if (!fs.existsSync(file)) {
-            const wav = await engine.synthesis(await analysis.query(clipInput), config.styleId, config.params);
+            const wav = await engine.synthesis(plan.query, config.styleId, config.params);
             const clip = await encode(wav, config.format);
             // Written whole, then renamed: a run stopped mid-write leaves no broken clip.
             const tmp = path.join(BUILD_STATE_DIR, `${key}.${worker}.tmp`);
@@ -162,6 +172,8 @@ async function main(): Promise<void> {
         save();
         report();
     }
+    const planned = Object.values(decisions).reduce((a, b) => a + b, 0);
+    if (planned > 0) console.log(`Word accents this run: ${decisions.agrees} said by the engine already, ${decisions.written} written, ${decisions.split} left to the engine (several accent phrases), ${decisions.morae} left to it (another mora count).`);
     if (failures > 0) console.log(`${failures} items failed and were skipped (see ${failuresPath}); running again retries them.`);
     if (stopping || Date.now() >= deadline) {
         console.log(`Stopped with ${(progress.total - progress.done).toLocaleString('en-US')} items left. Run the same command again to continue.`);

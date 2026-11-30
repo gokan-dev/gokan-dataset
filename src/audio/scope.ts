@@ -1,6 +1,7 @@
 import type { GrammarExample } from '../models/grammar.model';
 import type { Sentence } from '../models/sentence.model';
 import type { Vocabulary } from '../models/vocabulary.model';
+import { wordAccent, type ClipAccent } from './accent';
 import { canonicalJson, sha256Hex } from './config';
 import { rankForNewLearner } from './ranking';
 
@@ -23,18 +24,22 @@ export interface AudioItem {
     text: string;
     /** Non-overlapping, in order of `start`. */
     readings: ReadingSpan[];
+    /** A word's accent from the dataset, said in its clip (gokan-srs#269). Never on a sentence or a grammar example. */
+    accent?: ClipAccent;
 }
 
-export type WordForAudio = Pick<Vocabulary, 'id' | 'writtenForm' | 'reading' | 'usuallyKana'>;
+export type WordForAudio = Pick<Vocabulary, 'id' | 'writtenForm' | 'reading' | 'usuallyKana' | 'pitchAccent'>;
 
 /** A word is read from its written form, its reading checked against ours; a word learned in kana, or with no kanji form, from its kana. */
 export function wordItem(vocab: WordForAudio): AudioItem {
     const kanaOnly = vocab.usuallyKana === true || vocab.writtenForm.kanji === '' || vocab.writtenForm.kanji === vocab.reading.primary;
     const text = kanaOnly ? vocab.reading.primary : vocab.writtenForm.kanji;
+    const accent = wordAccent(vocab);
     return {
         id: `w:${vocab.id}`,
         text,
         readings: kanaOnly ? [] : [{ start: 0, length: text.length, reading: vocab.reading.primary }],
+        ...(accent ? { accent } : {}),
     };
 }
 
@@ -92,11 +97,14 @@ export function grammarItemId(text: string): string {
 }
 
 /**
- * What an item's clip was made from, on our side: its text and our readings. The clips
- * manifest records it, so a clip whose sentence was edited since is not attached to it.
+ * What an item's clip was made from, on our side: its text, our readings and, for a word,
+ * its accent. The clips manifest records it, so a clip whose sentence was edited since, or
+ * whose word's accent changed, is not attached to it. An item without an accent hashes as
+ * before accents were read, so its clip stays attached.
  */
 export function sourceHash(item: AudioItem): string {
-    return sha256Hex(canonicalJson({ text: item.text, readings: item.readings })).slice(0, 16);
+    const source = { text: item.text, readings: item.readings, ...(item.accent ? { accent: item.accent.downstep } : {}) };
+    return sha256Hex(canonicalJson(source)).slice(0, 16);
 }
 
 export interface ScopeInput {

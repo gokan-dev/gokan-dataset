@@ -41,7 +41,8 @@
     "build:audio": "bun scripts/build-audio.ts",
     "upload:audio": "bun scripts/upload-audio.ts",
     "sample:audio": "bun scripts/audio-sample.ts",
-    "measure:audio": "bun scripts/measure-audio.ts"
+    "measure:audio": "bun scripts/measure-audio.ts",
+    "measure:accent": "bun scripts/measure-accent.ts"
   },
   "devDependencies": {
     "@types/kuromoji": "^0.1.3",

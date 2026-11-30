@@ -9,6 +9,11 @@ export interface ClipRecipe {
     format: AudioFormat;
     /** The exact text sent to the engine: the text as written, or with some words in kana. */
     input: string;
+    /**
+     * The VOICEVOX accent written over the engine's analysis (gokan-srs#269), only when one is:
+     * a clip the engine already says right is absent here, so it keeps the key it had.
+     */
+    accent?: number;
 }
 
 /**

@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
-import { inputFor, planInput, type Pronounce } from './plan';
+import { inputFor, planClip, planInput, type Pronounce } from './plan';
 import type { AudioItem } from './scope';
+import type { AudioQuery } from './voicevox';
 
 /** A fake engine: reads 人気 as ニンキ and 日本 as ニッポン, kana as written, and drops the rest. */
 const engine: Pronounce = async text => text
@@ -41,5 +42,34 @@ describe('planInput', () => {
         const plan = await planInput(sentence, engine);
         expect(inputFor(plan, 'written')).toBe(plan.written);
         expect(inputFor(plan, 'forced')).toBe(plan.forced);
+    });
+});
+
+describe('planClip', () => {
+    /** The fake engine's query: one accent phrase, its morae from `engine`, its accent always 2 (heiban or odaka). */
+    const analysis = {
+        pronounce: engine,
+        query: async (text: string): Promise<AudioQuery> => ({
+            accent_phrases: [{ moras: [...(await engine(text))].map(t => ({ text: t })), accent: 2 }],
+        }),
+    };
+    const hashi = (downstep: number): AudioItem => ({ id: 'w:4', text: 'はし', readings: [], accent: { downstep, morae: 2 } });
+
+    it('keeps the query and writes no accent where the engine already says it', async () => {
+        const plan = await planClip(hashi(0), 'forced', analysis);
+        expect(plan.decision).toEqual({ kind: 'agrees' });
+        expect(plan.accent).toBeUndefined();
+        expect(plan.query).toEqual(await analysis.query('はし'));
+    });
+
+    it("writes the dataset's accent into the query where the engine says another", async () => {
+        const plan = await planClip(hashi(1), 'forced', analysis);
+        expect(plan.accent).toBe(1);
+        expect(plan.query).toEqual({ accent_phrases: [{ moras: [{ text: 'は' }, { text: 'し' }], accent: 1 }] });
+    });
+
+    it('leaves a sentence to the engine', async () => {
+        const plan = await planClip(sentence, 'forced', analysis);
+        expect(plan).toEqual({ input: '今日はひとけがない。', query: await analysis.query('今日はひとけがない。') });
     });
 });
