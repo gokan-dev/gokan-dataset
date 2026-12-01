@@ -140,7 +140,8 @@ Audio (words, sentences and grammar examples read aloud, see [docs/SCHEMA.md](do
 ```bash
 docker run -d --rm -p 127.0.0.1:50021:50021 voicevox/voicevox_engine:cpu-latest   # or the desktop app, or the nvidia image
 bun run sample:audio                                   # the listening test: data/audio/.sample/index.html
-bun run build:audio                                    # make the missing clips into data/audio/clips/ (Ctrl+C stops, run again to continue)
+bun run build:audio                                    # make the missing clips into data/audio/clips/, from the committed compiled/ (Ctrl+C stops, run again to continue)
+bun run measure:accent                                 # how many words the engine already says with the dataset's accent (queries only)
 git add data/audio                                     # then push: CI attaches the clips (attach:audio) and commits compiled/
 ```
 

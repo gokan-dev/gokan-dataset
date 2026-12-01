@@ -17,6 +17,13 @@ describe('wordItem', () => {
     it('reads a word learned in kana from its kana', () => {
         expect(wordItem(word('2', '此処', 'ここ', true))).toEqual({ id: 'w:2', text: 'ここ', readings: [] });
     });
+
+    it("carries the accent of the word's primary reading, a kana word's too", () => {
+        const hashi = { ...word('3', '箸', 'はし'), pitchAccent: [{ reading: 'はし', downsteps: [1], source: 'wiktionary' as const }] };
+        expect(wordItem(hashi).accent).toEqual({ downstep: 1, morae: 2 });
+        const koko = { ...word('2', '此処', 'ここ', true), pitchAccent: [{ reading: 'ここ', downsteps: [0], source: 'wiktionary' as const }] };
+        expect(wordItem(koko).accent).toEqual({ downstep: 0, morae: 2 });
+    });
 });
 
 describe('sentenceItem', () => {

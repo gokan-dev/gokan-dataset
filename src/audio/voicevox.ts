@@ -65,6 +65,22 @@ export class Voicevox {
         return value;
     }
 
+    /**
+     * The query with each mora's pitch computed again for its phrases' accents. Synthesis says
+     * the morae's pitches, not the `accent` field: an accent written over the engine's
+     * analysis is heard only once its pitches are computed again here.
+     */
+    async moraPitch(query: AudioQuery, styleId: number): Promise<AudioQuery> {
+        const response = await request(`${this.base}/mora_pitch?speaker=${styleId}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(query.accent_phrases),
+        });
+        const value: unknown = await response.json();
+        if (!Array.isArray(value)) throw new Error('VOICEVOX /mora_pitch: expected accent phrases');
+        return { ...query, accent_phrases: value };
+    }
+
     /** WAV bytes for a query, with our synthesis parameters written over the engine's. */
     async synthesis(query: AudioQuery, styleId: number, params: SynthesisParams): Promise<Uint8Array> {
         const response = await request(`${this.base}/synthesis?speaker=${styleId}`, {
@@ -91,7 +107,7 @@ export function moraeOf(query: AudioQuery): string {
 }
 
 /** Analyses each text once per run: planning asks for the same sentence several times, and synthesis reuses the query. */
-export function cachedAnalysis(engine: Voicevox, styleId: number): { pronounce: (text: string) => Promise<string>; query: (text: string) => Promise<AudioQuery> } {
+export function cachedAnalysis(engine: Voicevox, styleId: number): { pronounce: (text: string) => Promise<string>; query: (text: string) => Promise<AudioQuery>; moraPitch: (query: AudioQuery) => Promise<AudioQuery> } {
     const cache = new Map<string, Promise<AudioQuery>>();
     const query = (text: string): Promise<AudioQuery> => {
         let q = cache.get(text);
@@ -101,5 +117,5 @@ export function cachedAnalysis(engine: Voicevox, styleId: number): { pronounce: 
         }
         return q;
     };
-    return { query, pronounce: async text => moraeOf(await query(text)) };
+    return { query, pronounce: async text => moraeOf(await query(text)), moraPitch: q => engine.moraPitch(q, styleId) };
 }

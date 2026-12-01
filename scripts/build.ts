@@ -49,9 +49,10 @@ const STAGES: StageSpec[] = [
     },
     { name: 'synonyms', script: 'scripts/build-synonyms.ts', inputs: ['data/raw/vocab/synonyms.json', 'data/raw/synonym-nuances.json'], after: ['jlpt-coverage'], restart: DATA_RESTART },
     { name: 'media', script: 'scripts/build-media.ts', inputs: ['data/raw/media'], after: ['synonyms'], restart: DATA_RESTART },
-    { name: 'attach-audio-data', script: 'scripts/attach-audio.ts', inputs: AUDIO_INPUTS, after: ['media'], restart: DATA_RESTART },
-    { name: 'accent', script: 'scripts/attach-accent.ts', inputs: ['data/raw/accents'], after: ['attach-audio-data'], restart: DATA_RESTART },
-    { name: 'text', script: 'scripts/build-text.ts', inputs: ['data/sources', 'data/reviews'], after: ['accent'], restart: DATA_RESTART },
+    { name: 'accent', script: 'scripts/attach-accent.ts', inputs: ['data/raw/accents'], after: ['media'], restart: DATA_RESTART },
+    // After accent: a word's clip is attached only while its accent is the one it was made with (gokan-srs#269).
+    { name: 'attach-audio-data', script: 'scripts/attach-audio.ts', inputs: AUDIO_INPUTS, after: ['accent'], restart: DATA_RESTART },
+    { name: 'text', script: 'scripts/build-text.ts', inputs: ['data/sources', 'data/reviews'], after: ['attach-audio-data'], restart: DATA_RESTART },
     // build:grammar
     { name: 'grammar', script: 'scripts/build-grammar.ts', inputs: GRAMMAR_INPUTS, after: ['text'] },
     { name: 'curriculum', script: 'scripts/build-curriculum.ts', inputs: GRAMMAR_INPUTS, after: ['grammar'], restart: GRAMMAR_RESTART },

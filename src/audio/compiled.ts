@@ -25,13 +25,25 @@ export interface CompiledData {
     grammarExamples: GrammarExample[];
 }
 
-/** The compiled words, their sentences, and every grammar example (authored and mined). */
-export function loadCompiled(): CompiledData {
-    const vocab = jsonFiles(VOCAB_DIR).map(f => readJson<Vocabulary>(path.join(VOCAB_DIR, f)));
+/**
+ * The committed output, as CI built it. The scripts run by hand with the engine (build:audio,
+ * measure:accent) read it: the dataset is never built locally, so a checkout has no build/.
+ * Its words, sentences and grammar examples hold every field they read.
+ */
+export const COMMITTED_DIR = './compiled';
+
+/** The compiled words, their sentences, and every grammar example (authored and mined), under `root`. */
+export function loadCompiled(root: string = COMPILED_DIR): CompiledData {
+    const vocabDir = path.join(root, 'vocab');
+    const sentencesDir = path.join(root, 'sentences');
+    const pointsDir = path.join(root, 'grammar', 'points');
+    const minedDir = path.join(root, 'grammar', 'mined');
+    if (!fs.existsSync(vocabDir)) throw new Error(`${vocabDir} not found`);
+    const vocab = jsonFiles(vocabDir).map(f => readJson<Vocabulary>(path.join(vocabDir, f)));
     const sentencesByVocab = new Map<string, Sentence[]>();
-    for (const f of jsonFiles(SENTENCES_DIR)) sentencesByVocab.set(path.basename(f, '.json'), readJson<Sentence[]>(path.join(SENTENCES_DIR, f)));
+    for (const f of jsonFiles(sentencesDir)) sentencesByVocab.set(path.basename(f, '.json'), readJson<Sentence[]>(path.join(sentencesDir, f)));
     const grammarExamples: GrammarExample[] = [];
-    for (const f of jsonFiles(GRAMMAR_POINTS_DIR)) grammarExamples.push(...readJson<GrammarPoint>(path.join(GRAMMAR_POINTS_DIR, f)).examples);
-    for (const f of jsonFiles(GRAMMAR_MINED_DIR)) grammarExamples.push(...readJson<GrammarExample[]>(path.join(GRAMMAR_MINED_DIR, f)));
+    for (const f of jsonFiles(pointsDir)) grammarExamples.push(...readJson<GrammarPoint>(path.join(pointsDir, f)).examples);
+    for (const f of jsonFiles(minedDir)) grammarExamples.push(...readJson<GrammarExample[]>(path.join(minedDir, f)));
     return { vocab, sentencesByVocab, grammarExamples };
 }
