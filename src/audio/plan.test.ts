@@ -3,9 +3,13 @@ import { inputFor, planClip, planInput, type Pronounce } from './plan';
 import type { AudioItem } from './scope';
 import type { AudioQuery } from './voicevox';
 
-/** A fake engine: reads 人気 as ニンキ and 日本 as ニッポン, kana as written, and drops the rest. */
+/**
+ * A fake engine: reads 人気 as ニンキ and 日本 as ニッポン, 母 right but its kana はは as the
+ * particle (ワワ), other kana as written, and drops the rest.
+ */
 const engine: Pronounce = async text => text
     .replace(/今日/g, 'キョー').replace(/人気/g, 'ニンキ').replace(/日本/g, 'ニッポン').replace(/先生/g, 'センセー')
+    .replace(/母/g, 'ハハ').replace(/はは/g, 'ワワ')
     .replace(/[^ぁ-ゖァ-ヶー]/g, '');
 
 const sentence: AudioItem = {
@@ -33,6 +37,12 @@ describe('planInput', () => {
         expect(plan.forced).toBe('にほん');
     });
 
+    it('keeps the written text when the engine would misread the kana itself', async () => {
+        const plan = await planInput({ id: 'w:5', text: '母', readings: [{ start: 0, length: 1, reading: 'はは' }] }, engine);
+        expect(plan.misread).toEqual([]);
+        expect(plan.forced).toBe('母');
+    });
+
     it('leaves an item without readings as written', async () => {
         const plan = await planInput({ id: 'w:3', text: 'ここ', readings: [] }, engine);
         expect(plan).toEqual({ written: 'ここ', forced: 'ここ', misread: [] });
@@ -46,11 +56,21 @@ describe('planInput', () => {
 });
 
 describe('planClip', () => {
-    /** The fake engine's query: one accent phrase, its morae from `engine`, its accent always 2 (heiban or odaka). */
+    /**
+     * The fake engine's query: one accent phrase, its morae from `engine`, its accent always 2
+     * (heiban or odaka), each mora's pitch 5. Its /mora_pitch gives the mora the pitch drops
+     * after 6 and the others 5, so a test sees whether the pitches follow the accent written.
+     */
     const analysis = {
         pronounce: engine,
         query: async (text: string): Promise<AudioQuery> => ({
-            accent_phrases: [{ moras: [...(await engine(text))].map(t => ({ text: t })), accent: 2 }],
+            accent_phrases: [{ moras: [...(await engine(text))].map(t => ({ text: t, pitch: 5 })), accent: 2 }],
+        }),
+        moraPitch: async (query: AudioQuery): Promise<AudioQuery> => ({
+            ...query,
+            accent_phrases: (query.accent_phrases as { moras: { text: string }[]; accent: number }[]).map(p => ({
+                ...p, moras: p.moras.map((m, i) => ({ ...m, pitch: i + 1 === p.accent ? 6 : 5 })),
+            })),
         }),
     };
     const hashi = (downstep: number): AudioItem => ({ id: 'w:4', text: 'はし', readings: [], accent: { downstep, morae: 2 } });
@@ -62,10 +82,11 @@ describe('planClip', () => {
         expect(plan.query).toEqual(await analysis.query('はし'));
     });
 
-    it("writes the dataset's accent into the query where the engine says another", async () => {
+    it("writes the dataset's accent into the query where the engine says another, with its pitches computed again", async () => {
         const plan = await planClip(hashi(1), 'forced', analysis);
         expect(plan.accent).toBe(1);
-        expect(plan.query).toEqual({ accent_phrases: [{ moras: [{ text: 'は' }, { text: 'し' }], accent: 1 }] });
+        // Synthesis says the pitches, not the accent field: an accent with the engine's pitches sounds as before.
+        expect(plan.query).toEqual({ accent_phrases: [{ moras: [{ text: 'は', pitch: 6 }, { text: 'し', pitch: 5 }], accent: 1 }] });
     });
 
     it('leaves a sentence to the engine', async () => {

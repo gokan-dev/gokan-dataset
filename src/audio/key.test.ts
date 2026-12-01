@@ -37,9 +37,9 @@ describe('clipKey', () => {
 
     it('changes with the accent written, and is unchanged where none is (gokan-srs#269)', () => {
         const word: ClipRecipe = { ...recipe, input: '箸' };
-        expect(clipKey({ ...word, accent: 1 })).not.toBe(clipKey(word));
-        expect(clipKey({ ...word, accent: 1 })).not.toBe(clipKey({ ...word, accent: 2 }));
-        expect(clipKey({ ...word, accent: 1 })).toBe(clipKey({ ...word, accent: 1 }));
+        expect(clipKey({ ...word, writtenAccent: 1 })).not.toBe(clipKey(word));
+        expect(clipKey({ ...word, writtenAccent: 1 })).not.toBe(clipKey({ ...word, writtenAccent: 2 }));
+        expect(clipKey({ ...word, writtenAccent: 1 })).toBe(clipKey({ ...word, writtenAccent: 1 }));
         // No accent written: the key a clip had before accents were read.
         expect(clipKey(recipe)).toBe('6e0053230655acd8');
     });

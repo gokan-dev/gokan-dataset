@@ -19,6 +19,8 @@ import { cachedAnalysis, DEFAULT_ENGINE_URL, Voicevox } from '../src/audio/voice
  *   bun run build:audio -- --engine http://127.0.0.1:50021 [--minutes 600] [--workers 2] [--data compiled]
  *
  * - Reads the committed compiled/ (CI's build), or the folder `--data` names.
+ * - `--replan` plans every item again, made or not: for a change to planning (planClip) that
+ *   leaves every item's source hash as it was. Only the clips whose key changes are made.
  * - A word's clip says the dataset's accent (gokan-srs#269): where the engine's analysis
  *   drops elsewhere, the dataset's downstep is written into the query and into the key, so
  *   only those words get a new clip. Sentences and grammar examples keep the engine's.
@@ -83,7 +85,10 @@ async function main(): Promise<void> {
     if (previous && previous.config !== hash) console.log('The voice config changed: every clip is made again (a finished run removes the old ones from the folder).');
     // A clip that is only an LFS pointer here (a checkout without the clips' content) counts as made.
     const fileOf = (key: string) => clipPath(key, format.extension);
-    const isDone = (id: string, src: string) => local.clips[id]?.src === src && fs.existsSync(fileOf(local.clips[id].clip));
+    // --replan: after a change to how an input or query is planned, which no item's source hash
+    // shows, every item is planned again; a clip whose key is unchanged is not made again.
+    const replan = process.argv.includes('--replan');
+    const isDone = (id: string, src: string) => !replan && local.clips[id]?.src === src && fs.existsSync(fileOf(local.clips[id].clip));
     const todo = scope.filter(item => !isDone(item.id, sourceHash(item)));
     const progress = new Progress(scope.length, scope.length - todo.length);
     console.log(`VOICEVOX ${engineVersion}, ${config.speaker} (${config.style}), ${config.variant}, ${config.format}. ${scope.length.toLocaleString('en-US')} items: ${progress.done.toLocaleString('en-US')} already made, ${todo.length.toLocaleString('en-US')} to make.`);
@@ -122,7 +127,7 @@ async function main(): Promise<void> {
         if (plan.decision) decisions[plan.decision.kind]++;
         const key = clipKey({
             engine: config.engine, engineVersion: config.engineVersion, styleId: config.styleId, params: config.params, format: config.format, input: plan.input,
-            ...(plan.accent !== undefined ? { accent: plan.accent } : {}),
+            ...(plan.accent !== undefined ? { writtenAccent: plan.accent } : {}),
         });
         const file = fileOf(key);
         // Two items with the same text (and accent) share one clip.

@@ -30,6 +30,12 @@ function withKana(text: string, spans: readonly ReadingSpan[]): string {
  * sentence is pronounced once as written and once with that word in kana, and the two
  * compared as pronounced (pronunciationKey), so the rest of the sentence, read the same
  * both times, cancels out. A word item is one span over its whole text.
+ *
+ * The kana is sent only when the engine says it as our reading: it parses hiragana as text,
+ * so はは comes back as ワワ (the particle), はてる as ワテル and つかう as ツカア, where it reads
+ * 母, 果てる and 使う right. On VOICEVOX 0.26.0, 273 of the 2,161 words sent in kana were
+ * said wrong that way (gokan-srs#269); katakana is no way around it, the engine then splits
+ * the word into several accent phrases.
  */
 export async function planInput(item: AudioItem, pronounce: Pronounce): Promise<InputPlan> {
     if (item.readings.length === 0) return { written: item.text, forced: item.text, misread: [] };
@@ -39,7 +45,8 @@ export async function planInput(item: AudioItem, pronounce: Pronounce): Promise<
         // A span already in kana says what it shows.
         if (toKatakana(item.text.slice(span.start, span.start + span.length)) === toKatakana(span.reading)) continue;
         const substituted = pronunciationKey(await pronounce(withKana(item.text, [span])));
-        if (substituted !== base) misread.push(span);
+        if (substituted === base) continue;
+        if (pronunciationKey(await pronounce(span.reading)) === pronunciationKey(span.reading)) misread.push(span);
     }
     return { written: item.text, forced: withKana(item.text, misread), misread };
 }
@@ -63,14 +70,15 @@ export interface ClipPlan {
 
 /**
  * Plans an item's clip: its input (planInput), then, for a word with an accent, the engine's
- * query with the dataset's accent written where the engine says another (decideAccent).
+ * query with the dataset's accent written where the engine says another (decideAccent), and
+ * its morae's pitches computed again for it: synthesis says the pitches, not the accent field.
  */
-export async function planClip(item: AudioItem, variant: InputVariant, analysis: { pronounce: Pronounce; query: (text: string) => Promise<AudioQuery> }): Promise<ClipPlan> {
+export async function planClip(item: AudioItem, variant: InputVariant, analysis: { pronounce: Pronounce; query: (text: string) => Promise<AudioQuery>; moraPitch: (query: AudioQuery) => Promise<AudioQuery> }): Promise<ClipPlan> {
     const input = inputFor(await planInput(item, analysis.pronounce), variant);
     const query = await analysis.query(input);
     if (!item.accent) return { input, query };
     const decision = decideAccent(query, item.accent);
     return decision.kind === 'written'
-        ? { input, query: withAccent(query, decision.accent), decision, accent: decision.accent }
+        ? { input, query: await analysis.moraPitch(withAccent(query, decision.accent)), decision, accent: decision.accent }
         : { input, query, decision };
 }
