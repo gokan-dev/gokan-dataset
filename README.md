@@ -4,9 +4,9 @@
 
 **An open, cross-linked Japanese dataset: vocabulary, kanji, grammar, and tokenized example sentences, as flat static JSON.**
 
-35,814 words &middot; 2,300 kanji &middot; 755 grammar points &middot; 31,355 sentence sets
+35,872 words &middot; 3,128 kanji &middot; 766 grammar points &middot; 31,289 sentence sets
 
-[Format documentation](docs/SCHEMA.md) &nbsp;&middot;&nbsp; [See it in use](https://gokan-srs.com/dictionary/) &nbsp;&middot;&nbsp; [The app it powers](https://github.com/gokan-dev/gokan-srs)
+[Format documentation](docs/SCHEMA.md) &nbsp;&middot;&nbsp; [See it in use: the Gokan dictionary](https://gokan-srs.com/dictionary/) &nbsp;&middot;&nbsp; [The app it powers](https://gokan-srs.com/) ([source](https://github.com/gokan-dev/gokan-srs))
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)](#license)
 
@@ -103,9 +103,11 @@ Read `compiled/` directly. Clone it, add it as a submodule, or point a CDN at it
 git clone --depth 1 https://github.com/gokan-dev/gokan-dataset.git
 ```
 
-There is no build step required to read the data, only to regenerate it from source. `gokan-srs` consumes this repository as a git submodule and ships `compiled/` alongside its own bundle.
+There is no build step required to read the data, only to regenerate it from source. [`gokan-srs`](https://github.com/gokan-dev/gokan-srs) consumes this repository as a git submodule: every page of the [Gokan dictionary](https://gokan-srs.com/dictionary/) and every card of the [Gokan app](https://gokan-srs.com/) is built from it.
 
 If you are building a Japanese learning tool, a reading assistant, a frequency-ordered study list, or anything that needs vocabulary joined to kanji and real sentences, this is meant to save you the assembly work.
+
+If you publish something built on it, credit it as **Gokan dataset**, linked to [gokan-srs.com/dictionary](https://gokan-srs.com/dictionary/) or to this repository, alongside the upstream sources' own credits (see [License](#license)): it lets others find the data, and see it in use.
 
 ## Rebuilding from source
 
