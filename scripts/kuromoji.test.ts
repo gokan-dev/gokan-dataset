@@ -35,6 +35,22 @@ describe('Kuromoji Sentence Parsing & Compound Logic', () => {
         expect(testMatch('文句を言って顰蹙をかいまくる。', '顰蹙を買う')).toBe(true);
     });
 
+    // kuromoji reads both of these 行っ as 行う (おこなっ): the sentences then linked to 行う and
+    // showed おこな over 行 in gokan-srs's meaning cards.
+    it('reads 行っ as 行く unless its clause gives it an object', () => {
+        const parser = new SentenceTokenizer(tokenizer);
+        const goes = (sentence: string) => {
+            const matches = parser.extractMatches(sentence, ['行く', '行う']);
+            return { 行く: matches['行く']?.map(m => m.reading), 行う: matches['行う']?.map(m => m.reading) };
+        };
+        expect(goes('私はそこへ1度行ったことがある。')).toEqual({ 行く: ['いった'], 行う: undefined });
+        expect(goes('私が行ってもいい？')).toEqual({ 行く: ['いって'], 行う: undefined });
+        expect(goes('友人を見送りに駅へ行ってきました。')).toEqual({ 行く: ['いってきました'], 行う: undefined });
+        expect(goes('この道をまっすぐ行ってください。')).toEqual({ 行く: ['いってください'], 行う: undefined });
+        expect(goes('会議を東京で行った。')).toEqual({ 行く: undefined, 行う: ['おこなった'] });
+        expect(goes('毎年この調査を行っています。')).toEqual({ 行く: undefined, 行う: ['おこなっています'] });
+    });
+
     it('should extend the highlighted length to include subsequent auxiliary verbs and verb suffixes', () => {
         const parser = new SentenceTokenizer(tokenizer);
         const matches = parser.extractMatches('先日便に回虫が出ました。', ['出る']);
