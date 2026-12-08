@@ -16,7 +16,7 @@ import { POINT_FORMS } from './build-conjugations';
 import type { ConjugationForm } from '../src/utils/conjugator';
 import { toMorphToken } from '../src/utils/formationMiner';
 import { demandsHostForm, hostHead } from '../src/utils/hostWord';
-import { SentenceTokenizer } from '../src/utils/tokenizer';
+import { correctedTokenizer, SentenceTokenizer } from '../src/utils/tokenizer';
 import { occurrenceReading } from '../src/utils/sentenceReading';
 
 /**
@@ -1306,7 +1306,7 @@ async function main() {
     const tokenizer = await new Promise<kuromoji.Tokenizer<kuromoji.IpadicFeatures>>((resolve, reject) => {
         kuromoji.builder({ dicPath: 'node_modules/kuromoji/dict' }).build((err, t) => {
             if (err) reject(err);
-            else resolve(t);
+            else resolve(correctedTokenizer(t));
         });
     });
     const sentenceTokenizer = new SentenceTokenizer(tokenizer);

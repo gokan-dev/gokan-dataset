@@ -35,7 +35,7 @@ import type { GrammarExample, GrammarPoint } from '../src/models/grammar.model';
 import type { SearchIndex } from '../src/models/index.model';
 import type { Sentence } from '../src/models/sentence.model';
 import type { LanguageTag, TextByLanguage } from '../src/models/text.model';
-import { SentenceTokenizer } from '../src/utils/tokenizer';
+import { correctedTokenizer, SentenceTokenizer } from '../src/utils/tokenizer';
 import { buildKanaWritableIds, buildVocabLookup, buildExampleWords, inflectedWordIn, keptHost } from './build-grammar';
 import { EXCLUDED_LEMMAS, POINT_FORMS, PREFERRED_CLASSES } from './build-conjugations';
 import { createFormFinder, formTokens, type FoundForm } from '../src/utils/inflectedForms';
@@ -125,7 +125,7 @@ async function main() {
     const vocabSet = new Set(lookup.byWrittenForm.keys());
 
     const tokenizer = await new Promise<kuromoji.Tokenizer<kuromoji.IpadicFeatures>>((resolve, reject) =>
-        kuromoji.builder({ dicPath: 'node_modules/kuromoji/dict' }).build((err, t) => err ? reject(err) : resolve(t)));
+        kuromoji.builder({ dicPath: 'node_modules/kuromoji/dict' }).build((err, t) => err ? reject(err) : resolve(correctedTokenizer(t))));
     const sentenceTokenizer = new SentenceTokenizer(tokenizer);
 
     // Eligible points: compiled construction points with at least one

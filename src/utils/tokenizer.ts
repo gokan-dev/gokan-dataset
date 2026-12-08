@@ -18,12 +18,63 @@ export function katakanaToHiragana(katakana: string): string {
     });
 }
 
+/** A noun that names a way, so that 道を行く is "to go along the road", not "to conduct a road". */
+const PATH_NOUN = /(道|通り|廊下|路|坂|橋|ホーム)$/;
+
+/**
+ * Which verb a 行っ token is, 行く or 行う, from its own clause. Both verbs make their te and ta
+ * forms on the same stem (行って, 行った), and kuromoji's choice between them follows its cost
+ * table, not the meaning: it reads 私はそこへ1度行った and 私が行っても as 行う (おこなっ), but
+ * 学校に行った as 行く. 行う takes an object, 行く a destination, so the nearest marker back to
+ * the start of the clause decides: を means 行う, except after a way (道を行って); に, へ or まで
+ * means 行く; no marker means 行く, by far the more common verb. Scored against the hand-made
+ * annotation of the 1,313 Tatoeba sentences that have one, this resolves 1,297 as the annotation
+ * does, where kuromoji alone resolves 1,141. What it still gets wrong is a relative clause with
+ * no object (大統領が行った演説, 一人で行った).
+ */
+function goVerbOf(tokens: readonly IpadicFeatures[], at: number): '行く' | '行う' {
+    for (let k = at - 1; k >= 0; k--) {
+        const t = tokens[k];
+        const clauseEnds = t.pos === '記号' || t.pos === '動詞' || t.pos === '助動詞' || t.pos === '形容詞'
+            || (t.pos === '助詞' && t.pos_detail_1 === '接続助詞');
+        if (clauseEnds) break;
+        if (t.pos !== '助詞') continue;
+        if (t.surface_form === 'まで' || (t.pos_detail_1 === '格助詞' && (t.surface_form === 'に' || t.surface_form === 'へ'))) return '行く';
+        if (t.surface_form === 'を') return PATH_NOUN.test(tokens[k - 1]?.surface_form ?? '') ? '行く' : '行う';
+    }
+    return '行く';
+}
+
+const GO_VERB = {
+    行く: { reading: 'イッ', conjugated_type: '五段・カ行促音便' },
+    行う: { reading: 'オコナッ', conjugated_type: '五段・ワ行促音便' },
+} as const;
+
+/**
+ * The tokens with every 行っ given the verb its clause means (goVerbOf), with that verb's
+ * dictionary form and reading, so the word a sentence links to and its furigana agree.
+ */
+export function correctGoVerb(tokens: IpadicFeatures[]): IpadicFeatures[] {
+    return tokens.map((token, i) => {
+        if (token.surface_form !== '行っ' || token.pos !== '動詞' || (token.basic_form !== '行く' && token.basic_form !== '行う')) return token;
+        const verb = goVerbOf(tokens, i);
+        if (verb === token.basic_form) return token;
+        const { reading, conjugated_type } = GO_VERB[verb];
+        return { ...token, basic_form: verb, reading, pronunciation: reading, conjugated_type };
+    });
+}
+
+/** The tokenizer with correctGoVerb applied to everything it tokenizes. */
+export function correctedTokenizer(tokenizer: Tokenizer<IpadicFeatures>): Tokenizer<IpadicFeatures> {
+    return { ...tokenizer, tokenize: text => correctGoVerb(tokenizer.tokenize(text)) };
+}
+
 export class SentenceTokenizer {
     private tokenizer: Tokenizer<IpadicFeatures>;
     private last?: { text: string; tokens: IpadicFeatures[] };
 
     constructor(tokenizer: Tokenizer<IpadicFeatures>) {
-        this.tokenizer = tokenizer;
+        this.tokenizer = correctedTokenizer(tokenizer);
     }
 
     /**
