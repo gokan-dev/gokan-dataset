@@ -34,7 +34,7 @@ describe('buildKeigo', () => {
 
     it('writes each entry on its word, with its kind and its plain words\' forms', () => {
         expect(map.get('irassharu')?.keigo).toEqual([
-            { senses: [0], kind: 'sonkeigo', plain: [{ id: 'iru', senses: [0], w: ['いる'], r: ['いる'], pos: ['v1'], u: true }, { id: 'kuru', senses: [0], w: ['来る'], r: ['くる'], pos: ['vk'] }] },
+            { senses: [0], kind: 'sonkeigo', plain: [{ id: 'iru', senses: [0], w: ['いる'], r: ['いる'], pos: ['v1'], u: true }, { id: 'kuru', senses: [0], w: ['来る'], r: ['くる'], pos: ['vk'], others: [expect.objectContaining({ id: 'mieru' })] }] },
             { senses: [1], kind: 'sonkeigo', plain: [{ id: 'iru', senses: [1], w: ['いる'], r: ['いる'], pos: ['v1'], u: true }] },
         ]);
     });
@@ -53,6 +53,16 @@ describe('buildKeigo', () => {
         }]);
         expect(map.get('iru')?.keigoForms?.map(g => g.senses)).toEqual([[0], [1]]);
         expect(map.get('iru')?.keigo).toBeUndefined();
+    });
+
+    it('gives a plain link the plain word\'s other keigo forms on those senses, not the entry\'s own word', () => {
+        // 来る's sense 0 has いらっしゃる and 見える: each one's link to 来る names the other.
+        expect(map.get('mieru')?.keigo?.[0].plain?.[0].others).toEqual([
+            { id: 'irassharu', senses: [0], kind: 'sonkeigo', w: ['いらっしゃる'], r: ['いらっしゃる'], pos: ['v5aru'] },
+        ]);
+        expect(map.get('irassharu')?.keigo?.[0].plain?.find(l => l.id === 'kuru')?.others?.map(f => f.id)).toEqual(['mieru']);
+        // いる has no keigo form but いらっしゃる: nothing else to name.
+        expect(map.get('irassharu')?.keigo?.[0].plain?.find(l => l.id === 'iru')).not.toHaveProperty('others');
     });
 
     it('gives each side of a pair the other, with the other\'s kind, and neither is plain', () => {
@@ -171,6 +181,13 @@ describe('the keigo map, as built', () => {
         expect(mieru.keigo?.map(e => [e.senses, e.kind])).toEqual([[[2], 'sonkeigo'], [[3], 'kenjougo']]);
     });
 
+    it('names いる\'s other keigo forms on おる\'s link to it, and not おる', () => {
+        const oru = read('1577985');
+        const others = oru.keigo?.[0].plain?.find(l => l.id === '1577980')?.others?.map(f => f.id) ?? [];
+        expect(others).toEqual(expect.arrayContaining(['1000940', '1001180']));
+        expect(others).not.toContain('1577985');
+    });
+
     it('embeds forms that match their words, and lists every link back on the other word', () => {
         const file = readKeigo();
         const cache = new Map<string, Vocabulary>();
@@ -179,8 +196,16 @@ describe('the keigo map, as built', () => {
             const v = get(id);
             for (const entry of v.keigo ?? []) {
                 for (const l of [...(entry.plain ?? []), ...(entry.pair ?? [])]) {
-                    const { senses: _s, id: other, kind: _k, ...forms } = { kind: undefined, ...l };
+                    const { senses: _s, id: other, kind: _k, others: _o, ...forms } = { kind: undefined, others: undefined, ...l };
                     expect(forms, `${id} -> ${other}`).toEqual(keigoWord(get(other)).forms);
+                }
+                for (const l of entry.plain ?? []) {
+                    for (const f of l.others ?? []) {
+                        expect(f.id, `${id} -> ${l.id}: not its own word`).not.toBe(id);
+                        const { senses: _s, id: other, kind: _k, ...forms } = f;
+                        expect(forms, `${id} -> ${l.id} -> ${other}`).toEqual(keigoWord(get(other)).forms);
+                        expect(get(l.id).keigoForms?.some(g => g.forms.some(x => x.id === other && x.kind === f.kind)), `${l.id} lists ${other}`).toBe(true);
+                    }
                 }
                 for (const l of entry.plain ?? []) {
                     const back = get(l.id).keigoForms?.find(g => g.senses.join() === l.senses.join())?.forms.find(f => f.id === id && f.senses.join() === entry.senses.join());
