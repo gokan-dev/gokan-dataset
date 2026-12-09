@@ -285,15 +285,71 @@
                   "items": {
                     "type": "number"
                   }
+                },
+                "others": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "w": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "r": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "pos": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "u": {
+                        "type": "boolean",
+                        "const": true
+                      },
+                      "id": {
+                        "type": "string"
+                      },
+                      "senses": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "sonkeigo",
+                          "kenjougo",
+                          "teineigo",
+                          "bikago"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "kind",
+                      "r",
+                      "senses",
+                      "w"
+                    ],
+                    "additionalProperties": false
+                  }
                 }
               },
+              "additionalProperties": false,
               "required": [
                 "id",
                 "r",
                 "senses",
                 "w"
-              ],
-              "additionalProperties": false
+              ]
             }
           },
           "pair": {
