@@ -133,7 +133,7 @@ describe('data/raw/vocab/keigo.json', () => {
         [SHIRU, '1593570', 'sonkeigo'], [SHIRU, '1406140', 'kenjougo'], [SHIRU, '2012040', 'kenjougo'], [OMOU, '1406140', 'kenjougo'], // ご存知, 存じる, 存じ上げる
         [AU, '1535140', 'kenjougo'], // お目にかかる
         [KIKU, '1349440', 'kenjougo'], [KIKU, '1472290', 'kenjougo'], // 承る, 拝聴
-        [YARU, AGERU, 'teineigo'], [AGERU, '1291270', 'kenjougo'], [YARU, '1291270', 'kenjougo'], // あげる, 差し上げる
+        [YARU, AGERU, 'bikago'], [AGERU, '1291270', 'kenjougo'], [YARU, '1291270', 'kenjougo'], // あげる, 差し上げる
         [MORAU, '1587290', 'kenjougo'], [MORAU, '1430230', 'kenjougo'], // いただく, 頂戴
         [KURERU, '1184280', 'sonkeigo'], // くださる
         [ARU, '1270350', 'teineigo'], [ARU, '1612690', 'teineigo'], // ござる, ございます

@@ -51,10 +51,16 @@
       ]
     },
     {
-      "id": "1001720", "word": "お願いします", "senses": [0], "kind": "kenjougo"
+      "id": "1001720", "word": "お願いします", "senses": [0], "kind": "kenjougo",
+      "plain": [
+        {"id": "1548370", "word": "頼む", "senses": [0]}
+      ]
     },
     {
-      "id": "1001730", "word": "お願いいたします", "senses": [0], "kind": "kenjougo"
+      "id": "1001730", "word": "お願いいたします", "senses": [0], "kind": "kenjougo",
+      "plain": [
+        {"id": "1548370", "word": "頼む", "senses": [0]}
+      ]
     },
     {
       "id": "1001750", "word": "お気の毒", "senses": [0], "kind": "bikago",
@@ -150,7 +156,7 @@
       "id": "1002130", "word": "お召し", "senses": [0], "kind": "sonkeigo",
       "plain": [
         {"id": "1423000", "word": "着る", "senses": [0]},
-        {"id": "1266440", "word": "呼ぶ", "senses": [0]},
+        {"id": "1266440", "word": "呼ぶ", "senses": [1]},
         {"id": "1355120", "word": "乗る", "senses": [0]}
       ]
     },
@@ -183,6 +189,18 @@
     },
     {
       "id": "1002280", "word": "お先に", "senses": [2], "kind": "teineigo"
+    },
+    {
+      "id": "1002320", "word": "おじいさん", "senses": [0], "kind": "sonkeigo",
+      "pair": [
+        {"id": "1396840", "word": "祖父", "senses": [0]}
+      ]
+    },
+    {
+      "id": "1002330", "word": "おばあさん", "senses": [0], "kind": "sonkeigo",
+      "pair": [
+        {"id": "1396860", "word": "祖母", "senses": [0]}
+      ]
     },
     {
       "id": "1002400", "word": "お宅", "senses": [0], "kind": "sonkeigo",
@@ -305,7 +323,10 @@
       "id": "1005080", "word": "ごちそうさまでした", "senses": [0], "kind": "teineigo"
     },
     {
-      "id": "1005100", "word": "ご覧ください", "senses": [0], "kind": "sonkeigo"
+      "id": "1005100", "word": "ご覧ください", "senses": [0], "kind": "sonkeigo",
+      "plain": [
+        {"id": "1259290", "word": "見る", "senses": [0]}
+      ]
     },
     {
       "id": "1007340", "word": "だけ", "senses": [8], "kind": "sonkeigo"
@@ -371,7 +392,7 @@
     {
       "id": "1181700", "word": "王様", "senses": [0], "kind": "sonkeigo",
       "plain": [
-        {"id": "1629200", "word": "王", "senses": [0, 2]}
+        {"id": "1629200", "word": "王", "senses": [0]}
       ]
     },
     {
@@ -440,6 +461,12 @@
       ]
     },
     {
+      "id": "1204870", "word": "各位", "senses": [0], "kind": "sonkeigo",
+      "plain": [
+        {"id": "1202150", "word": "皆", "senses": [0]}
+      ]
+    },
+    {
       "id": "1206280", "word": "閣下", "senses": [0], "kind": "sonkeigo"
     },
     {
@@ -464,12 +491,12 @@
       "id": "1223615", "word": "あなた", "senses": [3, 4], "kind": "sonkeigo"
     },
     {
-      "id": "1223620", "word": "貴様", "senses": [1], "kind": "teineigo"
+      "id": "1223620", "word": "貴様", "senses": [1], "kind": "sonkeigo"
     },
     {
       "id": "1224880", "word": "よろしい", "senses": [0], "kind": "teineigo",
       "plain": [
-        {"id": "1482010", "word": "飯", "senses": [0]}
+        {"id": "1605820", "word": "良い", "senses": [0, 3]}
       ]
     },
     {
@@ -509,7 +536,7 @@
       ]
     },
     {
-      "id": "1247250", "word": "君", "senses": [2], "kind": "teineigo"
+      "id": "1247250", "word": "君", "senses": [2], "kind": "sonkeigo"
     },
     {
       "id": "1247250", "word": "君", "senses": [6], "kind": "sonkeigo"
@@ -577,7 +604,7 @@
       ]
     },
     {
-      "id": "1270300", "word": "ご苦労", "senses": [0], "kind": "bikago",
+      "id": "1270300", "word": "ご苦労", "senses": [0], "kind": "sonkeigo",
       "plain": [
         {"id": "1244680", "word": "苦労", "senses": [0]}
       ]
@@ -731,6 +758,13 @@
       ]
     },
     {
+      "id": "1302440", "word": "参上", "senses": [0], "kind": "kenjougo",
+      "plain": [
+        {"id": "1518070", "word": "訪ねる", "senses": [0]},
+        {"id": "1578850", "word": "行く", "senses": [0]}
+      ]
+    },
+    {
       "id": "1305700", "word": "伺う", "senses": [0], "kind": "kenjougo",
       "plain": [
         {"id": "1518070", "word": "訪ねる", "senses": [0]},
@@ -809,7 +843,10 @@
       "id": "1333240", "word": "衆", "senses": [1], "kind": "sonkeigo"
     },
     {
-      "id": "1338475", "word": "お出かけ", "senses": [0], "kind": "bikago"
+      "id": "1338475", "word": "お出かけ", "senses": [0], "kind": "bikago",
+      "plain": [
+        {"id": "1598550", "word": "出かける", "senses": [0]}
+      ]
     },
     {
       "id": "1345130", "word": "女史", "senses": [1], "kind": "sonkeigo"
@@ -827,7 +864,7 @@
     {
       "id": "1346450", "word": "召す", "senses": [0], "kind": "sonkeigo",
       "plain": [
-        {"id": "1266440", "word": "呼ぶ", "senses": [0, 1, 2]}
+        {"id": "1266440", "word": "呼ぶ", "senses": [1, 2]}
       ]
     },
     {
@@ -855,7 +892,7 @@
     {
       "id": "1346450", "word": "召す", "senses": [5], "kind": "sonkeigo",
       "plain": [
-        {"id": "1355120", "word": "乗る", "senses": [0, 8]}
+        {"id": "1355120", "word": "乗る", "senses": [0]}
       ]
     },
     {
@@ -894,13 +931,13 @@
       ]
     },
     {
-      "id": "1352320", "word": "上げる", "senses": [4], "kind": "teineigo",
+      "id": "1352320", "word": "上げる", "senses": [4], "kind": "bikago",
       "plain": [
         {"id": "1012980", "word": "やる", "senses": [3]}
       ]
     },
     {
-      "id": "1352320", "word": "上げる", "senses": [22], "kind": "teineigo",
+      "id": "1352320", "word": "上げる", "senses": [22], "kind": "bikago",
       "plain": [
         {"id": "1012980", "word": "やる", "senses": [14]}
       ]
@@ -924,7 +961,10 @@
       ]
     },
     {
-      "id": "1363020", "word": "申し付ける", "senses": [0], "kind": "kenjougo"
+      "id": "1363020", "word": "申し付ける", "senses": [0], "kind": "kenjougo",
+      "plain": [
+        {"id": "1264230", "word": "言いつける", "senses": [0]}
+      ]
     },
     {
       "id": "1363090", "word": "申す", "senses": [0], "kind": "kenjougo",
@@ -974,14 +1014,14 @@
     {
       "id": "1396840", "word": "祖父", "senses": [0], "kind": "kenjougo",
       "pair": [
-        {"id": "2261490", "word": "おじさん", "senses": [0]}
+        {"id": "1002320", "word": "おじいさん", "senses": [0]}
       ]
     },
     {
       "id": "1396860", "word": "祖母", "senses": [0], "kind": "kenjougo",
       "pair": [
-        {"id": "2829866", "word": "おばあさま", "senses": [0]},
-        {"id": "2261500", "word": "おばさん", "senses": [0]}
+        {"id": "1002330", "word": "おばあさん", "senses": [0]},
+        {"id": "2829866", "word": "おばあさま", "senses": [0]}
       ]
     },
     {
@@ -1165,9 +1205,15 @@
       "id": "1499900", "word": "風情", "senses": [2], "kind": "kenjougo"
     },
     {
-      "id": "1502360", "word": "仏様", "senses": [0, 1], "kind": "sonkeigo",
+      "id": "1502360", "word": "仏様", "senses": [0], "kind": "sonkeigo",
       "plain": [
-        {"id": "1501760", "word": "仏", "senses": [0, 5]}
+        {"id": "1501760", "word": "仏", "senses": [0]}
+      ]
+    },
+    {
+      "id": "1502360", "word": "仏様", "senses": [1], "kind": "sonkeigo",
+      "plain": [
+        {"id": "1501760", "word": "仏", "senses": [2]}
       ]
     },
     {
@@ -1188,7 +1234,10 @@
       ]
     },
     {
-      "id": "1516290", "word": "崩御", "senses": [0], "kind": "sonkeigo"
+      "id": "1516290", "word": "崩御", "senses": [0], "kind": "sonkeigo",
+      "plain": [
+        {"id": "1310730", "word": "死ぬ", "senses": [0]}
+      ]
     },
     {
       "id": "1516930", "word": "方", "senses": [8], "kind": "sonkeigo",
@@ -1240,7 +1289,10 @@
       ]
     },
     {
-      "id": "1531330", "word": "名", "senses": [4], "kind": "sonkeigo"
+      "id": "1531330", "word": "名", "senses": [4], "kind": "teineigo",
+      "plain": [
+        {"id": "1580640", "word": "人", "senses": [8]}
+      ]
     },
     {
       "id": "1535140", "word": "お目にかかる", "senses": [0], "kind": "kenjougo",
@@ -1401,6 +1453,18 @@
       ]
     },
     {
+      "id": "1607070", "word": "叔父", "senses": [0], "kind": "kenjougo",
+      "pair": [
+        {"id": "2261490", "word": "おじさん", "senses": [0]}
+      ]
+    },
+    {
+      "id": "1607100", "word": "叔母", "senses": [0], "kind": "kenjougo",
+      "pair": [
+        {"id": "2261500", "word": "おばさん", "senses": [0]}
+      ]
+    },
+    {
       "id": "1610620", "word": "お気に入り", "senses": [0], "kind": "bikago",
       "plain": [
         {"id": "1614520", "word": "気に入り", "senses": [0]}
@@ -1478,7 +1542,7 @@
       "id": "1621110", "word": "お待ちかね", "senses": [0, 1], "kind": "bikago"
     },
     {
-      "id": "1625330", "word": "御前", "senses": [3], "kind": "teineigo"
+      "id": "1625330", "word": "御前", "senses": [3], "kind": "sonkeigo"
     },
     {
       "id": "1625780", "word": "初めまして", "senses": [0], "kind": "teineigo"
@@ -1497,7 +1561,7 @@
       ]
     },
     {
-      "id": "1629700", "word": "貴君", "senses": [0], "kind": "teineigo"
+      "id": "1629700", "word": "貴君", "senses": [0], "kind": "sonkeigo"
     },
     {
       "id": "1629710", "word": "貴下", "senses": [0], "kind": "sonkeigo"
@@ -1517,7 +1581,7 @@
     {
       "id": "1641780", "word": "深山", "senses": [1], "kind": "bikago",
       "plain": [
-        {"id": "1302680", "word": "山", "senses": [0, 3, 15]}
+        {"id": "1302680", "word": "山", "senses": [0]}
       ]
     },
     {
@@ -1545,7 +1609,10 @@
       "id": "1660100", "word": "お昼", "senses": [3], "kind": "sonkeigo"
     },
     {
-      "id": "1660400", "word": "笑覧", "senses": [0], "kind": "kenjougo"
+      "id": "1660400", "word": "笑覧", "senses": [0], "kind": "kenjougo",
+      "plain": [
+        {"id": "1259290", "word": "見る", "senses": [0]}
+      ]
     },
     {
       "id": "1663210", "word": "この方", "senses": [2], "kind": "sonkeigo",
@@ -1557,6 +1624,12 @@
       "id": "1669070", "word": "貴国", "senses": [0], "kind": "sonkeigo",
       "plain": [
         {"id": "1592250", "word": "国", "senses": [0]}
+      ]
+    },
+    {
+      "id": "1681460", "word": "拝観", "senses": [0], "kind": "kenjougo",
+      "plain": [
+        {"id": "1259290", "word": "見る", "senses": [0]}
       ]
     },
     {
@@ -1572,7 +1645,10 @@
       "id": "1744580", "word": "小論", "senses": [1], "kind": "kenjougo"
     },
     {
-      "id": "1744785", "word": "ご笑納", "senses": [0], "kind": "kenjougo"
+      "id": "1744785", "word": "ご笑納", "senses": [0], "kind": "kenjougo",
+      "plain": [
+        {"id": "1329650", "word": "受け取る", "senses": [0]}
+      ]
     },
     {
       "id": "1786380", "word": "大師", "senses": [0], "kind": "sonkeigo"
@@ -1622,7 +1698,7 @@
     {
       "id": "1953400", "word": "人様", "senses": [0], "kind": "sonkeigo",
       "plain": [
-        {"id": "1580640", "word": "人", "senses": [1]}
+        {"id": "1580640", "word": "人", "senses": [3]}
       ]
     },
     {
@@ -1696,7 +1772,7 @@
       "id": "2014450", "word": "聖", "senses": [3, 7], "kind": "sonkeigo"
     },
     {
-      "id": "2018680", "word": "お好み", "senses": [0], "kind": "bikago",
+      "id": "2018680", "word": "お好み", "senses": [0], "kind": "sonkeigo",
       "plain": [
         {"id": "1277500", "word": "好み", "senses": [1]}
       ]
@@ -1708,10 +1784,10 @@
       ]
     },
     {
-      "id": "2020140", "word": "行ってきます", "senses": [0], "kind": "teineigo"
-    },
-    {
-      "id": "2026970", "word": "お願い申し上げる", "senses": [0], "kind": "kenjougo"
+      "id": "2026970", "word": "お願い申し上げる", "senses": [0], "kind": "kenjougo",
+      "plain": [
+        {"id": "1548370", "word": "頼む", "senses": [0]}
+      ]
     },
     {
       "id": "2030510", "word": "恐悦至極", "senses": [0], "kind": "kenjougo"
@@ -1755,7 +1831,7 @@
     {
       "id": "2083290", "word": "お水", "senses": [0], "kind": "bikago",
       "plain": [
-        {"id": "1371260", "word": "水", "senses": [0, 7]}
+        {"id": "1371260", "word": "水", "senses": [0]}
       ]
     },
     {
@@ -1767,7 +1843,7 @@
     {
       "id": "2101130", "word": "氏", "senses": [2], "kind": "sonkeigo",
       "plain": [
-        {"id": "1000580", "word": "あれ", "senses": [0]}
+        {"id": "1483070", "word": "彼", "senses": [0]}
       ]
     },
     {
@@ -1828,9 +1904,6 @@
       ]
     },
     {
-      "id": "2162830", "word": "子たち", "senses": [0], "kind": "teineigo"
-    },
-    {
       "id": "2192560", "word": "恐れ入りますが", "senses": [0], "kind": "teineigo"
     },
     {
@@ -1881,7 +1954,7 @@
     {
       "id": "2218960", "word": "お隣さん", "senses": [0], "kind": "bikago",
       "plain": [
-        {"id": "1555830", "word": "隣", "senses": [0]}
+        {"id": "1555830", "word": "隣", "senses": [1]}
       ]
     },
     {
@@ -1906,7 +1979,7 @@
       ]
     },
     {
-      "id": "2232900", "word": "ご連絡申し上げます", "senses": [0], "kind": "teineigo"
+      "id": "2232900", "word": "ご連絡申し上げます", "senses": [0], "kind": "kenjougo"
     },
     {
       "id": "2253080", "word": "でございます", "senses": [0], "kind": "teineigo"
@@ -1941,13 +2014,13 @@
     {
       "id": "2261490", "word": "おじさん", "senses": [0], "kind": "sonkeigo",
       "pair": [
-        {"id": "1396840", "word": "祖父", "senses": [0]}
+        {"id": "1607070", "word": "叔父", "senses": [0]}
       ]
     },
     {
       "id": "2261500", "word": "おばさん", "senses": [0], "kind": "sonkeigo",
       "pair": [
-        {"id": "1396860", "word": "祖母", "senses": [0]}
+        {"id": "1607100", "word": "叔母", "senses": [0]}
       ]
     },
     {
@@ -2014,9 +2087,6 @@
       ]
     },
     {
-      "id": "2410400", "word": "処す", "senses": [0], "kind": "teineigo"
-    },
-    {
       "id": "2414530", "word": "院", "senses": [4, 5], "kind": "sonkeigo"
     },
     {
@@ -2038,9 +2108,9 @@
       ]
     },
     {
-      "id": "2453520", "word": "お決まり", "senses": [1], "kind": "bikago",
+      "id": "2453520", "word": "お決まり", "senses": [1], "kind": "sonkeigo",
       "plain": [
-        {"id": "1609660", "word": "決まり", "senses": [0]}
+        {"id": "1591420", "word": "決まる", "senses": [0]}
       ]
     },
     {
@@ -2080,12 +2150,19 @@
       ]
     },
     {
+      "id": "2525350", "word": "参じる", "senses": [0], "kind": "kenjougo",
+      "plain": [
+        {"id": "1578850", "word": "行く", "senses": [0]},
+        {"id": "1547720", "word": "来る", "senses": [0]}
+      ]
+    },
+    {
       "id": "2546050", "word": "いかがお過ごしですか", "senses": [0], "kind": "teineigo"
     },
     {
       "id": "2559560", "word": "お月様", "senses": [0], "kind": "bikago",
       "plain": [
-        {"id": "1255430", "word": "月", "senses": [0, 3]}
+        {"id": "1255430", "word": "月", "senses": [0]}
       ]
     },
     {
@@ -2103,7 +2180,7 @@
     {
       "id": "2581590", "word": "お話", "senses": [1], "kind": "sonkeigo",
       "plain": [
-        {"id": "1600900", "word": "話", "senses": [0, 3]}
+        {"id": "1600900", "word": "話", "senses": [0, 2]}
       ]
     },
     {
@@ -2142,7 +2219,7 @@
     {
       "id": "2701560", "word": "お星様", "senses": [0], "kind": "bikago",
       "plain": [
-        {"id": "1376310", "word": "星", "senses": [0, 1, 2, 9]}
+        {"id": "1376310", "word": "星", "senses": [0]}
       ]
     },
     {
@@ -2228,7 +2305,10 @@
       ]
     },
     {
-      "id": "2821310", "word": "お暇なら", "senses": [0], "kind": "teineigo"
+      "id": "2821310", "word": "お暇なら", "senses": [0], "kind": "sonkeigo",
+      "plain": [
+        {"id": "1577280", "word": "暇", "senses": [0]}
+      ]
     },
     {
       "id": "2826498", "word": "お正月", "senses": [0, 1], "kind": "bikago",
@@ -2260,7 +2340,7 @@
     {
       "id": "2829401", "word": "お三方", "senses": [0], "kind": "sonkeigo",
       "plain": [
-        {"id": "1579440", "word": "三方", "senses": [0]}
+        {"id": "1301000", "word": "三人", "senses": [0]}
       ]
     },
     {
@@ -2297,7 +2377,7 @@
       ]
     },
     {
-      "id": "2836831", "word": "お求め安い", "senses": [0], "kind": "bikago"
+      "id": "2836831", "word": "お求め安い", "senses": [0], "kind": "sonkeigo"
     },
     {
       "id": "2837517", "word": "お得意様", "senses": [0], "kind": "sonkeigo"
@@ -2327,7 +2407,7 @@
       ]
     },
     {
-      "id": "2842263", "word": "お時間", "senses": [0], "kind": "bikago",
+      "id": "2842263", "word": "お時間", "senses": [0], "kind": "sonkeigo",
       "plain": [
         {"id": "1315920", "word": "時間", "senses": [0]}
       ]
@@ -2356,7 +2436,7 @@
     {
       "id": "2846962", "word": "お届け", "senses": [0], "kind": "bikago",
       "plain": [
-        {"id": "1598810", "word": "届", "senses": [0]}
+        {"id": "1457210", "word": "届ける", "senses": [0]}
       ]
     },
     {
@@ -2406,7 +2486,10 @@
       ]
     },
     {
-      "id": "2854916", "word": "ご愛顧", "senses": [0], "kind": "bikago"
+      "id": "2854916", "word": "ご愛顧", "senses": [0], "kind": "sonkeigo",
+      "plain": [
+        {"id": "1150660", "word": "愛顧", "senses": [0]}
+      ]
     },
     {
       "id": "2854977", "word": "お葬式", "senses": [0], "kind": "bikago",
@@ -2490,6 +2573,8 @@
     {"id": "1347830", "word": "小屋", "senses": [2], "why": "A joking way to call one's own house, not humble language."},
     {"id": "1537470", "word": "野生", "senses": [2], "why": "An archaic first-person use of 野生: the word a learner meets means wild."},
     {"id": "1591430", "word": "気持ち", "senses": [2], "why": "Its humility is in ほんの気持ち, a word of its own: 気持ち alone is plain."},
-    {"id": "1700610", "word": "孫子", "senses": [1], "why": "The name of Sun Tzu."}
+    {"id": "1700610", "word": "孫子", "senses": [1], "why": "The name of Sun Tzu."},
+    {"id": "2020140", "word": "行ってきます", "senses": [0], "why": "The everyday greeting on leaving: its polite form is 行ってまいります."},
+    {"id": "2162830", "word": "子たち", "senses": [0], "why": "A colloquial clipping of 子供たち, not polite language."}
   ]
 }
