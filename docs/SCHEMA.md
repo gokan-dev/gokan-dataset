@@ -59,7 +59,7 @@ type KeigoKind = "sonkeigo" | "kenjougo" | "teineigo" | "bikago";
 interface KeigoEntry {
   senses: number[];               // its own senses the entry covers (indices into its JMdict senses, see below)
   kind: KeigoKind;
-  plain?: KeigoLink[];            // the plain words it stands for: いらっしゃる for いる, 行く and 来る
+  plain?: (KeigoLink & { others?: (KeigoLink & { kind: KeigoKind })[] })[]; // the plain words it stands for: いらっしゃる for いる, 行く and 来る
   pair?: (KeigoLink & { kind: KeigoKind })[]; // the other side of a pair, neither side plain: 母 / お母さん
 }
 
@@ -141,6 +141,7 @@ A word on the lists is kept by the build even when JMdict does not mark it commo
 - **`plain`**: the plain words a keigo sense stands for, by id and sense. A beautified noun links its bare noun (お茶 to 茶); one with no bare noun in use (お腹, お辞儀, お土産) has a kind and no link, as do titles (陛下) and set phrases with no plainer form (初めまして).
 - **`pair`**: words that are both keigo and neither plain: the family words said of one's own family (母, `kenjougo`) and of someone else's (お母さん, `sonkeigo`), and the like (家内 / 奥さん, 弊社 / 御社). Each side lists the other, with the other's kind.
 - **`keigoForms`**: on a plain word, the reverse of `plain`: いる's "to be" lists いらっしゃる, おいでになる and ござる (`sonkeigo`) and おる (`kenjougo`). Every `plain` link has its `keigoForms` entry and the other way round.
+- **`others`** (gokan-dataset#73): on a `plain` link, the plain word's other keigo forms on any of the linked senses, the entry's own word left out, each with its kind: おる's link to いる lists いらっしゃる, おいでになる, ござる and おいで (`sonkeigo`). Absent when there is none. It lets a quiz on おる tell いらっしゃる typed for it (the wrong register) from a plain miss.
 - **Embedded forms**: every link carries the other word's `w`, `r`, `pos` and `u`, as a near-synonym does, so a quiz can tell a typed plain word (いる for おる) from a miss without fetching another file.
 - **Source**: written by hand in `data/raw/vocab/keigo.json` (drafted from JMdict's tags, then read by a person), built by `scripts/build-keigo.ts`. JMdict's `hon`, `hum` and `pol` sense tags are the cross-check: every tagged sense of every word is either in the map or in the file's `notKeigo` list with a reason (気持ち "gratitude" is tagged humble, but its humility is in ほんの気持ち), and the build fails on one that is neither. A word the map names is kept by the build even when it is rare (お目にかける, ご覧に入れる). The patterns that make keigo from any verb (お〜になる, お〜する) are grammar, not words, and are not in this map.
 

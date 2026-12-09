@@ -27,6 +27,16 @@ export interface KeigoKindLink extends KeigoLink {
     kind: KeigoKind;
 }
 
+/**
+ * A plain word a keigo entry stands for, with the plain word's other keigo forms on those senses
+ * (gokan-dataset#73): おる's link to いる lists いらっしゃる, おいでになる and ござる, so a quiz on
+ * おる tells いらっしゃる typed for it (the wrong register) from a plain miss, from おる alone.
+ */
+export interface KeigoPlainLink extends KeigoLink {
+    /** Absent when the plain word has no other keigo form on any of these senses. */
+    others?: KeigoKindLink[];
+}
+
 /** The word is keigo in these senses (`Vocabulary.keigo`). */
 export interface KeigoEntry {
     /** Its own senses the entry covers: 見える is honorific only in "to come". */
@@ -36,7 +46,7 @@ export interface KeigoEntry {
      * The plain words it stands for: いらっしゃる for いる, 行く and 来る, お茶 for 茶. Absent when
      * none is in use (お腹, 陛下, ございます's dated sense).
      */
-    plain?: KeigoLink[];
+    plain?: KeigoPlainLink[];
     /**
      * The other side of a pair whose sides are both keigo and neither plain: 母 (kenjougo, one's
      * own mother) and お母さん (sonkeigo, someone else's), 弊社 and 御社. Each side lists the other.

@@ -15,7 +15,9 @@ import { nuanceHeadword, synonymForms } from './build-synonyms';
  *   - `keigoForms` on a plain word: the reverse, its keigo forms by the senses they stand for.
  *
  * Every link embeds the other word's answerable forms (`w`, `r`, `pos`, `u`, as a near-synonym
- * does), so an app grading a typed plain word for a keigo card never fetches another file.
+ * does), so an app grading a typed plain word for a keigo card never fetches another file. A plain
+ * link also lists the plain word's other keigo forms (`others`: おる's link to いる names
+ * いらっしゃる), so the same card tells the wrong register from a plain miss.
  *
  * SOURCE is the hand-authored data/raw/vocab/keigo.json (drafted from JMdict's tags, then read by
  * a person). JMdict's per-sense register tags (`hon`, `hum`, `pol` in `misc.rawTags`) are the
@@ -198,10 +200,25 @@ export function buildKeigo(raw: RawKeigo, words: ReadonlyMap<string, KeigoWord>)
     }
     // A stable order, whatever the file's: by first sense, then kind, then id.
     const bySenses = (a: { senses: number[] }, b: { senses: number[] }) => a.senses[0] - b.senses[0] || a.senses.length - b.senses.length;
+    const byKind = (a: KeigoKindLink, b: KeigoKindLink) => kindOrder(a.kind) - kindOrder(b.kind) || a.id.localeCompare(b.id) || a.senses[0] - b.senses[0];
     for (const w of byId.values()) {
         w.keigo?.sort((a, b) => bySenses(a, b) || kindOrder(a.kind) - kindOrder(b.kind));
         w.keigoForms?.sort(bySenses);
-        for (const g of w.keigoForms ?? []) g.forms.sort((a, b) => kindOrder(a.kind) - kindOrder(b.kind) || a.id.localeCompare(b.id) || a.senses[0] - b.senses[0]);
+        for (const g of w.keigoForms ?? []) g.forms.sort(byKind);
+    }
+    // Each plain link carries the plain word's other keigo forms on any of the linked senses (the
+    // entry's own word left out), once all of them are known.
+    for (const [id, w] of byId) {
+        for (const entry of w.keigo ?? []) {
+            for (const l of entry.plain ?? []) {
+                const others = new Map<string, KeigoKindLink>();
+                for (const g of byId.get(l.id)?.keigoForms ?? []) {
+                    if (!g.senses.some(n => l.senses.includes(n))) continue;
+                    for (const f of g.forms) if (f.id !== id) others.set(`${f.id} ${f.kind} ${f.senses.join(',')}`, f);
+                }
+                if (others.size > 0) l.others = [...others.values()].sort(byKind);
+            }
+        }
     }
     return byId;
 }
