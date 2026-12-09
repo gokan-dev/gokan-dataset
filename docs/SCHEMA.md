@@ -2,6 +2,8 @@
 
 Everything under `compiled/` is plain, static JSON - no runtime, no auth, no rate limits. Fetch it directly (e.g. via a CDN in front of this repo, or your own copy) or read it from a clone/submodule. Field types below are TypeScript, mirrored exactly in [`src/models/`](../src/models).
 
+**This page documents the English view**: each file with its English text inline (glosses, translations, explanations). In `compiled/` itself that text sits apart, under `compiled/text/{lang}/` at the core file's path, as renderings with their source ([docs/MULTILINGUAL.md](MULTILINGUAL.md), "Compiled output"), and the core file holds the rest. A release's English archive is this view, ready to read; `englishView` (`src/layout/english.ts`) and `englishFile` (`src/layout/englishFile.ts`) build it from `compiled/`. See the README's "Two layouts".
+
 ## `compiled/vocab/{id}.json` — one file per word
 
 One file per vocabulary entry, keyed by its JMDict word ID (`id` in the filename and in the JSON body agree).
@@ -569,5 +571,5 @@ A word (`vocab/{id}.json`), a sentence (in every `sentences/{vocabId}.json` it a
 
 - IDs are JMDict word IDs (strings, but numeric) - stable across rebuilds unless upstream JMDict removes an entry outright.
 - `kklcStep`/kanji `steps.kklc` of `99999` is a sentinel meaning "outside the KKLC index" (falls back to frequency-only ordering), not a real step number.
-- This is a snapshot, not a live feed - there's no versioning/changelog per release yet. Pin to a commit SHA (or, once tagged, a release) if you need reproducibility.
+- This is a snapshot, not a live feed. For reproducible work, pin a [release](https://github.com/gokan-dev/gokan-dataset/releases) (versioned by the day it was cut, naming its commit) or a commit SHA.
 - Licensing: see [README.md](../README.md) - this is a derivative of several upstream sources (JMDict, KKLC, JPDB, Tatoeba), each with their own terms.
