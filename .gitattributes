@@ -19,5 +19,9 @@ data/audio/clips/** filter=lfs diff=lfs merge=lfs -text
 # text so a list update diffs readably.
 data/raw/jlpt/** -filter -diff -merge text eol=lf
 
+# The keigo map (scripts/build-keigo.ts) is written and reviewed by hand, so its changes
+# diff readably in a pull request: plain git, not LFS.
+data/raw/vocab/keigo.json -filter -diff -merge text eol=lf
+
 # Source snapshots (docs/MULTILINGUAL.md, "The registry"), compressed as published.
 data/sources/**/*.gz filter=lfs diff=lfs merge=lfs -text

@@ -2,7 +2,7 @@
 
 Everything under `compiled/` is plain, static JSON - no runtime, no auth, no rate limits. Fetch it directly (e.g. via a CDN in front of this repo, or your own copy) or read it from a clone/submodule. Field types below are TypeScript, mirrored exactly in [`src/models/`](../src/models).
 
-## `compiled/vocab/{id}.json` — one file per word
+## `compiled/vocab/{id}.json`: one file per word
 
 One file per vocabulary entry, keyed by its JMDict word ID (`id` in the filename and in the JSON body agree).
 
@@ -48,6 +48,31 @@ interface Vocabulary {
     text: string;                 // as a learner reads it; 不思議な〜 for the form before a noun
     sentences: number;            // how many of the word's sentences hold it (those whose match has its index as `pattern`)
   }>;
+  keigo?: KeigoEntry[];           // the senses in which it is keigo, with the kind and plain words. See below.
+  keigoForms?: KeigoForms[];      // a plain word's keigo forms, by the senses they stand for. See below.
+}
+
+type KeigoKind = "sonkeigo" | "kenjougo" | "teineigo" | "bikago";
+
+interface KeigoEntry {
+  senses: number[];               // its own senses the entry covers (indices into its JMdict senses, see below)
+  kind: KeigoKind;
+  plain?: KeigoLink[];            // the plain words it stands for: いらっしゃる for いる, 行く and 来る
+  pair?: (KeigoLink & { kind: KeigoKind })[]; // the other side of a pair, neither side plain: 母 / お母さん
+}
+
+interface KeigoForms {
+  senses: number[];               // its own senses the forms stand for
+  forms: (KeigoLink & { kind: KeigoKind })[]; // いる's "to be": いらっしゃる (sonkeigo), おる (kenjougo)...
+}
+
+interface KeigoLink {
+  id: string;                     // the other word
+  senses: number[];               // the other word's senses that take part
+  w: string[];                    // its answerable forms, as a near-synonym embeds them (see `synonyms`)
+  r: string[];
+  pos?: string[];
+  u?: true;
 }
 
 interface Sense {
@@ -105,9 +130,19 @@ A word on the lists is kept by the build even when JMdict does not mark it commo
 - **What a pattern is**: the word and what follows it, up to three tokens (particles, the copula, ない, and a verb, which ends it): 気がする, 手に入れる, 不思議ではない. Right after the word only a light verb may follow (する, なる, ある, いる, できる, 思う, 言う, 見える, 感じる: 勉強する); after a particle any verb may (気を失う). A verb's pattern is the content noun and case particle before it instead (年を取る, 連絡を取る), since what follows a verb is its own inflection, except a causative or passive, which makes another verb and stays (目を輝かせた is 目を輝かせる, never 目を輝く: the build fails on a verb's pattern that does not say whether most of its sentences derive the verb, `headFormProblems`); a pronoun or こと there names nothing (私を見る, ことができる are not patterns). An i-adjective's is read from its く form (早くなる). The word and する alone (描写する) is no pattern: Meanings already says the word is a する noun.
 - **Dictionary forms**: an inflected token counts in its dictionary form (思った as 思う, 不思議だった as 不思議だ, です as だ), so one pattern is one entry. The copula alone (不思議だ, 不思議な〜) is a pattern of a na-adjective only: for a noun, 人だ says nothing. A pattern never ends on a bare は or を.
 - **Which are kept**: those held by at least 3 of the word's sentences and 2% of them (tuned on 不思議, 取る, 気 and 手: 5% left 取る, 1,030 sentences, with none), counting a pattern's sentences beyond its kept longer forms, so 不思議に goes when nearly every one is 不思議に思う; then the 5 most used. Words are named by their headwords, kana for a word learned in kana, and a pattern is counted by how it is written, so 勉強する is one pattern whether or not する was matched as a word of its own; に and へ before 行く or 来る are one pattern (学校に行く, 学校へ行く), written with the particle most of its sentences use.
-- **In sentences**: each occurrence that is a kept pattern carries its index (`matches[vocabId][n].pattern`, below), its longest kept form, so a pattern's `sentences` is exactly how many sentences a consumer filtering on it shows.
+- **In sentences** (patterns): each occurrence that is a kept pattern carries its index (`matches[vocabId][n].pattern`, below), its longest kept form, so a pattern's `sentences` is exactly how many sentences a consumer filtering on it shows.
 
-## `compiled/sentences/{vocabId}.json` — example sentences, one file per word
+**`keigo`, `keigoForms`** (gokan-dataset#69): the keigo map. おる is the humble way to say いる, いらっしゃる the honorific way to say いる, 行く and 来る, お茶 the beautified 茶; nothing in JMdict links them, so this does.
+
+- **Kinds**: `sonkeigo` (honorific, raises the person spoken about: いらっしゃる, おっしゃる), `kenjougo` (humble, lowers the speaker and their side: おる, 申す, 伺う), `teineigo` (polite, to the listener: ございます, ありがとうございます), `bikago` (a beautified word, said of anyone's: お茶, お金). JMdict's `pol` tag covers both of the last two.
+- **Per sense**: `senses` are indices into the word's JMdict senses in its English text, in order (the `senses` an English view of the word lists, `jmdictSenses` in `src/text/jmdict.ts`), on both sides of every link. 見える is honorific only in its "to come" sense, so its other senses carry nothing.
+- **`plain`**: the plain words a keigo sense stands for, by id and sense. A beautified noun links its bare noun (お茶 to 茶); one with no bare noun in use (お腹, お辞儀, お土産) has a kind and no link, as do titles (陛下) and set phrases with no plainer form (初めまして).
+- **`pair`**: words that are both keigo and neither plain: the family words said of one's own family (母, `kenjougo`) and of someone else's (お母さん, `sonkeigo`), and the like (家内 / 奥さん, 弊社 / 御社). Each side lists the other, with the other's kind.
+- **`keigoForms`**: on a plain word, the reverse of `plain`: いる's "to be" lists いらっしゃる, おいでになる and ござる (`sonkeigo`) and おる (`kenjougo`). Every `plain` link has its `keigoForms` entry and the other way round.
+- **Embedded forms**: every link carries the other word's `w`, `r`, `pos` and `u`, as a near-synonym does, so a quiz can tell a typed plain word (いる for おる) from a miss without fetching another file.
+- **Source**: written by hand in `data/raw/vocab/keigo.json` (drafted from JMdict's tags, then read by a person), built by `scripts/build-keigo.ts`. JMdict's `hon`, `hum` and `pol` sense tags are the cross-check: every tagged sense of every word is either in the map or in the file's `notKeigo` list with a reason (気持ち "gratitude" is tagged humble, but its humility is in ほんの気持ち), and the build fails on one that is neither. A word the map names is kept by the build even when it is rare (お目にかける, ご覧に入れる). The patterns that make keigo from any verb (お〜になる, お〜する) are grammar, not words, and are not in this map.
+
+## `compiled/sentences/{vocabId}.json`: example sentences, one file per word
 
 Only vocab with at least one matched sentence get a file (most files: 3-5 sentences; not every word has one).
 
@@ -134,7 +169,7 @@ interface Sentence {
 
 **`reading`** is the furigana of that occurrence (`occurrenceReading`, `src/utils/sentenceReading.ts`): Tatoeba's reading when its annotation gives one for the word (日米間 is かん, 一羽 is わ), else the tokenizer's when it agrees with the word's learned reading, conjugation included, else the learned reading with the sentence's okurigana (日本 にほん, not the tokenizer's にっぽん; 一週間 いっしゅうかん, not いちしゅうかん). So a learner sees either the reading they learned or one the sentence justifies.
 
-## `compiled/kanji.json` — flat array, all kanji
+## `compiled/kanji.json`: flat array, all kanji
 
 ```ts
 type KanjiFile = Kanji[];
@@ -194,7 +229,7 @@ type KanjiComponentIndex = Record<string, { strokeCount: number; kanji: string[]
 
 Every component a kanji of `kanji.json` is drawn with, with its stroke count (for a picker grouped by strokes) and the kanji containing it, in `kanji.json` order.
 
-## `compiled/grammar/points/{id}.json` — one file per grammar point
+## `compiled/grammar/points/{id}.json`: one file per grammar point
 
 Sourced from [hanabira.org-japanese-content](https://github.com/tristcoil/hanabira.org-japanese-content) (`data/raw/grammar/*.json`, CC license, attribution required). Built by `scripts/build-grammar.ts` (`bun run build:grammar`), which needs `compiled/index/search.json` to already exist (run `build:data` first).
 
@@ -275,7 +310,7 @@ A sibling whose marker opens with て is never listed after a て-form (して�
 
 Written by `scripts/build-grammar-ruled-out.ts`, after the mined pools exist. The last build lists a sibling on 3,182 examples across 132 points; 80 points have an example ruling out two or more.
 
-### `kind` — the nature of a point, and which exercise can test it
+### `kind`: the nature of a point, and which exercise can test it
 
 The discriminating test is about the **answer key**, not the text:
 
@@ -283,13 +318,13 @@ The discriminating test is about the **answer key**, not the text:
 
 | kind | test | example | testable by |
 |---|---|---|---|
-| `construction` | **yes** — identity is a fixed string | `ので`, `しか〜ない`, `ことがある` | cloze on the marker |
-| `inflection` | **no** — identity is an operation; the answer differs per input word | て-form: 飲む→飲んで, 食べる→食べて, する→して | transformation drill only |
+| `construction` | **yes**: identity is a fixed string | `ので`, `しか〜ない`, `ことがある` | cloze on the marker |
+| `inflection` | **no**: identity is an operation; the answer differs per input word | て-form: 飲む→飲んで, 食べる→食べて, する→して | transformation drill only |
 | `lexical` | yes, but the answer is one dictionary word | `いつも`, `ほとんど` | cloze (arguably vocabulary) |
 
 Counts as of the last build: **768 construction, 20 inflection, 0 lexical** (`lexical` not yet populated).
 
-**Presupposing a form is not the same as teaching one.** 339 of 788 points have a `formation` that presupposes a conjugated form; only 20 teach a derivation. `Verb たほうがいい` consumes the past tense — its answer key is always `ほうがいい`, so it is a construction. `Verb て～` *is* the て-form — its answer key is a different string for every verb, so it is an inflection.
+**Presupposing a form is not the same as teaching one.** 339 of 788 points have a `formation` that presupposes a conjugated form; only 20 teach a derivation. `Verb たほうがいい` consumes the past tense: its answer key is always `ほうがいい`, so it is a construction. `Verb て～` *is* the て-form: its answer key is a different string for every verb, so it is an inflection.
 
 That is why the classification is hand-authored in `data/raw/grammar/kinds.json` and not detected. Mechanical signals were measured and all over-fire, because most Japanese grammar attaches to a conjugated word:
 
@@ -302,11 +337,11 @@ union of the above                    : 464 / 788  (59% - useless)
 
 Only explicit derivation language (`→`, `Replace`, `Group 1/2/3`, `godan`/`ichidan`) narrows it to a reviewable 40 candidates, of which 20 survive the answer-key test.
 
-Why it matters: `inflection` points cannot be tested by the cloze quiz, and the dataset proves it — `n1-178` (the potential form) is the **only** point in 828 with no locatable pattern, and it is a conjugation rule. The other 19 do get an anchor, but it is the wrong thing: `n5-046` (the て-form, presupposed by 74 later points) anchors on `て`, so the quiz blanks a fixed kana instead of asking for the conjugation.
+Why it matters: `inflection` points cannot be tested by the cloze quiz, and the dataset proves it: `n1-178` (the potential form) is the **only** point in 828 with no locatable pattern, and it is a conjugation rule. The other 19 do get an anchor, but it is the wrong thing: `n5-046` (the て-form, presupposed by 74 later points) anchors on `て`, so the quiz blanks a fixed kana instead of asking for the conjugation.
 
 Authoring rules: only non-`construction` points appear in `kinds.json`; anything absent defaults to `construction`. An `inflection` entry **must** carry `derives` (the build fails otherwise), because that is what a transformation quiz keys off. An id in the file that no point was built for is also a build failure.
 
-### `family.axis` — what a member adds over its siblings
+### `family.axis`: what a member adds over its siblings
 
 99 of the 123 families span more than one JLPT level, so level alone cannot say whether two siblings may be taught together. `axis` records what the member actually adds, which does:
 
@@ -320,7 +355,7 @@ Authoring rules: only non-`construction` points appear in `kinds.json`; anything
 
 `axis` also tells a consumer *what to say* when introducing the point, which is the other half of making adjacency safe: proximity without a stated differentiator is worse than scattering.
 
-## `compiled/grammar/conjugations.json` — drill items for the inflection points
+## `compiled/grammar/conjugations.json`: drill items for the inflection points
 
 Answer keys for the transformation quiz, one entry per `kind: 'inflection'` point. Built by `scripts/build-conjugations.ts` (`bun run build:conjugations`, chained from `build:grammar`).
 
@@ -345,7 +380,7 @@ type GrammarConjugations = Record<string, {   // grammar point id
 
 **No authored Japanese.** Lemmas come from the frequency-ordered vocab index; targets are computed by `src/utils/conjugator.ts`, which is tested per form × class.
 
-Class detection uses kuromoji's `conjugated_type`, which already encodes the て/た euphony subtype — the part that makes Japanese conjugation hard:
+Class detection uses kuromoji's `conjugated_type`, which already encodes the て/た euphony subtype: the part that makes Japanese conjugation hard:
 
 ```
 書く → 五段・カ行イ音便   (書いて)      行く → 五段・カ行促音便   (行って)
@@ -355,13 +390,13 @@ Class detection uses kuromoji's `conjugated_type`, which already encodes the て
 Four things it cannot do, handled explicitly:
 
 - **`する` comes back as 五段・ラ行**, colliding with 擦る (a real godan ラ行 verb also read する). Irregulars come from a hardcoded table. `する` is also *injected* into the inventory, since the vocab index carries it as 為る at position ~18,200.
-- **な-adjectives are 名詞 with `conjugated_type: '*'`** — detected from `pos_detail_1 === '形容動詞語幹'`.
+- **な-adjectives are 名詞 with `conjugated_type: '*'`**: detected from `pos_detail_1 === '形容動詞語幹'`.
 - **Passive and potential exclude ichidan verbs.** 食べられる is *both*, so an ichidan item cannot say which form was asked. Godan keeps them distinct (書かれる vs 書ける).
 - **Morphology cannot judge plausibility.** 見えたい is derivable and is not Japanese, because 見える is already stative. Stative verbs are excluded from the forms needing a volitional agent (たい, causative, causative-passive, potential). 分かる is also excluded from the potential, where 分かれる collides with 分かれる/別れる.
 
 Build guards: every inflection point must have a form mapping and at least 6 items, and a target identical to its lemma fails the build.
 
-## `compiled/grammar/mined/{id}.json` — corpus sentences that use a point's construction
+## `compiled/grammar/mined/{id}.json`: corpus sentences that use a point's construction
 
 One file per eligible construction point, each a `GrammarExample[]` (identical shape to `points/{id}.json`'s own `examples` - see above), mined from the vocab sentence corpus so a consumer can pick the sentence that best exercises the vocabulary a given learner is currently studying, instead of only the 3-5 curated examples. Built by `scripts/build-grammar-sentences.ts` (`bun run build:grammar-sentences`, chained from `build:grammar`); needs `build:data` (the sentence corpus + `index/search.json`) and `build:grammar` (the points) to have run first.
 
@@ -388,7 +423,7 @@ Two matchers compose, and both are precision gates:
 
 Five forms are not mined, because a corpus sentence cannot be trusted to show them (`UNMINED_FORMS`): the prohibitive (泣くな is written like the exclamation in 当てはまるな), a な-adjective's に and で (健康に気を遣う is the noun with a particle), the potential (書ける is tokenized as a verb of its own) and ず (the corpus has the literary sentence-final 得ず, the point teaches ずに). Their points keep to their curated examples and the drill. 1,914 examples across the 35 mined inflection points as of the last build.
 
-## `compiled/grammar/index/aliases.json` — deduplicated point ids
+## `compiled/grammar/index/aliases.json`: deduplicated point ids
 
 40 points in the upstream files are the same pattern ingested twice, usually at two different JLPT levels (`～ても` appears as both `n3-052` and `n4-097`; `Verb ることができる` as both `n5-059` and `n4-065`). They are self-documented: the authored `usageNote` on each flags it. `data/raw/grammar/duplicates.json` (`{ [droppedId]: { canonical, note } }`) maps each one to the surviving point, and the build emits the flattened mapping here.
 
@@ -402,7 +437,7 @@ type GrammarAliasIndex = Record<string, string>; // dropped point id -> survivin
 
 Dropped points are not emitted to `points/`, do not appear in `index/jlpt.json`, and are excluded from `family.relatedPoints` and `families.json`.
 
-## `compiled/grammar/index/teaching-order.json` — the curriculum
+## `compiled/grammar/index/teaching-order.json`: the curriculum
 
 The order in which points should be **introduced**, replacing `index/jlpt.json`'s alphabetical order for that purpose. Built by `scripts/build-curriculum.ts` (`bun run build:curriculum`, chained from `build:grammar`) from the authored spine at `data/curriculum/chapters.json` and the authored themes at `data/curriculum/themes.json`.
 
@@ -441,19 +476,19 @@ The size test is over the **whole** family, not just its register members: split
 
 **Every surviving point appears in exactly one chapter, and the build fails if not** - a point missing from the order would simply never be introduced, with nothing erroring at runtime.
 
-## `compiled/grammar/index/jlpt.json` — grammar points by JLPT level
+## `compiled/grammar/index/jlpt.json`: grammar points by JLPT level
 
 ```ts
 type GrammarJlptIndex = Record<number, string[]>; // level (1..5) -> grammar point ids, in the source's original (alphabetical) order - grammar has no frequency data to sort by
 ```
 
-## `compiled/grammar/index/families.json` — named near-synonym families
+## `compiled/grammar/index/families.json`: named near-synonym families
 
 ```ts
 type GrammarFamilyIndex = Record<string, { name: string; memberIds: string[] }>; // familyId -> display name + every member point id
 ```
 
-## `compiled/grammar/index/contrasts.json` — situational disambiguation lessons
+## `compiled/grammar/index/contrasts.json`: situational disambiguation lessons
 
 Answers the question a `usageNote` cannot: *given a real situation, which member do I reach for, and why not the obvious alternative?* から and ので both gloss as "because", but only ので fits an apology. That fact is contrastive and lives in neither point's own entry.
 
@@ -490,7 +525,7 @@ A case is **directed**: `focus` is the point met LATER in the teaching order, so
 
 Validation is strict (each is a build error, not a silent drop): `focus`/`vs`/`points` must be genuine, non-dropped members of the family; a case may never reference a `variant`-axis point; `vs` must be non-empty and exclude `focus`; every `focus`/`vs` id must be one of its own lesson's `points`; `situation`/`guidance` must be non-blank; and no `focus` may precede its `vs` in the teaching order. A lesson covering more points than the soft cap (8) warns rather than failing, so a coherent register ladder (the "but" family is 7) is allowed.
 
-### `GrammarPoint.slot` — syntactic position, for interchangeability grading
+### `GrammarPoint.slot`: syntactic position, for interchangeability grading
 
 A point may carry `slot?: 'clause-final' | 'sentence-initial' | 'predicate-final' | 'pre-noun' | 'adverbial'`, authored in `formality.json`. It exists so a consumer can decide whether one family sibling can grammatically stand in for another: two near-synonyms are interchangeable in a cloze blank only if they fill the **same slot**. けど (clause-final) and でも (sentence-initial) share the "but" family and the same gloss, but でも cannot drop into a clause-final けど blank, so that substitution must grade wrong, not as a minor register slip. Populated for family members that could plausibly be swapped; absent elsewhere.
 
@@ -535,7 +570,7 @@ interface MediaEpisode {
 
 **`cover` is a URL on AniList's CDN, not data this repository licenses.** `scripts/fetch-anilist-covers.ts` (`bun run fetch:covers`, network, run by hand) looks each title up by the AniList id in Jiten's links and writes `data/raw/media/covers.json`; `build:media` attaches it when present. `urlSmall` is about 100px wide (thumbnails), `url` about 230px (cards), `urlHiRes` about 460px (a title page): AniList's three fixed sizes, so a consumer can list them in a `srcset` and let the browser pick, `color` AniList's dominant colour for a placeholder. The artwork belongs to its studio: load it from AniList at display time, do not copy it into a redistributed build.
 
-## `compiled/index/*.json` — lookup indexes
+## `compiled/index/*.json`: lookup indexes
 
 Precomputed so consumers don't have to scan the full `vocab/`/`kanji.json` for common lookups.
 

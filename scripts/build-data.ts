@@ -25,6 +25,7 @@ import {
 } from './build-common';
 import { readWallerDecks, readWallerIdList, resolveJlptLevels, type JlptCorrections, type JmdictWordLike } from './jlpt-levels';
 import { inheritJlptLevels } from './jlpt-derived';
+import { keigoWordIds, readKeigo } from './build-keigo';
 import { BUILD_LIMITS } from './build-constants';
 import { disambiguateByReading, inflects, particleSpelledIds, resolveSentenceMatch, type ReadingVocab } from '../src/utils/readingDisambiguation';
 import { wordComponents } from '../src/utils/components';
@@ -695,7 +696,9 @@ async function main() {
     let keptByFrequency = 0;
     let keptByUsage = 0;
     let keptByJlpt = 0;
+    let keptByKeigo = 0;
     let dropped = 0;
+    const keigoIds = keigoWordIds(readKeigo());
 
     const limit = BUILD_LIMITS.ENABLED_LIMIT ? BUILD_LIMITS.MAX_VOCABULARY : Number.MAX_SAFE_INTEGER;
     // Actually, user wants "Keep uncommon IF in sentence".
@@ -746,6 +749,11 @@ async function main() {
             // learned in kana, like これ already did.
             FINAL_VOCAB.push(vocab);
             keptByJlpt++;
+        } else if (keigoIds.has(vocab.id)) {
+            // Named by the keigo map: a special verb's humble or honorific form a learner is taught
+            // (お目にかける and ご覧に入れる for 見せる) even when it is rare in the corpus.
+            FINAL_VOCAB.push(vocab);
+            keptByKeigo++;
         } else {
             // Uncommon and unused. Drop.
             dropped++;
@@ -755,6 +763,7 @@ async function main() {
     console.log(`   - Kept ${keptByFrequency} common words.`);
     console.log(`   - Kept ${keptByUsage} uncommon words (used in sentences).`);
     console.log(`   - Kept ${keptByJlpt} uncommon words (on a JLPT list).`);
+    console.log(`   - Kept ${keptByKeigo} uncommon words (named by the keigo map).`);
     console.log(`   - Dropped ${dropped} words.`);
     console.log(`   - Final Dataset Size: ${FINAL_VOCAB.length} words.`);
 
