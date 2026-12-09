@@ -1,4 +1,5 @@
 import type { AudioRef } from './audio.model';
+import type { KeigoEntry, KeigoForms } from './keigo.model';
 import type { TextByLanguage } from './text.model';
 
 export interface Vocabulary {
@@ -88,6 +89,15 @@ export interface Vocabulary {
      * that is one names it (`SentenceMatch.pattern`). Absent when none is frequent enough.
      */
     patterns?: WordPattern[];
+
+    /**
+     * The senses in which it is keigo, each with its kind and the plain words it stands for
+     * (scripts/build-keigo.ts, from data/raw/vocab/keigo.json). Absent on a word that is never keigo.
+     */
+    keigo?: KeigoEntry[];
+
+    /** Its keigo forms, by the senses they stand for: the reverse of `keigo[].plain`. Absent when it has none. */
+    keigoForms?: KeigoForms[];
 }
 
 /** One of a word's common patterns: Japanese text and a count, so language-neutral (core). */

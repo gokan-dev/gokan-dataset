@@ -48,7 +48,8 @@ const STAGES: StageSpec[] = [
         inputs: ['data/raw/jlpt', 'data/raw/vocab', 'data/raw/jmdict.json', 'data/raw/jpdb_v2.2_freq_list_2024-10-13.csv'],
     },
     { name: 'synonyms', script: 'scripts/build-synonyms.ts', inputs: ['data/raw/vocab/synonyms.json', 'data/raw/synonym-nuances.json'], after: ['jlpt-coverage'], restart: DATA_RESTART },
-    { name: 'media', script: 'scripts/build-media.ts', inputs: ['data/raw/media'], after: ['synonyms'], restart: DATA_RESTART },
+    { name: 'keigo', script: 'scripts/build-keigo.ts', inputs: ['data/raw/vocab/keigo.json'], after: ['synonyms'], restart: DATA_RESTART },
+    { name: 'media', script: 'scripts/build-media.ts', inputs: ['data/raw/media'], after: ['keigo'], restart: DATA_RESTART },
     { name: 'accent', script: 'scripts/attach-accent.ts', inputs: ['data/raw/accents'], after: ['media'], restart: DATA_RESTART },
     // After accent: a word's clip is attached only while its accent is the one it was made with (gokan-srs#269).
     { name: 'attach-audio-data', script: 'scripts/attach-audio.ts', inputs: AUDIO_INPUTS, after: ['accent'], restart: DATA_RESTART },
