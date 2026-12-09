@@ -229,6 +229,211 @@
         ],
         "additionalProperties": false
       }
+    },
+    "keigo": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "senses": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "sonkeigo",
+              "kenjougo",
+              "teineigo",
+              "bikago"
+            ]
+          },
+          "plain": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "w": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "r": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "pos": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "u": {
+                  "type": "boolean",
+                  "const": true
+                },
+                "id": {
+                  "type": "string"
+                },
+                "senses": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "r",
+                "senses",
+                "w"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "pair": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "w": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "r": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "pos": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "u": {
+                  "type": "boolean",
+                  "const": true
+                },
+                "id": {
+                  "type": "string"
+                },
+                "senses": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "sonkeigo",
+                    "kenjougo",
+                    "teineigo",
+                    "bikago"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "kind",
+                "r",
+                "senses",
+                "w"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "senses",
+          "kind"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "keigoForms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "senses": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "forms": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "w": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "r": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "pos": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "u": {
+                  "type": "boolean",
+                  "const": true
+                },
+                "id": {
+                  "type": "string"
+                },
+                "senses": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "sonkeigo",
+                    "kenjougo",
+                    "teineigo",
+                    "bikago"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "kind",
+                "r",
+                "senses",
+                "w"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "senses",
+          "forms"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [
