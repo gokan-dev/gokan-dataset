@@ -1,0 +1,110 @@
+# Cuts a release of the dataset for readers who want a download, not a clone of about 200,000
+# files: compiled/ as one archive, and the English view (scripts/export-english.ts, the shape
+# docs/SCHEMA.md documents) as another, with their SHA-256 sums. Run by hand from main, after a
+# Build run on main has committed compiled/: a release names the commit it was cut from.
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version, YYYY.MM.DD (default today, UTC). A second release on one day takes a suffix, 2026.12.09.1
+        type: string
+        default: ''
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      BUN_VERSION: 1.4.4
+    steps:
+      # compiled/ is plain git, not LFS: nothing to fetch beyond the checkout.
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - name: Version
+        id: version
+        env:
+          INPUT: ${{ inputs.version }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          VERSION="${INPUT:-$(date -u +%Y.%m.%d)}"
+          if ! [[ "$VERSION" =~ ^[0-9]{4}\.[0-9]{2}\.[0-9]{2}(\.[0-9]+)?$ ]]; then
+            echo "::error::$VERSION is not YYYY.MM.DD or YYYY.MM.DD.N"; exit 1
+          fi
+          if gh release view "v$VERSION" >/dev/null 2>&1; then
+            echo "::error::Release v$VERSION exists: give a version with a suffix (v$VERSION.1)"; exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      # The same Bun as the Build workflow, from GitHub Releases.
+      - name: Cache Bun
+        uses: actions/cache@v4
+        with:
+          path: ~/.bun/bin
+          key: bun-${{ runner.os }}-${{ runner.arch }}-${{ env.BUN_VERSION }}
+      - name: Setup Bun
+        run: |
+          set -euo pipefail
+          BIN="$HOME/.bun/bin"
+          echo "$BIN" >> "$GITHUB_PATH"
+          if [ -x "$BIN/bun" ]; then "$BIN/bun" --version; exit 0; fi
+          mkdir -p "$BIN"
+          curl -fsSL --retry 5 --retry-all-errors \
+            "https://github.com/oven-sh/bun/releases/download/bun-v$BUN_VERSION/bun-linux-x64.zip" -o "$RUNNER_TEMP/bun.zip"
+          unzip -q "$RUNNER_TEMP/bun.zip" -d "$RUNNER_TEMP/bun-dl"
+          mv "$RUNNER_TEMP/bun-dl/bun-linux-x64/bun" "$BIN/bun"
+          chmod +x "$BIN/bun"
+          "$BIN/bun" --version
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Archives
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          DIST="$RUNNER_TEMP/dist"
+          mkdir -p "$DIST"
+          NAME="gokan-dataset-$VERSION"
+          # Sorted paths, no extra attributes: the same commit gives the same file list.
+          (cd compiled && find . -type f | LC_ALL=C sort | zip -q -X -@ "$DIST/$NAME.zip")
+          bun scripts/export-english.ts "$RUNNER_TEMP/english"
+          (cd "$RUNNER_TEMP/english" && find . -type f | LC_ALL=C sort | zip -q -X -@ "$DIST/$NAME-english.zip")
+          (cd "$DIST" && sha256sum "$NAME.zip" "$NAME-english.zip" > SHA256SUMS)
+          ls -l "$DIST" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Release
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          DIST="$RUNNER_TEMP/dist"
+          NAME="gokan-dataset-$VERSION"
+          cat > "$RUNNER_TEMP/notes.md" <<EOF
+          The Gokan dataset as of commit ${GITHUB_SHA::10}.
+
+          - \`$NAME.zip\`: \`compiled/\` as it is, every language and the text layer.
+          - \`$NAME-english.zip\`: the English view, one file per entity in the shape [docs/SCHEMA.md](https://github.com/gokan-dev/gokan-dataset/blob/${GITHUB_SHA}/docs/SCHEMA.md) documents.
+          - \`SHA256SUMS\`: both archives' sums.
+
+          Licensed under CC BY-SA 4.0 as a combined work. Several upstream sources carry their own terms: see the [License](https://github.com/gokan-dev/gokan-dataset/blob/${GITHUB_SHA}/README.md#license) section before redistributing.
+          EOF
+          gh release create "v$VERSION" \
+            --target "$GITHUB_SHA" \
+            --title "Gokan dataset $VERSION" \
+            --notes-file "$RUNNER_TEMP/notes.md" \
+            "$DIST/$NAME.zip" "$DIST/$NAME-english.zip" "$DIST/SHA256SUMS"

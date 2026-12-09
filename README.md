@@ -6,7 +6,7 @@
 
 35,872 words &middot; 3,128 kanji &middot; 766 grammar points &middot; 31,289 sentence sets
 
-[Format documentation](docs/SCHEMA.md) &nbsp;&middot;&nbsp; [See it in use: the Gokan dictionary](https://gokan-srs.com/dictionary/) &nbsp;&middot;&nbsp; [The app it powers](https://gokan-srs.com/) ([source](https://github.com/gokan-dev/gokan-srs))
+[Download](https://github.com/gokan-dev/gokan-dataset/releases/latest) &nbsp;&middot;&nbsp; [Format documentation](docs/SCHEMA.md) &nbsp;&middot;&nbsp; [See it in use: the Gokan dictionary](https://gokan-srs.com/dictionary/) &nbsp;&middot;&nbsp; [The app it powers](https://gokan-srs.com/) ([source](https://github.com/gokan-dev/gokan-srs))
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)](#license)
 
@@ -27,16 +27,15 @@ Two things are Gokan's own, made from that joined data:
 
 ## Quick look
 
-```bash
-curl https://raw.githubusercontent.com/gokan-dev/gokan-dataset/main/compiled/vocab/1589350.json
-```
+A word, as the English view gives it (the English archive of a [release](https://github.com/gokan-dev/gokan-dataset/releases/latest), see [Two layouts](#two-layouts)):
 
 ```jsonc
+// vocab/1589350.json
 {
   "id": "1589350",
   "writtenForm": { "kanji": "思う", "alternatives": ["想う", "憶う"], "containedKanji": ["思"] },
   "reading": { "primary": "おもう", "alternatives": [] },
-  "frequency": { "kanjiRank": 191 },
+  "frequency": { "kanjiRank": 20 },
   "jlptLevel": 4,
   "senses": [
     { "pos": ["v5u", "vt"], "glosses": ["to think", "to consider", "to believe"] }
@@ -56,10 +55,27 @@ Sentences carry the offsets of every word they contain, so you can render a sent
 }
 ```
 
+## Two layouts
+
+`compiled/` keeps a file's facts and its text apart, so the same word can be explained in several languages, each text carrying where it came from:
+
+- **The core files** (`compiled/vocab/1589350.json`) hold what does not depend on a language: spellings, readings, frequency, JLPT level, the kanji and words a word is linked to, sentence offsets.
+- **The text files** (`compiled/text/{lang}/vocab/1589350.json`, at the core file's own path) hold its meanings, translations and explanations in one language, as renderings with their source and review status. English is complete. Simplified Chinese (`zh-hans`) covers about 16,000 words and every kanji, Traditional Chinese (`zh-hant`) about 15,000 words, and French, Spanish and Portuguese the kanji meanings. [docs/MULTILINGUAL.md](docs/MULTILINGUAL.md) is the model.
+
+```bash
+curl https://raw.githubusercontent.com/gokan-dev/gokan-dataset/main/compiled/vocab/1589350.json
+curl https://raw.githubusercontent.com/gokan-dev/gokan-dataset/main/compiled/text/en/vocab/1589350.json
+```
+
+**The English view** joins the two back into one file per entity, with the English inline: the shape [docs/SCHEMA.md](docs/SCHEMA.md) documents, and the one the Quick look shows. Every release ships it as its own archive. To build it yourself from a `compiled/` directory, `englishView` (`src/layout/english.ts`) reads it from disk and `englishFile` (`src/layout/englishFile.ts`) does one file anywhere, a browser included; `bun scripts/export-english.ts <out dir>` writes the whole view.
+
 ## Layout
 
 ```
 compiled/                 build output, and the only thing most consumers need
+  datapackage.json        a Frictionless Data Package: every resource, its schema, and every source with its license
+  schemas/                a JSON Schema for every kind of file
+  text/{lang}/...         each language's text, at the core files' own paths (see Two layouts)
   kanji.json              3,128 kanji: meanings, readings, strokes, radical, components, and their place in each learning order (KKLC, RTK, ...)
   kanji/{character}.json  one file per kanji, the same entry as in kanji.json
   vocab/{id}.json         one file per word, keyed by JMDict id
@@ -85,7 +101,7 @@ src/models/               TypeScript types mirroring the compiled shape
 
 [docs/SCHEMA.md](docs/SCHEMA.md) documents every file and field.
 
-[docs/MULTILINGUAL.md](docs/MULTILINGUAL.md) is the design, not yet built, for explaining Japanese in languages beyond English, Chinese first: one mechanism for every entity, first-hand sources only, and the benchmark behind the choice of sources.
+[docs/MULTILINGUAL.md](docs/MULTILINGUAL.md) is the model for explaining Japanese in languages beyond English, built through Chinese: one mechanism for every entity, first-hand sources only, and the benchmark behind the choice of sources.
 
 [docs/JLPT_COVERAGE.md](docs/JLPT_COVERAGE.md) shows where every JLPT level comes from (id list, deck fill, hand-set, derived), every hand correction, and the JLPT entries no compiled word answers, grouped by why. Regenerated on every `bun run build:data`.
 
@@ -97,7 +113,14 @@ For the grammar half specifically, three docs answer different questions:
 
 ## Using it
 
-Read `compiled/` directly. Clone it, add it as a submodule, or point a CDN at it:
+**Download a release.** Each [release](https://github.com/gokan-dev/gokan-dataset/releases/latest) has two archives, built from one commit of `main`, with their SHA-256 sums:
+
+- `gokan-dataset-{version}.zip`: `compiled/` as it is, every language and the text layer.
+- `gokan-dataset-{version}-english.zip`: the English view, one file per entity in the shape [docs/SCHEMA.md](docs/SCHEMA.md) documents.
+
+Pin a release for reproducible work: the version names the day it was cut, and the release names its commit.
+
+**Or read the repository.** Clone it, add it as a submodule, or point a CDN at it. `compiled/` is about 200,000 files, so a clone takes a while:
 
 ```bash
 git clone --depth 1 https://github.com/gokan-dev/gokan-dataset.git
@@ -163,7 +186,7 @@ bun run test
 
 ## License
 
-The code in this repository, meaning the build scripts and types, is CC BY-SA 4.0.
+This repository's own content (the build scripts, types and documentation, its hand-written text, and the compiled dataset as a combined work) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), whose full text is in [LICENSE](LICENSE). The release archives carry the same terms.
 
 The compiled output is a derivative work of several upstream sources, each with its own terms. Check them before redistributing:
 
