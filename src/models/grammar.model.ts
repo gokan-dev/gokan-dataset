@@ -78,7 +78,7 @@ export interface GrammarExample {
 
 /**
  * A single grammar point (e.g. "{a} が いちばん～"). Sourced from the
- * hanabira.org-japanese-content dataset (data/raw/grammar/*.json, CC license,
+ * hanabira.org-japanese-content dataset (data/raw/grammar/*.json, CC BY 4.0,
  * attribution required - see the credit link on the gokan-srs About page).
  *
  * Its text, by language: labels `name` (the title's name, "Polite past"),
