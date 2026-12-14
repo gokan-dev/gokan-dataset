@@ -105,6 +105,8 @@ src/models/               TypeScript types mirroring the compiled shape
 
 [docs/JLPT_COVERAGE.md](docs/JLPT_COVERAGE.md) shows where every JLPT level comes from (id list, deck fill, hand-set, derived), every hand correction, and the JLPT entries no compiled word answers, grouped by why. Regenerated on every `bun run build:data`.
 
+[docs/LOOKALIKES.md](docs/LOOKALIKES.md) is the model behind `lookalikes` (the kanji and words that look like each other): how it is scored, every decision taken and the research behind each one, including what was deliberately left out.
+
 For the grammar half specifically, three docs answer different questions:
 
 - **[docs/GRAMMAR_TEACHING_MODEL.md](docs/GRAMMAR_TEACHING_MODEL.md)** explains the model in plain English: what a point, chapter, family, lesson and case each are, how they relate, and why the curriculum is arranged the way it is. Start here.
@@ -183,6 +185,17 @@ Sentence linking runs through a Kuromoji-based tokenizer (`src/utils/tokenizer.t
 ```bash
 bun run test
 ```
+
+## How decisions are recorded
+
+What this dataset says is shaped by choices: a source taken or rejected, a threshold, a filter, what is included and what is deliberately left out, how ties are broken. Whoever uses the data inherits those choices, so each one is written down where they can find it, with its reasons.
+
+- **Every such decision is recorded** in the design doc for that part of the dataset (`docs/<MODEL>.md`, such as [docs/LOOKALIKES.md](docs/LOOKALIKES.md) or [docs/MULTILINGUAL.md](docs/MULTILINGUAL.md)): dated, saying what it decides, what it rules out and why. [docs/SCHEMA.md](docs/SCHEMA.md) says what a field is. The design doc says why it is that way.
+- **Its reasons are backed by evidence whenever possible:** a study (cited precisely enough to check, a table or a page, from the source itself, with its errata applied), a measurement on this dataset (a benchmark, counts, examples), or a source's documented behaviour.
+- **When there is no evidence, the doc says so:** it marks the decision a judgement call and names what would change it. An unsupported choice is never presented as a supported one.
+- **A decision changed later is amended in place**, with the new date and the reason for the change. The superseded reasoning stays, marked as such, so the history of why is not lost.
+
+A change that adds or alters such a decision updates its doc in the same pull request. No check can tell a decision from a detail, so a reviewer checks it: for every threshold, filter, inclusion or exclusion the diff introduces, the doc records it with its evidence or says there is none.
 
 ## License
 
