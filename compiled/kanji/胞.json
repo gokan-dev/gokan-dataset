@@ -31,5 +31,30 @@
     "月",
     "勹",
     "已"
+  ],
+  "lookalikes": [
+    {
+      "character": "砲",
+      "look": 0.661,
+      "mixup": 0.451,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1268
+    },
+    {
+      "character": "飽",
+      "look": 0.65,
+      "mixup": 0.382,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1780
+    },
+    {
+      "character": "鞄",
+      "look": 0.645,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -34,5 +34,60 @@
     "王",
     "木",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "駐",
+      "look": 0.653,
+      "mixup": 0.507,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 955
+    },
+    {
+      "character": "杜",
+      "look": 0.785,
+      "mixup": 0.379,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2062
+    },
+    {
+      "character": "栓",
+      "look": 0.775,
+      "mixup": 0.355,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2199
+    },
+    {
+      "character": "柚",
+      "look": 0.762,
+      "mixup": 0.316,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2489
+    },
+    {
+      "character": "柾",
+      "look": 0.757,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "柑",
+      "look": 0.744,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "註",
+      "look": 0.6,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

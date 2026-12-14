@@ -35,5 +35,83 @@
     "一",
     "米",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "祖",
+      "look": 0.814,
+      "mixup": 0.456,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1226
+    },
+    {
+      "character": "組",
+      "look": 0.79,
+      "mixup": 0.446,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 204
+    },
+    {
+      "character": "粧",
+      "look": 0.744,
+      "mixup": 0.421,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1545
+    },
+    {
+      "character": "租",
+      "look": 0.906,
+      "mixup": 0.417,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2089
+    },
+    {
+      "character": "粕",
+      "look": 0.819,
+      "mixup": 0.413,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1905
+    },
+    {
+      "character": "狙",
+      "look": 0.698,
+      "mixup": 0.411,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 745
+    },
+    {
+      "character": "阻",
+      "look": 0.649,
+      "mixup": 0.395,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1280
+    },
+    {
+      "character": "相",
+      "look": 0.789,
+      "mixup": 0.296,
+      "route": "visual",
+      "newspaperFrequency": 45
+    },
+    {
+      "character": "姐",
+      "look": 0.655,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "釉",
+      "look": 0.785,
+      "mixup": 0.08,
+      "route": "visual"
+    }
   ]
 }

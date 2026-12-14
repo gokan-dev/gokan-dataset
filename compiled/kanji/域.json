@@ -32,5 +32,22 @@
     "口",
     "土",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "項",
+      "look": 0.744,
+      "mixup": 0.38,
+      "route": "visual",
+      "newspaperFrequency": 884
+    },
+    {
+      "character": "或",
+      "look": 0.729,
+      "mixup": 0.323,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2378
+    }
   ]
 }

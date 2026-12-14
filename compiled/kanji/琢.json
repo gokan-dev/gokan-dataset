@@ -28,5 +28,22 @@
   "components": [
     "王",
     "豕"
+  ],
+  "lookalikes": [
+    {
+      "character": "啄",
+      "look": 0.748,
+      "mixup": 0.319,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2463
+    },
+    {
+      "character": "塚",
+      "look": 0.754,
+      "mixup": 0.251,
+      "route": "visual",
+      "newspaperFrequency": 869
+    }
   ]
 }

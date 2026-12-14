@@ -34,5 +34,63 @@
   "components": [
     "木",
     "門"
+  ],
+  "lookalikes": [
+    {
+      "character": "関",
+      "look": 0.826,
+      "mixup": 0.532,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 70
+    },
+    {
+      "character": "間",
+      "look": 0.771,
+      "mixup": 0.516,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 33
+    },
+    {
+      "character": "開",
+      "look": 0.834,
+      "mixup": 0.405,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 59
+    },
+    {
+      "character": "閉",
+      "look": 0.829,
+      "mixup": 0.403,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 951
+    },
+    {
+      "character": "問",
+      "look": 0.789,
+      "mixup": 0.391,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 64
+    },
+    {
+      "character": "閃",
+      "look": 0.848,
+      "mixup": 0.125,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "閏",
+      "look": 0.804,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

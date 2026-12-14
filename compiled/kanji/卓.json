@@ -36,5 +36,43 @@
     "十",
     "日",
     "卜"
+  ],
+  "lookalikes": [
+    {
+      "character": "貞",
+      "look": 0.759,
+      "mixup": 0.482,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1389
+    },
+    {
+      "character": "車",
+      "look": 0.873,
+      "mixup": 0.38,
+      "route": "visual",
+      "newspaperFrequency": 333
+    },
+    {
+      "character": "草",
+      "look": 0.805,
+      "mixup": 0.352,
+      "route": "visual",
+      "newspaperFrequency": 967
+    },
+    {
+      "character": "軍",
+      "look": 0.785,
+      "mixup": 0.342,
+      "route": "visual",
+      "newspaperFrequency": 189
+    },
+    {
+      "character": "章",
+      "look": 0.762,
+      "mixup": 0.334,
+      "route": "sharedPart",
+      "newspaperFrequency": 990
+    }
   ]
 }

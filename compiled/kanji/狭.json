@@ -44,5 +44,56 @@
     "犭",
     "丶",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "狂",
+      "look": 0.642,
+      "mixup": 0.592,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1425
+    },
+    {
+      "character": "挟",
+      "look": 0.767,
+      "mixup": 0.409,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1870
+    },
+    {
+      "character": "峡",
+      "look": 0.72,
+      "mixup": 0.396,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1833
+    },
+    {
+      "character": "侠",
+      "look": 0.758,
+      "mixup": 0.33,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2385
+    },
+    {
+      "character": "狡",
+      "look": 0.749,
+      "mixup": 0.155,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "狗",
+      "look": 0.533,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

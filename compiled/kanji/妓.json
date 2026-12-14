@@ -26,5 +26,47 @@
     "女",
     "又",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "嬉",
+      "look": 0.556,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2274
+    },
+    {
+      "character": "伎",
+      "look": 0.749,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "技",
+      "look": 0.744,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 434
+    },
+    {
+      "character": "妹",
+      "look": 0.746,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1446
+    },
+    {
+      "character": "岐",
+      "look": 0.708,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1428
+    }
   ]
 }

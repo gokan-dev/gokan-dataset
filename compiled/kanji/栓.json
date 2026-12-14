@@ -31,5 +31,38 @@
     "王",
     "木",
     "𠆢"
+  ],
+  "lookalikes": [
+    {
+      "character": "検",
+      "look": 0.78,
+      "mixup": 0.359,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 290
+    },
+    {
+      "character": "柱",
+      "look": 0.775,
+      "mixup": 0.355,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1119
+    },
+    {
+      "character": "椎",
+      "look": 0.748,
+      "mixup": 0.348,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1911
+    },
+    {
+      "character": "詮",
+      "look": 0.702,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

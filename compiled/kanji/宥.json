@@ -26,5 +26,21 @@
     "一",
     "月",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "有",
+      "look": 0.698,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 282
+    },
+    {
+      "character": "肴",
+      "look": 0.735,
+      "mixup": 0.076,
+      "route": "sharedPart"
+    }
   ]
 }

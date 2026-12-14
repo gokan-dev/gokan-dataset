@@ -36,5 +36,28 @@
     "亻",
     "又",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "版",
+      "look": 0.772,
+      "mixup": 0.389,
+      "route": "visual",
+      "newspaperFrequency": 802
+    },
+    {
+      "character": "坂",
+      "look": 0.767,
+      "mixup": 0.388,
+      "route": "sharedPart",
+      "newspaperFrequency": 865
+    },
+    {
+      "character": "板",
+      "look": 0.708,
+      "mixup": 0.361,
+      "route": "sharedPart",
+      "newspaperFrequency": 926
+    }
   ]
 }

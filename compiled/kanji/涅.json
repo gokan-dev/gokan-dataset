@@ -23,5 +23,36 @@
     "氵",
     "土",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "浬",
+      "look": 0.814,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "湿",
+      "look": 0.801,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1517
+    },
+    {
+      "character": "温",
+      "look": 0.746,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 838
+    },
+    {
+      "character": "惺",
+      "look": 0.743,
+      "mixup": 0.076,
+      "route": "visual"
+    }
   ]
 }

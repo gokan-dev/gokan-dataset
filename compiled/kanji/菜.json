@@ -36,5 +36,37 @@
     "爪",
     "木",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "菊",
+      "look": 0.797,
+      "mixup": 0.512,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1287
+    },
+    {
+      "character": "粟",
+      "look": 0.807,
+      "mixup": 0.259,
+      "route": "visual",
+      "newspaperFrequency": 2146
+    },
+    {
+      "character": "蓑",
+      "look": 0.618,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "采",
+      "look": 0.765,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -25,5 +25,51 @@
     "衤",
     "𠆢",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "恰",
+      "look": 0.749,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "蛤",
+      "look": 0.735,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "裕",
+      "look": 0.742,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1048
+    },
+    {
+      "character": "格",
+      "look": 0.689,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 281
+    },
+    {
+      "character": "給",
+      "look": 0.798,
+      "mixup": 0.082,
+      "route": "visual",
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "拾",
+      "look": 0.669,
+      "mixup": 0.07,
+      "route": "sharedPart",
+      "newspaperFrequency": 1479
+    }
   ]
 }

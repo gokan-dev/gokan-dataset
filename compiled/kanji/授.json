@@ -35,5 +35,22 @@
     "又",
     "冖",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "援",
+      "look": 0.783,
+      "mixup": 0.592,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 312
+    },
+    {
+      "character": "綬",
+      "look": 0.714,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

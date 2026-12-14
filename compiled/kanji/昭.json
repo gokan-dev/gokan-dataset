@@ -38,5 +38,31 @@
     "口",
     "刀",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "紹",
+      "look": 0.604,
+      "mixup": 0.514,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 963
+    },
+    {
+      "character": "沼",
+      "look": 0.63,
+      "mixup": 0.423,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1467
+    },
+    {
+      "character": "詔",
+      "look": 0.643,
+      "mixup": 0.316,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2239
+    }
   ]
 }

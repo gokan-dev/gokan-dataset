@@ -38,5 +38,33 @@
     "一",
     "人",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "垣",
+      "look": 0.696,
+      "mixup": 0.586,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1539
+    },
+    {
+      "character": "堰",
+      "look": 0.659,
+      "mixup": 0.495,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1913
+    },
+    {
+      "character": "塙",
+      "look": 0.778,
+      "mixup": 0.339,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2340
+    }
   ]
 }

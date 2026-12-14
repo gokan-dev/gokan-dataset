@@ -24,5 +24,45 @@
     "火",
     "匚",
     "巨"
+  ],
+  "lookalikes": [
+    {
+      "character": "焰",
+      "look": 0.742,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "炉",
+      "look": 0.742,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1359
+    },
+    {
+      "character": "拒",
+      "look": 0.656,
+      "mixup": 0.107,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 863
+    },
+    {
+      "character": "距",
+      "look": 0.581,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1191
+    },
+    {
+      "character": "矩",
+      "look": 0.778,
+      "mixup": 0.081,
+      "route": "sharedPart",
+      "newspaperFrequency": 2380
+    }
   ]
 }

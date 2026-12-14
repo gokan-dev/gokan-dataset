@@ -29,5 +29,70 @@
     "一",
     "犭",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "組",
+      "look": 0.668,
+      "mixup": 0.545,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 204
+    },
+    {
+      "character": "阻",
+      "look": 0.768,
+      "mixup": 0.516,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1280
+    },
+    {
+      "character": "祖",
+      "look": 0.69,
+      "mixup": 0.5,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1226
+    },
+    {
+      "character": "粗",
+      "look": 0.698,
+      "mixup": 0.411,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1689
+    },
+    {
+      "character": "租",
+      "look": 0.774,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2089
+    },
+    {
+      "character": "狛",
+      "look": 0.744,
+      "mixup": 0.347,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2196
+    },
+    {
+      "character": "狸",
+      "look": 0.761,
+      "mixup": 0.314,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2498
+    },
+    {
+      "character": "狽",
+      "look": 0.811,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

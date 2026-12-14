@@ -27,5 +27,69 @@
     "寸",
     "田",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "鮨",
+      "look": 0.788,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鮪",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鯨",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1486
+    },
+    {
+      "character": "鮎",
+      "look": 0.774,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2201
+    },
+    {
+      "character": "鮫",
+      "look": 0.756,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2244
+    },
+    {
+      "character": "鮭",
+      "look": 0.741,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "鮮",
+      "look": 0.736,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 355
+    },
+    {
+      "character": "附",
+      "look": 0.574,
+      "mixup": 0.1,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2396
+    }
   ]
 }

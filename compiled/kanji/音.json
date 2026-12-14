@@ -40,5 +40,30 @@
     "音",
     "日",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "童",
+      "look": 0.756,
+      "mixup": 0.539,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1138
+    },
+    {
+      "character": "晋",
+      "look": 0.797,
+      "mixup": 0.447,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1655
+    },
+    {
+      "character": "竜",
+      "look": 0.832,
+      "mixup": 0.383,
+      "route": "visual",
+      "newspaperFrequency": 1195
+    }
   ]
 }

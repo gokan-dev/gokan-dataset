@@ -40,5 +40,31 @@
     "口",
     "宀",
     "ノ"
+  ],
+  "lookalikes": [
+    {
+      "character": "官",
+      "look": 0.85,
+      "mixup": 0.628,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 230
+    },
+    {
+      "character": "寓",
+      "look": 0.643,
+      "mixup": 0.416,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2330
+    },
+    {
+      "character": "営",
+      "look": 0.751,
+      "mixup": 0.384,
+      "route": "visual",
+      "newspaperFrequency": 303
+    }
   ]
 }

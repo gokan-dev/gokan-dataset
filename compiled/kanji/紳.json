@@ -36,5 +36,62 @@
     "小",
     "日",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "細",
+      "look": 0.792,
+      "mixup": 0.421,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 537
+    },
+    {
+      "character": "綿",
+      "look": 0.776,
+      "mixup": 0.416,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1495
+    },
+    {
+      "character": "練",
+      "look": 0.76,
+      "mixup": 0.409,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 788
+    },
+    {
+      "character": "神",
+      "look": 0.69,
+      "mixup": 0.391,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 347
+    },
+    {
+      "character": "絆",
+      "look": 0.8,
+      "mixup": 0.36,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2220
+    },
+    {
+      "character": "絢",
+      "look": 0.742,
+      "mixup": 0.331,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2315
+    },
+    {
+      "character": "紬",
+      "look": 0.781,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

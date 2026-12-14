@@ -38,5 +38,21 @@
     "一",
     "止",
     "彳"
+  ],
+  "lookalikes": [
+    {
+      "character": "往",
+      "look": 0.729,
+      "mixup": 0.434,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1421
+    },
+    {
+      "character": "柾",
+      "look": 0.728,
+      "mixup": 0.075,
+      "route": "sharedPart"
+    }
   ]
 }

@@ -25,5 +25,23 @@
     "言",
     "匕",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "詫",
+      "look": 0.854,
+      "mixup": 0.163,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2481
+    },
+    {
+      "character": "陀",
+      "look": 0.667,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

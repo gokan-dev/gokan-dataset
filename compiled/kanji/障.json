@@ -35,5 +35,23 @@
     "日",
     "立",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "樟",
+      "look": 0.788,
+      "mixup": 0.359,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2252
+    },
+    {
+      "character": "憧",
+      "look": 0.766,
+      "mixup": 0.35,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2259
+    }
   ]
 }

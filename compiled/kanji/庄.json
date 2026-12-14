@@ -29,5 +29,23 @@
   "components": [
     "土",
     "广"
+  ],
+  "lookalikes": [
+    {
+      "character": "圧",
+      "look": 0.806,
+      "mixup": 0.443,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 718
+    },
+    {
+      "character": "症",
+      "look": 0.665,
+      "mixup": 0.398,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1111
+    }
   ]
 }

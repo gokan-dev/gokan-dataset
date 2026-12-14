@@ -33,5 +33,31 @@
     "尸",
     "灬",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "験",
+      "look": 0.763,
+      "mixup": 0.578,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 410
+    },
+    {
+      "character": "駆",
+      "look": 0.775,
+      "mixup": 0.576,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1033
+    },
+    {
+      "character": "駄",
+      "look": 0.81,
+      "mixup": 0.479,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1500
+    }
   ]
 }

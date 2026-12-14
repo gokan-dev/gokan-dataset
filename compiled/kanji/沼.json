@@ -34,5 +34,31 @@
     "口",
     "氵",
     "刀"
+  ],
+  "lookalikes": [
+    {
+      "character": "治",
+      "look": 0.733,
+      "mixup": 0.456,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 109
+    },
+    {
+      "character": "昭",
+      "look": 0.63,
+      "mixup": 0.423,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 697
+    },
+    {
+      "character": "詔",
+      "look": 0.6,
+      "mixup": 0.305,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2239
+    }
   ]
 }

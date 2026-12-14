@@ -37,5 +37,39 @@
     "大",
     "二",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "送",
+      "look": 0.895,
+      "mixup": 0.44,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 311
+    },
+    {
+      "character": "退",
+      "look": 0.797,
+      "mixup": 0.406,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 424
+    },
+    {
+      "character": "途",
+      "look": 0.792,
+      "mixup": 0.403,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 717
+    },
+    {
+      "character": "迷",
+      "look": 0.755,
+      "mixup": 0.39,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 942
+    }
   ]
 }

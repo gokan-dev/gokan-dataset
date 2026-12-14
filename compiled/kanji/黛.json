@@ -28,5 +28,30 @@
     "里",
     "弋",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "貸",
+      "look": 0.729,
+      "mixup": 0.34,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 995
+    },
+    {
+      "character": "袋",
+      "look": 0.581,
+      "mixup": 0.299,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1125
+    },
+    {
+      "character": "薫",
+      "look": 0.772,
+      "mixup": 0.236,
+      "route": "visual",
+      "newspaperFrequency": 1849
+    }
   ]
 }

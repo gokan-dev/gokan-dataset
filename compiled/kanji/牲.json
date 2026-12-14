@@ -31,5 +31,31 @@
   "components": [
     "牛",
     "生"
+  ],
+  "lookalikes": [
+    {
+      "character": "性",
+      "look": 0.728,
+      "mixup": 0.502,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 104
+    },
+    {
+      "character": "姓",
+      "look": 0.695,
+      "mixup": 0.418,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1628
+    },
+    {
+      "character": "牡",
+      "look": 0.766,
+      "mixup": 0.359,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2155
+    }
   ]
 }

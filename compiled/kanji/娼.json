@@ -22,5 +22,22 @@
   "components": [
     "女",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "唱",
+      "look": 0.727,
+      "mixup": 0.339,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1123
+    },
+    {
+      "character": "椙",
+      "look": 0.765,
+      "mixup": 0.218,
+      "route": "visual",
+      "newspaperFrequency": 2437
+    }
   ]
 }

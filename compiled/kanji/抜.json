@@ -43,5 +43,31 @@
     "亠",
     "扌",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "排",
+      "look": 0.565,
+      "mixup": 0.672,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1047
+    },
+    {
+      "character": "技",
+      "look": 0.854,
+      "mixup": 0.626,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 434
+    },
+    {
+      "character": "坂",
+      "look": 0.806,
+      "mixup": 0.408,
+      "route": "visual",
+      "newspaperFrequency": 865
+    }
   ]
 }

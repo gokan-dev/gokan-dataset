@@ -37,5 +37,46 @@
     "丷",
     "疋",
     "彳"
+  ],
+  "lookalikes": [
+    {
+      "character": "緩",
+      "look": 0.765,
+      "mixup": 0.515,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 933
+    },
+    {
+      "character": "維",
+      "look": 0.753,
+      "mixup": 0.509,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 643
+    },
+    {
+      "character": "紐",
+      "look": 0.653,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "絨",
+      "look": 0.652,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "綻",
+      "look": 0.772,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

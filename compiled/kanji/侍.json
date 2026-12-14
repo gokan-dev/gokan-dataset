@@ -38,5 +38,54 @@
     "亻",
     "寸",
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "使",
+      "look": 0.685,
+      "mixup": 0.496,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 219
+    },
+    {
+      "character": "持",
+      "look": 0.726,
+      "mixup": 0.382,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 119
+    },
+    {
+      "character": "何",
+      "look": 0.74,
+      "mixup": 0.38,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 340
+    },
+    {
+      "character": "時",
+      "look": 0.687,
+      "mixup": 0.37,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 16
+    },
+    {
+      "character": "待",
+      "look": 0.898,
+      "mixup": 0.308,
+      "route": "visual",
+      "newspaperFrequency": 391
+    },
+    {
+      "character": "特",
+      "look": 0.765,
+      "mixup": 0.261,
+      "route": "visual",
+      "newspaperFrequency": 234
+    }
   ]
 }

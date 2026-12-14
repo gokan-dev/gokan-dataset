@@ -24,5 +24,23 @@
     "火",
     "日",
     "勹"
+  ],
+  "lookalikes": [
+    {
+      "character": "煙",
+      "look": 0.696,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1290
+    },
+    {
+      "character": "烙",
+      "look": 0.778,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

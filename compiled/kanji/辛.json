@@ -37,5 +37,29 @@
     "十",
     "辛",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "卒",
+      "look": 0.798,
+      "mixup": 0.459,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 772
+    },
+    {
+      "character": "幸",
+      "look": 0.791,
+      "mixup": 0.304,
+      "route": "visual",
+      "newspaperFrequency": 786
+    },
+    {
+      "character": "竜",
+      "look": 0.677,
+      "mixup": 0.269,
+      "route": "sharedPart",
+      "newspaperFrequency": 1195
+    }
   ]
 }

@@ -37,5 +37,23 @@
     "𠆢",
     "卩",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "雰",
+      "look": 0.781,
+      "mixup": 0.504,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1341
+    },
+    {
+      "character": "霊",
+      "look": 0.679,
+      "mixup": 0.445,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1458
+    }
   ]
 }

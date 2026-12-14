@@ -34,5 +34,31 @@
     "辶",
     "車",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "連",
+      "look": 0.873,
+      "mixup": 0.638,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 30
+    },
+    {
+      "character": "違",
+      "look": 0.831,
+      "mixup": 0.619,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 344
+    },
+    {
+      "character": "道",
+      "look": 0.782,
+      "mixup": 0.592,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 207
+    }
   ]
 }

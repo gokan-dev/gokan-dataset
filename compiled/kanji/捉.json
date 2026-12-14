@@ -28,5 +28,44 @@
     "足",
     "扌",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "提",
+      "look": 0.84,
+      "mixup": 0.41,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 254
+    },
+    {
+      "character": "促",
+      "look": 0.732,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 998
+    },
+    {
+      "character": "堤",
+      "look": 0.755,
+      "mixup": 0.255,
+      "route": "visual",
+      "newspaperFrequency": 1658
+    },
+    {
+      "character": "捷",
+      "look": 0.795,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "掟",
+      "look": 0.792,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

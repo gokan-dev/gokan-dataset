@@ -32,5 +32,39 @@
     "一",
     "木",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "榎",
+      "look": 0.664,
+      "mixup": 0.485,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1945
+    },
+    {
+      "character": "構",
+      "look": 0.86,
+      "mixup": 0.416,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 316
+    },
+    {
+      "character": "橿",
+      "look": 0.808,
+      "mixup": 0.369,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2198
+    },
+    {
+      "character": "嘩",
+      "look": 0.814,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

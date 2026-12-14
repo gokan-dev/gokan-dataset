@@ -36,5 +36,46 @@
     "金",
     "水",
     "隶"
+  ],
+  "lookalikes": [
+    {
+      "character": "銀",
+      "look": 0.82,
+      "mixup": 0.609,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 395
+    },
+    {
+      "character": "鉄",
+      "look": 0.77,
+      "mixup": 0.585,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 672
+    },
+    {
+      "character": "緑",
+      "look": 0.734,
+      "mixup": 0.53,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1180
+    },
+    {
+      "character": "禄",
+      "look": 0.748,
+      "mixup": 0.363,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2126
+    },
+    {
+      "character": "祿",
+      "look": 0.724,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -46,5 +46,40 @@
     "罒",
     "忄",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "悔",
+      "look": 0.542,
+      "mixup": 0.543,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1460
+    },
+    {
+      "character": "怪",
+      "look": 0.552,
+      "mixup": 0.514,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1634
+    },
+    {
+      "character": "壊",
+      "look": 0.859,
+      "mixup": 0.51,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 727
+    },
+    {
+      "character": "慄",
+      "look": 0.753,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

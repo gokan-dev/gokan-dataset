@@ -39,5 +39,23 @@
     "小",
     "西",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "棋",
+      "look": 0.787,
+      "mixup": 0.512,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1311
+    },
+    {
+      "character": "漂",
+      "look": 0.717,
+      "mixup": 0.449,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1492
+    }
   ]
 }

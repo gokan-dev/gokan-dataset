@@ -35,5 +35,30 @@
     "戈",
     "二",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "銭",
+      "look": 0.746,
+      "mixup": 0.453,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1008
+    },
+    {
+      "character": "桟",
+      "look": 0.696,
+      "mixup": 0.352,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2093
+    },
+    {
+      "character": "賎",
+      "look": 0.805,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

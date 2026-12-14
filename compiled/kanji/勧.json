@@ -36,5 +36,32 @@
     "隹",
     "矢",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "勘",
+      "look": 0.614,
+      "mixup": 0.572,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1494
+    },
+    {
+      "character": "歓",
+      "look": 0.77,
+      "mixup": 0.567,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1065
+    },
+    {
+      "character": "観",
+      "look": 0.719,
+      "mixup": 0.547,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 476
+    }
   ]
 }

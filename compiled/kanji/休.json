@@ -34,5 +34,28 @@
   "components": [
     "亻",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "体",
+      "look": 0.867,
+      "mixup": 0.634,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 88
+    },
+    {
+      "character": "林",
+      "look": 0.689,
+      "mixup": 0.357,
+      "route": "sharedPart",
+      "newspaperFrequency": 656
+    },
+    {
+      "character": "沐",
+      "look": 0.681,
+      "mixup": 0.071,
+      "route": "sharedPart"
+    }
   ]
 }

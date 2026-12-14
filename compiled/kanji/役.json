@@ -36,5 +36,29 @@
     "殳",
     "几",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "彼",
+      "look": 0.756,
+      "mixup": 0.577,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 648
+    },
+    {
+      "character": "投",
+      "look": 0.669,
+      "mixup": 0.349,
+      "route": "sharedPart",
+      "newspaperFrequency": 236
+    },
+    {
+      "character": "没",
+      "look": 0.682,
+      "mixup": 0.299,
+      "route": "sharedPart",
+      "newspaperFrequency": 1385
+    }
   ]
 }

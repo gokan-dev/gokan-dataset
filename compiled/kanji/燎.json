@@ -27,5 +27,30 @@
     "日",
     "丷",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "僚",
+      "look": 0.797,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 709
+    },
+    {
+      "character": "瞭",
+      "look": 0.768,
+      "mixup": 0.118,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "煩",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2081
+    }
   ]
 }

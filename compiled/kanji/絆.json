@@ -32,5 +32,31 @@
     "二",
     "丷",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "紳",
+      "look": 0.8,
+      "mixup": 0.36,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1790
+    },
+    {
+      "character": "伴",
+      "look": 0.628,
+      "mixup": 0.315,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 886
+    },
+    {
+      "character": "畔",
+      "look": 0.603,
+      "mixup": 0.31,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2049
+    }
   ]
 }

@@ -39,5 +39,22 @@
     "大",
     "二",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "算",
+      "look": 0.655,
+      "mixup": 0.533,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 361
+    },
+    {
+      "character": "替",
+      "look": 0.753,
+      "mixup": 0.382,
+      "route": "visual",
+      "newspaperFrequency": 979
+    }
   ]
 }

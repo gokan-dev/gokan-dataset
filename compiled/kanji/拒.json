@@ -34,5 +34,45 @@
     "匚",
     "扌",
     "巨"
+  ],
+  "lookalikes": [
+    {
+      "character": "担",
+      "look": 0.805,
+      "mixup": 0.605,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 422
+    },
+    {
+      "character": "距",
+      "look": 0.671,
+      "mixup": 0.497,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1191
+    },
+    {
+      "character": "拍",
+      "look": 0.772,
+      "mixup": 0.493,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1373
+    },
+    {
+      "character": "矩",
+      "look": 0.676,
+      "mixup": 0.2,
+      "route": "sharedPart",
+      "newspaperFrequency": 2380
+    },
+    {
+      "character": "炬",
+      "look": 0.656,
+      "mixup": 0.107,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

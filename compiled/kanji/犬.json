@@ -35,5 +35,21 @@
     "犬",
     "大",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "太",
+      "look": 0.922,
+      "mixup": 0.4,
+      "route": "identical",
+      "newspaperFrequency": 552
+    },
+    {
+      "character": "大",
+      "look": 0.818,
+      "mixup": 0.364,
+      "route": "visual",
+      "newspaperFrequency": 7
+    }
   ]
 }

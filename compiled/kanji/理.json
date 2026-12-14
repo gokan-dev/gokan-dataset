@@ -50,5 +50,51 @@
   "components": [
     "王",
     "里"
+  ],
+  "lookalikes": [
+    {
+      "character": "埋",
+      "look": 0.86,
+      "mixup": 0.413,
+      "route": "visual",
+      "newspaperFrequency": 1110
+    },
+    {
+      "character": "狸",
+      "look": 0.728,
+      "mixup": 0.313,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2498
+    },
+    {
+      "character": "璃",
+      "look": 0.622,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "浬",
+      "look": 0.774,
+      "mixup": 0.119,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "哩",
+      "look": 0.727,
+      "mixup": 0.113,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "裡",
+      "look": 0.692,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -39,5 +39,23 @@
     "亠",
     "儿",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "尚",
+      "look": 0.754,
+      "mixup": 0.459,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1531
+    },
+    {
+      "character": "妾",
+      "look": 0.641,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

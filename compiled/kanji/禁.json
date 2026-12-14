@@ -33,5 +33,31 @@
     "二",
     "小",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "埜",
+      "look": 0.757,
+      "mixup": 0.077,
+      "route": "visual"
+    },
+    {
+      "character": "楚",
+      "look": 0.734,
+      "mixup": 0.076,
+      "route": "sharedPart"
+    },
+    {
+      "character": "梵",
+      "look": 0.728,
+      "mixup": 0.075,
+      "route": "sharedPart"
+    },
+    {
+      "character": "焚",
+      "look": 0.723,
+      "mixup": 0.074,
+      "route": "sharedPart"
+    }
   ]
 }

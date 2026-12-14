@@ -36,5 +36,26 @@
     "木",
     "广",
     "麻"
+  ],
+  "lookalikes": [
+    {
+      "character": "磨",
+      "look": 0.758,
+      "mixup": 0.67,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1608
+    },
+    {
+      "character": "魔",
+      "look": 0.748,
+      "mixup": 0.613,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1514
+    }
   ]
 }

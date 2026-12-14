@@ -31,5 +31,36 @@
     "口",
     "小",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "諄",
+      "look": 0.805,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "椋",
+      "look": 0.707,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "掠",
+      "look": 0.679,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "涼",
+      "look": 0.687,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1783
+    }
   ]
 }

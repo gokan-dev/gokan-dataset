@@ -37,5 +37,29 @@
     "田",
     "釆",
     "米"
+  ],
+  "lookalikes": [
+    {
+      "character": "香",
+      "look": 0.802,
+      "mixup": 0.414,
+      "route": "visual",
+      "newspaperFrequency": 859
+    },
+    {
+      "character": "審",
+      "look": 0.797,
+      "mixup": 0.407,
+      "route": "visual",
+      "newspaperFrequency": 412
+    },
+    {
+      "character": "蕃",
+      "look": 0.792,
+      "mixup": 0.343,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2361
+    }
   ]
 }

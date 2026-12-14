@@ -42,5 +42,76 @@
     "言",
     "口",
     "士"
+  ],
+  "lookalikes": [
+    {
+      "character": "語",
+      "look": 0.882,
+      "mixup": 0.63,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 301
+    },
+    {
+      "character": "話",
+      "look": 0.824,
+      "mixup": 0.603,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 134
+    },
+    {
+      "character": "諸",
+      "look": 0.822,
+      "mixup": 0.601,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 658
+    },
+    {
+      "character": "請",
+      "look": 0.785,
+      "mixup": 0.584,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 524
+    },
+    {
+      "character": "諾",
+      "look": 0.819,
+      "mixup": 0.485,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1490
+    },
+    {
+      "character": "詔",
+      "look": 0.767,
+      "mixup": 0.348,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2239
+    },
+    {
+      "character": "註",
+      "look": 0.812,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "詮",
+      "look": 0.747,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "桔",
+      "look": 0.695,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

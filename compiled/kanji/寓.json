@@ -32,5 +32,23 @@
     "厶",
     "宀",
     "禸"
+  ],
+  "lookalikes": [
+    {
+      "character": "宮",
+      "look": 0.643,
+      "mixup": 0.416,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 367
+    },
+    {
+      "character": "萬",
+      "look": 0.799,
+      "mixup": 0.239,
+      "route": "visual",
+      "newspaperFrequency": 2125
+    }
   ]
 }

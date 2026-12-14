@@ -33,5 +33,48 @@
   "components": [
     "木",
     "几"
+  ],
+  "lookalikes": [
+    {
+      "character": "棋",
+      "look": 0.584,
+      "mixup": 0.518,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1311
+    },
+    {
+      "character": "枠",
+      "look": 0.73,
+      "mixup": 0.418,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 922
+    },
+    {
+      "character": "飢",
+      "look": 0.588,
+      "mixup": 0.379,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1659
+    },
+    {
+      "character": "肌",
+      "look": 0.55,
+      "mixup": 0.366,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1559
+    },
+    {
+      "character": "杭",
+      "look": 0.765,
+      "mixup": 0.337,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2329
+    }
   ]
 }

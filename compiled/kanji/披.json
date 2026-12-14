@@ -31,5 +31,53 @@
     "皮",
     "又",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "技",
+      "look": 0.803,
+      "mixup": 0.495,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 434
+    },
+    {
+      "character": "彼",
+      "look": 0.726,
+      "mixup": 0.469,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 648
+    },
+    {
+      "character": "投",
+      "look": 0.745,
+      "mixup": 0.467,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 236
+    },
+    {
+      "character": "被",
+      "look": 0.657,
+      "mixup": 0.444,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 431
+    },
+    {
+      "character": "波",
+      "look": 0.74,
+      "mixup": 0.309,
+      "route": "visual",
+      "newspaperFrequency": 740
+    },
+    {
+      "character": "破",
+      "look": 0.689,
+      "mixup": 0.294,
+      "route": "sharedPart",
+      "newspaperFrequency": 590
+    }
   ]
 }

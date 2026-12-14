@@ -38,5 +38,23 @@
     "耳",
     "冫",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "掛",
+      "look": 0.739,
+      "mixup": 0.404,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1027
+    },
+    {
+      "character": "摺",
+      "look": 0.5,
+      "mixup": 0.131,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

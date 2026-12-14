@@ -28,5 +28,48 @@
     "釆",
     "米",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "藩",
+      "look": 0.778,
+      "mixup": 0.446,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1896
+    },
+    {
+      "character": "萬",
+      "look": 0.573,
+      "mixup": 0.395,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2125
+    },
+    {
+      "character": "番",
+      "look": 0.792,
+      "mixup": 0.343,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 348
+    },
+    {
+      "character": "審",
+      "look": 0.849,
+      "mixup": 0.251,
+      "route": "visual",
+      "newspaperFrequency": 412
+    },
+    {
+      "character": "蔓",
+      "look": 0.636,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

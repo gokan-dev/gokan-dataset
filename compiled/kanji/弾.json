@@ -43,5 +43,27 @@
     "十",
     "⺌",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "禅",
+      "look": 0.763,
+      "mixup": 0.269,
+      "route": "sharedPart",
+      "newspaperFrequency": 1902
+    },
+    {
+      "character": "騨",
+      "look": 0.651,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "蝉",
+      "look": 0.754,
+      "mixup": 0.077,
+      "route": "sharedPart"
+    }
   ]
 }

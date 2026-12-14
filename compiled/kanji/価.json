@@ -34,5 +34,33 @@
   "components": [
     "亻",
     "西"
+  ],
+  "lookalikes": [
+    {
+      "character": "個",
+      "look": 0.699,
+      "mixup": 0.749,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 451
+    },
+    {
+      "character": "偽",
+      "look": 0.489,
+      "mixup": 0.599,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1171
+    },
+    {
+      "character": "佃",
+      "look": 0.764,
+      "mixup": 0.354,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2193
+    }
   ]
 }

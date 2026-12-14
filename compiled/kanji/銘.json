@@ -36,5 +36,30 @@
     "金",
     "口",
     "夕"
+  ],
+  "lookalikes": [
+    {
+      "character": "銅",
+      "look": 0.759,
+      "mixup": 0.459,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1505
+    },
+    {
+      "character": "鉛",
+      "look": 0.815,
+      "mixup": 0.442,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1710
+    },
+    {
+      "character": "鋸",
+      "look": 0.761,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

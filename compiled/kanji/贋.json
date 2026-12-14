@@ -27,5 +27,22 @@
     "ハ",
     "厂",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "雁",
+      "look": 0.691,
+      "mixup": 0.307,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2192
+    },
+    {
+      "character": "鷹",
+      "look": 0.809,
+      "mixup": 0.233,
+      "route": "visual",
+      "newspaperFrequency": 1676
+    }
   ]
 }

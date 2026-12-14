@@ -32,5 +32,95 @@
   "components": [
     "扌",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "雄",
+      "look": 0.792,
+      "mixup": 0.597,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 669
+    },
+    {
+      "character": "携",
+      "look": 0.804,
+      "mixup": 0.593,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1017
+    },
+    {
+      "character": "椎",
+      "look": 0.761,
+      "mixup": 0.396,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1911
+    },
+    {
+      "character": "誰",
+      "look": 0.723,
+      "mixup": 0.385,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1933
+    },
+    {
+      "character": "維",
+      "look": 0.72,
+      "mixup": 0.379,
+      "route": "sharedPart",
+      "newspaperFrequency": 643
+    },
+    {
+      "character": "唯",
+      "look": 0.773,
+      "mixup": 0.348,
+      "route": "sharedPart",
+      "newspaperFrequency": 1292
+    },
+    {
+      "character": "准",
+      "look": 0.778,
+      "mixup": 0.323,
+      "route": "visual",
+      "newspaperFrequency": 1441
+    },
+    {
+      "character": "稚",
+      "look": 0.786,
+      "mixup": 0.318,
+      "route": "sharedPart",
+      "newspaperFrequency": 1560
+    },
+    {
+      "character": "堆",
+      "look": 0.855,
+      "mixup": 0.265,
+      "route": "visual",
+      "newspaperFrequency": 2184
+    },
+    {
+      "character": "惟",
+      "look": 0.81,
+      "mixup": 0.251,
+      "route": "sharedPart",
+      "newspaperFrequency": 2246
+    },
+    {
+      "character": "碓",
+      "look": 0.738,
+      "mixup": 0.218,
+      "route": "sharedPart",
+      "newspaperFrequency": 2364
+    },
+    {
+      "character": "錐",
+      "look": 0.718,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

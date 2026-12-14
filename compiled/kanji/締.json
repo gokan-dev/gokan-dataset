@@ -42,5 +42,32 @@
     "立",
     "亠",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "綴",
+      "look": 0.63,
+      "mixup": 0.442,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2149
+    },
+    {
+      "character": "諦",
+      "look": 0.758,
+      "mixup": 0.327,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2457
+    },
+    {
+      "character": "蹄",
+      "look": 0.755,
+      "mixup": 0.325,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2469
+    }
   ]
 }

@@ -35,5 +35,22 @@
     "ノ",
     "女",
     "小"
+  ],
+  "lookalikes": [
+    {
+      "character": "秒",
+      "look": 0.651,
+      "mixup": 0.504,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1015
+    },
+    {
+      "character": "炒",
+      "look": 0.705,
+      "mixup": 0.24,
+      "route": "sharedPart",
+      "newspaperFrequency": 2001
+    }
   ]
 }

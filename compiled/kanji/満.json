@@ -46,5 +46,24 @@
     "冂",
     "山",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "漫",
+      "look": 0.573,
+      "mixup": 0.571,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1408
+    },
+    {
+      "character": "溝",
+      "look": 0.779,
+      "mixup": 0.427,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1736
+    }
   ]
 }

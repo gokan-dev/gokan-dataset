@@ -33,5 +33,31 @@
     "丶",
     "艹",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "薄",
+      "look": 0.793,
+      "mixup": 0.409,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1009
+    },
+    {
+      "character": "蓬",
+      "look": 0.574,
+      "mixup": 0.138,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "蕪",
+      "look": 0.571,
+      "mixup": 0.138,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

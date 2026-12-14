@@ -31,5 +31,32 @@
     "口",
     "宀",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "萱",
+      "look": 0.845,
+      "mixup": 0.494,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2217
+    },
+    {
+      "character": "管",
+      "look": 0.77,
+      "mixup": 0.465,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 517
+    },
+    {
+      "character": "莞",
+      "look": 0.69,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

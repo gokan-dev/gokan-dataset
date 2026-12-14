@@ -33,5 +33,31 @@
   "components": [
     "月",
     "几"
+  ],
+  "lookalikes": [
+    {
+      "character": "飢",
+      "look": 0.579,
+      "mixup": 0.377,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1659
+    },
+    {
+      "character": "机",
+      "look": 0.55,
+      "mixup": 0.366,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1671
+    },
+    {
+      "character": "股",
+      "look": 0.728,
+      "mixup": 0.339,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2212
+    }
   ]
 }

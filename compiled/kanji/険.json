@@ -35,5 +35,31 @@
     "人",
     "𠆢",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "検",
+      "look": 0.738,
+      "mixup": 0.577,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 290
+    },
+    {
+      "character": "験",
+      "look": 0.645,
+      "mixup": 0.535,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 410
+    },
+    {
+      "character": "倹",
+      "look": 0.809,
+      "mixup": 0.333,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2479
+    }
   ]
 }

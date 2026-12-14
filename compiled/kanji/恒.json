@@ -39,5 +39,46 @@
     "一",
     "日",
     "忄"
+  ],
+  "lookalikes": [
+    {
+      "character": "慌",
+      "look": 0.624,
+      "mixup": 0.499,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1826
+    },
+    {
+      "character": "悟",
+      "look": 0.794,
+      "mixup": 0.493,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1411
+    },
+    {
+      "character": "祖",
+      "look": 0.744,
+      "mixup": 0.326,
+      "route": "visual",
+      "newspaperFrequency": 1226
+    },
+    {
+      "character": "垣",
+      "look": 0.725,
+      "mixup": 0.295,
+      "route": "sharedPart",
+      "newspaperFrequency": 1539
+    },
+    {
+      "character": "恰",
+      "look": 0.632,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

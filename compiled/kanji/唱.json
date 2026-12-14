@@ -32,5 +32,39 @@
   "components": [
     "口",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "哨",
+      "look": 0.673,
+      "mixup": 0.479,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1999
+    },
+    {
+      "character": "娼",
+      "look": 0.727,
+      "mixup": 0.339,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2242
+    },
+    {
+      "character": "椙",
+      "look": 0.736,
+      "mixup": 0.209,
+      "route": "visual",
+      "newspaperFrequency": 2437
+    },
+    {
+      "character": "囁",
+      "look": 0.592,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

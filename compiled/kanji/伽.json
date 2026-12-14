@@ -29,5 +29,23 @@
     "亻",
     "口",
     "力"
+  ],
+  "lookalikes": [
+    {
+      "character": "個",
+      "look": 0.615,
+      "mixup": 0.411,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 451
+    },
+    {
+      "character": "珈",
+      "look": 0.764,
+      "mixup": 0.118,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

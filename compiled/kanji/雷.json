@@ -35,5 +35,30 @@
   "components": [
     "雨",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "雪",
+      "look": 0.856,
+      "mixup": 0.503,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1131
+    },
+    {
+      "character": "電",
+      "look": 0.818,
+      "mixup": 0.485,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 268
+    },
+    {
+      "character": "蕾",
+      "look": 0.768,
+      "mixup": 0.117,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

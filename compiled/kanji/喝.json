@@ -32,5 +32,36 @@
     "日",
     "勹",
     "匕"
+  ],
+  "lookalikes": [
+    {
+      "character": "渇",
+      "look": 0.736,
+      "mixup": 0.383,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1944
+    },
+    {
+      "character": "褐",
+      "look": 0.765,
+      "mixup": 0.361,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2186
+    },
+    {
+      "character": "掲",
+      "look": 0.801,
+      "mixup": 0.287,
+      "route": "sharedPart",
+      "newspaperFrequency": 899
+    },
+    {
+      "character": "謁",
+      "look": 0.766,
+      "mixup": 0.079,
+      "route": "sharedPart"
+    }
   ]
 }

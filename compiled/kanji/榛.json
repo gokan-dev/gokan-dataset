@@ -33,5 +33,41 @@
     "人",
     "二",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "槙",
+      "look": 0.683,
+      "mixup": 0.45,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1983
+    },
+    {
+      "character": "板",
+      "look": 0.649,
+      "mixup": 0.441,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 926
+    },
+    {
+      "character": "棒",
+      "look": 0.838,
+      "mixup": 0.377,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1455
+    },
+    {
+      "character": "槇",
+      "look": 0.675,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

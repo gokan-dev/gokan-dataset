@@ -22,5 +22,26 @@
     "木",
     "丶",
     "几"
+  ],
+  "lookalikes": [
+    {
+      "character": "焚",
+      "look": 0.785,
+      "mixup": 0.081,
+      "route": "visual"
+    },
+    {
+      "character": "禁",
+      "look": 0.728,
+      "mixup": 0.075,
+      "route": "sharedPart",
+      "newspaperFrequency": 681
+    },
+    {
+      "character": "楚",
+      "look": 0.701,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    }
   ]
 }

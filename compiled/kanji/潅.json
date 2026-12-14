@@ -23,5 +23,24 @@
     "隹",
     "矢",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "漢",
+      "look": 0.645,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1487
+    },
+    {
+      "character": "濯",
+      "look": 0.799,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1698
+    }
   ]
 }

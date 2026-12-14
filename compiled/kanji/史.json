@@ -43,5 +43,28 @@
   "components": [
     "ノ",
     "口"
+  ],
+  "lookalikes": [
+    {
+      "character": "央",
+      "look": 0.901,
+      "mixup": 0.453,
+      "route": "identical",
+      "newspaperFrequency": 582
+    },
+    {
+      "character": "只",
+      "look": 0.769,
+      "mixup": 0.336,
+      "route": "identical",
+      "sharedReading": true,
+      "newspaperFrequency": 2288
+    },
+    {
+      "character": "吏",
+      "look": 0.827,
+      "mixup": 0.084,
+      "route": "visual"
+    }
   ]
 }

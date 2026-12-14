@@ -24,5 +24,68 @@
   "components": [
     "女",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "姻",
+      "look": 0.754,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1985
+    },
+    {
+      "character": "阻",
+      "look": 0.686,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1280
+    },
+    {
+      "character": "租",
+      "look": 0.673,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2089
+    },
+    {
+      "character": "粗",
+      "look": 0.655,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1689
+    },
+    {
+      "character": "組",
+      "look": 0.659,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 204
+    },
+    {
+      "character": "祖",
+      "look": 0.641,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1226
+    },
+    {
+      "character": "齟",
+      "look": 0.512,
+      "mixup": 0.094,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "坦",
+      "look": 0.739,
+      "mixup": 0.075,
+      "route": "visual"
+    }
   ]
 }

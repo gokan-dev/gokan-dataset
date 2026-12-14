@@ -24,5 +24,47 @@
     "巾",
     "白",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "綿",
+      "look": 0.807,
+      "mixup": 0.143,
+      "route": "visual",
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1495
+    },
+    {
+      "character": "柿",
+      "look": 0.768,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1745
+    },
+    {
+      "character": "棟",
+      "look": 0.765,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "柏",
+      "look": 0.753,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1606
+    },
+    {
+      "character": "錦",
+      "look": 0.756,
+      "mixup": 0.078,
+      "route": "sharedPart",
+      "newspaperFrequency": 1440
+    }
   ]
 }

@@ -17,5 +17,23 @@
   "components": [
     "王",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "伯",
+      "look": 0.722,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1741
+    },
+    {
+      "character": "狛",
+      "look": 0.659,
+      "mixup": 0.108,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2196
+    }
   ]
 }

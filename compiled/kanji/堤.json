@@ -34,5 +34,51 @@
     "土",
     "日",
     "疋"
+  ],
+  "lookalikes": [
+    {
+      "character": "提",
+      "look": 0.886,
+      "mixup": 0.483,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 254
+    },
+    {
+      "character": "場",
+      "look": 0.758,
+      "mixup": 0.432,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 52
+    },
+    {
+      "character": "埋",
+      "look": 0.731,
+      "mixup": 0.421,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1110
+    },
+    {
+      "character": "捉",
+      "look": 0.755,
+      "mixup": 0.255,
+      "route": "visual",
+      "newspaperFrequency": 1976
+    },
+    {
+      "character": "填",
+      "look": 0.788,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "捷",
+      "look": 0.771,
+      "mixup": 0.079,
+      "route": "visual"
+    }
   ]
 }

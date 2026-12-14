@@ -25,5 +25,38 @@
     "口",
     "冂",
     "大"
+  ],
+  "lookalikes": [
+    {
+      "character": "橋",
+      "look": 0.815,
+      "mixup": 0.394,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 553
+    },
+    {
+      "character": "矯",
+      "look": 0.761,
+      "mixup": 0.367,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2105
+    },
+    {
+      "character": "佼",
+      "look": 0.508,
+      "mixup": 0.132,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "嬌",
+      "look": 0.822,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

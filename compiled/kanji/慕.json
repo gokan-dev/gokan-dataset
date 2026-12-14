@@ -34,5 +34,45 @@
     "大",
     "日",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "募",
+      "look": 0.788,
+      "mixup": 0.38,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 809
+    },
+    {
+      "character": "墓",
+      "look": 0.785,
+      "mixup": 0.379,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1337
+    },
+    {
+      "character": "暮",
+      "look": 0.784,
+      "mixup": 0.379,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 978
+    },
+    {
+      "character": "幕",
+      "look": 0.794,
+      "mixup": 0.26,
+      "route": "sharedPart",
+      "newspaperFrequency": 835
+    },
+    {
+      "character": "莫",
+      "look": 0.713,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

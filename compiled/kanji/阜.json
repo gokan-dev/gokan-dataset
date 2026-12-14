@@ -29,5 +29,34 @@
     "十",
     "口",
     "｜"
+  ],
+  "lookalikes": [
+    {
+      "character": "事",
+      "look": 0.794,
+      "mixup": 0.322,
+      "route": "visual",
+      "newspaperFrequency": 18
+    },
+    {
+      "character": "車",
+      "look": 0.791,
+      "mixup": 0.321,
+      "route": "visual",
+      "newspaperFrequency": 333
+    },
+    {
+      "character": "早",
+      "look": 0.772,
+      "mixup": 0.312,
+      "route": "visual",
+      "newspaperFrequency": 402
+    },
+    {
+      "character": "旱",
+      "look": 0.819,
+      "mixup": 0.085,
+      "route": "visual"
+    }
   ]
 }

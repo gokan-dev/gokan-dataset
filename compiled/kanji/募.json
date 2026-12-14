@@ -34,5 +34,58 @@
     "日",
     "力",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "暮",
+      "look": 0.816,
+      "mixup": 0.619,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 978
+    },
+    {
+      "character": "墓",
+      "look": 0.828,
+      "mixup": 0.532,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1337
+    },
+    {
+      "character": "幕",
+      "look": 0.857,
+      "mixup": 0.439,
+      "route": "visual",
+      "newspaperFrequency": 835
+    },
+    {
+      "character": "慕",
+      "look": 0.788,
+      "mixup": 0.38,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2100
+    },
+    {
+      "character": "菓",
+      "look": 0.767,
+      "mixup": 0.287,
+      "route": "visual",
+      "newspaperFrequency": 1719
+    },
+    {
+      "character": "莫",
+      "look": 0.813,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "莨",
+      "look": 0.755,
+      "mixup": 0.077,
+      "route": "visual"
+    }
   ]
 }

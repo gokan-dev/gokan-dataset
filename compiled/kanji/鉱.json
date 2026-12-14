@@ -34,5 +34,31 @@
     "金",
     "厶",
     "广"
+  ],
+  "lookalikes": [
+    {
+      "character": "銃",
+      "look": 0.748,
+      "mixup": 0.479,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1013
+    },
+    {
+      "character": "拡",
+      "look": 0.656,
+      "mixup": 0.453,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 611
+    },
+    {
+      "character": "釦",
+      "look": 0.737,
+      "mixup": 0.153,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

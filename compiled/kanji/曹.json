@@ -32,5 +32,30 @@
     "｜",
     "一",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "曽",
+      "look": 0.795,
+      "mixup": 0.522,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1320
+    },
+    {
+      "character": "曾",
+      "look": 0.764,
+      "mixup": 0.156,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "菖",
+      "look": 0.785,
+      "mixup": 0.08,
+      "route": "visual"
+    }
   ]
 }

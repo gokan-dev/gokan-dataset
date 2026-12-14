@@ -23,5 +23,102 @@
     "ヨ",
     "木",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "橙",
+      "look": 0.638,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "桐",
+      "look": 0.603,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1668
+    },
+    {
+      "character": "桶",
+      "look": 0.579,
+      "mixup": 0.139,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2210
+    },
+    {
+      "character": "棟",
+      "look": 0.552,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "桃",
+      "look": 0.537,
+      "mixup": 0.135,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1784
+    },
+    {
+      "character": "樋",
+      "look": 0.537,
+      "mixup": 0.135,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1814
+    },
+    {
+      "character": "擢",
+      "look": 0.865,
+      "mixup": 0.128,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "濯",
+      "look": 0.579,
+      "mixup": 0.1,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1698
+    },
+    {
+      "character": "燿",
+      "look": 0.729,
+      "mixup": 0.075,
+      "route": "sharedPart"
+    },
+    {
+      "character": "耀",
+      "look": 0.694,
+      "mixup": 0.073,
+      "route": "sharedPart",
+      "newspaperFrequency": 2253
+    },
+    {
+      "character": "曜",
+      "look": 0.686,
+      "mixup": 0.072,
+      "route": "sharedPart",
+      "newspaperFrequency": 940
+    },
+    {
+      "character": "躍",
+      "look": 0.623,
+      "mixup": 0.066,
+      "route": "sharedPart",
+      "newspaperFrequency": 900
+    }
   ]
 }

@@ -38,5 +38,45 @@
     "車",
     "土",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "経",
+      "look": 0.617,
+      "mixup": 0.524,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 79
+    },
+    {
+      "character": "軒",
+      "look": 0.759,
+      "mixup": 0.478,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1416
+    },
+    {
+      "character": "斬",
+      "look": 0.764,
+      "mixup": 0.363,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2132
+    },
+    {
+      "character": "畦",
+      "look": 0.726,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "珪",
+      "look": 0.696,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

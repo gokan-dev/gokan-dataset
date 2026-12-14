@@ -25,5 +25,29 @@
     "⺌",
     "虫",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "蝋",
+      "look": 0.801,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "禅",
+      "look": 0.772,
+      "mixup": 0.118,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1902
+    },
+    {
+      "character": "弾",
+      "look": 0.754,
+      "mixup": 0.077,
+      "route": "sharedPart",
+      "newspaperFrequency": 853
+    }
   ]
 }

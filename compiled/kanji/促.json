@@ -34,5 +34,23 @@
     "口",
     "足",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "保",
+      "look": 0.765,
+      "mixup": 0.58,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 146
+    },
+    {
+      "character": "捉",
+      "look": 0.732,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1976
+    }
   ]
 }

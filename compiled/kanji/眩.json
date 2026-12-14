@@ -33,5 +33,29 @@
     "目",
     "亠",
     "幺"
+  ],
+  "lookalikes": [
+    {
+      "character": "呟",
+      "look": 0.798,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "弦",
+      "look": 0.7,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1773
+    },
+    {
+      "character": "絃",
+      "look": 0.641,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

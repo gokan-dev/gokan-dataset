@@ -57,5 +57,32 @@
   "components": [
     "禾",
     "口"
+  ],
+  "lookalikes": [
+    {
+      "character": "加",
+      "look": 0.604,
+      "mixup": 0.701,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 130
+    },
+    {
+      "character": "知",
+      "look": 0.791,
+      "mixup": 0.588,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 205
+    },
+    {
+      "character": "利",
+      "look": 0.737,
+      "mixup": 0.565,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 203
+    }
   ]
 }

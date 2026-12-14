@@ -34,5 +34,30 @@
     "田",
     "扌",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "措",
+      "look": 0.82,
+      "mixup": 0.609,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 818
+    },
+    {
+      "character": "猫",
+      "look": 0.773,
+      "mixup": 0.436,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1702
+    },
+    {
+      "character": "錨",
+      "look": 0.712,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

@@ -27,5 +27,31 @@
     "木",
     "𠆢",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "絵",
+      "look": 0.797,
+      "mixup": 0.388,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 895
+    },
+    {
+      "character": "松",
+      "look": 0.755,
+      "mixup": 0.367,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 471
+    },
+    {
+      "character": "楷",
+      "look": 0.556,
+      "mixup": 0.136,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

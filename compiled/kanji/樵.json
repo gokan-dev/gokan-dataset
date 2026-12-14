@@ -25,5 +25,58 @@
     "木",
     "灬",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "様",
+      "look": 0.695,
+      "mixup": 0.15,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 493
+    },
+    {
+      "character": "槍",
+      "look": 0.642,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2261
+    },
+    {
+      "character": "樟",
+      "look": 0.639,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2252
+    },
+    {
+      "character": "梢",
+      "look": 0.632,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "礁",
+      "look": 0.803,
+      "mixup": 0.121,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1977
+    },
+    {
+      "character": "椎",
+      "look": 0.745,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1911
+    }
   ]
 }

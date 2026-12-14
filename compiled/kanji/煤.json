@@ -25,5 +25,29 @@
     "火",
     "甘",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "媒",
+      "look": 0.831,
+      "mixup": 0.125,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1900
+    },
+    {
+      "character": "煉",
+      "look": 0.785,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "謀",
+      "look": 0.752,
+      "mixup": 0.079,
+      "route": "sharedPart",
+      "newspaperFrequency": 1370
+    }
   ]
 }

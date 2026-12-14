@@ -37,5 +37,39 @@
     "足",
     "隹",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "曜",
+      "look": 0.765,
+      "mixup": 0.391,
+      "route": "visual",
+      "newspaperFrequency": 940
+    },
+    {
+      "character": "耀",
+      "look": 0.654,
+      "mixup": 0.207,
+      "route": "sharedPart",
+      "newspaperFrequency": 2253
+    },
+    {
+      "character": "櫂",
+      "look": 0.623,
+      "mixup": 0.066,
+      "route": "sharedPart"
+    },
+    {
+      "character": "擢",
+      "look": 0.618,
+      "mixup": 0.065,
+      "route": "sharedPart"
+    },
+    {
+      "character": "燿",
+      "look": 0.614,
+      "mixup": 0.065,
+      "route": "sharedPart"
+    }
   ]
 }

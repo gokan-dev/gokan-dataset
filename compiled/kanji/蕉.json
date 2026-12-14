@@ -23,5 +23,47 @@
     "灬",
     "艹",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "薫",
+      "look": 0.817,
+      "mixup": 0.396,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1849
+    },
+    {
+      "character": "焦",
+      "look": 0.765,
+      "mixup": 0.378,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 973
+    },
+    {
+      "character": "蔦",
+      "look": 0.823,
+      "mixup": 0.37,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2215
+    },
+    {
+      "character": "菖",
+      "look": 0.63,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "蔣",
+      "look": 0.622,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

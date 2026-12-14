@@ -20,5 +20,57 @@
   "components": [
     "王",
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "桂",
+      "look": 0.787,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1651
+    },
+    {
+      "character": "畦",
+      "look": 0.75,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "軽",
+      "look": 0.696,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 790
+    },
+    {
+      "character": "鮭",
+      "look": 0.588,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "佳",
+      "look": 0.779,
+      "mixup": 0.081,
+      "route": "sharedPart",
+      "newspaperFrequency": 1643
+    },
+    {
+      "character": "娃",
+      "look": 0.767,
+      "mixup": 0.079,
+      "route": "sharedPart"
+    },
+    {
+      "character": "蛙",
+      "look": 0.729,
+      "mixup": 0.075,
+      "route": "sharedPart"
+    }
   ]
 }

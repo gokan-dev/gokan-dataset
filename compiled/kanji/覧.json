@@ -35,5 +35,22 @@
     "臣",
     "二",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "蘭",
+      "look": 0.675,
+      "mixup": 0.372,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1886
+    },
+    {
+      "character": "賢",
+      "look": 0.794,
+      "mixup": 0.324,
+      "route": "visual",
+      "newspaperFrequency": 1159
+    }
   ]
 }

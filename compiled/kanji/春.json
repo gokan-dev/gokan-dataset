@@ -42,5 +42,43 @@
     "日",
     "人",
     "大"
+  ],
+  "lookalikes": [
+    {
+      "character": "香",
+      "look": 0.745,
+      "mixup": 0.568,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 859
+    },
+    {
+      "character": "奏",
+      "look": 0.673,
+      "mixup": 0.341,
+      "route": "sharedPart",
+      "newspaperFrequency": 1067
+    },
+    {
+      "character": "泰",
+      "look": 0.694,
+      "mixup": 0.323,
+      "route": "sharedPart",
+      "newspaperFrequency": 1281
+    },
+    {
+      "character": "奉",
+      "look": 0.749,
+      "mixup": 0.295,
+      "route": "sharedPart",
+      "newspaperFrequency": 1624
+    },
+    {
+      "character": "秦",
+      "look": 0.655,
+      "mixup": 0.236,
+      "route": "sharedPart",
+      "newspaperFrequency": 1894
+    }
   ]
 }

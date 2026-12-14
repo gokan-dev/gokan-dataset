@@ -35,5 +35,21 @@
     "干",
     "十",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "千",
+      "look": 0.754,
+      "mixup": 0.386,
+      "route": "visual",
+      "newspaperFrequency": 195
+    },
+    {
+      "character": "牛",
+      "look": 0.767,
+      "mixup": 0.34,
+      "route": "identical",
+      "newspaperFrequency": 1202
+    }
   ]
 }

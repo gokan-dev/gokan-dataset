@@ -34,5 +34,29 @@
   "components": [
     "亻",
     "士"
+  ],
+  "lookalikes": [
+    {
+      "character": "任",
+      "look": 0.799,
+      "mixup": 0.596,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 217
+    },
+    {
+      "character": "丘",
+      "look": 0.801,
+      "mixup": 0.328,
+      "route": "identical",
+      "newspaperFrequency": 1405
+    },
+    {
+      "character": "什",
+      "look": 0.839,
+      "mixup": 0.124,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

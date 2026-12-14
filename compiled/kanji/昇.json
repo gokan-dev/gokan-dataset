@@ -37,5 +37,29 @@
     "日",
     "廾",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "早",
+      "look": 0.728,
+      "mixup": 0.56,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 402
+    },
+    {
+      "character": "昴",
+      "look": 0.771,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "旱",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

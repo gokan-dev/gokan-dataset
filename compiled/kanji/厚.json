@@ -38,5 +38,23 @@
     "子",
     "日",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "孝",
+      "look": 0.727,
+      "mixup": 0.562,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1030
+    },
+    {
+      "character": "厘",
+      "look": 0.782,
+      "mixup": 0.412,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1835
+    }
   ]
 }

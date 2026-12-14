@@ -35,5 +35,31 @@
     "ハ",
     "冂",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "講",
+      "look": 0.788,
+      "mixup": 0.603,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 653
+    },
+    {
+      "character": "構",
+      "look": 0.793,
+      "mixup": 0.602,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 316
+    },
+    {
+      "character": "溝",
+      "look": 0.683,
+      "mixup": 0.4,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1736
+    }
   ]
 }

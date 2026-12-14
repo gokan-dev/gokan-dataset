@@ -26,5 +26,30 @@
     "氵",
     "日",
     "勹"
+  ],
+  "lookalikes": [
+    {
+      "character": "泡",
+      "look": 0.746,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1872
+    },
+    {
+      "character": "殉",
+      "look": 0.68,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2080
+    },
+    {
+      "character": "詢",
+      "look": 0.65,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

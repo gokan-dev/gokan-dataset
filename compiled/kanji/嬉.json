@@ -32,5 +32,24 @@
     "女",
     "豆",
     "丷"
+  ],
+  "lookalikes": [
+    {
+      "character": "姫",
+      "look": 0.717,
+      "mixup": 0.446,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1566
+    },
+    {
+      "character": "妓",
+      "look": 0.556,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

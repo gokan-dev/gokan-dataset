@@ -37,5 +37,35 @@
     "寸",
     "土",
     "彳"
+  ],
+  "lookalikes": [
+    {
+      "character": "特",
+      "look": 0.77,
+      "mixup": 0.391,
+      "route": "visual",
+      "newspaperFrequency": 234
+    },
+    {
+      "character": "持",
+      "look": 0.742,
+      "mixup": 0.384,
+      "route": "sharedPart",
+      "newspaperFrequency": 119
+    },
+    {
+      "character": "時",
+      "look": 0.691,
+      "mixup": 0.36,
+      "route": "sharedPart",
+      "newspaperFrequency": 16
+    },
+    {
+      "character": "侍",
+      "look": 0.898,
+      "mixup": 0.308,
+      "route": "visual",
+      "newspaperFrequency": 1939
+    }
   ]
 }

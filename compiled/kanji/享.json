@@ -39,5 +39,32 @@
     "口",
     "子",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "亨",
+      "look": 0.777,
+      "mixup": 0.523,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1952
+    },
+    {
+      "character": "孝",
+      "look": 0.674,
+      "mixup": 0.37,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1030
+    },
+    {
+      "character": "高",
+      "look": 0.656,
+      "mixup": 0.365,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 65
+    }
   ]
 }

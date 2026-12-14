@@ -37,5 +37,42 @@
     "𠆢",
     "冊",
     "廾"
+  ],
+  "lookalikes": [
+    {
+      "character": "諭",
+      "look": 0.881,
+      "mixup": 0.519,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1461
+    },
+    {
+      "character": "輪",
+      "look": 0.736,
+      "mixup": 0.381,
+      "route": "sharedPart",
+      "newspaperFrequency": 693
+    },
+    {
+      "character": "倫",
+      "look": 0.676,
+      "mixup": 0.302,
+      "route": "sharedPart",
+      "newspaperFrequency": 1322
+    },
+    {
+      "character": "詮",
+      "look": 0.779,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "綸",
+      "look": 0.745,
+      "mixup": 0.078,
+      "route": "sharedPart"
+    }
   ]
 }

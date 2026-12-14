@@ -31,5 +31,23 @@
     "立",
     "竜",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "箸",
+      "look": 0.778,
+      "mixup": 0.354,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2156
+    },
+    {
+      "character": "竜",
+      "look": 0.725,
+      "mixup": 0.343,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1195
+    }
   ]
 }

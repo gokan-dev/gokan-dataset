@@ -29,5 +29,22 @@
     "土",
     "ハ",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "宰",
+      "look": 0.699,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1597
+    },
+    {
+      "character": "寒",
+      "look": 0.826,
+      "mixup": 0.085,
+      "route": "visual",
+      "newspaperFrequency": 1456
+    }
   ]
 }

@@ -34,5 +34,29 @@
     "亠",
     "ノ",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "誠",
+      "look": 0.756,
+      "mixup": 0.432,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1128
+    },
+    {
+      "character": "咳",
+      "look": 0.704,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "骸",
+      "look": 0.678,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

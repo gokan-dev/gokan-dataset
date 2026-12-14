@@ -31,5 +31,86 @@
     "金",
     "土",
     "儿"
+  ],
+  "lookalikes": [
+    {
+      "character": "釧",
+      "look": 0.713,
+      "mixup": 0.15,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1751
+    },
+    {
+      "character": "銭",
+      "look": 0.717,
+      "mixup": 0.15,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1008
+    },
+    {
+      "character": "鉄",
+      "look": 0.856,
+      "mixup": 0.125,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 672
+    },
+    {
+      "character": "銃",
+      "look": 0.827,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1013
+    },
+    {
+      "character": "鋭",
+      "look": 0.815,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1395
+    },
+    {
+      "character": "鉦",
+      "look": 0.789,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鈍",
+      "look": 0.786,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1574
+    },
+    {
+      "character": "錐",
+      "look": 0.77,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錘",
+      "look": 0.771,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錠",
+      "look": 0.759,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1934
+    }
   ]
 }

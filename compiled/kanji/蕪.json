@@ -31,5 +31,40 @@
     "艹",
     "無",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "葡",
+      "look": 0.642,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "蓬",
+      "look": 0.589,
+      "mixup": 0.139,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "蒲",
+      "look": 0.571,
+      "mixup": 0.138,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1887
+    },
+    {
+      "character": "無",
+      "look": 0.786,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 274
+    }
   ]
 }

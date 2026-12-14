@@ -25,5 +25,27 @@
     "米",
     "忄",
     "夕"
+  ],
+  "lookalikes": [
+    {
+      "character": "隣",
+      "look": 0.861,
+      "mixup": 0.088,
+      "route": "visual",
+      "newspaperFrequency": 1083
+    },
+    {
+      "character": "燐",
+      "look": 0.824,
+      "mixup": 0.085,
+      "route": "visual"
+    },
+    {
+      "character": "鱗",
+      "look": 0.7,
+      "mixup": 0.073,
+      "route": "sharedPart",
+      "newspaperFrequency": 2494
+    }
   ]
 }

@@ -36,5 +36,23 @@
     "父",
     "力",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "劾",
+      "look": 0.774,
+      "mixup": 0.372,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2085
+    },
+    {
+      "character": "劫",
+      "look": 0.648,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

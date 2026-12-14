@@ -19,5 +19,31 @@
   "components": [
     "工",
     "月"
+  ],
+  "lookalikes": [
+    {
+      "character": "肱",
+      "look": 0.684,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "胚",
+      "look": 0.767,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2471
+    },
+    {
+      "character": "肥",
+      "look": 0.739,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1469
+    }
   ]
 }

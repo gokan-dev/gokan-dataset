@@ -28,5 +28,29 @@
     "甘",
     "斤",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "斬",
+      "look": 0.75,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2132
+    },
+    {
+      "character": "期",
+      "look": 0.75,
+      "mixup": 0.077,
+      "route": "visual",
+      "newspaperFrequency": 117
+    },
+    {
+      "character": "欺",
+      "look": 0.751,
+      "mixup": 0.077,
+      "route": "visual",
+      "newspaperFrequency": 1541
+    }
   ]
 }

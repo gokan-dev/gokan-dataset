@@ -40,5 +40,39 @@
     "幺",
     "小",
     "已"
+  ],
+  "lookalikes": [
+    {
+      "character": "記",
+      "look": 0.61,
+      "mixup": 0.626,
+      "route": "reading",
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 149
+    },
+    {
+      "character": "絶",
+      "look": 0.775,
+      "mixup": 0.588,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 784
+    },
+    {
+      "character": "糾",
+      "look": 0.739,
+      "mixup": 0.396,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1820
+    },
+    {
+      "character": "紐",
+      "look": 0.785,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -37,5 +37,46 @@
     "幺",
     "小",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "緯",
+      "look": 0.809,
+      "mixup": 0.486,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1430
+    },
+    {
+      "character": "練",
+      "look": 0.81,
+      "mixup": 0.485,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 788
+    },
+    {
+      "character": "紳",
+      "look": 0.776,
+      "mixup": 0.416,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1790
+    },
+    {
+      "character": "錦",
+      "look": 0.748,
+      "mixup": 0.313,
+      "route": "sharedPart",
+      "newspaperFrequency": 1440
+    },
+    {
+      "character": "棉",
+      "look": 0.807,
+      "mixup": 0.143,
+      "route": "visual",
+      "sharedReading": true,
+      "sharedMeaning": true
+    }
   ]
 }

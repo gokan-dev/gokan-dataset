@@ -23,5 +23,23 @@
   "components": [
     "瓜",
     "犭"
+  ],
+  "lookalikes": [
+    {
+      "character": "孤",
+      "look": 0.764,
+      "mixup": 0.362,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1239
+    },
+    {
+      "character": "弧",
+      "look": 0.64,
+      "mixup": 0.301,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2371
+    }
   ]
 }

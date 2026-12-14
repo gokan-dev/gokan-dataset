@@ -34,5 +34,46 @@
   "components": [
     "艮",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "株",
+      "look": 0.766,
+      "mixup": 0.579,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 432
+    },
+    {
+      "character": "棟",
+      "look": 0.786,
+      "mixup": 0.493,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "恨",
+      "look": 0.663,
+      "mixup": 0.37,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1877
+    },
+    {
+      "character": "眼",
+      "look": 0.654,
+      "mixup": 0.27,
+      "route": "sharedPart",
+      "newspaperFrequency": 1527
+    },
+    {
+      "character": "柑",
+      "look": 0.632,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

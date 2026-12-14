@@ -34,5 +34,73 @@
     "巾",
     "金",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "鍋",
+      "look": 0.781,
+      "mixup": 0.416,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1810
+    },
+    {
+      "character": "錫",
+      "look": 0.786,
+      "mixup": 0.376,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2095
+    },
+    {
+      "character": "錬",
+      "look": 0.818,
+      "mixup": 0.367,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2221
+    },
+    {
+      "character": "鍾",
+      "look": 0.755,
+      "mixup": 0.334,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2321
+    },
+    {
+      "character": "綿",
+      "look": 0.748,
+      "mixup": 0.313,
+      "route": "sharedPart",
+      "newspaperFrequency": 1495
+    },
+    {
+      "character": "錆",
+      "look": 0.8,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鋤",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鋪",
+      "look": 0.764,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "棉",
+      "look": 0.756,
+      "mixup": 0.078,
+      "route": "sharedPart"
+    }
   ]
 }

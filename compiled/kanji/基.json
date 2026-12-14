@@ -39,5 +39,30 @@
     "甘",
     "土",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "墓",
+      "look": 0.836,
+      "mixup": 0.527,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1337
+    },
+    {
+      "character": "其",
+      "look": 0.672,
+      "mixup": 0.364,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1930
+    },
+    {
+      "character": "碁",
+      "look": 0.841,
+      "mixup": 0.328,
+      "route": "visual",
+      "newspaperFrequency": 1609
+    }
   ]
 }

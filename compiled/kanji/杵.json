@@ -30,5 +30,38 @@
     "木",
     "十",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "枠",
+      "look": 0.806,
+      "mixup": 0.343,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 922
+    },
+    {
+      "character": "株",
+      "look": 0.785,
+      "mixup": 0.339,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 432
+    },
+    {
+      "character": "枚",
+      "look": 0.759,
+      "mixup": 0.332,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 911
+    },
+    {
+      "character": "杓",
+      "look": 0.759,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

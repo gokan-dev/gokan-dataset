@@ -23,5 +23,49 @@
     "白",
     "比",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "檜",
+      "look": 0.711,
+      "mixup": 0.151,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2090
+    },
+    {
+      "character": "械",
+      "look": 0.638,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1321
+    },
+    {
+      "character": "桧",
+      "look": 0.556,
+      "mixup": 0.136,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2056
+    },
+    {
+      "character": "諧",
+      "look": 0.746,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "階",
+      "look": 0.744,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 513
+    }
   ]
 }

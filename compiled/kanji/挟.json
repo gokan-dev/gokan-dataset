@@ -40,5 +40,56 @@
     "丶",
     "亠",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "接",
+      "look": 0.727,
+      "mixup": 0.521,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 523
+    },
+    {
+      "character": "扶",
+      "look": 0.814,
+      "mixup": 0.418,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1879
+    },
+    {
+      "character": "狭",
+      "look": 0.767,
+      "mixup": 0.409,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1346
+    },
+    {
+      "character": "峡",
+      "look": 0.738,
+      "mixup": 0.398,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1833
+    },
+    {
+      "character": "挨",
+      "look": 0.787,
+      "mixup": 0.352,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2258
+    },
+    {
+      "character": "侠",
+      "look": 0.695,
+      "mixup": 0.313,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2385
+    }
   ]
 }

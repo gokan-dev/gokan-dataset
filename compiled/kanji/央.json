@@ -44,5 +44,27 @@
     "一",
     "大",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "史",
+      "look": 0.901,
+      "mixup": 0.453,
+      "route": "identical",
+      "newspaperFrequency": 511
+    },
+    {
+      "character": "只",
+      "look": 0.787,
+      "mixup": 0.227,
+      "route": "identical",
+      "newspaperFrequency": 2288
+    },
+    {
+      "character": "吏",
+      "look": 0.77,
+      "mixup": 0.078,
+      "route": "visual"
+    }
   ]
 }

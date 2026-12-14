@@ -30,5 +30,22 @@
   "components": [
     "氏",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "低",
+      "look": 0.675,
+      "mixup": 0.498,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 435
+    },
+    {
+      "character": "砥",
+      "look": 0.669,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

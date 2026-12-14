@@ -37,5 +37,32 @@
     "隹",
     "矢",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "勧",
+      "look": 0.77,
+      "mixup": 0.567,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1068
+    },
+    {
+      "character": "観",
+      "look": 0.749,
+      "mixup": 0.565,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 476
+    },
+    {
+      "character": "款",
+      "look": 0.628,
+      "mixup": 0.497,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1854
+    }
   ]
 }

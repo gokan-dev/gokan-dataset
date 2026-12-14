@@ -37,5 +37,56 @@
     "幺",
     "小",
     "韋"
+  ],
+  "lookalikes": [
+    {
+      "character": "維",
+      "look": 0.757,
+      "mixup": 0.638,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 643
+    },
+    {
+      "character": "練",
+      "look": 0.785,
+      "mixup": 0.488,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 788
+    },
+    {
+      "character": "綿",
+      "look": 0.809,
+      "mixup": 0.486,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1495
+    },
+    {
+      "character": "縄",
+      "look": 0.754,
+      "mixup": 0.473,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1075
+    },
+    {
+      "character": "偉",
+      "look": 0.752,
+      "mixup": 0.44,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1639
+    },
+    {
+      "character": "絹",
+      "look": 0.777,
+      "mixup": 0.398,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1916
+    }
   ]
 }

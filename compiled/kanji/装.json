@@ -37,5 +37,24 @@
     "士",
     "爿",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "喪",
+      "look": 0.629,
+      "mixup": 0.715,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 885
+    },
+    {
+      "character": "裳",
+      "look": 0.786,
+      "mixup": 0.158,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

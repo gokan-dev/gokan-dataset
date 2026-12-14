@@ -39,5 +39,23 @@
     "ハ",
     "冫",
     "井"
+  ],
+  "lookalikes": [
+    {
+      "character": "翌",
+      "look": 0.617,
+      "mixup": 0.642,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1070
+    },
+    {
+      "character": "糞",
+      "look": 0.751,
+      "mixup": 0.215,
+      "route": "sharedPart",
+      "newspaperFrequency": 2473
+    }
   ]
 }

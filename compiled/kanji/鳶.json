@@ -25,5 +25,29 @@
     "鳥",
     "弋",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "蔦",
+      "look": 0.834,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2215
+    },
+    {
+      "character": "鴬",
+      "look": 0.775,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鳥",
+      "look": 0.764,
+      "mixup": 0.078,
+      "route": "visual",
+      "newspaperFrequency": 1043
+    }
   ]
 }

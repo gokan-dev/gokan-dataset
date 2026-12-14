@@ -36,5 +36,30 @@
     "竹",
     "聿",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "算",
+      "look": 0.793,
+      "mixup": 0.554,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 361
+    },
+    {
+      "character": "章",
+      "look": 0.787,
+      "mixup": 0.38,
+      "route": "visual",
+      "newspaperFrequency": 990
+    },
+    {
+      "character": "竿",
+      "look": 0.742,
+      "mixup": 0.319,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2416
+    }
   ]
 }

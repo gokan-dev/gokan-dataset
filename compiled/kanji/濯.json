@@ -33,5 +33,41 @@
     "ヨ",
     "氵",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "曜",
+      "look": 0.721,
+      "mixup": 0.275,
+      "route": "sharedPart",
+      "newspaperFrequency": 940
+    },
+    {
+      "character": "潅",
+      "look": 0.799,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "擢",
+      "look": 0.668,
+      "mixup": 0.109,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "櫂",
+      "look": 0.579,
+      "mixup": 0.1,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "燿",
+      "look": 0.657,
+      "mixup": 0.069,
+      "route": "sharedPart"
+    }
   ]
 }

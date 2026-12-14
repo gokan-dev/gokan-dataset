@@ -33,5 +33,30 @@
     "目",
     "ハ",
     "卜"
+  ],
+  "lookalikes": [
+    {
+      "character": "債",
+      "look": 0.862,
+      "mixup": 0.437,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 728
+    },
+    {
+      "character": "禎",
+      "look": 0.76,
+      "mixup": 0.37,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2083
+    },
+    {
+      "character": "須",
+      "look": 0.742,
+      "mixup": 0.262,
+      "route": "visual",
+      "newspaperFrequency": 1339
+    }
   ]
 }

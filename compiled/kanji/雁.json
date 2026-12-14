@@ -26,5 +26,22 @@
     "亻",
     "厂",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "贋",
+      "look": 0.691,
+      "mixup": 0.307,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2439
+    },
+    {
+      "character": "雇",
+      "look": 0.779,
+      "mixup": 0.244,
+      "route": "visual",
+      "newspaperFrequency": 975
+    }
   ]
 }

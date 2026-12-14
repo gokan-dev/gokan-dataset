@@ -28,5 +28,45 @@
     "子",
     "亠",
     "口"
+  ],
+  "lookalikes": [
+    {
+      "character": "諒",
+      "look": 0.805,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "語",
+      "look": 0.765,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 301
+    },
+    {
+      "character": "惇",
+      "look": 0.739,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2265
+    },
+    {
+      "character": "淳",
+      "look": 0.697,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1629
+    },
+    {
+      "character": "醇",
+      "look": 0.668,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

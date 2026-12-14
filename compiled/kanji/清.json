@@ -49,5 +49,117 @@
     "土",
     "二",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "消",
+      "look": 0.755,
+      "mixup": 0.772,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 345
+    },
+    {
+      "character": "済",
+      "look": 0.652,
+      "mixup": 0.725,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 168
+    },
+    {
+      "character": "津",
+      "look": 0.658,
+      "mixup": 0.716,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1036
+    },
+    {
+      "character": "浄",
+      "look": 0.578,
+      "mixup": 0.665,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1383
+    },
+    {
+      "character": "靖",
+      "look": 0.755,
+      "mixup": 0.643,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1390
+    },
+    {
+      "character": "情",
+      "look": 0.87,
+      "mixup": 0.636,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 235
+    },
+    {
+      "character": "浸",
+      "look": 0.618,
+      "mixup": 0.581,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1447
+    },
+    {
+      "character": "請",
+      "look": 0.688,
+      "mixup": 0.553,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 524
+    },
+    {
+      "character": "精",
+      "look": 0.675,
+      "mixup": 0.542,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 752
+    },
+    {
+      "character": "溝",
+      "look": 0.821,
+      "mixup": 0.441,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1736
+    },
+    {
+      "character": "渚",
+      "look": 0.823,
+      "mixup": 0.368,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2226
+    },
+    {
+      "character": "惰",
+      "look": 0.771,
+      "mixup": 0.229,
+      "route": "visual",
+      "newspaperFrequency": 2336
+    },
+    {
+      "character": "滲",
+      "look": 0.467,
+      "mixup": 0.128,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

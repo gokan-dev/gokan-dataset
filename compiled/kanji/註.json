@@ -23,5 +23,62 @@
     "王",
     "言",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "証",
+      "look": 0.809,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 306
+    },
+    {
+      "character": "詰",
+      "look": 0.812,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1020
+    },
+    {
+      "character": "許",
+      "look": 0.772,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 720
+    },
+    {
+      "character": "詮",
+      "look": 0.776,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "誰",
+      "look": 0.76,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1933
+    },
+    {
+      "character": "諸",
+      "look": 0.752,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 658
+    },
+    {
+      "character": "柱",
+      "look": 0.6,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1119
+    }
   ]
 }

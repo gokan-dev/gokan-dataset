@@ -49,5 +49,27 @@
   "components": [
     "ノ",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "城",
+      "look": 0.684,
+      "mixup": 0.545,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 795
+    },
+    {
+      "character": "戌",
+      "look": 0.843,
+      "mixup": 0.086,
+      "route": "visual"
+    },
+    {
+      "character": "戊",
+      "look": 0.814,
+      "mixup": 0.083,
+      "route": "visual"
+    }
   ]
 }

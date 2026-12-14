@@ -38,5 +38,32 @@
     "木",
     "隹",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "検",
+      "look": 0.638,
+      "mixup": 0.718,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 290
+    },
+    {
+      "character": "椎",
+      "look": 0.765,
+      "mixup": 0.392,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1911
+    },
+    {
+      "character": "檎",
+      "look": 0.682,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

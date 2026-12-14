@@ -25,5 +25,21 @@
     "女",
     "宀",
     "革"
+  ],
+  "lookalikes": [
+    {
+      "character": "鞘",
+      "look": 0.752,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "按",
+      "look": 0.608,
+      "mixup": 0.103,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

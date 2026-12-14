@@ -32,5 +32,30 @@
     "土",
     "｜",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "騎",
+      "look": 0.645,
+      "mixup": 0.391,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1696
+    },
+    {
+      "character": "綺",
+      "look": 0.722,
+      "mixup": 0.32,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2413
+    },
+    {
+      "character": "椅",
+      "look": 0.841,
+      "mixup": 0.257,
+      "route": "visual",
+      "newspaperFrequency": 2245
+    }
   ]
 }

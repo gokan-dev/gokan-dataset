@@ -30,5 +30,23 @@
     "土",
     "厶",
     "尸"
+  ],
+  "lookalikes": [
+    {
+      "character": "涯",
+      "look": 0.815,
+      "mixup": 0.364,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1525
+    },
+    {
+      "character": "握",
+      "look": 0.784,
+      "mixup": 0.352,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1003
+    }
   ]
 }

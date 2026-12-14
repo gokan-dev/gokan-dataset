@@ -38,5 +38,35 @@
     "大",
     "二",
     "人"
+  ],
+  "lookalikes": [
+    {
+      "character": "泰",
+      "look": 0.755,
+      "mixup": 0.342,
+      "route": "sharedPart",
+      "newspaperFrequency": 1281
+    },
+    {
+      "character": "春",
+      "look": 0.673,
+      "mixup": 0.341,
+      "route": "sharedPart",
+      "newspaperFrequency": 579
+    },
+    {
+      "character": "奉",
+      "look": 0.793,
+      "mixup": 0.308,
+      "route": "visual",
+      "newspaperFrequency": 1624
+    },
+    {
+      "character": "秦",
+      "look": 0.785,
+      "mixup": 0.278,
+      "route": "sharedPart",
+      "newspaperFrequency": 1894
+    }
   ]
 }

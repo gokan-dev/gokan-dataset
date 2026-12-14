@@ -21,5 +21,21 @@
   "components": [
     "米",
     "毛"
+  ],
+  "lookalikes": [
+    {
+      "character": "粋",
+      "look": 0.789,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1768
+    },
+    {
+      "character": "耗",
+      "look": 0.818,
+      "mixup": 0.084,
+      "route": "visual"
+    }
   ]
 }

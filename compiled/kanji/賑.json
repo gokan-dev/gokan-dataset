@@ -29,5 +29,30 @@
     "ハ",
     "辰",
     "衣"
+  ],
+  "lookalikes": [
+    {
+      "character": "賎",
+      "look": 0.771,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "娠",
+      "look": 0.71,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1623
+    },
+    {
+      "character": "振",
+      "look": 0.651,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 614
+    }
   ]
 }

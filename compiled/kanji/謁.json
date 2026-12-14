@@ -32,5 +32,50 @@
     "日",
     "勹",
     "匕"
+  ],
+  "lookalikes": [
+    {
+      "character": "謂",
+      "look": 0.778,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "課",
+      "look": 0.767,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 455
+    },
+    {
+      "character": "喝",
+      "look": 0.766,
+      "mixup": 0.079,
+      "route": "sharedPart",
+      "newspaperFrequency": 1858
+    },
+    {
+      "character": "掲",
+      "look": 0.733,
+      "mixup": 0.077,
+      "route": "sharedPart",
+      "newspaperFrequency": 899
+    },
+    {
+      "character": "渇",
+      "look": 0.722,
+      "mixup": 0.076,
+      "route": "sharedPart",
+      "newspaperFrequency": 1944
+    },
+    {
+      "character": "褐",
+      "look": 0.733,
+      "mixup": 0.076,
+      "route": "sharedPart",
+      "newspaperFrequency": 2186
+    }
   ]
 }

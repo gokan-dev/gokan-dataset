@@ -41,5 +41,61 @@
     "一",
     "日",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "富",
+      "look": 0.773,
+      "mixup": 0.587,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 644
+    },
+    {
+      "character": "官",
+      "look": 0.747,
+      "mixup": 0.569,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 230
+    },
+    {
+      "character": "宝",
+      "look": 0.74,
+      "mixup": 0.529,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1139
+    },
+    {
+      "character": "宜",
+      "look": 0.833,
+      "mixup": 0.439,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1766
+    },
+    {
+      "character": "亘",
+      "look": 0.687,
+      "mixup": 0.398,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1728
+    },
+    {
+      "character": "冒",
+      "look": 0.747,
+      "mixup": 0.327,
+      "route": "visual",
+      "newspaperFrequency": 1317
+    },
+    {
+      "character": "萱",
+      "look": 0.77,
+      "mixup": 0.239,
+      "route": "visual",
+      "newspaperFrequency": 2217
+    }
   ]
 }

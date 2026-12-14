@@ -24,5 +24,28 @@
   },
   "components": [
     "曰"
+  ],
+  "lookalikes": [
+    {
+      "character": "田",
+      "look": 0.824,
+      "mixup": 0.085,
+      "route": "visual",
+      "newspaperFrequency": 90
+    },
+    {
+      "character": "口",
+      "look": 0.761,
+      "mixup": 0.078,
+      "route": "visual",
+      "newspaperFrequency": 284
+    },
+    {
+      "character": "日",
+      "look": 0.764,
+      "mixup": 0.075,
+      "route": "identical",
+      "newspaperFrequency": 1
+    }
   ]
 }

@@ -30,5 +30,45 @@
     "鳥",
     "灬",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "蕉",
+      "look": 0.823,
+      "mixup": 0.37,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2033
+    },
+    {
+      "character": "薫",
+      "look": 0.824,
+      "mixup": 0.37,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1849
+    },
+    {
+      "character": "鳥",
+      "look": 0.81,
+      "mixup": 0.369,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1043
+    },
+    {
+      "character": "煮",
+      "look": 0.759,
+      "mixup": 0.233,
+      "route": "visual",
+      "newspaperFrequency": 1565
+    },
+    {
+      "character": "鳶",
+      "look": 0.834,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

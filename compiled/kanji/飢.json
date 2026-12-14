@@ -32,5 +32,47 @@
   "components": [
     "食",
     "几"
+  ],
+  "lookalikes": [
+    {
+      "character": "飯",
+      "look": 0.783,
+      "mixup": 0.443,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1046
+    },
+    {
+      "character": "飲",
+      "look": 0.765,
+      "mixup": 0.436,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 969
+    },
+    {
+      "character": "軌",
+      "look": 0.68,
+      "mixup": 0.41,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1480
+    },
+    {
+      "character": "机",
+      "look": 0.588,
+      "mixup": 0.379,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1671
+    },
+    {
+      "character": "肌",
+      "look": 0.579,
+      "mixup": 0.377,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1559
+    }
   ]
 }

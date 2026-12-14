@@ -22,5 +22,87 @@
     "日",
     "木",
     "甘"
+  ],
+  "lookalikes": [
+    {
+      "character": "棺",
+      "look": 0.688,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2161
+    },
+    {
+      "character": "根",
+      "look": 0.632,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 620
+    },
+    {
+      "character": "枯",
+      "look": 0.817,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1749
+    },
+    {
+      "character": "紺",
+      "look": 0.778,
+      "mixup": 0.119,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1825
+    },
+    {
+      "character": "桔",
+      "look": 0.778,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "柏",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1606
+    },
+    {
+      "character": "柘",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "柱",
+      "look": 0.744,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1119
+    },
+    {
+      "character": "棋",
+      "look": 0.74,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1311
+    },
+    {
+      "character": "植",
+      "look": 0.727,
+      "mixup": 0.112,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 699
+    }
   ]
 }

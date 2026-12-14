@@ -35,5 +35,40 @@
     "扌",
     "隹",
     "乃"
+  ],
+  "lookalikes": [
+    {
+      "character": "掲",
+      "look": 0.653,
+      "mixup": 0.721,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 899
+    },
+    {
+      "character": "掛",
+      "look": 0.596,
+      "mixup": 0.689,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1027
+    },
+    {
+      "character": "推",
+      "look": 0.804,
+      "mixup": 0.593,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 507
+    },
+    {
+      "character": "堆",
+      "look": 0.736,
+      "mixup": 0.228,
+      "route": "visual",
+      "newspaperFrequency": 2184
+    }
   ]
 }

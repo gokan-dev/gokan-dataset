@@ -39,5 +39,70 @@
     "食",
     "又",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "販",
+      "look": 0.751,
+      "mixup": 0.571,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 627
+    },
+    {
+      "character": "飲",
+      "look": 0.769,
+      "mixup": 0.571,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 969
+    },
+    {
+      "character": "版",
+      "look": 0.694,
+      "mixup": 0.545,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 802
+    },
+    {
+      "character": "板",
+      "look": 0.644,
+      "mixup": 0.522,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 926
+    },
+    {
+      "character": "坂",
+      "look": 0.588,
+      "mixup": 0.496,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 865
+    },
+    {
+      "character": "阪",
+      "look": 0.583,
+      "mixup": 0.493,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 503
+    },
+    {
+      "character": "飢",
+      "look": 0.783,
+      "mixup": 0.443,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1659
+    },
+    {
+      "character": "叛",
+      "look": 0.721,
+      "mixup": 0.115,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

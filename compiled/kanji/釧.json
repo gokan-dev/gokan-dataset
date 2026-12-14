@@ -24,5 +24,46 @@
   "components": [
     "金",
     "川"
+  ],
+  "lookalikes": [
+    {
+      "character": "釣",
+      "look": 0.779,
+      "mixup": 0.422,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1542
+    },
+    {
+      "character": "針",
+      "look": 0.774,
+      "mixup": 0.42,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 505
+    },
+    {
+      "character": "鉛",
+      "look": 0.751,
+      "mixup": 0.413,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1710
+    },
+    {
+      "character": "銑",
+      "look": 0.713,
+      "mixup": 0.15,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鉦",
+      "look": 0.755,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -33,5 +33,61 @@
     "糸",
     "幺",
     "小"
+  ],
+  "lookalikes": [
+    {
+      "character": "結",
+      "look": 0.788,
+      "mixup": 0.413,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 162
+    },
+    {
+      "character": "細",
+      "look": 0.782,
+      "mixup": 0.411,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 537
+    },
+    {
+      "character": "緒",
+      "look": 0.762,
+      "mixup": 0.405,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 952
+    },
+    {
+      "character": "絹",
+      "look": 0.756,
+      "mixup": 0.389,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1916
+    },
+    {
+      "character": "絢",
+      "look": 0.753,
+      "mixup": 0.335,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2315
+    },
+    {
+      "character": "柑",
+      "look": 0.778,
+      "mixup": 0.119,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "紐",
+      "look": 0.793,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

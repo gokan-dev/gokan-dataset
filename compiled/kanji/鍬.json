@@ -26,5 +26,55 @@
     "火",
     "禾",
     "金"
+  ],
+  "lookalikes": [
+    {
+      "character": "鍾",
+      "look": 0.713,
+      "mixup": 0.151,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2321
+    },
+    {
+      "character": "鐘",
+      "look": 0.684,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1681
+    },
+    {
+      "character": "錆",
+      "look": 0.665,
+      "mixup": 0.146,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鉦",
+      "look": 0.646,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鰍",
+      "look": 0.762,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "鋏",
+      "look": 0.743,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

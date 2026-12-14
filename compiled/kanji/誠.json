@@ -43,5 +43,23 @@
     "ノ",
     "言",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "城",
+      "look": 0.673,
+      "mixup": 0.51,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 795
+    },
+    {
+      "character": "該",
+      "look": 0.756,
+      "mixup": 0.432,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1648
+    }
   ]
 }

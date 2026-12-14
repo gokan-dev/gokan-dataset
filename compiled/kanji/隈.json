@@ -27,5 +27,22 @@
     "衣",
     "田",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "限",
+      "look": 0.77,
+      "mixup": 0.341,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 405
+    },
+    {
+      "character": "猥",
+      "look": 0.832,
+      "mixup": 0.124,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

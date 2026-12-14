@@ -28,5 +28,28 @@
     "小",
     "木",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "掠",
+      "look": 0.808,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "梗",
+      "look": 0.726,
+      "mixup": 0.112,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "諒",
+      "look": 0.707,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

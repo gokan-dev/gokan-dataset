@@ -27,5 +27,30 @@
     "虫",
     "木",
     "世"
+  ],
+  "lookalikes": [
+    {
+      "character": "喋",
+      "look": 0.826,
+      "mixup": 0.349,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2403
+    },
+    {
+      "character": "諜",
+      "look": 0.769,
+      "mixup": 0.33,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2445
+    },
+    {
+      "character": "牒",
+      "look": 0.765,
+      "mixup": 0.119,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

@@ -29,5 +29,31 @@
     "又",
     "厂",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "板",
+      "look": 0.638,
+      "mixup": 0.531,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 926
+    },
+    {
+      "character": "版",
+      "look": 0.623,
+      "mixup": 0.522,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 802
+    },
+    {
+      "character": "飯",
+      "look": 0.583,
+      "mixup": 0.493,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1046
+    }
   ]
 }

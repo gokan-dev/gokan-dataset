@@ -38,5 +38,23 @@
     "二",
     "丷",
     "已"
+  ],
+  "lookalikes": [
+    {
+      "character": "券",
+      "look": 0.76,
+      "mixup": 0.59,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 583
+    },
+    {
+      "character": "拳",
+      "look": 0.732,
+      "mixup": 0.384,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1935
+    }
   ]
 }

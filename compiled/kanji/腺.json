@@ -24,5 +24,24 @@
     "月",
     "水",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "膳",
+      "look": 0.634,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2120
+    },
+    {
+      "character": "線",
+      "look": 0.73,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 382
+    }
   ]
 }

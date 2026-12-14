@@ -37,5 +37,30 @@
     "亠",
     "冂",
     "啇"
+  ],
+  "lookalikes": [
+    {
+      "character": "摘",
+      "look": 0.849,
+      "mixup": 0.392,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 564
+    },
+    {
+      "character": "滴",
+      "look": 0.791,
+      "mixup": 0.371,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2019
+    },
+    {
+      "character": "鏑",
+      "look": 0.78,
+      "mixup": 0.12,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

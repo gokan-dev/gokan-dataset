@@ -23,5 +23,21 @@
     "口",
     "十",
     "酉"
+  ],
+  "lookalikes": [
+    {
+      "character": "瑚",
+      "look": 0.76,
+      "mixup": 0.117,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "糊",
+      "look": 0.694,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

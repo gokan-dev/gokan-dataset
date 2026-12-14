@@ -36,5 +36,37 @@
     "口",
     "十",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "嘆",
+      "look": 0.814,
+      "mixup": 0.468,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1584
+    },
+    {
+      "character": "墳",
+      "look": 0.846,
+      "mixup": 0.442,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1822
+    },
+    {
+      "character": "憤",
+      "look": 0.839,
+      "mixup": 0.432,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1863
+    },
+    {
+      "character": "蹟",
+      "look": 0.752,
+      "mixup": 0.076,
+      "route": "visual"
+    }
   ]
 }

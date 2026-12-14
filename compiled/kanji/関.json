@@ -42,5 +42,41 @@
     "門",
     "丷",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "間",
+      "look": 0.797,
+      "mixup": 0.798,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 33
+    },
+    {
+      "character": "開",
+      "look": 0.826,
+      "mixup": 0.615,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 59
+    },
+    {
+      "character": "閑",
+      "look": 0.826,
+      "mixup": 0.532,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1994
+    },
+    {
+      "character": "閲",
+      "look": 0.845,
+      "mixup": 0.433,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1855
+    }
   ]
 }

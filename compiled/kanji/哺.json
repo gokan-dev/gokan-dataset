@@ -28,5 +28,31 @@
     "十",
     "用",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "捕",
+      "look": 0.751,
+      "mixup": 0.322,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 604
+    },
+    {
+      "character": "浦",
+      "look": 0.717,
+      "mixup": 0.31,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 977
+    },
+    {
+      "character": "補",
+      "look": 0.693,
+      "mixup": 0.304,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 332
+    }
   ]
 }

@@ -30,5 +30,39 @@
     "示",
     "二",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "繰",
+      "look": 0.648,
+      "mixup": 0.439,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 872
+    },
+    {
+      "character": "総",
+      "look": 0.617,
+      "mixup": 0.432,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 129
+    },
+    {
+      "character": "綻",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "踪",
+      "look": 0.674,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

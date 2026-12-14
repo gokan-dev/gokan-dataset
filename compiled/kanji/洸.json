@@ -28,5 +28,30 @@
     "氵",
     "⺌",
     "儿"
+  ],
+  "lookalikes": [
+    {
+      "character": "況",
+      "look": 0.78,
+      "mixup": 0.329,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 490
+    },
+    {
+      "character": "滉",
+      "look": 0.701,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "晄",
+      "look": 0.676,
+      "mixup": 0.109,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

@@ -36,5 +36,27 @@
     "ノ",
     "一",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "晴",
+      "look": 0.755,
+      "mixup": 0.279,
+      "route": "visual",
+      "newspaperFrequency": 1022
+    },
+    {
+      "character": "錘",
+      "look": 0.757,
+      "mixup": 0.118,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "唾",
+      "look": 0.821,
+      "mixup": 0.084,
+      "route": "visual"
+    }
   ]
 }

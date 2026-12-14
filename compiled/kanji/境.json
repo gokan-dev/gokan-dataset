@@ -40,5 +40,37 @@
     "日",
     "立",
     "儿"
+  ],
+  "lookalikes": [
+    {
+      "character": "培",
+      "look": 0.745,
+      "mixup": 0.466,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1431
+    },
+    {
+      "character": "鏡",
+      "look": 0.75,
+      "mixup": 0.461,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1506
+    },
+    {
+      "character": "滝",
+      "look": 0.771,
+      "mixup": 0.317,
+      "route": "visual",
+      "newspaperFrequency": 1478
+    },
+    {
+      "character": "梗",
+      "look": 0.698,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

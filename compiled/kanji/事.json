@@ -40,5 +40,21 @@
     "口",
     "亅",
     "ヨ"
+  ],
+  "lookalikes": [
+    {
+      "character": "車",
+      "look": 0.801,
+      "mixup": 0.413,
+      "route": "visual",
+      "newspaperFrequency": 333
+    },
+    {
+      "character": "阜",
+      "look": 0.794,
+      "mixup": 0.322,
+      "route": "visual",
+      "newspaperFrequency": 1532
+    }
   ]
 }

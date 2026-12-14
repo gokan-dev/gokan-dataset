@@ -38,5 +38,41 @@
     "田",
     "立",
     "竜"
+  ],
+  "lookalikes": [
+    {
+      "character": "浪",
+      "look": 0.581,
+      "mixup": 0.553,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1508
+    },
+    {
+      "character": "湊",
+      "look": 0.616,
+      "mixup": 0.429,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2222
+    },
+    {
+      "character": "漕",
+      "look": 0.67,
+      "mixup": 0.422,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2354
+    },
+    {
+      "character": "境",
+      "look": 0.771,
+      "mixup": 0.317,
+      "route": "visual",
+      "newspaperFrequency": 346
+    }
   ]
 }

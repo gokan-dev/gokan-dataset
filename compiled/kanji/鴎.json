@@ -26,5 +26,48 @@
     "灬",
     "ノ",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "鴨",
+      "look": 0.727,
+      "mixup": 0.463,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1797
+    },
+    {
+      "character": "鳩",
+      "look": 0.767,
+      "mixup": 0.354,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1637
+    },
+    {
+      "character": "殴",
+      "look": 0.562,
+      "mixup": 0.305,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1622
+    },
+    {
+      "character": "欧",
+      "look": 0.518,
+      "mixup": 0.289,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 421
+    },
+    {
+      "character": "鸚",
+      "look": 0.611,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

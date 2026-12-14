@@ -26,5 +26,45 @@
     "木",
     "丶",
     "勹"
+  ],
+  "lookalikes": [
+    {
+      "character": "杵",
+      "look": 0.759,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2355
+    },
+    {
+      "character": "灼",
+      "look": 0.753,
+      "mixup": 0.116,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "枠",
+      "look": 0.74,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 922
+    },
+    {
+      "character": "釣",
+      "look": 0.611,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1542
+    },
+    {
+      "character": "豹",
+      "look": 0.51,
+      "mixup": 0.094,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

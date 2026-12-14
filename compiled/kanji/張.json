@@ -38,5 +38,22 @@
   "components": [
     "弓",
     "長"
+  ],
+  "lookalikes": [
+    {
+      "character": "帳",
+      "look": 0.795,
+      "mixup": 0.492,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1459
+    },
+    {
+      "character": "脹",
+      "look": 0.782,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

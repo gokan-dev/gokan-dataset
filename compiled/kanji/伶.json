@@ -27,5 +27,48 @@
     "卩",
     "一",
     "亻"
+  ],
+  "lookalikes": [
+    {
+      "character": "僚",
+      "look": 0.566,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 709
+    },
+    {
+      "character": "怜",
+      "look": 0.831,
+      "mixup": 0.125,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2450
+    },
+    {
+      "character": "玲",
+      "look": 0.764,
+      "mixup": 0.118,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1931
+    },
+    {
+      "character": "冷",
+      "look": 0.686,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 667
+    },
+    {
+      "character": "鈴",
+      "look": 0.596,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 880
+    }
   ]
 }

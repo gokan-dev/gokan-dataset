@@ -22,5 +22,59 @@
     "米",
     "里",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "糧",
+      "look": 0.81,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1354
+    },
+    {
+      "character": "糖",
+      "look": 0.8,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1471
+    },
+    {
+      "character": "糟",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "精",
+      "look": 0.788,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 752
+    },
+    {
+      "character": "糊",
+      "look": 0.768,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "程",
+      "look": 0.791,
+      "mixup": 0.081,
+      "route": "visual",
+      "newspaperFrequency": 514
+    },
+    {
+      "character": "種",
+      "look": 0.788,
+      "mixup": 0.08,
+      "route": "visual",
+      "newspaperFrequency": 461
+    }
   ]
 }

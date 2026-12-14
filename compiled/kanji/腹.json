@@ -38,5 +38,40 @@
     "一",
     "人",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "服",
+      "look": 0.641,
+      "mixup": 0.629,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 873
+    },
+    {
+      "character": "復",
+      "look": 0.77,
+      "mixup": 0.52,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 438
+    },
+    {
+      "character": "複",
+      "look": 0.741,
+      "mixup": 0.508,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 915
+    },
+    {
+      "character": "腫",
+      "look": 0.797,
+      "mixup": 0.372,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2145
+    }
   ]
 }

@@ -39,5 +39,23 @@
     "小",
     "宀",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "貧",
+      "look": 0.659,
+      "mixup": 0.542,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1211
+    },
+    {
+      "character": "寮",
+      "look": 0.766,
+      "mixup": 0.286,
+      "route": "visual",
+      "newspaperFrequency": 1705
+    }
   ]
 }

@@ -27,5 +27,24 @@
     "金",
     "廴",
     "聿"
+  ],
+  "lookalikes": [
+    {
+      "character": "鎌",
+      "look": 0.755,
+      "mixup": 0.501,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1587
+    },
+    {
+      "character": "健",
+      "look": 0.714,
+      "mixup": 0.366,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 572
+    }
   ]
 }

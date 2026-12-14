@@ -37,5 +37,45 @@
     "二",
     "日",
     "忄"
+  ],
+  "lookalikes": [
+    {
+      "character": "情",
+      "look": 0.824,
+      "mixup": 0.461,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 235
+    },
+    {
+      "character": "悟",
+      "look": 0.795,
+      "mixup": 0.448,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1411
+    },
+    {
+      "character": "惰",
+      "look": 0.777,
+      "mixup": 0.341,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2336
+    },
+    {
+      "character": "借",
+      "look": 0.845,
+      "mixup": 0.327,
+      "route": "visual",
+      "newspaperFrequency": 932
+    },
+    {
+      "character": "措",
+      "look": 0.783,
+      "mixup": 0.305,
+      "route": "sharedPart",
+      "newspaperFrequency": 818
+    }
   ]
 }

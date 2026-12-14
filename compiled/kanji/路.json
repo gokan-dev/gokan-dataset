@@ -37,5 +37,29 @@
     "足",
     "夂",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "踏",
+      "look": 0.763,
+      "mixup": 0.577,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 723
+    },
+    {
+      "character": "略",
+      "look": 0.766,
+      "mixup": 0.391,
+      "route": "visual",
+      "newspaperFrequency": 774
+    },
+    {
+      "character": "賂",
+      "look": 0.834,
+      "mixup": 0.125,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

@@ -23,5 +23,57 @@
     "亻",
     "父",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "侠",
+      "look": 0.663,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2385
+    },
+    {
+      "character": "狡",
+      "look": 0.741,
+      "mixup": 0.135,
+      "route": "visual",
+      "sharedReading": true,
+      "sharedMeaning": true
+    },
+    {
+      "character": "僑",
+      "look": 0.508,
+      "mixup": 0.132,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2044
+    },
+    {
+      "character": "校",
+      "look": 0.748,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 294
+    },
+    {
+      "character": "絞",
+      "look": 0.675,
+      "mixup": 0.109,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1288
+    },
+    {
+      "character": "較",
+      "look": 0.636,
+      "mixup": 0.105,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1172
+    }
   ]
 }

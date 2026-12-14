@@ -38,5 +38,32 @@
     "｜",
     "亻",
     "口"
+  ],
+  "lookalikes": [
+    {
+      "character": "住",
+      "look": 0.57,
+      "mixup": 0.686,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 270
+    },
+    {
+      "character": "伸",
+      "look": 0.833,
+      "mixup": 0.614,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 730
+    },
+    {
+      "character": "沖",
+      "look": 0.673,
+      "mixup": 0.546,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 929
+    }
   ]
 }

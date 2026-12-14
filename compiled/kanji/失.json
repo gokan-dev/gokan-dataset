@@ -36,5 +36,21 @@
     "人",
     "二",
     "大"
+  ],
+  "lookalikes": [
+    {
+      "character": "夫",
+      "look": 0.847,
+      "mixup": 0.436,
+      "route": "visual",
+      "newspaperFrequency": 335
+    },
+    {
+      "character": "矢",
+      "look": 0.897,
+      "mixup": 0.393,
+      "route": "identical",
+      "newspaperFrequency": 1294
+    }
   ]
 }

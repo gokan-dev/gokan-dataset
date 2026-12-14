@@ -36,5 +36,59 @@
     "月",
     "日",
     "勿"
+  ],
+  "lookalikes": [
+    {
+      "character": "場",
+      "look": 0.721,
+      "mixup": 0.399,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 52
+    },
+    {
+      "character": "暢",
+      "look": 0.789,
+      "mixup": 0.371,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2144
+    },
+    {
+      "character": "陽",
+      "look": 0.758,
+      "mixup": 0.277,
+      "route": "sharedPart",
+      "newspaperFrequency": 1071
+    },
+    {
+      "character": "楊",
+      "look": 0.742,
+      "mixup": 0.269,
+      "route": "sharedPart",
+      "newspaperFrequency": 1815
+    },
+    {
+      "character": "揚",
+      "look": 0.733,
+      "mixup": 0.266,
+      "route": "sharedPart",
+      "newspaperFrequency": 1316
+    },
+    {
+      "character": "傷",
+      "look": 0.739,
+      "mixup": 0.265,
+      "route": "visual",
+      "newspaperFrequency": 845
+    },
+    {
+      "character": "脹",
+      "look": 0.749,
+      "mixup": 0.154,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

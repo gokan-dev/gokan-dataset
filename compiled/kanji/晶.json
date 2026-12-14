@@ -35,5 +35,24 @@
   },
   "components": [
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "昌",
+      "look": 0.717,
+      "mixup": 0.655,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1372
+    },
+    {
+      "character": "品",
+      "look": 0.744,
+      "mixup": 0.29,
+      "route": "visual",
+      "newspaperFrequency": 225
+    }
   ]
 }

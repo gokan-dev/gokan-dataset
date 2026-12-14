@@ -45,5 +45,40 @@
     "一",
     "心",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "悪",
+      "look": 0.826,
+      "mixup": 0.612,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 530
+    },
+    {
+      "character": "息",
+      "look": 0.809,
+      "mixup": 0.604,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 882
+    },
+    {
+      "character": "忠",
+      "look": 0.776,
+      "mixup": 0.554,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1113
+    },
+    {
+      "character": "慧",
+      "look": 0.671,
+      "mixup": 0.451,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2168
+    }
   ]
 }

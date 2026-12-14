@@ -35,5 +35,29 @@
     "一",
     "亻",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "担",
+      "look": 0.706,
+      "mixup": 0.316,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 422
+    },
+    {
+      "character": "阻",
+      "look": 0.727,
+      "mixup": 0.209,
+      "route": "visual",
+      "newspaperFrequency": 1280
+    },
+    {
+      "character": "坦",
+      "look": 0.775,
+      "mixup": 0.118,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

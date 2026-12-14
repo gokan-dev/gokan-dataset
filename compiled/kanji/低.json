@@ -36,5 +36,22 @@
     "亻",
     "氏",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "抵",
+      "look": 0.675,
+      "mixup": 0.498,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1182
+    },
+    {
+      "character": "砥",
+      "look": 0.731,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

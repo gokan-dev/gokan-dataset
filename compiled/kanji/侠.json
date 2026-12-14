@@ -28,5 +28,56 @@
     "二",
     "丷",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "供",
+      "look": 0.7,
+      "mixup": 0.424,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 313
+    },
+    {
+      "character": "峡",
+      "look": 0.794,
+      "mixup": 0.341,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1833
+    },
+    {
+      "character": "使",
+      "look": 0.763,
+      "mixup": 0.33,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 219
+    },
+    {
+      "character": "狭",
+      "look": 0.758,
+      "mixup": 0.33,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1346
+    },
+    {
+      "character": "挟",
+      "look": 0.695,
+      "mixup": 0.313,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1870
+    },
+    {
+      "character": "佼",
+      "look": 0.663,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

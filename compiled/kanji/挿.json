@@ -36,5 +36,66 @@
     "日",
     "扌",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "捜",
+      "look": 0.685,
+      "mixup": 0.503,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 592
+    },
+    {
+      "character": "操",
+      "look": 0.682,
+      "mixup": 0.503,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1016
+    },
+    {
+      "character": "掃",
+      "look": 0.652,
+      "mixup": 0.497,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1255
+    },
+    {
+      "character": "押",
+      "look": 0.837,
+      "mixup": 0.421,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 789
+    },
+    {
+      "character": "揮",
+      "look": 0.81,
+      "mixup": 0.413,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 946
+    },
+    {
+      "character": "掻",
+      "look": 0.67,
+      "mixup": 0.147,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "捷",
+      "look": 0.66,
+      "mixup": 0.146,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

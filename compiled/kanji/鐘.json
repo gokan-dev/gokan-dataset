@@ -34,5 +34,93 @@
     "金",
     "里",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "鍾",
+      "look": 0.886,
+      "mixup": 0.488,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2321
+    },
+    {
+      "character": "鏡",
+      "look": 0.87,
+      "mixup": 0.472,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1506
+    },
+    {
+      "character": "鎖",
+      "look": 0.779,
+      "mixup": 0.438,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1250
+    },
+    {
+      "character": "憧",
+      "look": 0.753,
+      "mixup": 0.347,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2259
+    },
+    {
+      "character": "樟",
+      "look": 0.737,
+      "mixup": 0.344,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2252
+    },
+    {
+      "character": "瞳",
+      "look": 0.781,
+      "mixup": 0.259,
+      "route": "sharedPart",
+      "newspaperFrequency": 2069
+    },
+    {
+      "character": "鉦",
+      "look": 0.689,
+      "mixup": 0.169,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true
+    },
+    {
+      "character": "錆",
+      "look": 0.754,
+      "mixup": 0.156,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鍬",
+      "look": 0.684,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鏑",
+      "look": 0.817,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "撞",
+      "look": 0.751,
+      "mixup": 0.077,
+      "route": "sharedPart"
+    }
   ]
 }

@@ -42,5 +42,22 @@
     "木",
     "冫",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "東",
+      "look": 0.783,
+      "mixup": 0.52,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 37
+    },
+    {
+      "character": "陳",
+      "look": 0.757,
+      "mixup": 0.335,
+      "route": "sharedPart",
+      "newspaperFrequency": 1323
+    }
   ]
 }

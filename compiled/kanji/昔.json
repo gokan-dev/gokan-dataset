@@ -36,5 +36,37 @@
     "一",
     "二",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "責",
+      "look": 0.675,
+      "mixup": 0.494,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 598
+    },
+    {
+      "character": "晋",
+      "look": 0.802,
+      "mixup": 0.45,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1655
+    },
+    {
+      "character": "青",
+      "look": 0.768,
+      "mixup": 0.358,
+      "route": "visual",
+      "newspaperFrequency": 589
+    },
+    {
+      "character": "苦",
+      "look": 0.745,
+      "mixup": 0.346,
+      "route": "visual",
+      "newspaperFrequency": 623
+    }
   ]
 }

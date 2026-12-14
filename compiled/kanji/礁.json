@@ -33,5 +33,31 @@
     "石",
     "灬",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "硝",
+      "look": 0.666,
+      "mixup": 0.454,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2154
+    },
+    {
+      "character": "碓",
+      "look": 0.81,
+      "mixup": 0.347,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2364
+    },
+    {
+      "character": "樵",
+      "look": 0.803,
+      "mixup": 0.121,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

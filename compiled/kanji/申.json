@@ -36,5 +36,21 @@
     "｜",
     "日",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "中",
+      "look": 0.797,
+      "mixup": 0.407,
+      "route": "visual",
+      "newspaperFrequency": 11
+    },
+    {
+      "character": "甲",
+      "look": 0.847,
+      "mixup": 0.407,
+      "route": "identical",
+      "newspaperFrequency": 1073
+    }
   ]
 }

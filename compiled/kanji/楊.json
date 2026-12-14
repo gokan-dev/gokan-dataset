@@ -29,5 +29,78 @@
     "日",
     "木",
     "勿"
+  ],
+  "lookalikes": [
+    {
+      "character": "様",
+      "look": 0.707,
+      "mixup": 0.532,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 493
+    },
+    {
+      "character": "桜",
+      "look": 0.594,
+      "mixup": 0.491,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1237
+    },
+    {
+      "character": "揚",
+      "look": 0.822,
+      "mixup": 0.435,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1316
+    },
+    {
+      "character": "桶",
+      "look": 0.596,
+      "mixup": 0.427,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2210
+    },
+    {
+      "character": "陽",
+      "look": 0.707,
+      "mixup": 0.392,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1071
+    },
+    {
+      "character": "場",
+      "look": 0.835,
+      "mixup": 0.3,
+      "route": "visual",
+      "newspaperFrequency": 52
+    },
+    {
+      "character": "傷",
+      "look": 0.777,
+      "mixup": 0.276,
+      "route": "visual",
+      "newspaperFrequency": 845
+    },
+    {
+      "character": "腸",
+      "look": 0.742,
+      "mixup": 0.269,
+      "route": "sharedPart",
+      "newspaperFrequency": 1807
+    },
+    {
+      "character": "暢",
+      "look": 0.736,
+      "mixup": 0.238,
+      "route": "sharedPart",
+      "newspaperFrequency": 2144
+    }
   ]
 }

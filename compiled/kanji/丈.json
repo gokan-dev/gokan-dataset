@@ -37,5 +37,28 @@
     "ノ",
     "一",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "夫",
+      "look": 0.74,
+      "mixup": 0.317,
+      "route": "visual",
+      "newspaperFrequency": 335
+    },
+    {
+      "character": "大",
+      "look": 0.759,
+      "mixup": 0.312,
+      "route": "identical",
+      "newspaperFrequency": 7
+    },
+    {
+      "character": "文",
+      "look": 0.729,
+      "mixup": 0.312,
+      "route": "visual",
+      "newspaperFrequency": 190
+    }
   ]
 }

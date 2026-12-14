@@ -42,5 +42,30 @@
     "禾",
     "香",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "春",
+      "look": 0.745,
+      "mixup": 0.568,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 579
+    },
+    {
+      "character": "番",
+      "look": 0.802,
+      "mixup": 0.414,
+      "route": "visual",
+      "newspaperFrequency": 348
+    },
+    {
+      "character": "杏",
+      "look": 0.793,
+      "mixup": 0.371,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2159
+    }
   ]
 }

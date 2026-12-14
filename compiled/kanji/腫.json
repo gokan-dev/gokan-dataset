@@ -33,5 +33,55 @@
     "日",
     "里",
     "ノ"
+  ],
+  "lookalikes": [
+    {
+      "character": "勝",
+      "look": 0.646,
+      "mixup": 0.452,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 185
+    },
+    {
+      "character": "腹",
+      "look": 0.797,
+      "mixup": 0.372,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1286
+    },
+    {
+      "character": "種",
+      "look": 0.748,
+      "mixup": 0.363,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 461
+    },
+    {
+      "character": "鍾",
+      "look": 0.752,
+      "mixup": 0.341,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2321
+    },
+    {
+      "character": "憧",
+      "look": 0.714,
+      "mixup": 0.335,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2259
+    },
+    {
+      "character": "撞",
+      "look": 0.711,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

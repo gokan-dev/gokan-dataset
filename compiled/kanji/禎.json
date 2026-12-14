@@ -35,5 +35,23 @@
     "ハ",
     "卜",
     "礻"
+  ],
+  "lookalikes": [
+    {
+      "character": "偵",
+      "look": 0.76,
+      "mixup": 0.37,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1857
+    },
+    {
+      "character": "視",
+      "look": 0.739,
+      "mixup": 0.359,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 362
+    }
   ]
 }

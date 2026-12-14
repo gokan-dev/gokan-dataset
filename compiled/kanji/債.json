@@ -36,5 +36,44 @@
     "土",
     "亠",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "催",
+      "look": 0.596,
+      "mixup": 0.705,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 536
+    },
+    {
+      "character": "偵",
+      "look": 0.862,
+      "mixup": 0.437,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1857
+    },
+    {
+      "character": "績",
+      "look": 0.767,
+      "mixup": 0.397,
+      "route": "sharedPart",
+      "newspaperFrequency": 820
+    },
+    {
+      "character": "漬",
+      "look": 0.792,
+      "mixup": 0.285,
+      "route": "visual",
+      "newspaperFrequency": 1818
+    },
+    {
+      "character": "蹟",
+      "look": 0.715,
+      "mixup": 0.074,
+      "route": "sharedPart"
+    }
   ]
 }

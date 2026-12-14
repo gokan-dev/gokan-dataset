@@ -29,5 +29,21 @@
     "虫",
     "用",
     "几"
+  ],
+  "lookalikes": [
+    {
+      "character": "蝉",
+      "look": 0.801,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "猟",
+      "look": 0.661,
+      "mixup": 0.069,
+      "route": "sharedPart",
+      "newspaperFrequency": 1851
+    }
   ]
 }

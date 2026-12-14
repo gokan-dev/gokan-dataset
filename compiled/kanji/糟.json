@@ -27,5 +27,77 @@
     "一",
     "日",
     "米"
+  ],
+  "lookalikes": [
+    {
+      "character": "糠",
+      "look": 0.641,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "槽",
+      "look": 0.888,
+      "mixup": 0.13,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1809
+    },
+    {
+      "character": "精",
+      "look": 0.803,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 752
+    },
+    {
+      "character": "糎",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "僧",
+      "look": 0.727,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1724
+    },
+    {
+      "character": "贈",
+      "look": 0.716,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1001
+    },
+    {
+      "character": "構",
+      "look": 0.707,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 316
+    },
+    {
+      "character": "稿",
+      "look": 0.696,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1400
+    },
+    {
+      "character": "煙",
+      "look": 0.755,
+      "mixup": 0.077,
+      "route": "visual",
+      "newspaperFrequency": 1290
+    }
   ]
 }

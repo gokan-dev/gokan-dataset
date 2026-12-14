@@ -25,5 +25,87 @@
     "一",
     "田",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "橋",
+      "look": 0.697,
+      "mixup": 0.458,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 553
+    },
+    {
+      "character": "校",
+      "look": 0.556,
+      "mixup": 0.416,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 294
+    },
+    {
+      "character": "槽",
+      "look": 0.865,
+      "mixup": 0.386,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1809
+    },
+    {
+      "character": "檀",
+      "look": 0.875,
+      "mixup": 0.377,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2291
+    },
+    {
+      "character": "構",
+      "look": 0.815,
+      "mixup": 0.371,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 316
+    },
+    {
+      "character": "樺",
+      "look": 0.808,
+      "mixup": 0.369,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1982
+    },
+    {
+      "character": "壇",
+      "look": 0.814,
+      "mixup": 0.255,
+      "route": "visual",
+      "newspaperFrequency": 1512
+    },
+    {
+      "character": "梗",
+      "look": 0.703,
+      "mixup": 0.151,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "橇",
+      "look": 0.615,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "彊",
+      "look": 0.82,
+      "mixup": 0.124,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

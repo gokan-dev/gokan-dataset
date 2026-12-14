@@ -36,5 +36,38 @@
     "二",
     "𠆢",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "給",
+      "look": 0.818,
+      "mixup": 0.613,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "紘",
+      "look": 0.758,
+      "mixup": 0.428,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1685
+    },
+    {
+      "character": "桧",
+      "look": 0.797,
+      "mixup": 0.388,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2056
+    },
+    {
+      "character": "絃",
+      "look": 0.774,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

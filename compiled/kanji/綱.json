@@ -39,5 +39,50 @@
     "山",
     "一",
     "岡"
+  ],
+  "lookalikes": [
+    {
+      "character": "続",
+      "look": 0.607,
+      "mixup": 0.684,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 141
+    },
+    {
+      "character": "絞",
+      "look": 0.648,
+      "mixup": 0.63,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1288
+    },
+    {
+      "character": "網",
+      "look": 0.877,
+      "mixup": 0.583,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1194
+    },
+    {
+      "character": "鋼",
+      "look": 0.766,
+      "mixup": 0.531,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1246
+    },
+    {
+      "character": "縞",
+      "look": 0.7,
+      "mixup": 0.408,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2491
+    }
   ]
 }

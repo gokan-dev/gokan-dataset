@@ -32,5 +32,39 @@
     "支",
     "十",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "枝",
+      "look": 0.652,
+      "mixup": 0.379,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1401
+    },
+    {
+      "character": "服",
+      "look": 0.811,
+      "mixup": 0.353,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 873
+    },
+    {
+      "character": "股",
+      "look": 0.785,
+      "mixup": 0.349,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2212
+    },
+    {
+      "character": "技",
+      "look": 0.627,
+      "mixup": 0.194,
+      "route": "sharedPart",
+      "newspaperFrequency": 434
+    }
   ]
 }

@@ -32,5 +32,22 @@
     "馬",
     "丶",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "柱",
+      "look": 0.653,
+      "mixup": 0.507,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1119
+    },
+    {
+      "character": "駈",
+      "look": 0.764,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -41,5 +41,50 @@
     "亻",
     "二",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "倶",
+      "look": 0.618,
+      "mixup": 0.494,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1842
+    },
+    {
+      "character": "侠",
+      "look": 0.7,
+      "mixup": 0.424,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2385
+    },
+    {
+      "character": "仇",
+      "look": 0.575,
+      "mixup": 0.403,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2322
+    },
+    {
+      "character": "洪",
+      "look": 0.734,
+      "mixup": 0.271,
+      "route": "sharedPart",
+      "newspaperFrequency": 1778
+    },
+    {
+      "character": "俱",
+      "look": 0.62,
+      "mixup": 0.163,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true
+    }
   ]
 }

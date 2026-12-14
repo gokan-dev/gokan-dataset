@@ -21,5 +21,29 @@
     "十",
     "日",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "戦",
+      "look": 0.848,
+      "mixup": 0.126,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 78
+    },
+    {
+      "character": "転",
+      "look": 0.777,
+      "mixup": 0.08,
+      "route": "visual",
+      "newspaperFrequency": 327
+    },
+    {
+      "character": "朝",
+      "look": 0.717,
+      "mixup": 0.074,
+      "route": "sharedPart",
+      "newspaperFrequency": 248
+    }
   ]
 }

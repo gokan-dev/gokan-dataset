@@ -34,5 +34,47 @@
   },
   "components": [
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "株",
+      "look": 0.773,
+      "mixup": 0.583,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 432
+    },
+    {
+      "character": "柄",
+      "look": 0.741,
+      "mixup": 0.529,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1140
+    },
+    {
+      "character": "枝",
+      "look": 0.814,
+      "mixup": 0.501,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1401
+    },
+    {
+      "character": "杜",
+      "look": 0.739,
+      "mixup": 0.43,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 2062
+    },
+    {
+      "character": "休",
+      "look": 0.689,
+      "mixup": 0.357,
+      "route": "sharedPart",
+      "newspaperFrequency": 642
+    }
   ]
 }

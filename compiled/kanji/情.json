@@ -38,5 +38,78 @@
     "二",
     "忄",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "靖",
+      "look": 0.757,
+      "mixup": 0.649,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1390
+    },
+    {
+      "character": "清",
+      "look": 0.87,
+      "mixup": 0.636,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 705
+    },
+    {
+      "character": "精",
+      "look": 0.768,
+      "mixup": 0.591,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 752
+    },
+    {
+      "character": "請",
+      "look": 0.75,
+      "mixup": 0.584,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 524
+    },
+    {
+      "character": "晴",
+      "look": 0.713,
+      "mixup": 0.556,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1022
+    },
+    {
+      "character": "惜",
+      "look": 0.824,
+      "mixup": 0.461,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1641
+    },
+    {
+      "character": "惰",
+      "look": 0.868,
+      "mixup": 0.368,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2336
+    },
+    {
+      "character": "溝",
+      "look": 0.754,
+      "mixup": 0.279,
+      "route": "visual",
+      "newspaperFrequency": 1736
+    },
+    {
+      "character": "錆",
+      "look": 0.663,
+      "mixup": 0.108,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

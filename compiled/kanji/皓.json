@@ -33,5 +33,22 @@
     "口",
     "土",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "浩",
+      "look": 0.688,
+      "mixup": 0.306,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1149
+    },
+    {
+      "character": "酷",
+      "look": 0.748,
+      "mixup": 0.212,
+      "route": "visual",
+      "newspaperFrequency": 1596
+    }
   ]
 }

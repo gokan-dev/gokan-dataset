@@ -38,5 +38,29 @@
     "白",
     "比",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "陛",
+      "look": 0.746,
+      "mixup": 0.47,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1429
+    },
+    {
+      "character": "楷",
+      "look": 0.744,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "諧",
+      "look": 0.707,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

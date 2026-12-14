@@ -35,5 +35,22 @@
   "components": [
     "十",
     "氵"
+  ],
+  "lookalikes": [
+    {
+      "character": "汗",
+      "look": 0.844,
+      "mixup": 0.433,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1502
+    },
+    {
+      "character": "什",
+      "look": 0.601,
+      "mixup": 0.103,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

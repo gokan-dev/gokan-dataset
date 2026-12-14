@@ -32,5 +32,22 @@
     "一",
     "止",
     "疒"
+  ],
+  "lookalikes": [
+    {
+      "character": "庄",
+      "look": 0.665,
+      "mixup": 0.398,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1693
+    },
+    {
+      "character": "痘",
+      "look": 0.782,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

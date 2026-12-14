@@ -41,5 +41,55 @@
     "日",
     "立",
     "儿"
+  ],
+  "lookalikes": [
+    {
+      "character": "鋭",
+      "look": 0.834,
+      "mixup": 0.493,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1395
+    },
+    {
+      "character": "鎖",
+      "look": 0.789,
+      "mixup": 0.472,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1250
+    },
+    {
+      "character": "鐘",
+      "look": 0.87,
+      "mixup": 0.472,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1681
+    },
+    {
+      "character": "競",
+      "look": 0.761,
+      "mixup": 0.471,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 610
+    },
+    {
+      "character": "境",
+      "look": 0.75,
+      "mixup": 0.461,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 346
+    },
+    {
+      "character": "鋏",
+      "look": 0.699,
+      "mixup": 0.15,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

@@ -37,5 +37,21 @@
   "components": [
     "亻",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "代",
+      "look": 0.818,
+      "mixup": 0.427,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 66
+    },
+    {
+      "character": "戊",
+      "look": 0.79,
+      "mixup": 0.08,
+      "route": "visual"
+    }
   ]
 }

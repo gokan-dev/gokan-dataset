@@ -26,5 +26,25 @@
     "行",
     "木",
     "彳"
+  ],
+  "lookalikes": [
+    {
+      "character": "格",
+      "look": 0.658,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 281
+    },
+    {
+      "character": "構",
+      "look": 0.606,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 316
+    }
   ]
 }

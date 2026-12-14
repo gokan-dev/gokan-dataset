@@ -35,5 +35,24 @@
   "components": [
     "言",
     "已"
+  ],
+  "lookalikes": [
+    {
+      "character": "紀",
+      "look": 0.61,
+      "mixup": 0.626,
+      "route": "reading",
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 780
+    },
+    {
+      "character": "託",
+      "look": 0.821,
+      "mixup": 0.597,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1021
+    }
   ]
 }

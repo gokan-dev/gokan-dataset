@@ -45,5 +45,23 @@
     "二",
     "丷",
     "力"
+  ],
+  "lookalikes": [
+    {
+      "character": "腫",
+      "look": 0.646,
+      "mixup": 0.452,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2145
+    },
+    {
+      "character": "朕",
+      "look": 0.798,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

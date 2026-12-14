@@ -34,5 +34,53 @@
     "車",
     "父",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "軟",
+      "look": 0.828,
+      "mixup": 0.544,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1269
+    },
+    {
+      "character": "校",
+      "look": 0.712,
+      "mixup": 0.521,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 294
+    },
+    {
+      "character": "絞",
+      "look": 0.657,
+      "mixup": 0.476,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1288
+    },
+    {
+      "character": "鮫",
+      "look": 0.718,
+      "mixup": 0.342,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2244
+    },
+    {
+      "character": "佼",
+      "look": 0.636,
+      "mixup": 0.105,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "狡",
+      "look": 0.616,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

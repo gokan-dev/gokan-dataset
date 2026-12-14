@@ -37,5 +37,29 @@
     "自",
     "夂",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "果",
+      "look": 0.66,
+      "mixup": 0.536,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 258
+    },
+    {
+      "character": "菓",
+      "look": 0.698,
+      "mixup": 0.406,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1719
+    },
+    {
+      "character": "頁",
+      "look": 0.794,
+      "mixup": 0.081,
+      "route": "visual"
+    }
   ]
 }

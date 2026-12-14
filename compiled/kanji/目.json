@@ -40,5 +40,26 @@
   },
   "components": [
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "亘",
+      "look": 0.768,
+      "mixup": 0.282,
+      "route": "visual",
+      "newspaperFrequency": 1728
+    },
+    {
+      "character": "且",
+      "look": 0.928,
+      "mixup": 0.094,
+      "route": "identical"
+    },
+    {
+      "character": "旦",
+      "look": 0.903,
+      "mixup": 0.091,
+      "route": "identical"
+    }
   ]
 }

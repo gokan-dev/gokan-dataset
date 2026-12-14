@@ -34,5 +34,31 @@
   "components": [
     "欠",
     "車"
+  ],
+  "lookalikes": [
+    {
+      "character": "較",
+      "look": 0.828,
+      "mixup": 0.544,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1172
+    },
+    {
+      "character": "欺",
+      "look": 0.782,
+      "mixup": 0.465,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1541
+    },
+    {
+      "character": "款",
+      "look": 0.787,
+      "mixup": 0.412,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1854
+    }
   ]
 }

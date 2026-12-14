@@ -32,5 +32,58 @@
   "components": [
     "日",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "昌",
+      "look": 0.803,
+      "mixup": 0.5,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1372
+    },
+    {
+      "character": "盲",
+      "look": 0.823,
+      "mixup": 0.44,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1767
+    },
+    {
+      "character": "量",
+      "look": 0.777,
+      "mixup": 0.344,
+      "route": "visual",
+      "newspaperFrequency": 469
+    },
+    {
+      "character": "貴",
+      "look": 0.764,
+      "mixup": 0.338,
+      "route": "visual",
+      "newspaperFrequency": 970
+    },
+    {
+      "character": "宣",
+      "look": 0.747,
+      "mixup": 0.327,
+      "route": "visual",
+      "newspaperFrequency": 695
+    },
+    {
+      "character": "里",
+      "look": 0.745,
+      "mixup": 0.326,
+      "route": "visual",
+      "newspaperFrequency": 1096
+    },
+    {
+      "character": "畳",
+      "look": 0.753,
+      "mixup": 0.287,
+      "route": "visual",
+      "newspaperFrequency": 1665
+    }
   ]
 }

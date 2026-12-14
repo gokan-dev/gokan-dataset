@@ -28,5 +28,22 @@
   "components": [
     "口",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "史",
+      "look": 0.769,
+      "mixup": 0.336,
+      "route": "identical",
+      "sharedReading": true,
+      "newspaperFrequency": 511
+    },
+    {
+      "character": "央",
+      "look": 0.787,
+      "mixup": 0.227,
+      "route": "identical",
+      "newspaperFrequency": 582
+    }
   ]
 }

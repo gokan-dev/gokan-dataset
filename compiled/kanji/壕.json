@@ -28,5 +28,23 @@
     "亠",
     "冖",
     "豕"
+  ],
+  "lookalikes": [
+    {
+      "character": "塙",
+      "look": 0.611,
+      "mixup": 0.408,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2340
+    },
+    {
+      "character": "濠",
+      "look": 0.864,
+      "mixup": 0.127,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

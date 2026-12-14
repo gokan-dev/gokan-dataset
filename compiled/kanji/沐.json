@@ -22,5 +22,21 @@
   "components": [
     "氵",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "沫",
+      "look": 0.808,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "休",
+      "look": 0.681,
+      "mixup": 0.071,
+      "route": "sharedPart",
+      "newspaperFrequency": 642
+    }
   ]
 }

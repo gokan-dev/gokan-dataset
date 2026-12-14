@@ -36,5 +36,46 @@
     "言",
     "ハ",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "壌",
+      "look": 0.798,
+      "mixup": 0.503,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1407
+    },
+    {
+      "character": "醸",
+      "look": 0.788,
+      "mixup": 0.421,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1838
+    },
+    {
+      "character": "嬢",
+      "look": 0.749,
+      "mixup": 0.375,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2059
+    },
+    {
+      "character": "穣",
+      "look": 0.811,
+      "mixup": 0.338,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2464
+    },
+    {
+      "character": "穰",
+      "look": 0.74,
+      "mixup": 0.116,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

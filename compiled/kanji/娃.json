@@ -26,5 +26,41 @@
   "components": [
     "女",
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "姪",
+      "look": 0.768,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "蛙",
+      "look": 0.714,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "佳",
+      "look": 0.772,
+      "mixup": 0.1,
+      "route": "visual",
+      "sharedMeaning": true,
+      "newspaperFrequency": 1643
+    },
+    {
+      "character": "珪",
+      "look": 0.767,
+      "mixup": 0.079,
+      "route": "sharedPart"
+    },
+    {
+      "character": "畦",
+      "look": 0.65,
+      "mixup": 0.068,
+      "route": "sharedPart"
+    }
   ]
 }

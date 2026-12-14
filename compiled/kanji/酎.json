@@ -26,5 +26,22 @@
   "components": [
     "寸",
     "酉"
+  ],
+  "lookalikes": [
+    {
+      "character": "酌",
+      "look": 0.804,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2271
+    },
+    {
+      "character": "肘",
+      "look": 0.606,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -39,5 +39,22 @@
   "components": [
     "大",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "大",
+      "look": 0.848,
+      "mixup": 0.635,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 7
+    },
+    {
+      "character": "犬",
+      "look": 0.922,
+      "mixup": 0.4,
+      "route": "identical",
+      "newspaperFrequency": 1326
+    }
   ]
 }

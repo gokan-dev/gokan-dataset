@@ -31,5 +31,36 @@
     "衣",
     "十",
     "口"
+  ],
+  "lookalikes": [
+    {
+      "character": "表",
+      "look": 0.802,
+      "mixup": 0.362,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 77
+    },
+    {
+      "character": "哀",
+      "look": 0.83,
+      "mixup": 0.257,
+      "route": "visual",
+      "newspaperFrequency": 1715
+    },
+    {
+      "character": "衰",
+      "look": 0.828,
+      "mixup": 0.256,
+      "route": "visual",
+      "newspaperFrequency": 1432
+    },
+    {
+      "character": "束",
+      "look": 0.785,
+      "mixup": 0.241,
+      "route": "visual",
+      "newspaperFrequency": 918
+    }
   ]
 }

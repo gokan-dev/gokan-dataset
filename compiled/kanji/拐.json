@@ -30,5 +30,32 @@
     "口",
     "刀",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "掛",
+      "look": 0.606,
+      "mixup": 0.563,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1027
+    },
+    {
+      "character": "担",
+      "look": 0.76,
+      "mixup": 0.462,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 422
+    },
+    {
+      "character": "押",
+      "look": 0.727,
+      "mixup": 0.447,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 789
+    }
   ]
 }

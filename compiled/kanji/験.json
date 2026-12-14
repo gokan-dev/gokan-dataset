@@ -40,5 +40,76 @@
     "馬",
     "𠆢",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "駅",
+      "look": 0.763,
+      "mixup": 0.578,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 724
+    },
+    {
+      "character": "検",
+      "look": 0.688,
+      "mixup": 0.552,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 290
+    },
+    {
+      "character": "険",
+      "look": 0.645,
+      "mixup": 0.535,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 707
+    },
+    {
+      "character": "駒",
+      "look": 0.763,
+      "mixup": 0.471,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1452
+    },
+    {
+      "character": "騎",
+      "look": 0.779,
+      "mixup": 0.433,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1696
+    },
+    {
+      "character": "倹",
+      "look": 0.609,
+      "mixup": 0.282,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2479
+    },
+    {
+      "character": "駁",
+      "look": 0.784,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鹸",
+      "look": 0.77,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "駈",
+      "look": 0.742,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

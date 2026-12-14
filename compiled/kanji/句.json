@@ -33,5 +33,23 @@
   "components": [
     "口",
     "勹"
+  ],
+  "lookalikes": [
+    {
+      "character": "旬",
+      "look": 0.859,
+      "mixup": 0.562,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1162
+    },
+    {
+      "character": "勾",
+      "look": 0.629,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

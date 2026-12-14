@@ -36,5 +36,83 @@
     "日",
     "木",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "横",
+      "look": 0.837,
+      "mixup": 0.62,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 480
+    },
+    {
+      "character": "植",
+      "look": 0.782,
+      "mixup": 0.589,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 699
+    },
+    {
+      "character": "棋",
+      "look": 0.809,
+      "mixup": 0.524,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1311
+    },
+    {
+      "character": "棟",
+      "look": 0.787,
+      "mixup": 0.492,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "榎",
+      "look": 0.824,
+      "mixup": 0.411,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1945
+    },
+    {
+      "character": "槙",
+      "look": 0.846,
+      "mixup": 0.41,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1983
+    },
+    {
+      "character": "積",
+      "look": 0.761,
+      "mixup": 0.39,
+      "route": "visual",
+      "newspaperFrequency": 541
+    },
+    {
+      "character": "嘆",
+      "look": 0.795,
+      "mixup": 0.314,
+      "route": "visual",
+      "newspaperFrequency": 1584
+    },
+    {
+      "character": "膜",
+      "look": 0.791,
+      "mixup": 0.289,
+      "route": "sharedPart",
+      "newspaperFrequency": 1804
+    },
+    {
+      "character": "梗",
+      "look": 0.825,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

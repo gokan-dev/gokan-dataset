@@ -37,5 +37,34 @@
     "自",
     "大",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "集",
+      "look": 0.733,
+      "mixup": 0.413,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 210
+    },
+    {
+      "character": "具",
+      "look": 0.788,
+      "mixup": 0.29,
+      "route": "visual",
+      "newspaperFrequency": 629
+    },
+    {
+      "character": "昊",
+      "look": 0.855,
+      "mixup": 0.087,
+      "route": "visual"
+    },
+    {
+      "character": "梟",
+      "look": 0.836,
+      "mixup": 0.086,
+      "route": "visual"
+    }
   ]
 }

@@ -34,5 +34,95 @@
     "言",
     "日",
     "耂"
+  ],
+  "lookalikes": [
+    {
+      "character": "請",
+      "look": 0.833,
+      "mixup": 0.613,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 524
+    },
+    {
+      "character": "詰",
+      "look": 0.822,
+      "mixup": 0.601,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1020
+    },
+    {
+      "character": "緒",
+      "look": 0.738,
+      "mixup": 0.582,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 952
+    },
+    {
+      "character": "講",
+      "look": 0.764,
+      "mixup": 0.58,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 653
+    },
+    {
+      "character": "諾",
+      "look": 0.795,
+      "mixup": 0.478,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1490
+    },
+    {
+      "character": "猪",
+      "look": 0.69,
+      "mixup": 0.27,
+      "route": "sharedPart",
+      "newspaperFrequency": 1684
+    },
+    {
+      "character": "賭",
+      "look": 0.738,
+      "mixup": 0.254,
+      "route": "sharedPart",
+      "newspaperFrequency": 1989
+    },
+    {
+      "character": "儲",
+      "look": 0.795,
+      "mixup": 0.224,
+      "route": "visual",
+      "newspaperFrequency": 2442
+    },
+    {
+      "character": "諧",
+      "look": 0.752,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "謂",
+      "look": 0.758,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "註",
+      "look": 0.752,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "堵",
+      "look": 0.731,
+      "mixup": 0.077,
+      "route": "sharedPart"
+    }
   ]
 }

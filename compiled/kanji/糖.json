@@ -32,5 +32,29 @@
     "口",
     "米",
     "广"
+  ],
+  "lookalikes": [
+    {
+      "character": "粧",
+      "look": 0.762,
+      "mixup": 0.454,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1545
+    },
+    {
+      "character": "稿",
+      "look": 0.779,
+      "mixup": 0.323,
+      "route": "visual",
+      "newspaperFrequency": 1400
+    },
+    {
+      "character": "糎",
+      "look": 0.8,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

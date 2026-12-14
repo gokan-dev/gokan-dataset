@@ -36,5 +36,29 @@
     "日",
     "耂",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "署",
+      "look": 0.802,
+      "mixup": 0.412,
+      "route": "visual",
+      "newspaperFrequency": 725
+    },
+    {
+      "character": "箸",
+      "look": 0.735,
+      "mixup": 0.359,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2156
+    },
+    {
+      "character": "暑",
+      "look": 0.773,
+      "mixup": 0.33,
+      "route": "sharedPart",
+      "newspaperFrequency": 1442
+    }
   ]
 }

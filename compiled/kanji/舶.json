@@ -31,5 +31,31 @@
   "components": [
     "舟",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "柏",
+      "look": 0.63,
+      "mixup": 0.377,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1606
+    },
+    {
+      "character": "粕",
+      "look": 0.628,
+      "mixup": 0.355,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1905
+    },
+    {
+      "character": "狛",
+      "look": 0.635,
+      "mixup": 0.32,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2196
+    }
   ]
 }

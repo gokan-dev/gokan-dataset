@@ -34,5 +34,24 @@
     "土",
     "厶",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "荒",
+      "look": 0.591,
+      "mixup": 0.395,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1099
+    },
+    {
+      "character": "蓄",
+      "look": 0.811,
+      "mixup": 0.345,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1260
+    }
   ]
 }

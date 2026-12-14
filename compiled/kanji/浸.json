@@ -36,5 +36,41 @@
     "氵",
     "又",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "津",
+      "look": 0.659,
+      "mixup": 0.592,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1036
+    },
+    {
+      "character": "清",
+      "look": 0.618,
+      "mixup": 0.581,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 705
+    },
+    {
+      "character": "侵",
+      "look": 0.764,
+      "mixup": 0.482,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1025
+    },
+    {
+      "character": "滲",
+      "look": 0.53,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

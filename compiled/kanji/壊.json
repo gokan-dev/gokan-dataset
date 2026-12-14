@@ -38,5 +38,33 @@
     "土",
     "罒",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "塊",
+      "look": 0.68,
+      "mixup": 0.524,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1800
+    },
+    {
+      "character": "懐",
+      "look": 0.859,
+      "mixup": 0.51,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1493
+    },
+    {
+      "character": "堺",
+      "look": 0.672,
+      "mixup": 0.508,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1846
+    }
   ]
 }

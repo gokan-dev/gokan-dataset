@@ -42,5 +42,31 @@
     "王",
     "亻",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "仲",
+      "look": 0.57,
+      "mixup": 0.686,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 919
+    },
+    {
+      "character": "注",
+      "look": 0.671,
+      "mixup": 0.541,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 497
+    },
+    {
+      "character": "往",
+      "look": 0.847,
+      "mixup": 0.356,
+      "route": "visual",
+      "newspaperFrequency": 1421
+    }
   ]
 }

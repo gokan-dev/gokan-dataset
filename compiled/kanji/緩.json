@@ -42,5 +42,51 @@
     "一",
     "ノ",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "縦",
+      "look": 0.765,
+      "mixup": 0.515,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1258
+    },
+    {
+      "character": "援",
+      "look": 0.723,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "newspaperFrequency": 312
+    },
+    {
+      "character": "暖",
+      "look": 0.707,
+      "mixup": 0.311,
+      "route": "sharedPart",
+      "newspaperFrequency": 1371
+    },
+    {
+      "character": "媛",
+      "look": 0.759,
+      "mixup": 0.287,
+      "route": "sharedPart",
+      "newspaperFrequency": 1735
+    },
+    {
+      "character": "綸",
+      "look": 0.668,
+      "mixup": 0.147,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "綬",
+      "look": 0.823,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

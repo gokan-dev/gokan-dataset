@@ -39,5 +39,23 @@
     "十",
     "人",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "率",
+      "look": 0.672,
+      "mixup": 0.54,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 383
+    },
+    {
+      "character": "辛",
+      "look": 0.798,
+      "mixup": 0.459,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1607
+    }
   ]
 }

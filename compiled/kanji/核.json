@@ -34,5 +34,22 @@
     "亠",
     "ノ",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "格",
+      "look": 0.568,
+      "mixup": 0.687,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 281
+    },
+    {
+      "character": "咳",
+      "look": 0.73,
+      "mixup": 0.075,
+      "route": "sharedPart"
+    }
   ]
 }

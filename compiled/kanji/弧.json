@@ -31,5 +31,23 @@
   "components": [
     "瓜",
     "弓"
+  ],
+  "lookalikes": [
+    {
+      "character": "孤",
+      "look": 0.738,
+      "mixup": 0.329,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1239
+    },
+    {
+      "character": "狐",
+      "look": 0.64,
+      "mixup": 0.301,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2185
+    }
   ]
 }

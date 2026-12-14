@@ -34,5 +34,60 @@
     "一",
     "日",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "拒",
+      "look": 0.805,
+      "mixup": 0.605,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 863
+    },
+    {
+      "character": "拍",
+      "look": 0.749,
+      "mixup": 0.482,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1373
+    },
+    {
+      "character": "拐",
+      "look": 0.76,
+      "mixup": 0.462,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1498
+    },
+    {
+      "character": "但",
+      "look": 0.706,
+      "mixup": 0.316,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2404
+    },
+    {
+      "character": "垣",
+      "look": 0.748,
+      "mixup": 0.299,
+      "route": "visual",
+      "newspaperFrequency": 1539
+    },
+    {
+      "character": "坦",
+      "look": 0.839,
+      "mixup": 0.124,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "捏",
+      "look": 0.797,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

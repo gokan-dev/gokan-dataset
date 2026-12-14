@@ -26,5 +26,23 @@
     "爪",
     "又",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "緩",
+      "look": 0.823,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 933
+    },
+    {
+      "character": "授",
+      "look": 0.714,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 535
+    }
   ]
 }

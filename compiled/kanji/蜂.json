@@ -30,5 +30,22 @@
     "一",
     "虫",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "峰",
+      "look": 0.746,
+      "mixup": 0.35,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1836
+    },
+    {
+      "character": "鋒",
+      "look": 0.731,
+      "mixup": 0.116,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

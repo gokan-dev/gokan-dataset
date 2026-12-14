@@ -37,5 +37,30 @@
     "木",
     "世",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "菓",
+      "look": 0.802,
+      "mixup": 0.441,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1719
+    },
+    {
+      "character": "某",
+      "look": 0.771,
+      "mixup": 0.249,
+      "route": "visual",
+      "newspaperFrequency": 2106
+    },
+    {
+      "character": "蓉",
+      "look": 0.509,
+      "mixup": 0.132,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

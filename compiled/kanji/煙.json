@@ -38,5 +38,21 @@
     "火",
     "西",
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "焔",
+      "look": 0.696,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "糟",
+      "look": 0.755,
+      "mixup": 0.077,
+      "route": "visual"
+    }
   ]
 }

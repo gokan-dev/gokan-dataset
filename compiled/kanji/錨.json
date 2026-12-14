@@ -24,5 +24,60 @@
     "金",
     "田",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "錯",
+      "look": 0.863,
+      "mixup": 0.126,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1740
+    },
+    {
+      "character": "鍾",
+      "look": 0.773,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2321
+    },
+    {
+      "character": "錆",
+      "look": 0.765,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錘",
+      "look": 0.764,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錮",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "描",
+      "look": 0.712,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 876
+    },
+    {
+      "character": "猫",
+      "look": 0.694,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1702
+    }
   ]
 }

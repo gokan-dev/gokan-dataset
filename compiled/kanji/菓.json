@@ -32,5 +32,105 @@
     "田",
     "木",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "華",
+      "look": 0.63,
+      "mixup": 0.525,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1085
+    },
+    {
+      "character": "草",
+      "look": 0.832,
+      "mixup": 0.45,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 967
+    },
+    {
+      "character": "葉",
+      "look": 0.802,
+      "mixup": 0.441,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 414
+    },
+    {
+      "character": "葛",
+      "look": 0.772,
+      "mixup": 0.428,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1547
+    },
+    {
+      "character": "夏",
+      "look": 0.698,
+      "mixup": 0.406,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 659
+    },
+    {
+      "character": "蓮",
+      "look": 0.749,
+      "mixup": 0.398,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1839
+    },
+    {
+      "character": "架",
+      "look": 0.67,
+      "mixup": 0.394,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1555
+    },
+    {
+      "character": "巣",
+      "look": 0.813,
+      "mixup": 0.308,
+      "route": "sharedPart",
+      "newspaperFrequency": 1588
+    },
+    {
+      "character": "募",
+      "look": 0.767,
+      "mixup": 0.287,
+      "route": "visual",
+      "newspaperFrequency": 809
+    },
+    {
+      "character": "某",
+      "look": 0.839,
+      "mixup": 0.271,
+      "route": "visual",
+      "newspaperFrequency": 2106
+    },
+    {
+      "character": "莫",
+      "look": 0.87,
+      "mixup": 0.126,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "莨",
+      "look": 0.801,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "稟",
+      "look": 0.789,
+      "mixup": 0.081,
+      "route": "visual"
+    }
   ]
 }

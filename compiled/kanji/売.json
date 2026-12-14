@@ -38,5 +38,22 @@
     "士",
     "儿",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "壱",
+      "look": 0.896,
+      "mixup": 0.368,
+      "route": "identical",
+      "radicalOnly": true,
+      "newspaperFrequency": 2351
+    },
+    {
+      "character": "亮",
+      "look": 0.81,
+      "mixup": 0.292,
+      "route": "visual",
+      "newspaperFrequency": 1821
+    }
   ]
 }

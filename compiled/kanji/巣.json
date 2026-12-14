@@ -35,5 +35,22 @@
     "⺌",
     "田",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "単",
+      "look": 0.802,
+      "mixup": 0.461,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 586
+    },
+    {
+      "character": "菓",
+      "look": 0.813,
+      "mixup": 0.308,
+      "route": "sharedPart",
+      "newspaperFrequency": 1719
+    }
   ]
 }

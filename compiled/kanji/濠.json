@@ -26,5 +26,43 @@
     "亠",
     "冖",
     "豕"
+  ],
+  "lookalikes": [
+    {
+      "character": "溝",
+      "look": 0.623,
+      "mixup": 0.165,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1736
+    },
+    {
+      "character": "港",
+      "look": 0.582,
+      "mixup": 0.139,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 495
+    },
+    {
+      "character": "浩",
+      "look": 0.562,
+      "mixup": 0.136,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1149
+    },
+    {
+      "character": "壕",
+      "look": 0.864,
+      "mixup": 0.127,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2273
+    }
   ]
 }

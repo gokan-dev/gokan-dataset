@@ -35,5 +35,36 @@
   },
   "components": [
     "士"
+  ],
+  "lookalikes": [
+    {
+      "character": "止",
+      "look": 0.765,
+      "mixup": 0.586,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 310
+    },
+    {
+      "character": "土",
+      "look": 0.912,
+      "mixup": 0.46,
+      "route": "identical",
+      "newspaperFrequency": 307
+    },
+    {
+      "character": "王",
+      "look": 0.781,
+      "mixup": 0.401,
+      "route": "visual",
+      "newspaperFrequency": 684
+    },
+    {
+      "character": "壬",
+      "look": 0.751,
+      "mixup": 0.209,
+      "route": "visual",
+      "newspaperFrequency": 2499
+    }
   ]
 }

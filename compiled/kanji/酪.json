@@ -32,5 +32,45 @@
     "口",
     "酉",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "酷",
+      "look": 0.83,
+      "mixup": 0.402,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1596
+    },
+    {
+      "character": "酢",
+      "look": 0.738,
+      "mixup": 0.368,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1955
+    },
+    {
+      "character": "絡",
+      "look": 0.659,
+      "mixup": 0.356,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 806
+    },
+    {
+      "character": "略",
+      "look": 0.787,
+      "mixup": 0.263,
+      "route": "visual",
+      "newspaperFrequency": 774
+    },
+    {
+      "character": "烙",
+      "look": 0.64,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -32,5 +32,38 @@
   "components": [
     "言",
     "寸"
+  ],
+  "lookalikes": [
+    {
+      "character": "計",
+      "look": 0.767,
+      "mixup": 0.579,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 228
+    },
+    {
+      "character": "訴",
+      "look": 0.73,
+      "mixup": 0.561,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 427
+    },
+    {
+      "character": "訂",
+      "look": 0.808,
+      "mixup": 0.44,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1690
+    },
+    {
+      "character": "訝",
+      "look": 0.766,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

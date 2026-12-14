@@ -36,5 +36,45 @@
     "木",
     "隹",
     "九"
+  ],
+  "lookalikes": [
+    {
+      "character": "維",
+      "look": 0.801,
+      "mixup": 0.6,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 643
+    },
+    {
+      "character": "稚",
+      "look": 0.851,
+      "mixup": 0.482,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1560
+    },
+    {
+      "character": "椎",
+      "look": 0.812,
+      "mixup": 0.408,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1911
+    },
+    {
+      "character": "雉",
+      "look": 0.833,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錐",
+      "look": 0.798,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

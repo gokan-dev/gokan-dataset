@@ -24,5 +24,35 @@
     "虫",
     "𠆢",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "袷",
+      "look": 0.735,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "恰",
+      "look": 0.689,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "給",
+      "look": 0.768,
+      "mixup": 0.08,
+      "route": "sharedPart",
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "拾",
+      "look": 0.74,
+      "mixup": 0.077,
+      "route": "sharedPart",
+      "newspaperFrequency": 1479
+    }
   ]
 }

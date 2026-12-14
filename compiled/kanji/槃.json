@@ -24,5 +24,23 @@
     "殳",
     "几",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "磐",
+      "look": 0.797,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1701
+    },
+    {
+      "character": "盤",
+      "look": 0.687,
+      "mixup": 0.092,
+      "route": "sharedPart",
+      "sharedMeaning": true,
+      "newspaperFrequency": 881
+    }
   ]
 }

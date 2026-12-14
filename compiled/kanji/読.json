@@ -39,5 +39,29 @@
     "士",
     "儿",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "誌",
+      "look": 0.769,
+      "mixup": 0.582,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 851
+    },
+    {
+      "character": "続",
+      "look": 0.709,
+      "mixup": 0.372,
+      "route": "sharedPart",
+      "newspaperFrequency": 141
+    },
+    {
+      "character": "涜",
+      "look": 0.679,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

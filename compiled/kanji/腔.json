@@ -24,5 +24,23 @@
     "工",
     "儿",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "胱",
+      "look": 0.702,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "控",
+      "look": 0.709,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1000
+    }
   ]
 }

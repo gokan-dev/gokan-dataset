@@ -44,5 +44,44 @@
     "目",
     "一",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "鎖",
+      "look": 0.817,
+      "mixup": 0.465,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1250
+    },
+    {
+      "character": "錬",
+      "look": 0.81,
+      "mixup": 0.366,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2221
+    },
+    {
+      "character": "慎",
+      "look": 0.733,
+      "mixup": 0.289,
+      "route": "sharedPart",
+      "newspaperFrequency": 999
+    },
+    {
+      "character": "槙",
+      "look": 0.738,
+      "mixup": 0.252,
+      "route": "sharedPart",
+      "newspaperFrequency": 1983
+    },
+    {
+      "character": "填",
+      "look": 0.729,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

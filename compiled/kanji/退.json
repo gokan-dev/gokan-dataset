@@ -37,5 +37,24 @@
   "components": [
     "辶",
     "艮"
+  ],
+  "lookalikes": [
+    {
+      "character": "逮",
+      "look": 0.77,
+      "mixup": 0.781,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 766
+    },
+    {
+      "character": "迭",
+      "look": 0.797,
+      "mixup": 0.406,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1907
+    }
   ]
 }

@@ -26,5 +26,37 @@
     "一",
     "亠",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "菜",
+      "look": 0.618,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1327
+    },
+    {
+      "character": "莨",
+      "look": 0.807,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "喪",
+      "look": 0.812,
+      "mixup": 0.082,
+      "route": "visual",
+      "newspaperFrequency": 885
+    },
+    {
+      "character": "衰",
+      "look": 0.773,
+      "mixup": 0.079,
+      "route": "visual",
+      "newspaperFrequency": 1432
+    }
   ]
 }

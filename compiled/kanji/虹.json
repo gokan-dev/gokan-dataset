@@ -28,5 +28,30 @@
   "components": [
     "工",
     "虫"
+  ],
+  "lookalikes": [
+    {
+      "character": "紅",
+      "look": 0.632,
+      "mixup": 0.329,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1299
+    },
+    {
+      "character": "蛭",
+      "look": 0.726,
+      "mixup": 0.312,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2434
+    },
+    {
+      "character": "蛙",
+      "look": 0.789,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

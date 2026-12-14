@@ -39,5 +39,47 @@
     "口",
     "田",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "路",
+      "look": 0.766,
+      "mixup": 0.391,
+      "route": "visual",
+      "newspaperFrequency": 529
+    },
+    {
+      "character": "絡",
+      "look": 0.724,
+      "mixup": 0.38,
+      "route": "sharedPart",
+      "newspaperFrequency": 806
+    },
+    {
+      "character": "格",
+      "look": 0.727,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "newspaperFrequency": 281
+    },
+    {
+      "character": "酪",
+      "look": 0.787,
+      "mixup": 0.263,
+      "route": "visual",
+      "newspaperFrequency": 2012
+    },
+    {
+      "character": "賂",
+      "look": 0.798,
+      "mixup": 0.082,
+      "route": "visual"
+    },
+    {
+      "character": "烙",
+      "look": 0.69,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    }
   ]
 }

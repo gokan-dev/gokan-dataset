@@ -33,5 +33,36 @@
     "⺌",
     "土",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "童",
+      "look": 0.73,
+      "mixup": 0.535,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1138
+    },
+    {
+      "character": "営",
+      "look": 0.784,
+      "mixup": 0.401,
+      "route": "visual",
+      "newspaperFrequency": 303
+    },
+    {
+      "character": "党",
+      "look": 0.771,
+      "mixup": 0.395,
+      "route": "sharedPart",
+      "newspaperFrequency": 39
+    },
+    {
+      "character": "賞",
+      "look": 0.718,
+      "mixup": 0.369,
+      "route": "sharedPart",
+      "newspaperFrequency": 426
+    }
   ]
 }

@@ -38,5 +38,40 @@
     "儿",
     "匚",
     "甘"
+  ],
+  "lookalikes": [
+    {
+      "character": "壇",
+      "look": 0.646,
+      "mixup": 0.484,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1512
+    },
+    {
+      "character": "堰",
+      "look": 0.78,
+      "mixup": 0.394,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1913
+    },
+    {
+      "character": "埴",
+      "look": 0.772,
+      "mixup": 0.363,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2150
+    },
+    {
+      "character": "湛",
+      "look": 0.784,
+      "mixup": 0.362,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2183
+    }
   ]
 }

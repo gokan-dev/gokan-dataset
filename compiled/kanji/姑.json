@@ -27,5 +27,23 @@
     "口",
     "十",
     "女"
+  ],
+  "lookalikes": [
+    {
+      "character": "始",
+      "look": 0.771,
+      "mixup": 0.378,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 244
+    },
+    {
+      "character": "枯",
+      "look": 0.709,
+      "mixup": 0.361,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1749
+    }
   ]
 }

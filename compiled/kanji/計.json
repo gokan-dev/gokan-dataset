@@ -38,5 +38,31 @@
   "components": [
     "言",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "討",
+      "look": 0.767,
+      "mixup": 0.579,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 528
+    },
+    {
+      "character": "評",
+      "look": 0.726,
+      "mixup": 0.559,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 454
+    },
+    {
+      "character": "訃",
+      "look": 0.815,
+      "mixup": 0.347,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2379
+    }
   ]
 }

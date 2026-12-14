@@ -26,5 +26,39 @@
     "田",
     "日",
     "丷"
+  ],
+  "lookalikes": [
+    {
+      "character": "哨",
+      "look": 0.625,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1999
+    },
+    {
+      "character": "僧",
+      "look": 0.659,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1724
+    },
+    {
+      "character": "贈",
+      "look": 0.659,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1001
+    },
+    {
+      "character": "憎",
+      "look": 0.653,
+      "mixup": 0.068,
+      "route": "sharedPart",
+      "newspaperFrequency": 1808
+    }
   ]
 }

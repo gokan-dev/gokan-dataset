@@ -27,5 +27,28 @@
     "冂",
     "攵",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "鼈",
+      "look": 0.727,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "幣",
+      "look": 0.738,
+      "mixup": 0.077,
+      "route": "sharedPart",
+      "newspaperFrequency": 1803
+    },
+    {
+      "character": "弊",
+      "look": 0.726,
+      "mixup": 0.075,
+      "route": "sharedPart",
+      "newspaperFrequency": 1750
+    }
   ]
 }

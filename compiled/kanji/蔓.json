@@ -27,5 +27,33 @@
     "罒",
     "又",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "萬",
+      "look": 0.708,
+      "mixup": 0.15,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2125
+    },
+    {
+      "character": "蕃",
+      "look": 0.636,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2361
+    },
+    {
+      "character": "曼",
+      "look": 0.808,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2395
+    }
   ]
 }

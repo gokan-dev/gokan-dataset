@@ -31,5 +31,38 @@
     "𠆢",
     "卩",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "冷",
+      "look": 0.699,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 667
+    },
+    {
+      "character": "鈴",
+      "look": 0.622,
+      "mixup": 0.349,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 880
+    },
+    {
+      "character": "怜",
+      "look": 0.709,
+      "mixup": 0.315,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2450
+    },
+    {
+      "character": "伶",
+      "look": 0.764,
+      "mixup": 0.118,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

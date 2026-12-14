@@ -35,5 +35,39 @@
     "口",
     "亅",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "調",
+      "look": 0.798,
+      "mixup": 0.451,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 87
+    },
+    {
+      "character": "飼",
+      "look": 0.694,
+      "mixup": 0.423,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1392
+    },
+    {
+      "character": "嗣",
+      "look": 0.656,
+      "mixup": 0.314,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2310
+    },
+    {
+      "character": "伺",
+      "look": 0.613,
+      "mixup": 0.313,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2209
+    }
   ]
 }

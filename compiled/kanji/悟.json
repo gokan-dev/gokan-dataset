@@ -33,5 +33,38 @@
     "口",
     "忄",
     "五"
+  ],
+  "lookalikes": [
+    {
+      "character": "恒",
+      "look": 0.794,
+      "mixup": 0.493,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1314
+    },
+    {
+      "character": "語",
+      "look": 0.717,
+      "mixup": 0.47,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 301
+    },
+    {
+      "character": "惜",
+      "look": 0.795,
+      "mixup": 0.448,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1641
+    },
+    {
+      "character": "梧",
+      "look": 0.729,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

@@ -109,6 +109,54 @@
       "items": {
         "type": "string"
       }
+    },
+    "lookalikes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "look": {
+            "type": "number"
+          },
+          "mixup": {
+            "type": "number"
+          },
+          "route": {
+            "type": "string",
+            "enum": [
+              "visual",
+              "identical",
+              "sharedPart",
+              "reading"
+            ]
+          },
+          "radicalOnly": {
+            "type": "boolean",
+            "const": true
+          },
+          "character": {
+            "type": "string"
+          },
+          "sharedReading": {
+            "type": "boolean",
+            "const": true
+          },
+          "sharedMeaning": {
+            "type": "boolean",
+            "const": true
+          },
+          "newspaperFrequency": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "character",
+          "look",
+          "mixup",
+          "route"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [

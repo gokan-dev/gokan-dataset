@@ -24,5 +24,30 @@
     "罒",
     "耂",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "署",
+      "look": 0.778,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 725
+    },
+    {
+      "character": "暑",
+      "look": 0.737,
+      "mixup": 0.116,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1442
+    },
+    {
+      "character": "暮",
+      "look": 0.8,
+      "mixup": 0.082,
+      "route": "visual",
+      "newspaperFrequency": 978
+    }
   ]
 }

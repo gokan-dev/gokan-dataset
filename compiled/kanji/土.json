@@ -37,5 +37,28 @@
   },
   "components": [
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "士",
+      "look": 0.912,
+      "mixup": 0.46,
+      "route": "identical",
+      "newspaperFrequency": 526
+    },
+    {
+      "character": "止",
+      "look": 0.803,
+      "mixup": 0.414,
+      "route": "visual",
+      "newspaperFrequency": 310
+    },
+    {
+      "character": "王",
+      "look": 0.788,
+      "mixup": 0.405,
+      "route": "visual",
+      "newspaperFrequency": 684
+    }
   ]
 }

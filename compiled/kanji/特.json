@@ -31,5 +31,35 @@
     "牛",
     "寸",
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "持",
+      "look": 0.826,
+      "mixup": 0.424,
+      "route": "visual",
+      "newspaperFrequency": 119
+    },
+    {
+      "character": "待",
+      "look": 0.77,
+      "mixup": 0.391,
+      "route": "visual",
+      "newspaperFrequency": 391
+    },
+    {
+      "character": "時",
+      "look": 0.702,
+      "mixup": 0.366,
+      "route": "sharedPart",
+      "newspaperFrequency": 16
+    },
+    {
+      "character": "侍",
+      "look": 0.765,
+      "mixup": 0.261,
+      "route": "visual",
+      "newspaperFrequency": 1939
+    }
   ]
 }

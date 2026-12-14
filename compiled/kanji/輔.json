@@ -32,5 +32,46 @@
     "十",
     "用",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "輸",
+      "look": 0.792,
+      "mixup": 0.404,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 371
+    },
+    {
+      "character": "舗",
+      "look": 0.737,
+      "mixup": 0.396,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1412
+    },
+    {
+      "character": "捕",
+      "look": 0.679,
+      "mixup": 0.374,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 604
+    },
+    {
+      "character": "補",
+      "look": 0.67,
+      "mixup": 0.374,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 332
+    },
+    {
+      "character": "鋪",
+      "look": 0.688,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

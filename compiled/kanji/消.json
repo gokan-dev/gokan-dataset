@@ -34,5 +34,23 @@
     "月",
     "氵",
     "⺌"
+  ],
+  "lookalikes": [
+    {
+      "character": "清",
+      "look": 0.755,
+      "mixup": 0.772,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 705
+    },
+    {
+      "character": "梢",
+      "look": 0.686,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -42,5 +42,32 @@
     "⺌",
     "心",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "陰",
+      "look": 0.609,
+      "mixup": 0.588,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1393
+    },
+    {
+      "character": "穏",
+      "look": 0.76,
+      "mixup": 0.459,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1535
+    },
+    {
+      "character": "隕",
+      "look": 0.613,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

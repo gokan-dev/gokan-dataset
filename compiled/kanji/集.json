@@ -38,5 +38,38 @@
   "components": [
     "木",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "隻",
+      "look": 0.771,
+      "mixup": 0.459,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1546
+    },
+    {
+      "character": "臭",
+      "look": 0.733,
+      "mixup": 0.413,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1760
+    },
+    {
+      "character": "隼",
+      "look": 0.854,
+      "mixup": 0.378,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2224
+    },
+    {
+      "character": "梟",
+      "look": 0.809,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

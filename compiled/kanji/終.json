@@ -42,5 +42,22 @@
     "幺",
     "小",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "絡",
+      "look": 0.796,
+      "mixup": 0.6,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 806
+    },
+    {
+      "character": "柊",
+      "look": 0.725,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

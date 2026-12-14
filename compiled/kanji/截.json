@@ -24,5 +24,31 @@
     "土",
     "戈",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "載",
+      "look": 0.766,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 825
+    },
+    {
+      "character": "栽",
+      "look": 0.662,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1496
+    },
+    {
+      "character": "裁",
+      "look": 0.665,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 297
+    }
   ]
 }

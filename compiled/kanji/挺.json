@@ -26,5 +26,32 @@
     "王",
     "廴",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "提",
+      "look": 0.624,
+      "mixup": 0.435,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 254
+    },
+    {
+      "character": "艇",
+      "look": 0.672,
+      "mixup": 0.331,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1433
+    },
+    {
+      "character": "掟",
+      "look": 0.633,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

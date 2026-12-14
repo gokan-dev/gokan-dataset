@@ -38,5 +38,31 @@
     "寸",
     "田",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "縄",
+      "look": 0.779,
+      "mixup": 0.424,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1075
+    },
+    {
+      "character": "練",
+      "look": 0.763,
+      "mixup": 0.417,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 788
+    },
+    {
+      "character": "博",
+      "look": 0.733,
+      "mixup": 0.411,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 794
+    }
   ]
 }

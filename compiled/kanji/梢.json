@@ -28,5 +28,88 @@
     "月",
     "⺌",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "樟",
+      "look": 0.721,
+      "mixup": 0.151,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2252
+    },
+    {
+      "character": "樵",
+      "look": 0.632,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "槍",
+      "look": 0.61,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2261
+    },
+    {
+      "character": "様",
+      "look": 0.611,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 493
+    },
+    {
+      "character": "精",
+      "look": 0.769,
+      "mixup": 0.119,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 752
+    },
+    {
+      "character": "棺",
+      "look": 0.768,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2161
+    },
+    {
+      "character": "硝",
+      "look": 0.742,
+      "mixup": 0.115,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2154
+    },
+    {
+      "character": "消",
+      "look": 0.686,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 345
+    },
+    {
+      "character": "蛸",
+      "look": 0.679,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "鞘",
+      "look": 0.604,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

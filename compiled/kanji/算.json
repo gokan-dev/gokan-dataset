@@ -35,5 +35,30 @@
     "目",
     "廾",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "筆",
+      "look": 0.793,
+      "mixup": 0.554,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1132
+    },
+    {
+      "character": "賛",
+      "look": 0.655,
+      "mixup": 0.533,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 868
+    },
+    {
+      "character": "纂",
+      "look": 0.766,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

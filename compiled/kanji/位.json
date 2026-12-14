@@ -36,5 +36,23 @@
   "components": [
     "亻",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "偉",
+      "look": 0.565,
+      "mixup": 0.516,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1639
+    },
+    {
+      "character": "泣",
+      "look": 0.728,
+      "mixup": 0.319,
+      "route": "sharedPart",
+      "newspaperFrequency": 1380
+    }
   ]
 }

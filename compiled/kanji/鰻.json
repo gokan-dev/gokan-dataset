@@ -27,5 +27,29 @@
     "罒",
     "又",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "饅",
+      "look": 0.789,
+      "mixup": 0.121,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "鯉",
+      "look": 0.766,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2369
+    },
+    {
+      "character": "鰐",
+      "look": 0.765,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

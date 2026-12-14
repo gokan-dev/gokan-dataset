@@ -35,5 +35,95 @@
     "言",
     "口",
     "五"
+  ],
+  "lookalikes": [
+    {
+      "character": "護",
+      "look": 0.679,
+      "mixup": 0.737,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 351
+    },
+    {
+      "character": "誤",
+      "look": 0.675,
+      "mixup": 0.681,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1150
+    },
+    {
+      "character": "詰",
+      "look": 0.882,
+      "mixup": 0.63,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1020
+    },
+    {
+      "character": "請",
+      "look": 0.81,
+      "mixup": 0.604,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 524
+    },
+    {
+      "character": "話",
+      "look": 0.769,
+      "mixup": 0.581,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 134
+    },
+    {
+      "character": "諾",
+      "look": 0.791,
+      "mixup": 0.472,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1490
+    },
+    {
+      "character": "悟",
+      "look": 0.717,
+      "mixup": 0.47,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1411
+    },
+    {
+      "character": "謹",
+      "look": 0.77,
+      "mixup": 0.373,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2068
+    },
+    {
+      "character": "諌",
+      "look": 0.777,
+      "mixup": 0.343,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2296
+    },
+    {
+      "character": "諄",
+      "look": 0.765,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "梧",
+      "look": 0.728,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

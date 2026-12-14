@@ -25,5 +25,22 @@
   "components": [
     "田",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "皇",
+      "look": 0.793,
+      "mixup": 0.411,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 721
+    },
+    {
+      "character": "昌",
+      "look": 0.795,
+      "mixup": 0.281,
+      "route": "visual",
+      "newspaperFrequency": 1372
+    }
   ]
 }

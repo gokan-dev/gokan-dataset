@@ -41,5 +41,45 @@
     "土",
     "日",
     "丷"
+  ],
+  "lookalikes": [
+    {
+      "character": "贈",
+      "look": 0.717,
+      "mixup": 0.565,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1001
+    },
+    {
+      "character": "壇",
+      "look": 0.797,
+      "mixup": 0.477,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1512
+    },
+    {
+      "character": "憎",
+      "look": 0.843,
+      "mixup": 0.444,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1808
+    },
+    {
+      "character": "僧",
+      "look": 0.852,
+      "mixup": 0.317,
+      "route": "visual",
+      "newspaperFrequency": 1724
+    },
+    {
+      "character": "槽",
+      "look": 0.804,
+      "mixup": 0.29,
+      "route": "visual",
+      "newspaperFrequency": 1809
+    }
   ]
 }

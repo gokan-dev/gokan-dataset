@@ -32,5 +32,23 @@
     "雨",
     "田",
     "乙"
+  ],
+  "lookalikes": [
+    {
+      "character": "雪",
+      "look": 0.8,
+      "mixup": 0.559,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1131
+    },
+    {
+      "character": "雷",
+      "look": 0.818,
+      "mixup": 0.485,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1491
+    }
   ]
 }

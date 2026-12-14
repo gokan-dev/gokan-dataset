@@ -40,5 +40,30 @@
     "一",
     "門",
     "亅"
+  ],
+  "lookalikes": [
+    {
+      "character": "開",
+      "look": 0.823,
+      "mixup": 0.61,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 59
+    },
+    {
+      "character": "閑",
+      "look": 0.829,
+      "mixup": 0.403,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1994
+    },
+    {
+      "character": "閏",
+      "look": 0.801,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -23,5 +23,41 @@
     "⺌",
     "冖",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "控",
+      "look": 0.625,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1000
+    },
+    {
+      "character": "抗",
+      "look": 0.561,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 666
+    },
+    {
+      "character": "摑",
+      "look": 0.564,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "項",
+      "look": 0.668,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 884
+    }
   ]
 }

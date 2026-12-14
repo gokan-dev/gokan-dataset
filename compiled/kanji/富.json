@@ -41,5 +41,23 @@
     "田",
     "宀",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "害",
+      "look": 0.777,
+      "mixup": 0.589,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 358
+    },
+    {
+      "character": "宣",
+      "look": 0.773,
+      "mixup": 0.587,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 695
+    }
   ]
 }

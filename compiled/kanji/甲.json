@@ -40,5 +40,29 @@
     "｜",
     "日",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "申",
+      "look": 0.847,
+      "mixup": 0.407,
+      "route": "identical",
+      "newspaperFrequency": 492
+    },
+    {
+      "character": "中",
+      "look": 0.764,
+      "mixup": 0.374,
+      "route": "visual",
+      "newspaperFrequency": 11
+    },
+    {
+      "character": "串",
+      "look": 0.726,
+      "mixup": 0.352,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2139
+    }
   ]
 }

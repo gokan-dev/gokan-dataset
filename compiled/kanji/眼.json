@@ -35,5 +35,29 @@
   "components": [
     "艮",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "限",
+      "look": 0.651,
+      "mixup": 0.423,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 405
+    },
+    {
+      "character": "根",
+      "look": 0.654,
+      "mixup": 0.27,
+      "route": "sharedPart",
+      "newspaperFrequency": 620
+    },
+    {
+      "character": "恨",
+      "look": 0.65,
+      "mixup": 0.233,
+      "route": "sharedPart",
+      "newspaperFrequency": 1877
+    }
   ]
 }

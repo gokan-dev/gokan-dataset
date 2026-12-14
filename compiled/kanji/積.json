@@ -47,5 +47,50 @@
     "土",
     "亠",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "績",
+      "look": 0.827,
+      "mixup": 0.617,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 820
+    },
+    {
+      "character": "横",
+      "look": 0.821,
+      "mixup": 0.42,
+      "route": "visual",
+      "newspaperFrequency": 480
+    },
+    {
+      "character": "模",
+      "look": 0.761,
+      "mixup": 0.39,
+      "route": "visual",
+      "newspaperFrequency": 668
+    },
+    {
+      "character": "棋",
+      "look": 0.747,
+      "mixup": 0.33,
+      "route": "visual",
+      "newspaperFrequency": 1311
+    },
+    {
+      "character": "蹟",
+      "look": 0.755,
+      "mixup": 0.117,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "碩",
+      "look": 0.7,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

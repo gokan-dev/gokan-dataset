@@ -38,5 +38,28 @@
     "口",
     "亅",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "何",
+      "look": 0.75,
+      "mixup": 0.36,
+      "route": "visual",
+      "newspaperFrequency": 340
+    },
+    {
+      "character": "河",
+      "look": 0.717,
+      "mixup": 0.351,
+      "route": "sharedPart",
+      "newspaperFrequency": 663
+    },
+    {
+      "character": "珂",
+      "look": 0.683,
+      "mixup": 0.216,
+      "route": "sharedPart",
+      "newspaperFrequency": 2227
+    }
   ]
 }

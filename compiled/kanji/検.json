@@ -34,5 +34,62 @@
     "人",
     "木",
     "𠆢"
+  ],
+  "lookalikes": [
+    {
+      "character": "権",
+      "look": 0.638,
+      "mixup": 0.718,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 156
+    },
+    {
+      "character": "険",
+      "look": 0.738,
+      "mixup": 0.577,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 707
+    },
+    {
+      "character": "験",
+      "look": 0.688,
+      "mixup": 0.552,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 410
+    },
+    {
+      "character": "栓",
+      "look": 0.78,
+      "mixup": 0.359,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2199
+    },
+    {
+      "character": "倹",
+      "look": 0.791,
+      "mixup": 0.33,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2479
+    },
+    {
+      "character": "梗",
+      "look": 0.793,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鹸",
+      "look": 0.647,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

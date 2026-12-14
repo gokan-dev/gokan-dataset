@@ -27,5 +27,50 @@
     "一",
     "氵",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "滝",
+      "look": 0.67,
+      "mixup": 0.422,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1478
+    },
+    {
+      "character": "漱",
+      "look": 0.608,
+      "mixup": 0.404,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2054
+    },
+    {
+      "character": "湊",
+      "look": 0.588,
+      "mixup": 0.4,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2222
+    },
+    {
+      "character": "槽",
+      "look": 0.743,
+      "mixup": 0.33,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1809
+    },
+    {
+      "character": "僧",
+      "look": 0.728,
+      "mixup": 0.329,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1724
+    }
   ]
 }

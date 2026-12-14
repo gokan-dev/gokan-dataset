@@ -34,5 +34,32 @@
     "心",
     "｜",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "恵",
+      "look": 0.671,
+      "mixup": 0.451,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 925
+    },
+    {
+      "character": "憩",
+      "look": 0.727,
+      "mixup": 0.35,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1731
+    },
+    {
+      "character": "彗",
+      "look": 0.755,
+      "mixup": 0.342,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2294
+    }
   ]
 }

@@ -21,5 +21,27 @@
   "components": [
     "ノ",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "戌",
+      "look": 0.868,
+      "mixup": 0.089,
+      "route": "visual"
+    },
+    {
+      "character": "成",
+      "look": 0.814,
+      "mixup": 0.083,
+      "route": "visual",
+      "newspaperFrequency": 116
+    },
+    {
+      "character": "伐",
+      "look": 0.79,
+      "mixup": 0.08,
+      "route": "visual",
+      "newspaperFrequency": 1816
+    }
   ]
 }

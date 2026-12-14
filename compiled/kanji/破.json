@@ -37,5 +37,28 @@
     "石",
     "皮",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "彼",
+      "look": 0.748,
+      "mixup": 0.386,
+      "route": "sharedPart",
+      "newspaperFrequency": 648
+    },
+    {
+      "character": "被",
+      "look": 0.695,
+      "mixup": 0.362,
+      "route": "sharedPart",
+      "newspaperFrequency": 431
+    },
+    {
+      "character": "披",
+      "look": 0.689,
+      "mixup": 0.294,
+      "route": "sharedPart",
+      "newspaperFrequency": 1438
+    }
   ]
 }

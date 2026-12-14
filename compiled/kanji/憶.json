@@ -33,5 +33,30 @@
     "日",
     "忄",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "億",
+      "look": 0.879,
+      "mixup": 0.554,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 716
+    },
+    {
+      "character": "憧",
+      "look": 0.83,
+      "mixup": 0.369,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2259
+    },
+    {
+      "character": "臆",
+      "look": 0.779,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

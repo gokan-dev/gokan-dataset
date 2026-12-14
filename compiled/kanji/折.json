@@ -40,5 +40,21 @@
   "components": [
     "斤",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "析",
+      "look": 0.753,
+      "mixup": 0.394,
+      "route": "sharedPart",
+      "newspaperFrequency": 980
+    },
+    {
+      "character": "祈",
+      "look": 0.715,
+      "mixup": 0.309,
+      "route": "sharedPart",
+      "newspaperFrequency": 1462
+    }
   ]
 }

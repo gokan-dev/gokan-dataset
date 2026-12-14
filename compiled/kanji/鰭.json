@@ -27,5 +27,46 @@
     "耂",
     "灬",
     "匕"
+  ],
+  "lookalikes": [
+    {
+      "character": "鮨",
+      "look": 0.792,
+      "mixup": 0.158,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鮪",
+      "look": 0.769,
+      "mixup": 0.156,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鯖",
+      "look": 0.815,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鮭",
+      "look": 0.788,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "鮎",
+      "look": 0.777,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2201
+    }
   ]
 }

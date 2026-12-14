@@ -35,5 +35,39 @@
     "幺",
     "小",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "給",
+      "look": 0.692,
+      "mixup": 0.52,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "紡",
+      "look": 0.763,
+      "mixup": 0.397,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1876
+    },
+    {
+      "character": "紀",
+      "look": 0.739,
+      "mixup": 0.396,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 780
+    },
+    {
+      "character": "紐",
+      "look": 0.777,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -40,5 +40,37 @@
     "日",
     "田",
     "勿"
+  ],
+  "lookalikes": [
+    {
+      "character": "腸",
+      "look": 0.789,
+      "mixup": 0.371,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1807
+    },
+    {
+      "character": "場",
+      "look": 0.737,
+      "mixup": 0.356,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 52
+    },
+    {
+      "character": "揚",
+      "look": 0.772,
+      "mixup": 0.248,
+      "route": "sharedPart",
+      "newspaperFrequency": 1316
+    },
+    {
+      "character": "楊",
+      "look": 0.736,
+      "mixup": 0.238,
+      "route": "sharedPart",
+      "newspaperFrequency": 1815
+    }
   ]
 }

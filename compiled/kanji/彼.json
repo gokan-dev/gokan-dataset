@@ -38,5 +38,38 @@
     "皮",
     "又",
     "彳"
+  ],
+  "lookalikes": [
+    {
+      "character": "役",
+      "look": 0.756,
+      "mixup": 0.577,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 315
+    },
+    {
+      "character": "被",
+      "look": 0.695,
+      "mixup": 0.557,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 431
+    },
+    {
+      "character": "披",
+      "look": 0.726,
+      "mixup": 0.469,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1438
+    },
+    {
+      "character": "破",
+      "look": 0.748,
+      "mixup": 0.386,
+      "route": "sharedPart",
+      "newspaperFrequency": 590
+    }
   ]
 }

@@ -29,5 +29,23 @@
     "足",
     "宀",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "跡",
+      "look": 0.791,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 953
+    },
+    {
+      "character": "綜",
+      "look": 0.674,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2194
+    }
   ]
 }

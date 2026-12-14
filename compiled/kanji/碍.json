@@ -25,5 +25,22 @@
     "石",
     "日",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "硯",
+      "look": 0.746,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2500
+    },
+    {
+      "character": "得",
+      "look": 0.79,
+      "mixup": 0.081,
+      "route": "visual",
+      "newspaperFrequency": 175
+    }
   ]
 }

@@ -23,5 +23,32 @@
     "幺",
     "小",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "紐",
+      "look": 0.669,
+      "mixup": 0.147,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "縦",
+      "look": 0.652,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1258
+    },
+    {
+      "character": "納",
+      "look": 0.732,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 987
+    }
   ]
 }

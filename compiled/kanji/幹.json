@@ -49,5 +49,65 @@
     "十",
     "日",
     "𠆢"
+  ],
+  "lookalikes": [
+    {
+      "character": "韓",
+      "look": 0.707,
+      "mixup": 0.563,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 445
+    },
+    {
+      "character": "乾",
+      "look": 0.75,
+      "mixup": 0.47,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1453
+    },
+    {
+      "character": "朝",
+      "look": 0.744,
+      "mixup": 0.378,
+      "route": "visual",
+      "newspaperFrequency": 248
+    },
+    {
+      "character": "軒",
+      "look": 0.777,
+      "mixup": 0.329,
+      "route": "visual",
+      "newspaperFrequency": 1416
+    },
+    {
+      "character": "棒",
+      "look": 0.757,
+      "mixup": 0.314,
+      "route": "visual",
+      "newspaperFrequency": 1455
+    },
+    {
+      "character": "斬",
+      "look": 0.745,
+      "mixup": 0.236,
+      "route": "visual",
+      "newspaperFrequency": 2132
+    },
+    {
+      "character": "斡",
+      "look": 0.862,
+      "mixup": 0.127,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "翰",
+      "look": 0.664,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

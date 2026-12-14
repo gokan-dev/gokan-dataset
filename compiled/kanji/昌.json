@@ -35,5 +35,55 @@
   },
   "components": [
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "晶",
+      "look": 0.717,
+      "mixup": 0.655,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1613
+    },
+    {
+      "character": "星",
+      "look": 0.733,
+      "mixup": 0.644,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 844
+    },
+    {
+      "character": "冒",
+      "look": 0.803,
+      "mixup": 0.5,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1317
+    },
+    {
+      "character": "畠",
+      "look": 0.795,
+      "mixup": 0.281,
+      "route": "visual",
+      "newspaperFrequency": 1860
+    },
+    {
+      "character": "呂",
+      "look": 0.766,
+      "mixup": 0.252,
+      "route": "visual",
+      "newspaperFrequency": 2055
+    },
+    {
+      "character": "菖",
+      "look": 0.741,
+      "mixup": 0.115,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

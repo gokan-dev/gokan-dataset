@@ -35,5 +35,86 @@
     "又",
     "木",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "坂",
+      "look": 0.807,
+      "mixup": 0.611,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 865
+    },
+    {
+      "character": "枚",
+      "look": 0.785,
+      "mixup": 0.594,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 911
+    },
+    {
+      "character": "阪",
+      "look": 0.638,
+      "mixup": 0.531,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 503
+    },
+    {
+      "character": "飯",
+      "look": 0.644,
+      "mixup": 0.522,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1046
+    },
+    {
+      "character": "枝",
+      "look": 0.804,
+      "mixup": 0.496,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1401
+    },
+    {
+      "character": "榛",
+      "look": 0.649,
+      "mixup": 0.441,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2205
+    },
+    {
+      "character": "枢",
+      "look": 0.762,
+      "mixup": 0.412,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1791
+    },
+    {
+      "character": "仮",
+      "look": 0.708,
+      "mixup": 0.361,
+      "route": "sharedPart",
+      "newspaperFrequency": 1039
+    },
+    {
+      "character": "杖",
+      "look": 0.819,
+      "mixup": 0.343,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2387
+    },
+    {
+      "character": "叛",
+      "look": 0.588,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

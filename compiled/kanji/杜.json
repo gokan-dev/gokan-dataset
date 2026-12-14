@@ -29,5 +29,47 @@
   "components": [
     "土",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "林",
+      "look": 0.739,
+      "mixup": 0.43,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 656
+    },
+    {
+      "character": "柱",
+      "look": 0.785,
+      "mixup": 0.379,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1119
+    },
+    {
+      "character": "枝",
+      "look": 0.762,
+      "mixup": 0.371,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1401
+    },
+    {
+      "character": "枯",
+      "look": 0.758,
+      "mixup": 0.368,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1749
+    },
+    {
+      "character": "柾",
+      "look": 0.793,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

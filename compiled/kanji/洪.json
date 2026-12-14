@@ -36,5 +36,31 @@
     "氵",
     "二",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "溝",
+      "look": 0.623,
+      "mixup": 0.506,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1736
+    },
+    {
+      "character": "浜",
+      "look": 0.788,
+      "mixup": 0.422,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 645
+    },
+    {
+      "character": "供",
+      "look": 0.734,
+      "mixup": 0.271,
+      "route": "sharedPart",
+      "newspaperFrequency": 313
+    }
   ]
 }

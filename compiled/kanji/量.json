@@ -36,5 +36,29 @@
     "一",
     "日",
     "里"
+  ],
+  "lookalikes": [
+    {
+      "character": "童",
+      "look": 0.811,
+      "mixup": 0.57,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1138
+    },
+    {
+      "character": "冒",
+      "look": 0.777,
+      "mixup": 0.344,
+      "route": "visual",
+      "newspaperFrequency": 1317
+    },
+    {
+      "character": "暑",
+      "look": 0.774,
+      "mixup": 0.325,
+      "route": "visual",
+      "newspaperFrequency": 1442
+    }
   ]
 }

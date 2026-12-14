@@ -36,5 +36,56 @@
     "𠆢",
     "扌",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "捨",
+      "look": 0.796,
+      "mixup": 0.479,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1266
+    },
+    {
+      "character": "括",
+      "look": 0.754,
+      "mixup": 0.462,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1026
+    },
+    {
+      "character": "給",
+      "look": 0.653,
+      "mixup": 0.278,
+      "route": "sharedPart",
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "揖",
+      "look": 0.615,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "恰",
+      "look": 0.764,
+      "mixup": 0.08,
+      "route": "sharedPart"
+    },
+    {
+      "character": "蛤",
+      "look": 0.74,
+      "mixup": 0.077,
+      "route": "sharedPart"
+    },
+    {
+      "character": "袷",
+      "look": 0.669,
+      "mixup": 0.07,
+      "route": "sharedPart"
+    }
   ]
 }

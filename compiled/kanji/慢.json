@@ -32,5 +32,22 @@
     "罒",
     "忄",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "漫",
+      "look": 0.897,
+      "mixup": 0.54,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1408
+    },
+    {
+      "character": "饅",
+      "look": 0.721,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

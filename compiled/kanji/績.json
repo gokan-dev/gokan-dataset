@@ -39,5 +39,45 @@
     "土",
     "亠",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "積",
+      "look": 0.827,
+      "mixup": 0.617,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 541
+    },
+    {
+      "character": "緒",
+      "look": 0.811,
+      "mixup": 0.608,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 952
+    },
+    {
+      "character": "織",
+      "look": 0.807,
+      "mixup": 0.604,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 608
+    },
+    {
+      "character": "債",
+      "look": 0.767,
+      "mixup": 0.397,
+      "route": "sharedPart",
+      "newspaperFrequency": 728
+    },
+    {
+      "character": "蹟",
+      "look": 0.782,
+      "mixup": 0.121,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

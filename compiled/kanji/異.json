@@ -37,5 +37,39 @@
     "田",
     "ハ",
     "井"
+  ],
+  "lookalikes": [
+    {
+      "character": "胃",
+      "look": 0.727,
+      "mixup": 0.574,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1647
+    },
+    {
+      "character": "畏",
+      "look": 0.716,
+      "mixup": 0.429,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2389
+    },
+    {
+      "character": "巽",
+      "look": 0.69,
+      "mixup": 0.231,
+      "route": "sharedPart",
+      "newspaperFrequency": 2061
+    },
+    {
+      "character": "畢",
+      "look": 0.773,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

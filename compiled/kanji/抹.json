@@ -33,5 +33,29 @@
     "木",
     "亠",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "扶",
+      "look": 0.807,
+      "mixup": 0.39,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1879
+    },
+    {
+      "character": "妹",
+      "look": 0.774,
+      "mixup": 0.26,
+      "route": "visual",
+      "newspaperFrequency": 1446
+    },
+    {
+      "character": "沫",
+      "look": 0.736,
+      "mixup": 0.114,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

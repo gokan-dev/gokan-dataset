@@ -39,5 +39,22 @@
     "宀",
     "丶",
     "井"
+  ],
+  "lookalikes": [
+    {
+      "character": "寛",
+      "look": 0.644,
+      "mixup": 0.587,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1377
+    },
+    {
+      "character": "塞",
+      "look": 0.826,
+      "mixup": 0.085,
+      "route": "visual"
+    }
   ]
 }

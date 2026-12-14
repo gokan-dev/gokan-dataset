@@ -30,5 +30,66 @@
     "衣",
     "一",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "異",
+      "look": 0.716,
+      "mixup": 0.429,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 631
+    },
+    {
+      "character": "胃",
+      "look": 0.673,
+      "mixup": 0.418,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1647
+    },
+    {
+      "character": "良",
+      "look": 0.819,
+      "mixup": 0.239,
+      "route": "visual",
+      "newspaperFrequency": 501
+    },
+    {
+      "character": "長",
+      "look": 0.796,
+      "mixup": 0.232,
+      "route": "visual",
+      "newspaperFrequency": 12
+    },
+    {
+      "character": "果",
+      "look": 0.768,
+      "mixup": 0.222,
+      "route": "visual",
+      "newspaperFrequency": 258
+    },
+    {
+      "character": "昆",
+      "look": 0.744,
+      "mixup": 0.214,
+      "route": "visual",
+      "newspaperFrequency": 1688
+    },
+    {
+      "character": "毘",
+      "look": 0.815,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "昊",
+      "look": 0.78,
+      "mixup": 0.08,
+      "route": "visual"
+    }
   ]
 }

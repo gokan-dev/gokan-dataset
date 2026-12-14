@@ -24,5 +24,36 @@
     "土",
     "日",
     "耂"
+  ],
+  "lookalikes": [
+    {
+      "character": "賭",
+      "look": 0.741,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1989
+    },
+    {
+      "character": "猪",
+      "look": 0.74,
+      "mixup": 0.077,
+      "route": "sharedPart",
+      "newspaperFrequency": 1684
+    },
+    {
+      "character": "諸",
+      "look": 0.731,
+      "mixup": 0.077,
+      "route": "sharedPart",
+      "newspaperFrequency": 658
+    },
+    {
+      "character": "緒",
+      "look": 0.696,
+      "mixup": 0.073,
+      "route": "sharedPart",
+      "newspaperFrequency": 952
+    }
   ]
 }

@@ -41,5 +41,36 @@
     "ハ",
     "木",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "妖",
+      "look": 0.778,
+      "mixup": 0.392,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1964
+    },
+    {
+      "character": "抹",
+      "look": 0.774,
+      "mixup": 0.26,
+      "route": "visual",
+      "newspaperFrequency": 2006
+    },
+    {
+      "character": "妓",
+      "look": 0.746,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "昧",
+      "look": 0.673,
+      "mixup": 0.109,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

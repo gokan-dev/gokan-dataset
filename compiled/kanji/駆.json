@@ -36,5 +36,37 @@
     "丶",
     "ノ",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "駅",
+      "look": 0.775,
+      "mixup": 0.576,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 724
+    },
+    {
+      "character": "駄",
+      "look": 0.799,
+      "mixup": 0.474,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1500
+    },
+    {
+      "character": "馴",
+      "look": 0.759,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "躯",
+      "look": 0.624,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

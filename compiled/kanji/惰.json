@@ -33,5 +33,38 @@
     "月",
     "工",
     "忄"
+  ],
+  "lookalikes": [
+    {
+      "character": "情",
+      "look": 0.868,
+      "mixup": 0.368,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 235
+    },
+    {
+      "character": "惜",
+      "look": 0.777,
+      "mixup": 0.341,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1641
+    },
+    {
+      "character": "楕",
+      "look": 0.795,
+      "mixup": 0.334,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2476
+    },
+    {
+      "character": "清",
+      "look": 0.771,
+      "mixup": 0.229,
+      "route": "visual",
+      "newspaperFrequency": 705
+    }
   ]
 }

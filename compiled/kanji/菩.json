@@ -22,5 +22,45 @@
     "口",
     "立",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "暮",
+      "look": 0.725,
+      "mixup": 0.363,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 978
+    },
+    {
+      "character": "墓",
+      "look": 0.716,
+      "mixup": 0.36,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1337
+    },
+    {
+      "character": "喜",
+      "look": 0.798,
+      "mixup": 0.257,
+      "route": "visual",
+      "newspaperFrequency": 769
+    },
+    {
+      "character": "粟",
+      "look": 0.732,
+      "mixup": 0.231,
+      "route": "visual",
+      "newspaperFrequency": 2146
+    },
+    {
+      "character": "莫",
+      "look": 0.604,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

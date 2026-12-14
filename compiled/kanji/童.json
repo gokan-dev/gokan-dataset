@@ -35,5 +35,59 @@
   "components": [
     "里",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "量",
+      "look": 0.811,
+      "mixup": 0.57,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 469
+    },
+    {
+      "character": "竜",
+      "look": 0.807,
+      "mixup": 0.553,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1195
+    },
+    {
+      "character": "音",
+      "look": 0.756,
+      "mixup": 0.539,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 491
+    },
+    {
+      "character": "堂",
+      "look": 0.73,
+      "mixup": 0.535,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1010
+    },
+    {
+      "character": "章",
+      "look": 0.85,
+      "mixup": 0.407,
+      "route": "visual",
+      "newspaperFrequency": 990
+    },
+    {
+      "character": "重",
+      "look": 0.81,
+      "mixup": 0.391,
+      "route": "visual",
+      "newspaperFrequency": 193
+    },
+    {
+      "character": "董",
+      "look": 0.819,
+      "mixup": 0.085,
+      "route": "visual"
+    }
   ]
 }

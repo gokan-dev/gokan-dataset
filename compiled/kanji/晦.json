@@ -30,5 +30,29 @@
     "母",
     "毋",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "悔",
+      "look": 0.656,
+      "mixup": 0.109,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1460
+    },
+    {
+      "character": "梅",
+      "look": 0.624,
+      "mixup": 0.066,
+      "route": "sharedPart",
+      "newspaperFrequency": 1232
+    },
+    {
+      "character": "侮",
+      "look": 0.614,
+      "mixup": 0.065,
+      "route": "sharedPart",
+      "newspaperFrequency": 2004
+    }
   ]
 }

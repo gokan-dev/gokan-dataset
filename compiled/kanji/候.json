@@ -36,5 +36,39 @@
     "矢",
     "ユ",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "侯",
+      "look": 0.869,
+      "mixup": 0.473,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2363
+    },
+    {
+      "character": "俣",
+      "look": 0.837,
+      "mixup": 0.473,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1585
+    },
+    {
+      "character": "喉",
+      "look": 0.711,
+      "mixup": 0.318,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2390
+    },
+    {
+      "character": "俱",
+      "look": 0.801,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

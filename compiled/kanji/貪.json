@@ -29,5 +29,31 @@
     "ハ",
     "𠆢",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "貧",
+      "look": 0.828,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1211
+    },
+    {
+      "character": "負",
+      "look": 0.821,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 443
+    },
+    {
+      "character": "貸",
+      "look": 0.732,
+      "mixup": 0.112,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 995
+    }
   ]
 }

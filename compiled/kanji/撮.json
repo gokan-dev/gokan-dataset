@@ -36,5 +36,31 @@
     "日",
     "又",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "擦",
+      "look": 0.581,
+      "mixup": 0.561,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1485
+    },
+    {
+      "character": "撒",
+      "look": 0.664,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "揖",
+      "look": 0.8,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

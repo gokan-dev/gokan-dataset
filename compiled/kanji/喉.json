@@ -28,5 +28,24 @@
     "口",
     "矢",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "噛",
+      "look": 0.612,
+      "mixup": 0.4,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2399
+    },
+    {
+      "character": "候",
+      "look": 0.711,
+      "mixup": 0.318,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 510
+    }
   ]
 }

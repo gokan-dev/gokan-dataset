@@ -48,5 +48,23 @@
     "亻",
     "一",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "昨",
+      "look": 0.643,
+      "mixup": 0.529,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 226
+    },
+    {
+      "character": "詐",
+      "look": 0.609,
+      "mixup": 0.408,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1511
+    }
   ]
 }

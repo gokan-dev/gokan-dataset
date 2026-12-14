@@ -43,5 +43,37 @@
     "一",
     "人",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "幹",
+      "look": 0.75,
+      "mixup": 0.47,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 364
+    },
+    {
+      "character": "軒",
+      "look": 0.718,
+      "mixup": 0.457,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1416
+    },
+    {
+      "character": "軌",
+      "look": 0.778,
+      "mixup": 0.318,
+      "route": "visual",
+      "newspaperFrequency": 1480
+    },
+    {
+      "character": "斡",
+      "look": 0.732,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

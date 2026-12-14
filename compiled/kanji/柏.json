@@ -30,5 +30,85 @@
   "components": [
     "白",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "拍",
+      "look": 0.802,
+      "mixup": 0.47,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1373
+    },
+    {
+      "character": "相",
+      "look": 0.811,
+      "mixup": 0.464,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 45
+    },
+    {
+      "character": "粕",
+      "look": 0.867,
+      "mixup": 0.436,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1905
+    },
+    {
+      "character": "伯",
+      "look": 0.72,
+      "mixup": 0.41,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1741
+    },
+    {
+      "character": "舶",
+      "look": 0.63,
+      "mixup": 0.377,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1753
+    },
+    {
+      "character": "狛",
+      "look": 0.735,
+      "mixup": 0.35,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2196
+    },
+    {
+      "character": "棺",
+      "look": 0.735,
+      "mixup": 0.348,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2161
+    },
+    {
+      "character": "柚",
+      "look": 0.824,
+      "mixup": 0.336,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2489
+    },
+    {
+      "character": "棉",
+      "look": 0.753,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "柑",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -26,5 +26,30 @@
     "大",
     "二",
     "ユ"
+  ],
+  "lookalikes": [
+    {
+      "character": "訳",
+      "look": 0.823,
+      "mixup": 0.119,
+      "route": "identical",
+      "radicalOnly": true,
+      "newspaperFrequency": 1050
+    },
+    {
+      "character": "抉",
+      "look": 0.634,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "決",
+      "look": 0.589,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 71
+    }
   ]
 }

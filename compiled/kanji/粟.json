@@ -31,5 +31,43 @@
   "components": [
     "西",
     "米"
+  ],
+  "lookalikes": [
+    {
+      "character": "栗",
+      "look": 0.879,
+      "mixup": 0.398,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1550
+    },
+    {
+      "character": "票",
+      "look": 0.814,
+      "mixup": 0.379,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 489
+    },
+    {
+      "character": "菜",
+      "look": 0.807,
+      "mixup": 0.259,
+      "route": "visual",
+      "newspaperFrequency": 1327
+    },
+    {
+      "character": "菩",
+      "look": 0.732,
+      "mixup": 0.231,
+      "route": "visual",
+      "newspaperFrequency": 2086
+    },
+    {
+      "character": "稟",
+      "look": 0.769,
+      "mixup": 0.079,
+      "route": "visual"
+    }
   ]
 }

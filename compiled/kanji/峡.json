@@ -41,5 +41,31 @@
     "二",
     "丷",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "挟",
+      "look": 0.738,
+      "mixup": 0.398,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1870
+    },
+    {
+      "character": "狭",
+      "look": 0.72,
+      "mixup": 0.396,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1346
+    },
+    {
+      "character": "侠",
+      "look": 0.794,
+      "mixup": 0.341,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2385
+    }
   ]
 }

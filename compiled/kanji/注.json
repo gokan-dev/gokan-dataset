@@ -36,5 +36,22 @@
     "王",
     "氵",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "住",
+      "look": 0.671,
+      "mixup": 0.541,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 270
+    },
+    {
+      "character": "性",
+      "look": 0.726,
+      "mixup": 0.369,
+      "route": "visual",
+      "newspaperFrequency": 104
+    }
   ]
 }

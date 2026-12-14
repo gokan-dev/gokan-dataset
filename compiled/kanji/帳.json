@@ -33,5 +33,22 @@
   "components": [
     "巾",
     "長"
+  ],
+  "lookalikes": [
+    {
+      "character": "張",
+      "look": 0.795,
+      "mixup": 0.492,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 403
+    },
+    {
+      "character": "脹",
+      "look": 0.79,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

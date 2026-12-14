@@ -41,5 +41,29 @@
     "亅",
     "冊",
     "廾"
+  ],
+  "lookalikes": [
+    {
+      "character": "輪",
+      "look": 0.675,
+      "mixup": 0.47,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 693
+    },
+    {
+      "character": "論",
+      "look": 0.676,
+      "mixup": 0.302,
+      "route": "sharedPart",
+      "newspaperFrequency": 227
+    },
+    {
+      "character": "綸",
+      "look": 0.712,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

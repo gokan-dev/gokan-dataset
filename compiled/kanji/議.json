@@ -40,5 +40,38 @@
     "亅",
     "戈",
     "手"
+  ],
+  "lookalikes": [
+    {
+      "character": "儀",
+      "look": 0.792,
+      "mixup": 0.606,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 739
+    },
+    {
+      "character": "犠",
+      "look": 0.807,
+      "mixup": 0.559,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1189
+    },
+    {
+      "character": "誼",
+      "look": 0.605,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "蟻",
+      "look": 0.806,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

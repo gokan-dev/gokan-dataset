@@ -45,5 +45,29 @@
     "高",
     "亠",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "享",
+      "look": 0.656,
+      "mixup": 0.365,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1893
+    },
+    {
+      "character": "喬",
+      "look": 0.776,
+      "mixup": 0.334,
+      "route": "visual",
+      "sharedMeaning": true,
+      "newspaperFrequency": 1962
+    },
+    {
+      "character": "嵩",
+      "look": 0.812,
+      "mixup": 0.084,
+      "route": "visual"
+    }
   ]
 }

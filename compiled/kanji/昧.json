@@ -30,5 +30,22 @@
     "ハ",
     "木",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "妹",
+      "look": 0.673,
+      "mixup": 0.109,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1446
+    },
+    {
+      "character": "味",
+      "look": 0.872,
+      "mixup": 0.089,
+      "route": "visual",
+      "newspaperFrequency": 442
+    }
   ]
 }

@@ -38,5 +38,54 @@
   "components": [
     "亻",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "拍",
+      "look": 0.716,
+      "mixup": 0.411,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1373
+    },
+    {
+      "character": "柏",
+      "look": 0.72,
+      "mixup": 0.41,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1606
+    },
+    {
+      "character": "泊",
+      "look": 0.69,
+      "mixup": 0.4,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1233
+    },
+    {
+      "character": "粕",
+      "look": 0.68,
+      "mixup": 0.371,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1905
+    },
+    {
+      "character": "狛",
+      "look": 0.746,
+      "mixup": 0.351,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2196
+    },
+    {
+      "character": "珀",
+      "look": 0.722,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

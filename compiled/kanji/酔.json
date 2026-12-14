@@ -37,5 +37,23 @@
     "九",
     "十",
     "酉"
+  ],
+  "lookalikes": [
+    {
+      "character": "酢",
+      "look": 0.794,
+      "mixup": 0.399,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1955
+    },
+    {
+      "character": "粋",
+      "look": 0.615,
+      "mixup": 0.373,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1768
+    }
   ]
 }

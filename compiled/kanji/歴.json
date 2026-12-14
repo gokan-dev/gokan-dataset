@@ -35,5 +35,28 @@
     "木",
     "厂",
     "广"
+  ],
+  "lookalikes": [
+    {
+      "character": "暦",
+      "look": 0.866,
+      "mixup": 0.458,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1765
+    },
+    {
+      "character": "磨",
+      "look": 0.777,
+      "mixup": 0.305,
+      "route": "visual",
+      "newspaperFrequency": 1608
+    },
+    {
+      "character": "麿",
+      "look": 0.79,
+      "mixup": 0.081,
+      "route": "visual"
+    }
   ]
 }

@@ -37,5 +37,46 @@
     "石",
     "日",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "確",
+      "look": 0.621,
+      "mixup": 0.774,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 252
+    },
+    {
+      "character": "便",
+      "look": 0.777,
+      "mixup": 0.38,
+      "route": "visual",
+      "newspaperFrequency": 729
+    },
+    {
+      "character": "硯",
+      "look": 0.799,
+      "mixup": 0.328,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2500
+    },
+    {
+      "character": "梗",
+      "look": 0.791,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "碩",
+      "look": 0.771,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

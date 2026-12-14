@@ -22,5 +22,23 @@
   "components": [
     "言",
     "非"
+  ],
+  "lookalikes": [
+    {
+      "character": "排",
+      "look": 0.69,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1047
+    },
+    {
+      "character": "緋",
+      "look": 0.681,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2443
+    }
   ]
 }

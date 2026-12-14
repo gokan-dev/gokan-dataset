@@ -24,5 +24,59 @@
   "components": [
     "衤",
     "里"
+  ],
+  "lookalikes": [
+    {
+      "character": "狸",
+      "look": 0.744,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2498
+    },
+    {
+      "character": "裸",
+      "look": 0.762,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1796
+    },
+    {
+      "character": "哩",
+      "look": 0.738,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "理",
+      "look": 0.692,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 86
+    },
+    {
+      "character": "程",
+      "look": 0.793,
+      "mixup": 0.08,
+      "route": "visual",
+      "newspaperFrequency": 514
+    },
+    {
+      "character": "埋",
+      "look": 0.723,
+      "mixup": 0.075,
+      "route": "sharedPart",
+      "newspaperFrequency": 1110
+    },
+    {
+      "character": "椙",
+      "look": 0.729,
+      "mixup": 0.074,
+      "route": "visual",
+      "newspaperFrequency": 2437
+    }
   ]
 }

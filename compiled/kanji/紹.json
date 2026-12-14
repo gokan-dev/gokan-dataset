@@ -35,5 +35,55 @@
     "幺",
     "小",
     "刀"
+  ],
+  "lookalikes": [
+    {
+      "character": "絡",
+      "look": 0.748,
+      "mixup": 0.572,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 806
+    },
+    {
+      "character": "給",
+      "look": 0.74,
+      "mixup": 0.567,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "結",
+      "look": 0.739,
+      "mixup": 0.566,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 162
+    },
+    {
+      "character": "招",
+      "look": 0.616,
+      "mixup": 0.521,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 840
+    },
+    {
+      "character": "昭",
+      "look": 0.604,
+      "mixup": 0.514,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 697
+    },
+    {
+      "character": "詔",
+      "look": 0.672,
+      "mixup": 0.33,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2239
+    }
   ]
 }

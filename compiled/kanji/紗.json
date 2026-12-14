@@ -30,5 +30,23 @@
     "糸",
     "幺",
     "小"
+  ],
+  "lookalikes": [
+    {
+      "character": "絞",
+      "look": 0.743,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1288
+    },
+    {
+      "character": "砂",
+      "look": 0.659,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1146
+    }
   ]
 }

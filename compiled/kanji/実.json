@@ -42,5 +42,29 @@
     "士",
     "大",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "室",
+      "look": 0.632,
+      "mixup": 0.713,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 550
+    },
+    {
+      "character": "突",
+      "look": 0.771,
+      "mixup": 0.396,
+      "route": "visual",
+      "newspaperFrequency": 521
+    },
+    {
+      "character": "昊",
+      "look": 0.755,
+      "mixup": 0.077,
+      "route": "visual"
+    }
   ]
 }

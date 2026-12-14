@@ -36,5 +36,33 @@
     "亻",
     "口",
     "韋"
+  ],
+  "lookalikes": [
+    {
+      "character": "伊",
+      "look": 0.565,
+      "mixup": 0.516,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 703
+    },
+    {
+      "character": "位",
+      "look": 0.565,
+      "mixup": 0.516,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 276
+    },
+    {
+      "character": "緯",
+      "look": 0.752,
+      "mixup": 0.44,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1430
+    }
   ]
 }

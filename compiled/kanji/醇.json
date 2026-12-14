@@ -28,5 +28,22 @@
     "子",
     "酉",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "酵",
+      "look": 0.855,
+      "mixup": 0.126,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1862
+    },
+    {
+      "character": "諄",
+      "look": 0.668,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -23,5 +23,41 @@
     "丷",
     "木",
     "癶"
+  ],
+  "lookalikes": [
+    {
+      "character": "樋",
+      "look": 0.656,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1814
+    },
+    {
+      "character": "櫂",
+      "look": 0.638,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "桃",
+      "look": 0.579,
+      "mixup": 0.138,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1784
+    },
+    {
+      "character": "燈",
+      "look": 0.847,
+      "mixup": 0.125,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2456
+    }
   ]
 }

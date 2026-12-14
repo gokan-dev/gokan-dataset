@@ -34,5 +34,44 @@
     "日",
     "廾",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "備",
+      "look": 0.753,
+      "mixup": 0.575,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 356
+    },
+    {
+      "character": "錯",
+      "look": 0.68,
+      "mixup": 0.396,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1740
+    },
+    {
+      "character": "措",
+      "look": 0.76,
+      "mixup": 0.39,
+      "route": "sharedPart",
+      "newspaperFrequency": 818
+    },
+    {
+      "character": "惜",
+      "look": 0.845,
+      "mixup": 0.327,
+      "route": "visual",
+      "newspaperFrequency": 1641
+    },
+    {
+      "character": "僅",
+      "look": 0.775,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

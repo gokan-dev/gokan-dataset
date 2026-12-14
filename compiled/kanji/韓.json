@@ -30,5 +30,29 @@
     "日",
     "韋",
     "口"
+  ],
+  "lookalikes": [
+    {
+      "character": "幹",
+      "look": 0.707,
+      "mixup": 0.563,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 364
+    },
+    {
+      "character": "斡",
+      "look": 0.678,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "翰",
+      "look": 0.588,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

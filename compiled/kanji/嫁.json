@@ -37,5 +37,22 @@
     "女",
     "宀",
     "豕"
+  ],
+  "lookalikes": [
+    {
+      "character": "稼",
+      "look": 0.805,
+      "mixup": 0.472,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1264
+    },
+    {
+      "character": "塚",
+      "look": 0.736,
+      "mixup": 0.289,
+      "route": "visual",
+      "newspaperFrequency": 869
+    }
   ]
 }

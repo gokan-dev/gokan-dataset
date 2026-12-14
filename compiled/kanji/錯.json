@@ -34,5 +34,88 @@
     "日",
     "廾",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "錫",
+      "look": 0.676,
+      "mixup": 0.467,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2095
+    },
+    {
+      "character": "借",
+      "look": 0.68,
+      "mixup": 0.396,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 932
+    },
+    {
+      "character": "鍾",
+      "look": 0.794,
+      "mixup": 0.347,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2321
+    },
+    {
+      "character": "措",
+      "look": 0.711,
+      "mixup": 0.268,
+      "route": "sharedPart",
+      "newspaperFrequency": 818
+    },
+    {
+      "character": "錨",
+      "look": 0.863,
+      "mixup": 0.126,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錆",
+      "look": 0.836,
+      "mixup": 0.124,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錐",
+      "look": 0.821,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鎧",
+      "look": 0.804,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錮",
+      "look": 0.789,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錘",
+      "look": 0.773,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鉦",
+      "look": 0.76,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

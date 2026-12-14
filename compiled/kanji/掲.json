@@ -34,5 +34,68 @@
     "勹",
     "匕",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "携",
+      "look": 0.653,
+      "mixup": 0.721,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1017
+    },
+    {
+      "character": "掛",
+      "look": 0.613,
+      "mixup": 0.7,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1027
+    },
+    {
+      "character": "揚",
+      "look": 0.821,
+      "mixup": 0.616,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1316
+    },
+    {
+      "character": "場",
+      "look": 0.786,
+      "mixup": 0.404,
+      "route": "visual",
+      "newspaperFrequency": 52
+    },
+    {
+      "character": "喝",
+      "look": 0.801,
+      "mixup": 0.287,
+      "route": "sharedPart",
+      "newspaperFrequency": 1858
+    },
+    {
+      "character": "渇",
+      "look": 0.799,
+      "mixup": 0.273,
+      "route": "visual",
+      "newspaperFrequency": 1944
+    },
+    {
+      "character": "褐",
+      "look": 0.747,
+      "mixup": 0.239,
+      "route": "sharedPart",
+      "newspaperFrequency": 2186
+    },
+    {
+      "character": "謁",
+      "look": 0.733,
+      "mixup": 0.077,
+      "route": "sharedPart"
+    }
   ]
 }

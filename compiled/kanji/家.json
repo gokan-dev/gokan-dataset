@@ -42,5 +42,23 @@
   "components": [
     "宀",
     "豕"
+  ],
+  "lookalikes": [
+    {
+      "character": "寡",
+      "look": 0.644,
+      "mixup": 0.468,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2035
+    },
+    {
+      "character": "蒙",
+      "look": 0.792,
+      "mixup": 0.233,
+      "route": "visual",
+      "newspaperFrequency": 2360
+    }
   ]
 }

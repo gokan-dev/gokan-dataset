@@ -36,5 +36,37 @@
     "殳",
     "几",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "披",
+      "look": 0.745,
+      "mixup": 0.467,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1438
+    },
+    {
+      "character": "役",
+      "look": 0.669,
+      "mixup": 0.349,
+      "route": "sharedPart",
+      "newspaperFrequency": 315
+    },
+    {
+      "character": "股",
+      "look": 0.648,
+      "mixup": 0.207,
+      "route": "sharedPart",
+      "newspaperFrequency": 2212
+    },
+    {
+      "character": "撞",
+      "look": 0.52,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

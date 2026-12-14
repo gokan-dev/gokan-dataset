@@ -27,5 +27,24 @@
     "日",
     "艹",
     "勿"
+  ],
+  "lookalikes": [
+    {
+      "character": "董",
+      "look": 0.609,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "藤",
+      "look": 0.557,
+      "mixup": 0.136,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 291
+    }
   ]
 }

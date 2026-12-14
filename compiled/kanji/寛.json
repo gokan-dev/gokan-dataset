@@ -44,5 +44,41 @@
     "見",
     "宀",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "官",
+      "look": 0.642,
+      "mixup": 0.606,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 230
+    },
+    {
+      "character": "完",
+      "look": 0.633,
+      "mixup": 0.601,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 595
+    },
+    {
+      "character": "寒",
+      "look": 0.644,
+      "mixup": 0.587,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1456
+    },
+    {
+      "character": "莞",
+      "look": 0.682,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

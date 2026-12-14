@@ -29,5 +29,37 @@
   "components": [
     "斤",
     "車"
+  ],
+  "lookalikes": [
+    {
+      "character": "軒",
+      "look": 0.812,
+      "mixup": 0.377,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1416
+    },
+    {
+      "character": "軽",
+      "look": 0.764,
+      "mixup": 0.363,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 790
+    },
+    {
+      "character": "幹",
+      "look": 0.745,
+      "mixup": 0.236,
+      "route": "visual",
+      "newspaperFrequency": 364
+    },
+    {
+      "character": "斯",
+      "look": 0.75,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

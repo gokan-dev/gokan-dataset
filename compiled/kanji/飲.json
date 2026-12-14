@@ -35,5 +35,23 @@
   "components": [
     "欠",
     "食"
+  ],
+  "lookalikes": [
+    {
+      "character": "飯",
+      "look": 0.769,
+      "mixup": 0.571,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1046
+    },
+    {
+      "character": "飢",
+      "look": 0.765,
+      "mixup": 0.436,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1659
+    }
   ]
 }

@@ -38,5 +38,32 @@
     "口",
     "辶",
     "韋"
+  ],
+  "lookalikes": [
+    {
+      "character": "遺",
+      "look": 0.784,
+      "mixup": 0.793,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 647
+    },
+    {
+      "character": "連",
+      "look": 0.831,
+      "mixup": 0.619,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 30
+    },
+    {
+      "character": "運",
+      "look": 0.831,
+      "mixup": 0.619,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 255
+    }
   ]
 }

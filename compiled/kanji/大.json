@@ -49,5 +49,36 @@
   },
   "components": [
     "大"
+  ],
+  "lookalikes": [
+    {
+      "character": "太",
+      "look": 0.848,
+      "mixup": 0.635,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 552
+    },
+    {
+      "character": "天",
+      "look": 0.785,
+      "mixup": 0.404,
+      "route": "visual",
+      "newspaperFrequency": 512
+    },
+    {
+      "character": "犬",
+      "look": 0.818,
+      "mixup": 0.364,
+      "route": "visual",
+      "newspaperFrequency": 1326
+    },
+    {
+      "character": "丈",
+      "look": 0.759,
+      "mixup": 0.312,
+      "route": "identical",
+      "newspaperFrequency": 1375
+    }
   ]
 }

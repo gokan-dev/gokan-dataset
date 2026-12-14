@@ -37,5 +37,21 @@
     "母",
     "忄",
     "毋"
+  ],
+  "lookalikes": [
+    {
+      "character": "漢",
+      "look": 0.708,
+      "mixup": 0.45,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1487
+    },
+    {
+      "character": "潰",
+      "look": 0.796,
+      "mixup": 0.081,
+      "route": "visual"
+    }
   ]
 }

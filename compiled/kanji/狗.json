@@ -24,5 +24,32 @@
     "口",
     "犭",
     "勹"
+  ],
+  "lookalikes": [
+    {
+      "character": "狭",
+      "look": 0.533,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1346
+    },
+    {
+      "character": "拘",
+      "look": 0.744,
+      "mixup": 0.117,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1336
+    },
+    {
+      "character": "駒",
+      "look": 0.581,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1452
+    }
   ]
 }

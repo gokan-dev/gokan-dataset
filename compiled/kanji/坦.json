@@ -25,5 +25,46 @@
     "一",
     "土",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "壇",
+      "look": 0.602,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1512
+    },
+    {
+      "character": "担",
+      "look": 0.839,
+      "mixup": 0.124,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 422
+    },
+    {
+      "character": "垣",
+      "look": 0.823,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1539
+    },
+    {
+      "character": "但",
+      "look": 0.775,
+      "mixup": 0.118,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2404
+    },
+    {
+      "character": "姐",
+      "look": 0.739,
+      "mixup": 0.075,
+      "route": "visual"
+    }
   ]
 }

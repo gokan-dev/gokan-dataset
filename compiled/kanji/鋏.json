@@ -26,5 +26,23 @@
     "人",
     "大",
     "𠆢"
+  ],
+  "lookalikes": [
+    {
+      "character": "鏡",
+      "look": 0.699,
+      "mixup": 0.15,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1506
+    },
+    {
+      "character": "鍬",
+      "look": 0.743,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

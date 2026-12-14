@@ -29,5 +29,84 @@
     "月",
     "田",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "鮨",
+      "look": 0.848,
+      "mixup": 0.163,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鰭",
+      "look": 0.769,
+      "mixup": 0.156,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鯖",
+      "look": 0.848,
+      "mixup": 0.125,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鮭",
+      "look": 0.82,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "鮒",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鯛",
+      "look": 0.787,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2446
+    },
+    {
+      "character": "鮎",
+      "look": 0.78,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2201
+    },
+    {
+      "character": "鯉",
+      "look": 0.772,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2369
+    },
+    {
+      "character": "鮮",
+      "look": 0.747,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 355
+    },
+    {
+      "character": "鰐",
+      "look": 0.747,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

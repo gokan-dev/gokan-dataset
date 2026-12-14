@@ -33,5 +33,61 @@
     "一",
     "目",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "狙",
+      "look": 0.768,
+      "mixup": 0.516,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 745
+    },
+    {
+      "character": "祖",
+      "look": 0.714,
+      "mixup": 0.494,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1226
+    },
+    {
+      "character": "組",
+      "look": 0.699,
+      "mixup": 0.494,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 204
+    },
+    {
+      "character": "粗",
+      "look": 0.649,
+      "mixup": 0.395,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1689
+    },
+    {
+      "character": "租",
+      "look": 0.697,
+      "mixup": 0.353,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2089
+    },
+    {
+      "character": "但",
+      "look": 0.727,
+      "mixup": 0.209,
+      "route": "visual",
+      "newspaperFrequency": 2404
+    },
+    {
+      "character": "姐",
+      "look": 0.686,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

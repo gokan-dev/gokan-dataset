@@ -30,5 +30,24 @@
     "禾",
     "女",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "葦",
+      "look": 0.612,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2343
+    },
+    {
+      "character": "委",
+      "look": 0.741,
+      "mixup": 0.115,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 187
+    }
   ]
 }

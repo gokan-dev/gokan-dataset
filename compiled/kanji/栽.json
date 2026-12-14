@@ -31,5 +31,43 @@
     "土",
     "木",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "裁",
+      "look": 0.798,
+      "mixup": 0.485,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 297
+    },
+    {
+      "character": "載",
+      "look": 0.743,
+      "mixup": 0.467,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 825
+    },
+    {
+      "character": "哉",
+      "look": 0.754,
+      "mixup": 0.117,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "截",
+      "look": 0.662,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "戚",
+      "look": 0.776,
+      "mixup": 0.079,
+      "route": "visual"
+    }
   ]
 }

@@ -35,5 +35,38 @@
     "言",
     "口",
     "舌"
+  ],
+  "lookalikes": [
+    {
+      "character": "詰",
+      "look": 0.824,
+      "mixup": 0.603,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1020
+    },
+    {
+      "character": "語",
+      "look": 0.769,
+      "mixup": 0.581,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 301
+    },
+    {
+      "character": "詔",
+      "look": 0.773,
+      "mixup": 0.351,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2239
+    },
+    {
+      "character": "詮",
+      "look": 0.764,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

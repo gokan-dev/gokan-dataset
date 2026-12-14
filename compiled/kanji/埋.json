@@ -37,5 +37,47 @@
   "components": [
     "土",
     "里"
+  ],
+  "lookalikes": [
+    {
+      "character": "堤",
+      "look": 0.731,
+      "mixup": 0.421,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1658
+    },
+    {
+      "character": "理",
+      "look": 0.86,
+      "mixup": 0.413,
+      "route": "visual",
+      "newspaperFrequency": 86
+    },
+    {
+      "character": "狸",
+      "look": 0.743,
+      "mixup": 0.209,
+      "route": "sharedPart",
+      "newspaperFrequency": 2498
+    },
+    {
+      "character": "哩",
+      "look": 0.788,
+      "mixup": 0.082,
+      "route": "sharedPart"
+    },
+    {
+      "character": "浬",
+      "look": 0.792,
+      "mixup": 0.081,
+      "route": "visual"
+    },
+    {
+      "character": "裡",
+      "look": 0.723,
+      "mixup": 0.075,
+      "route": "sharedPart"
+    }
   ]
 }

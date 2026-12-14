@@ -30,5 +30,51 @@
     "廾",
     "二",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "撮",
+      "look": 0.664,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1023
+    },
+    {
+      "character": "操",
+      "look": 0.689,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1016
+    },
+    {
+      "character": "撰",
+      "look": 0.598,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "散",
+      "look": 0.765,
+      "mixup": 0.138,
+      "route": "visual",
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 758
+    },
+    {
+      "character": "擦",
+      "look": 0.539,
+      "mixup": 0.135,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1485
+    }
   ]
 }

@@ -35,5 +35,36 @@
     "口",
     "木",
     "力"
+  ],
+  "lookalikes": [
+    {
+      "character": "菓",
+      "look": 0.67,
+      "mixup": 0.394,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1719
+    },
+    {
+      "character": "東",
+      "look": 0.745,
+      "mixup": 0.295,
+      "route": "visual",
+      "newspaperFrequency": 37
+    },
+    {
+      "character": "袈",
+      "look": 0.751,
+      "mixup": 0.116,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "駕",
+      "look": 0.612,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

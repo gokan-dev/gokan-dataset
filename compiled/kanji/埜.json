@@ -24,5 +24,27 @@
   "components": [
     "土",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "楚",
+      "look": 0.745,
+      "mixup": 0.115,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "禁",
+      "look": 0.757,
+      "mixup": 0.077,
+      "route": "visual",
+      "newspaperFrequency": 681
+    },
+    {
+      "character": "焚",
+      "look": 0.73,
+      "mixup": 0.076,
+      "route": "sharedPart"
+    }
   ]
 }

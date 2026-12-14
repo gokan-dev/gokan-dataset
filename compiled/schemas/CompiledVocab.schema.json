@@ -490,6 +490,80 @@
         ],
         "additionalProperties": false
       }
+    },
+    "lookalikes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "look": {
+            "type": "number"
+          },
+          "mixup": {
+            "type": "number"
+          },
+          "route": {
+            "type": "string",
+            "enum": [
+              "visual",
+              "identical",
+              "sharedPart",
+              "reading"
+            ]
+          },
+          "radicalOnly": {
+            "type": "boolean",
+            "const": true
+          },
+          "id": {
+            "type": "string"
+          },
+          "w": {
+            "type": "string"
+          },
+          "r": {
+            "type": "string"
+          },
+          "kanji": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "homophone": {
+            "type": "boolean",
+            "const": true
+          },
+          "closeReading": {
+            "type": "boolean",
+            "const": true
+          },
+          "synonyms": {
+            "type": "boolean",
+            "const": true
+          },
+          "samePos": {
+            "type": "boolean",
+            "const": true
+          },
+          "f": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "f",
+          "id",
+          "kanji",
+          "look",
+          "mixup",
+          "r",
+          "route",
+          "w"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [

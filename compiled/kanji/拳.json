@@ -31,5 +31,31 @@
     "丷",
     "大",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "挙",
+      "look": 0.828,
+      "mixup": 0.413,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 257
+    },
+    {
+      "character": "巻",
+      "look": 0.732,
+      "mixup": 0.384,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 944
+    },
+    {
+      "character": "券",
+      "look": 0.653,
+      "mixup": 0.358,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 583
+    }
   ]
 }

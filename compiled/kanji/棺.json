@@ -33,5 +33,46 @@
     "木",
     "宀",
     "｜"
+  ],
+  "lookalikes": [
+    {
+      "character": "柏",
+      "look": 0.735,
+      "mixup": 0.348,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1606
+    },
+    {
+      "character": "館",
+      "look": 0.704,
+      "mixup": 0.346,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 613
+    },
+    {
+      "character": "舘",
+      "look": 0.722,
+      "mixup": 0.337,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2281
+    },
+    {
+      "character": "柑",
+      "look": 0.688,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "梢",
+      "look": 0.768,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -25,5 +25,29 @@
     "米",
     "目",
     "凵"
+  ],
+  "lookalikes": [
+    {
+      "character": "齬",
+      "look": 0.855,
+      "mixup": 0.125,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "組",
+      "look": 0.573,
+      "mixup": 0.1,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 204
+    },
+    {
+      "character": "姐",
+      "look": 0.512,
+      "mixup": 0.094,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

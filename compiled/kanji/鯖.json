@@ -29,5 +29,85 @@
     "二",
     "亠",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "靖",
+      "look": 0.632,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1390
+    },
+    {
+      "character": "鮭",
+      "look": 0.868,
+      "mixup": 0.126,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "鮪",
+      "look": 0.848,
+      "mixup": 0.125,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鰭",
+      "look": 0.815,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鮎",
+      "look": 0.776,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2201
+    },
+    {
+      "character": "鯉",
+      "look": 0.779,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2369
+    },
+    {
+      "character": "錆",
+      "look": 0.731,
+      "mixup": 0.115,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "晴",
+      "look": 0.652,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1022
+    },
+    {
+      "character": "精",
+      "look": 0.62,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 752
+    },
+    {
+      "character": "請",
+      "look": 0.593,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 524
+    }
   ]
 }

@@ -33,5 +33,37 @@
     "馬",
     "丶",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "駅",
+      "look": 0.81,
+      "mixup": 0.479,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 724
+    },
+    {
+      "character": "駆",
+      "look": 0.799,
+      "mixup": 0.474,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1033
+    },
+    {
+      "character": "馴",
+      "look": 0.747,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "駁",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

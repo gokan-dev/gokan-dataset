@@ -27,5 +27,23 @@
     "辰",
     "日",
     "衣"
+  ],
+  "lookalikes": [
+    {
+      "character": "農",
+      "look": 0.85,
+      "mixup": 0.125,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 385
+    },
+    {
+      "character": "震",
+      "look": 0.662,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 893
+    }
   ]
 }

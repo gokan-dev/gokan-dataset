@@ -40,5 +40,70 @@
     "用",
     "丶",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "持",
+      "look": 0.772,
+      "mixup": 0.582,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 119
+    },
+    {
+      "character": "浦",
+      "look": 0.752,
+      "mixup": 0.575,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 977
+    },
+    {
+      "character": "補",
+      "look": 0.716,
+      "mixup": 0.57,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 332
+    },
+    {
+      "character": "舗",
+      "look": 0.666,
+      "mixup": 0.451,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1412
+    },
+    {
+      "character": "輔",
+      "look": 0.679,
+      "mixup": 0.374,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1898
+    },
+    {
+      "character": "哺",
+      "look": 0.751,
+      "mixup": 0.322,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2461
+    },
+    {
+      "character": "捗",
+      "look": 0.616,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鋪",
+      "look": 0.696,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

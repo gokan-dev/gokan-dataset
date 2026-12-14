@@ -23,5 +23,77 @@
     "口",
     "木",
     "五"
+  ],
+  "lookalikes": [
+    {
+      "character": "桔",
+      "look": 0.889,
+      "mixup": 0.128,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "桂",
+      "look": 0.795,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1651
+    },
+    {
+      "character": "柾",
+      "look": 0.774,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "椅",
+      "look": 0.759,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2245
+    },
+    {
+      "character": "悟",
+      "look": 0.729,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1411
+    },
+    {
+      "character": "棟",
+      "look": 0.751,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "椙",
+      "look": 0.756,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2437
+    },
+    {
+      "character": "語",
+      "look": 0.728,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 301
+    },
+    {
+      "character": "極",
+      "look": 0.745,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 460
+    }
   ]
 }

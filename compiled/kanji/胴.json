@@ -33,5 +33,23 @@
     "口",
     "冂",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "銅",
+      "look": 0.703,
+      "mixup": 0.383,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1505
+    },
+    {
+      "character": "桐",
+      "look": 0.692,
+      "mixup": 0.377,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1668
+    }
   ]
 }

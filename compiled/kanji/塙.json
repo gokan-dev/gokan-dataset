@@ -27,5 +27,48 @@
     "土",
     "亠",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "壕",
+      "look": 0.611,
+      "mixup": 0.408,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2273
+    },
+    {
+      "character": "稿",
+      "look": 0.781,
+      "mixup": 0.342,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1400
+    },
+    {
+      "character": "塩",
+      "look": 0.778,
+      "mixup": 0.339,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1148
+    },
+    {
+      "character": "縞",
+      "look": 0.746,
+      "mixup": 0.317,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2491
+    },
+    {
+      "character": "構",
+      "look": 0.678,
+      "mixup": 0.314,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 316
+    }
   ]
 }

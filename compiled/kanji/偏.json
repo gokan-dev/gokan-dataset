@@ -39,5 +39,30 @@
     "冊",
     "尸",
     "廾"
+  ],
+  "lookalikes": [
+    {
+      "character": "備",
+      "look": 0.783,
+      "mixup": 0.506,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 356
+    },
+    {
+      "character": "編",
+      "look": 0.714,
+      "mixup": 0.481,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 591
+    },
+    {
+      "character": "騙",
+      "look": 0.59,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

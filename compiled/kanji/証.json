@@ -34,5 +34,30 @@
     "一",
     "言",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "詔",
+      "look": 0.694,
+      "mixup": 0.444,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2239
+    },
+    {
+      "character": "註",
+      "look": 0.809,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鉦",
+      "look": 0.731,
+      "mixup": 0.115,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

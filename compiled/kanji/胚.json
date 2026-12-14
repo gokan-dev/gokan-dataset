@@ -27,5 +27,23 @@
     "一",
     "月",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "肺",
+      "look": 0.662,
+      "mixup": 0.402,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1387
+    },
+    {
+      "character": "肛",
+      "look": 0.767,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

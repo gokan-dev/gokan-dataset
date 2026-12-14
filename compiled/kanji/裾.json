@@ -29,5 +29,31 @@
     "十",
     "衤",
     "尸"
+  ],
+  "lookalikes": [
+    {
+      "character": "袴",
+      "look": 0.629,
+      "mixup": 0.412,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2175
+    },
+    {
+      "character": "据",
+      "look": 0.749,
+      "mixup": 0.34,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1468
+    },
+    {
+      "character": "鋸",
+      "look": 0.72,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

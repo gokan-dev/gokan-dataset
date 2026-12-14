@@ -28,5 +28,62 @@
     "川",
     "馬",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "駿",
+      "look": 0.675,
+      "mixup": 0.146,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1817
+    },
+    {
+      "character": "馳",
+      "look": 0.815,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "駒",
+      "look": 0.789,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1452
+    },
+    {
+      "character": "駈",
+      "look": 0.787,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "駆",
+      "look": 0.759,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1033
+    },
+    {
+      "character": "駄",
+      "look": 0.747,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1500
+    },
+    {
+      "character": "訓",
+      "look": 0.635,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1134
+    }
   ]
 }

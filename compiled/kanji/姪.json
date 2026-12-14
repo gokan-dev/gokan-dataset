@@ -30,5 +30,22 @@
     "女",
     "土",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "娃",
+      "look": 0.768,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "蛭",
+      "look": 0.71,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2434
+    }
   ]
 }

@@ -32,5 +32,40 @@
     "口",
     "宀",
     "｜"
+  ],
+  "lookalikes": [
+    {
+      "character": "宮",
+      "look": 0.85,
+      "mixup": 0.628,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 367
+    },
+    {
+      "character": "寛",
+      "look": 0.642,
+      "mixup": 0.606,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1377
+    },
+    {
+      "character": "宣",
+      "look": 0.747,
+      "mixup": 0.569,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 695
+    },
+    {
+      "character": "宜",
+      "look": 0.863,
+      "mixup": 0.452,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1766
+    }
   ]
 }

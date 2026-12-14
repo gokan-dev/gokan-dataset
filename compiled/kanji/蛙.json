@@ -24,5 +24,56 @@
   "components": [
     "虫",
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "蛭",
+      "look": 0.84,
+      "mixup": 0.124,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2434
+    },
+    {
+      "character": "虹",
+      "look": 0.789,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2110
+    },
+    {
+      "character": "娃",
+      "look": 0.714,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "桂",
+      "look": 0.789,
+      "mixup": 0.081,
+      "route": "visual",
+      "newspaperFrequency": 1651
+    },
+    {
+      "character": "畦",
+      "look": 0.784,
+      "mixup": 0.081,
+      "route": "visual"
+    },
+    {
+      "character": "珪",
+      "look": 0.729,
+      "mixup": 0.075,
+      "route": "sharedPart"
+    },
+    {
+      "character": "佳",
+      "look": 0.674,
+      "mixup": 0.07,
+      "route": "sharedPart",
+      "newspaperFrequency": 1643
+    }
   ]
 }

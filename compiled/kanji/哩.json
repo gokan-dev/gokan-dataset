@@ -23,5 +23,44 @@
   "components": [
     "口",
     "里"
+  ],
+  "lookalikes": [
+    {
+      "character": "裡",
+      "look": 0.738,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "狸",
+      "look": 0.727,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2498
+    },
+    {
+      "character": "浬",
+      "look": 0.723,
+      "mixup": 0.113,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "理",
+      "look": 0.727,
+      "mixup": 0.113,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 86
+    },
+    {
+      "character": "埋",
+      "look": 0.788,
+      "mixup": 0.082,
+      "route": "sharedPart",
+      "newspaperFrequency": 1110
+    }
   ]
 }

@@ -33,5 +33,21 @@
   "components": [
     "日",
     "耂"
+  ],
+  "lookalikes": [
+    {
+      "character": "肩",
+      "look": 0.745,
+      "mixup": 0.343,
+      "route": "visual",
+      "newspaperFrequency": 1215
+    },
+    {
+      "character": "眉",
+      "look": 0.75,
+      "mixup": 0.234,
+      "route": "visual",
+      "newspaperFrequency": 2177
+    }
   ]
 }

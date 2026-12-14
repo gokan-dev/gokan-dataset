@@ -34,5 +34,31 @@
     "言",
     "二",
     "丷"
+  ],
+  "lookalikes": [
+    {
+      "character": "許",
+      "look": 0.77,
+      "mixup": 0.585,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 720
+    },
+    {
+      "character": "計",
+      "look": 0.726,
+      "mixup": 0.559,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 228
+    },
+    {
+      "character": "詳",
+      "look": 0.78,
+      "mixup": 0.541,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1178
+    }
   ]
 }

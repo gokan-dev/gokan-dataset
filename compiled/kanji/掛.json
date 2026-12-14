@@ -48,5 +48,42 @@
     "土",
     "卜",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "掲",
+      "look": 0.613,
+      "mixup": 0.7,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 899
+    },
+    {
+      "character": "携",
+      "look": 0.596,
+      "mixup": 0.689,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1017
+    },
+    {
+      "character": "拐",
+      "look": 0.606,
+      "mixup": 0.563,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1498
+    },
+    {
+      "character": "摂",
+      "look": 0.739,
+      "mixup": 0.404,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1779
+    }
   ]
 }

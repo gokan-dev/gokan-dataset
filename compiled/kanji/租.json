@@ -32,5 +32,82 @@
     "一",
     "禾",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "粗",
+      "look": 0.906,
+      "mixup": 0.417,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1689
+    },
+    {
+      "character": "祖",
+      "look": 0.806,
+      "mixup": 0.389,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1226
+    },
+    {
+      "character": "狙",
+      "look": 0.774,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 745
+    },
+    {
+      "character": "程",
+      "look": 0.797,
+      "mixup": 0.377,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 514
+    },
+    {
+      "character": "組",
+      "look": 0.773,
+      "mixup": 0.376,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 204
+    },
+    {
+      "character": "阻",
+      "look": 0.697,
+      "mixup": 0.353,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1280
+    },
+    {
+      "character": "相",
+      "look": 0.841,
+      "mixup": 0.27,
+      "route": "visual",
+      "newspaperFrequency": 45
+    },
+    {
+      "character": "柚",
+      "look": 0.753,
+      "mixup": 0.208,
+      "route": "visual",
+      "newspaperFrequency": 2489
+    },
+    {
+      "character": "姐",
+      "look": 0.673,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "釉",
+      "look": 0.748,
+      "mixup": 0.076,
+      "route": "visual"
+    }
   ]
 }

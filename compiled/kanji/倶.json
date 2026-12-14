@@ -25,5 +25,49 @@
     "ハ",
     "目",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "供",
+      "look": 0.618,
+      "mixup": 0.494,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 313
+    },
+    {
+      "character": "俣",
+      "look": 0.819,
+      "mixup": 0.42,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1585
+    },
+    {
+      "character": "惧",
+      "look": 0.819,
+      "mixup": 0.388,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2097
+    },
+    {
+      "character": "仇",
+      "look": 0.512,
+      "mixup": 0.385,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2322
+    },
+    {
+      "character": "侯",
+      "look": 0.761,
+      "mixup": 0.33,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2363
+    }
   ]
 }

@@ -39,5 +39,33 @@
     "口",
     "ハ",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "東",
+      "look": 0.892,
+      "mixup": 0.457,
+      "route": "visual",
+      "newspaperFrequency": 37
+    },
+    {
+      "character": "衷",
+      "look": 0.785,
+      "mixup": 0.241,
+      "route": "visual",
+      "newspaperFrequency": 2229
+    },
+    {
+      "character": "吏",
+      "look": 0.801,
+      "mixup": 0.081,
+      "route": "visual"
+    },
+    {
+      "character": "茉",
+      "look": 0.788,
+      "mixup": 0.081,
+      "route": "visual"
+    }
   ]
 }

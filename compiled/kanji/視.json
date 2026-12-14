@@ -36,5 +36,45 @@
   "components": [
     "見",
     "礻"
+  ],
+  "lookalikes": [
+    {
+      "character": "祝",
+      "look": 0.826,
+      "mixup": 0.561,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1184
+    },
+    {
+      "character": "祖",
+      "look": 0.795,
+      "mixup": 0.534,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1226
+    },
+    {
+      "character": "禎",
+      "look": 0.739,
+      "mixup": 0.359,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2083
+    },
+    {
+      "character": "裸",
+      "look": 0.741,
+      "mixup": 0.267,
+      "route": "visual",
+      "newspaperFrequency": 1796
+    },
+    {
+      "character": "褐",
+      "look": 0.768,
+      "mixup": 0.24,
+      "route": "visual",
+      "newspaperFrequency": 2186
+    }
   ]
 }

@@ -32,5 +32,36 @@
     "目",
     "里",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "憧",
+      "look": 0.788,
+      "mixup": 0.359,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2259
+    },
+    {
+      "character": "鐘",
+      "look": 0.781,
+      "mixup": 0.259,
+      "route": "sharedPart",
+      "newspaperFrequency": 1681
+    },
+    {
+      "character": "暗",
+      "look": 0.775,
+      "mixup": 0.253,
+      "route": "visual",
+      "newspaperFrequency": 1040
+    },
+    {
+      "character": "撞",
+      "look": 0.787,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

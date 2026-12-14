@@ -35,5 +35,60 @@
     "扌",
     "又",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "抜",
+      "look": 0.854,
+      "mixup": 0.626,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 726
+    },
+    {
+      "character": "披",
+      "look": 0.803,
+      "mixup": 0.495,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1438
+    },
+    {
+      "character": "岐",
+      "look": 0.687,
+      "mixup": 0.456,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1428
+    },
+    {
+      "character": "枝",
+      "look": 0.738,
+      "mixup": 0.321,
+      "route": "sharedPart",
+      "newspaperFrequency": 1401
+    },
+    {
+      "character": "肢",
+      "look": 0.627,
+      "mixup": 0.194,
+      "route": "sharedPart",
+      "newspaperFrequency": 2289
+    },
+    {
+      "character": "伎",
+      "look": 0.684,
+      "mixup": 0.131,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "sharedMeaning": true
+    },
+    {
+      "character": "妓",
+      "look": 0.744,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }
