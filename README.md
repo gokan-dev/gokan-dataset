@@ -105,7 +105,7 @@ src/models/               TypeScript types mirroring the compiled shape
 
 [docs/JLPT_COVERAGE.md](docs/JLPT_COVERAGE.md) shows where every JLPT level comes from (id list, deck fill, hand-set, derived), every hand correction, and the JLPT entries no compiled word answers, grouped by why. Regenerated on every `bun run build:data`.
 
-[docs/LOOKALIKES.md](docs/LOOKALIKES.md) is the model behind `lookalikes` (the kanji and words that look like each other): how it is scored, every decision taken and the research behind each one, including what was deliberately left out.
+[docs/LOOKALIKES.md](docs/LOOKALIKES.md) is the model behind `lookalikes` (the kanji and words that look like each other): how it is scored, every decision taken and the research behind each one, including what was deliberately left out. [docs/lookalikes-benchmark.md](docs/lookalikes-benchmark.md) measures the shipped rule (`bun run benchmark:lookalikes`).
 
 For the grammar half specifically, three docs answer different questions:
 
@@ -207,6 +207,7 @@ The compiled output is a derivative work of several upstream sources, each with 
 |---|---|---|
 | [JMDict](https://www.edrdg.org/edrdg/licence.html) | Dictionary entries, glosses | CC BY-SA 4.0, attribution to EDRDG required |
 | [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project), [KRADFILE/RADKFILE](https://www.edrdg.org/krad/kradinf.html) | Kanji meanings, readings, strokes, grade, radical, book orders (`kanji.json`); components (`data/raw/kanji/`, as JSON from [jmdict-simplified](https://github.com/scriptin/jmdict-simplified) 3.6.2) | CC BY-SA 4.0, attribution to EDRDG required. KANJIDIC2's SKIP codes have commercial-use restrictions and are not used |
+| [KanjiVG](https://kanjivg.tagaini.net/) | Each kanji's strokes and parts, for its look-alikes (`lookalikes`, docs/LOOKALIKES.md; `data/raw/kanji/kanjivg-20260714.xml.gz`) | CC BY-SA 3.0, copyright Ulrich Apel, attribution required |
 | [Tatoeba](https://tatoeba.org/en/terms_of_use) | Example sentences | Per-sentence, mostly CC BY 2.0 FR |
 | [ppasupat/vocab-kanji](https://github.com/ppasupat/vocab-kanji) | KKLC step data | See that repository |
 | [JPDB](https://jpdb.io) | Frequency data | See their terms |

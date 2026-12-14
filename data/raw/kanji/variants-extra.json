@@ -1,0 +1,9 @@
+{
+  "about": "Variant forms (one character drawn two ways) that KANJIDIC2's resolvable references and Unihan's variant fields do not link, so the look-alike build would list them as two kanji (docs/LOOKALIKES.md, D14). Each pair says why it is one character.",
+  "pairs": [
+    {
+      "pair": "倶俱",
+      "why": "U+5036 倶 is the Japanese (JIS X 0208) form of U+4FF1 俱. KANJIDIC2 relates them only through a Nelson dictionary number, which D14 does not resolve, and Unihan gives them no variant field. Their stroke sequences are identical and their glyph score is 0.987, the highest of any pair."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Look-alikes: the "do not confuse with" model
 
-**Status: rule and scores settled (D9 to D13, 2026-12-14), not yet built.** Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
+**Status: built (D1 to D14, 2026-12-14) by `scripts/build-lookalikes.ts` and `src/lookalikes/`.** The field is documented in docs/SCHEMA.md ("Look-alikes"), the shipped rule's figures in docs/lookalikes-benchmark.md. Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
 
 This file records what `lookalikes` means, how it is computed, every decision taken about it and the evidence behind each one, so a consumer can judge the data and a maintainer can change it without undoing a reason they cannot see. Settle open questions here, in this file.
 
@@ -80,12 +80,15 @@ Known limits: a large phonetic family (険, 検, 験, 剣, 倹) exceeds the mutu
 
 ## Method
 
-1. KanjiVG supplies each kanji's stroke types and layout (to add to the source registry and README credits: CC BY-SA 3.0, Ulrich Apel).
-2. Score every kanji pair by stroke score and glyph score (D1, D9).
-3. Apply D9's rule: layout, the two thresholds, the shared-part route, the short-kanji check and the mutual top 3.
-4. Derive word pairs (D7).
-5. Write `lookalikes` on `kanji/{id}.json` and `vocab/{id}.json`: symmetric, sorted by score, absent when empty, each entry carrying what a page needs to draw it (the kanji's character, or the word's written form, reading and short gloss). Threshold and filter parameters live in one config the build reads.
-6. **Benchmark, before the threshold is fixed:** precision and recall at each candidate threshold against Yencken's published data, plus samples to judge by eye, since that data is incomplete (even expert raters agreed only weakly, κ = 0.34). The data is used offline for evaluation only and is not shipped: the White Rabbit expert flashcard pairs (245 kanji), the pooled native-speaker judgements (100 pivots) and the Kanji Tester learner error logs, all CC BY 3.0. The chosen threshold, with its precision and recall, is recorded here and in docs/SCHEMA.md.
+As built (`scripts/build-lookalikes.ts`, `src/lookalikes/`, every value in `src/lookalikes/config.ts`):
+
+1. **KanjiVG** (`data/raw/kanji/kanjivg-20260714.xml.gz`, CC BY-SA 3.0, Ulrich Apel) gives each kanji's stroke types, stroke paths, layout and top-level parts (`src/lookalikes/kanjivg.ts`). 3,125 of the 3,128 kanji have its data. 〇, 俠 and 蠟 have none and get no field.
+2. **Scores** (`similarity.ts`): the stroke score on base stroke types, with exact pruning by stroke count (D1, D2), and the glyph score (D9).
+3. **Routes** (`pairs.ts`): layout, the short-kanji check, then the first route a pair passes: identical, visual, shared part, reading (D9 to D12). Variant pairs are never listed (D14).
+4. **Scores on each pair:** `look` and `mixup` (D13).
+5. **Words** (`words.ts`): pairs one look-alike kanji apart, with their own `mixup` (D7, D14).
+6. **Output:** `lookalikes` on `kanji/{character}.json`, `kanji.json` and `vocab/{id}.json`. Each list is symmetric, sorted by `mixup`, and absent when empty.
+7. **Benchmark:** `bun run benchmark:lookalikes` measures the shipped rule against Yencken's published data and writes docs/lookalikes-benchmark.md. It is run by hand, and is not part of the build. Benchmarks 1 to 3 below explored the alternatives with an exploratory script that is not kept. Their figures are recorded here, and the shipped rule's are reproduced by the committed benchmark.
 
 ## Benchmark 1: stroke edit distance alone (2026-12-14)
 
@@ -220,7 +223,7 @@ Held-out AUC is about 0.6. Learners guess often, so no model separates their pic
 
 - **Shared meaning: 0.43.** The all-offers estimate is inflated, because adaptive mode re-offered what had fooled a learner and the task cues meaning. The non-adaptive estimate is used, and the literature supports a real but modest effect (the mixed error effect, D11).
 - **Shared reading: 0.8.** The task involves no sound, so the data cannot measure it. The literature puts sound-based errors at least as often as shape-based ones (76% against 46%, Liu et al. 2011), so it is set equal to the measured radical effect, a conservative reading of that evidence.
-- **Exposure.** A mix-up needs the learner to meet both kanji, and Kanji Tester never offered kanji outside the common jōyō set, so frequency could not be measured. The weighted sum is therefore multiplied by an exposure factor on the rarer member's newspaper frequency rank: 1 up to rank 1,000, falling log-linearly to 0.2 at rank 5,000 and beyond. The result is rescaled to 0 to 1 over the dataset.
+- **Exposure.** A mix-up needs the learner to meet both kanji, and Kanji Tester never offered kanji outside the common jōyō set, so frequency could not be measured. The weighted sum is therefore multiplied by an exposure factor on the rarer member's newspaper frequency rank: 1 up to rank 1,000, falling log-linearly to 0.2 at rank 5,000 and beyond. The result is divided by the largest value the weighted sum can take (all weights at their maximum), so `mixup` runs 0 to 1 and does not move when other pairs change. **Amended 2026-12-14** (D14): it first read "rescaled to 0 to 1 over the dataset", which ties every pair's score to the most extreme pair in the data.
 
 **Result.** The highest `mixup` pairs are classic learner confusions: 問 / 聞, 間 / 関, 違 / 遺, 退 / 逮, 個 / 価, 給 / 級 (キュウ), 感 / 患 (カン), 簡 / 管 (カン), 語 / 護 (ゴ) and 携 / 掲. The lowest are rare pairs (躍 / 擢, 芽 / 穿). Within a list, 検 ranks 権 (0.81), 険 and 験 ahead of 梗 and 鹸 (0.05 to 0.08). The highest `look` pairs, by contrast, are look-alikes a learner rarely meets, or variant forms. On learners, the top third by `mixup` was picked 6.9% of the time and the middle third 5.4%. The bottom third was never offered, because it is made of rare kanji.
 
@@ -228,9 +231,29 @@ Held-out AUC is about 0.6. Learners guess often, so no model separates their pic
 
 **Words** follow the same split. A word pair's `look` is its kanji pair's `look`. Its `mixup` uses the word's own reading closeness (homophone, or close kana), whether they are listed near-synonyms, whether they share a part of speech, and the word frequencies in place of the kanji ones. No learner data covers words, so those weights are judgement calls, set to match the kanji weights. Recorded when the build implements them.
 
+### D14. Variants, words' mixup, and what an entry embeds (2026-12-14)
+
+Settled while building:
+
+- **Variant forms are never listed.** The highest `look` pairs include one character drawn two ways (頬 / 頰, 繋 / 繫, 呑 / 吞, 檜 / 桧). There is nothing to tell apart, so they are excluded, from three places:
+  - **KANJIDIC2's variant cross-references,** resolved through the codes that name a single character (JIS X 0208, 0212, 0213, UCS). Its dictionary numbers (Nelson, De Roo, O'Neill...) are not used: 己, 已 and 巳 share a Nelson entry, and resolving through it would drop that classic pair.
+  - **Unihan's fields** `kJapaneseNewVariant`, `kJapaneseOldVariant`, `kZVariant` and `kSemanticVariant`. `kSpecializedSemanticVariant` is left out, because it links characters interchangeable only in some uses.
+  - **`data/raw/kanji/variants-extra.json`,** for a pair both sources miss, each with its reason. Today that is one pair, 倶 / 俱, with a glyph score of 0.987, the highest of any pair. A "drawn almost the same" threshold was considered and rejected: the next pair down, 井 / 丼 (0.96), is two kanji worth telling apart.
+
+  In all, 3,597 variant pairs are excluded.
+- **Words' mixup: judgement calls,** because no learner data covers words. A word pair keeps its kanji pair's visual terms (glyph 1.2, stroke 0.9, radical-only 0.78), and replaces the kanji's reading and meaning terms with the words' own:
+  - a homophone 0.8, set equal to the kanji reading weight; a close reading (kana edit distance at most a third of the longer reading) 0.4, half of that;
+  - listed near-synonyms 0.43, the kanji meaning weight;
+  - a shared part of speech 0.3. Word substitutions keep the target's part of speech (Fay & Cutler 1977), and this weight is set below the others because 93% of word pairs share one, so it separates little.
+
+  The exposure factor runs on the rarer word's frequency rank: 1 up to rank 5,000, down to 0.2 at rank 50,000. The sum is divided by its largest possible value. A word learned in kana (`usuallyKana`) is not paired, since it is not read in kanji.
+- **English-derived inputs.** A shared KANJIDIC2 meaning label and listed near-synonyms come from English. They weigh only in `mixup` and are flagged on the entry (`sharedMeaning`, `synonyms`), so the field stays core data (docs/MULTILINGUAL.md). Everything else is language-neutral.
+- **What an entry embeds.** A kanji entry carries the character, and a word entry the other word's written form and reading, so a page can draw a list without fetching another file. Neither carries a gloss, which amends the payload decision recorded on gokan-dataset#76: a gloss is English text, and belongs in the text layer (docs/MULTILINGUAL.md, principle 2). A page that shows glosses takes them from each word's text file.
+
 ## Open questions
 
-- A curated layer (D5) for D9's known limits: large phonetic families such as 険 / 検, and the few wrong identical-sequence pairs.
+- A curated layer (D5) for the few wrong pairs that remain, such as identical stroke sequences in different shapes (味 / 果, 仕 / 丘, 反 / 友).
+- Fitting D13's judgement calls (shared reading, meaning, frequency) on learner data that can measure them. Kanji Tester cannot, because its task involves no sound and only common kanji. Mix-ups recorded by the apps, if they were ever collected across learners, could.
 - Swapped compounds as a separate field (D8).
 
 ## References
