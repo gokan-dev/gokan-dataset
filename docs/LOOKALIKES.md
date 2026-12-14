@@ -1,6 +1,6 @@
 # Look-alikes: the "do not confuse with" model
 
-**Status: rule settled by three benchmarks (D9 to D12, 2026-12-14), pair score open, not yet built.** Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
+**Status: rule and scores settled (D9 to D13, 2026-12-14), not yet built.** Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
 
 This file records what `lookalikes` means, how it is computed, every decision taken about it and the evidence behind each one, so a consumer can judge the data and a maintainer can change it without undoing a reason they cannot see. Settle open questions here, in this file.
 
@@ -193,8 +193,40 @@ From the result above:
 
 **Still open for the build:**
 
-- **The pair score.** A pair's score is the mean of its stroke and glyph scores, which ranks reading-route pairs with weak stroke scores last (粋 / 酔 0.39), although the literature puts a shared reading among the strongest causes of confusion. How the score combines looks, reading, meaning and frequency is to be settled when the build stage is written, and recorded here.
+- **The pair score:** settled by D13 (two scores, `look` and `mixup`).
 - **Kanji outside the jōyō set** are scored by the same rule. Only the evaluation data is jōyō-only.
+
+### D13. Two scores on every pair: `look` and `mixup` (2026-12-14)
+
+Looking alike and being mixed up are different, and both are valid. The radical-only pairs show it: raters judging looks found them less alike (78% confirmed against 96%), while learners picked them more often (8.6% against 6.9%). So every pair carries two scores:
+
+- **`look`**: how alike the two look, from the stroke and glyph scores. It explains why the pair is listed, and is checked against native raters' judgements of looks.
+- **`mixup`**: how likely a learner is to confuse them. Apps rank and filter on this one. It is checked against learner errors and, where those cannot measure, the literature.
+
+Membership does not change: a pair enters only through D9 to D12's visual routes, so every entry looks alike to some degree, and `mixup` decides which matter.
+
+**How `mixup` is computed.** A logistic regression on the 28,271 Kanji Tester offers one kanji away from the answer (631 picks) measures what that data can:
+
+| feature | odds ratio, all offers | odds ratio, non-adaptive | used |
+|---|---|---|---|
+| glyph score (per unit) | 3.83 | 3.01 | fitted: 1.2 |
+| stroke score (per unit) | 2.02 | 3.13 | fitted: 0.9 |
+| shares only its radical | 2.14 | 2.21 | fitted: 0.78 |
+| shared meaning (KANJIDIC label) | 4.91 | 1.54 (not significant) | judgement: 0.43, the non-adaptive estimate |
+| shared on reading | 0.89 | 1.09 | judgement: 0.8 |
+| offered option rarer than the answer (per 10x) | 0.94 | 0.92 | not used, see exposure |
+
+Held-out AUC is about 0.6. Learners guess often, so no model separates their picks sharply, and the extra features add little beyond looks on this data. The judgement calls and their grounds:
+
+- **Shared meaning: 0.43.** The all-offers estimate is inflated, because adaptive mode re-offered what had fooled a learner and the task cues meaning. The non-adaptive estimate is used, and the literature supports a real but modest effect (the mixed error effect, D11).
+- **Shared reading: 0.8.** The task involves no sound, so the data cannot measure it. The literature puts sound-based errors at least as often as shape-based ones (76% against 46%, Liu et al. 2011), so it is set equal to the measured radical effect, a conservative reading of that evidence.
+- **Exposure.** A mix-up needs the learner to meet both kanji, and Kanji Tester never offered kanji outside the common jōyō set, so frequency could not be measured. The weighted sum is therefore multiplied by an exposure factor on the rarer member's newspaper frequency rank: 1 up to rank 1,000, falling log-linearly to 0.2 at rank 5,000 and beyond. The result is rescaled to 0 to 1 over the dataset.
+
+**Result.** The highest `mixup` pairs are classic learner confusions: 問 / 聞, 間 / 関, 違 / 遺, 退 / 逮, 個 / 価, 給 / 級 (キュウ), 感 / 患 (カン), 簡 / 管 (カン), 語 / 護 (ゴ) and 携 / 掲. The lowest are rare pairs (躍 / 擢, 芽 / 穿). Within a list, 検 ranks 権 (0.81), 険 and 験 ahead of 梗 and 鹸 (0.05 to 0.08). The highest `look` pairs, by contrast, are look-alikes a learner rarely meets, or variant forms. On learners, the top third by `mixup` was picked 6.9% of the time and the middle third 5.4%. The bottom third was never offered, because it is made of rare kanji.
+
+**Found on the way: variant forms.** The highest `look` pairs include variant forms of one kanji (倶 / 俱, 繋 / 繫, 呑 / 吞, 頬 / 頰). They are one character, not two to tell apart, and are to be left out using Unihan's variant fields, which the dataset already sources.
+
+**Words** follow the same split. A word pair's `look` is its kanji pair's `look`. Its `mixup` uses the word's own reading closeness (homophone, or close kana), whether they are listed near-synonyms, whether they share a part of speech, and the word frequencies in place of the kanji ones. No learner data covers words, so those weights are judgement calls, set to match the kanji weights. Recorded when the build implements them.
 
 ## Open questions
 
