@@ -1,6 +1,6 @@
 # Look-alikes: the "do not confuse with" model
 
-**Status: in benchmark 3 (2026-12-14). D10 and D11 decided, the shared-part rule open, not yet built.** Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
+**Status: rule settled by three benchmarks (D9 to D12, 2026-12-14), pair score open, not yet built.** Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
 
 This file records what `lookalikes` means, how it is computed, every decision taken about it and the evidence behind each one, so a consumer can judge the data and a maintainer can change it without undoing a reason they cannot see. Settle open questions here, in this file.
 
@@ -149,7 +149,7 @@ A look-alike pair's usefulness to a learner depends on more than looks. The evid
 
 So each pair carries: whether the two share an on or kun reading (kanji), or how close their readings are (words); whether they share a meaning (a KANJIDIC label, or listed near-synonyms); whether they share a part of speech; and both items' frequency rank and JLPT level. A shared reading also admits a pair with weaker looks (benchmark 3's reading route).
 
-## Benchmark 3: no cap, routes judged per pair, axes on learners (2026-12-14, in progress)
+## Benchmark 3: no cap, routes judged per pair, axes on learners (2026-12-14)
 
 **Established:**
 
@@ -159,17 +159,46 @@ So each pair carries: whether the two share an on or kun reading (kanji), or how
 - **Raters judged looks independently of sound:** they confirmed 46% of judged pairs sharing an on reading and 45% of those not sharing one.
 - **Words:** under the visual, shared-part and reading routes, 985 to 1,243 word pairs. 4% are homophones (意志 / 意思, 高級 / 高給), 7% have close readings (開ける / 聞ける, 限界 / 眼界), 3% are listed near-synonyms (連絡 / 連結), 93% share a part of speech, 48% have a member among the 5,000 most frequent words, and 15% have both outside the 20,000 most frequent (mostly fish names: 鯉 / 鮭).
 
-**Not yet solved: a large shared radical inflates both scores.** A pair sharing a big radical (木, 糸, 魚, 金) passes the visual route even when the parts that tell them apart look nothing alike: 棟 lists 株, 根 and 模, and 鯉 lists eight fish. Two tests of whether the differing parts look alike both failed:
+**A large shared radical: tested, and kept with a flag.** A pair sharing a big radical (木, 糸, 魚, 金) passes the visual route even when the parts that tell them apart look little alike: 棟 lists 株, 根 and 模, and 鯉 lists eight fish. Three ways to test whether the differing parts look alike were tried, and none worked:
 
 - their stroke-type sequences are too coarse at a part's size (東 and 朱 share most stroke kinds);
-- their rendered images correlate highly whatever they are, because two parts drawn in the same place overlap (the shared-part route grew to 13,118 pairs).
+- their rendered images correlate highly whatever they are, because two parts drawn in the same place overlap (the shared-part route grew to 13,118 pairs);
+- Schuhmacher's component transport distance (kanjistat.data's precomputed `dct`, 2,136 jōyō kanji, CC BY-SA 4.0) rates them as close as true look-alikes: 林 / 株 0.047 and 棟 / 練 0.051, against 険 / 検 0.088 (0 is identical, 0.25 the cap).
 
-Comparing the differing parts needs each one normalized to its own box before comparison, which is the component-level matching that Schuhmacher's distance performs. Until that is in place, the shared-part route and the radical rule are not settled, and D9's thresholds stay provisional.
+On its own, Schuhmacher's distance also measured worse than our rule at the same recall. At `dct` ≤ 0.09 (19.1% recall), 79% of judged pairs were confirmed and learners picked them 4.4% of the time. Our visual route (18.2% recall) scored 88% and 7.6%. As a third filter it raised precision to 90 to 94% but halved recall, and it gives 人 / 入 its cap (0.25), the few-stroke weakness its own documentation names. It is not adopted, which also keeps an external precomputed input out of the build.
+
+The assumption that radical-only pairs are not confused was then tested directly, and the data does not support it:
+
+| visual-route pairs | pairs | raters confirmed (looks only) | learners picked |
+|---|---|---|---|
+| no shared part | 411 | 96% (24 / 25) | 6.9% (21 / 303) |
+| sharing a non-radical part | 277 | 100% (5 / 5) | 9.7% (3 / 31) |
+| sharing only their radical | 1,081 | 78% (21 / 27) | 8.6% (14 / 163) |
+
+Over every similar pair learners were offered, sharing only a radical tripled the pick rate (6.0%, 89 / 1,485, against 2.0%, 298 / 14,587, with no shared part). Native raters judge these pairs less alike, but learners confuse them more. A plausible reason is that the radical carries the meaning category, and Kanji Tester cues by meaning. Either way, they are real mix-ups, not noise.
+
+### D12. Radical-only pairs are kept and flagged, and the shared-part route admits non-radical parts only (2026-12-14)
+
+From the result above:
+
+- A visual-route pair whose only shared part is the radical is **kept and flagged**, so an app can leave it out.
+- The shared-part route admits a pair only when the shared part is **not** the radical and covers at least half of each kanji's strokes, with a glyph score of at least 0.75. This is the phonetic family case, such as 険 / 検 and 講 / 購.
+
+**The measured result** (visual + identical + shared non-radical part + reading):
+
+- **Volume:** 3,156 kanji pairs. 65.7% of kanji have a list, with a median of 2 entries, a 90th percentile of 6 and a maximum of 23.
+- **Quality:** recall 22.3%. 87% of judged pairs were confirmed by raters, and learners picked kept pairs 6.6% of the time.
+- **Routes:** 1,737 visual, 32 identical, 528 shared part and 859 reading. 1,538 pairs are flagged radical-only.
+- **Words:** 792 word pairs, of which 4% are homophones and 8% have close readings.
+
+**Still open for the build:**
+
+- **The pair score.** A pair's score is the mean of its stroke and glyph scores, which ranks reading-route pairs with weak stroke scores last (粋 / 酔 0.39), although the literature puts a shared reading among the strongest causes of confusion. How the score combines looks, reading, meaning and frequency is to be settled when the build stage is written, and recorded here.
+- **Kanji outside the jōyō set** are scored by the same rule. Only the evaluation data is jōyō-only.
 
 ## Open questions
 
 - A curated layer (D5) for D9's known limits: large phonetic families such as 険 / 検, and the few wrong identical-sequence pairs.
-- Whether Schuhmacher's component transport distance, which models shape and position directly, would replace the two-signal rule. It is slow (up to seconds per pair), but the two-signal candidates are few enough to score.
 - Swapped compounds as a separate field (D8).
 
 ## References
