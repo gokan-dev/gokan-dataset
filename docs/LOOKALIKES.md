@@ -1,6 +1,6 @@
 # Look-alikes: the "do not confuse with" model
 
-**Status: scoring rule decided 2026-12-14 after two benchmarks (D9), not yet built.** Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
+**Status: in benchmark 3 (2026-12-14). D10 and D11 decided, the shared-part rule open, not yet built.** Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
 
 This file records what `lookalikes` means, how it is computed, every decision taken about it and the evidence behind each one, so a consumer can judge the data and a maintainer can change it without undoing a reason they cannot see. Settle open questions here, in this file.
 
@@ -64,6 +64,8 @@ Compounds with their two kanji in reverse order (会社 "company" / 社会 "soci
 So the mechanism is plausible but the confusion is not measured, and listing these pairs would also mix a second relation into a field that means "looks alike". Revisit as a separate field (for example `transposed`) once there is direct evidence, or a measurement of our own.
 
 ### D9. The scoring rule, from benchmark 2 (2026-12-14)
+
+**Partly superseded:** its mutual top 3 is replaced by D10 (no count cap), and its shared-part route is being reworked in benchmark 3.
 
 Chosen with the maintainer from the configurations measured in benchmark 2 (the "broad" one). Two kanji are look-alikes when they pass the layout check (the same top-level structure, a single-block kanji matching any) and either:
 
@@ -131,6 +133,38 @@ Chosen with the maintainer after benchmark 1: add an independent measure that se
 | broad: strict plus shared parts (glyph ≥ 0.8) | 1,887 | 66.4% | 18.2% | 91% | 38% | 7.8% | 505 |
 
 Both proposed configurations keep lists short (a mean of 1.6 to 1.8, at most 3), and their pairs are picked by Kanji Tester learners 3.6 times as often as an average one-kanji-apart option. The choice between them is how much volume the shared-part route is worth.
+
+## D10. No count cap in the data: every pair is judged on its own (2026-12-14)
+
+Supersedes D9's mutual top 3. That rule kept a pair only when each kanji was among the other's 3 closest, which is a count cap. It contradicts D6, and it dropped true look-alikes for the sole reason that a kanji had many: 検 has 14 candidates above the thresholds, and 険 came 5th. The dataset is exhaustive: a pair is listed when it passes a quality rule judged on that pair alone, never on its rank. Limiting how many to show is the consuming app's choice, made on metadata each entry carries (its scores, the route that admitted it, its rank in each list, both items' frequency). Removing the cap also exposed that the shared-part route was too loose (benchmark 3).
+
+## D11. Reading, meaning, part of speech and frequency are recorded on every pair (2026-12-14)
+
+A look-alike pair's usefulness to a learner depends on more than looks. The evidence, checked at the source:
+
+- **A shared or close reading: strong.** In 4,100 erroneous Chinese words, 76% of wrong characters were phonologically similar to the right one, 46% visually similar and 29% both (Liu et al., ACM TALIP 2011). Japanese kanji writing errors are mostly sound-based in adult natives, and 60% sound-based, 44% shape-based and 30% meaning-based in a mixed sample of Japanese students and Australian learners. Liu & Lin (ACL 2008) call characters "similar in both pronunciation and internal structure" the most confusing to new learners. A phonetic family such as 険 検 験 剣 倹 (all ケン) is exactly that case. Caveat: these are writing errors, and native readers recognising kanji words rely more on visual than phonological information (Japanese Journal of Psychology, J-STAGE), so reading confusions may lean more on looks.
+- **A close meaning: indirect.** In speech, word substitutions related in both form and meaning occur above chance, the "mixed error effect" (Dell & Reich 1981; Nooteboom & Quené 2008). That is native speech production, not L2 reading. Laufer's synform research explains learners' confusion of similar forms by insecure knowledge, and does not show that semantic similarity itself increases it.
+- **Fitting the same context: through grammar.** Word substitutions keep the target's part of speech, "one of the strongest characteristics" of these errors (Fay & Cutler 1977, as cited by Cutler 1979), while malapropisms are typically unrelated in meaning.
+- **Frequency: a rare item matters next to a frequent one.** A word with a higher-frequency orthographic neighbour is recognised more slowly (Grainger et al. 1989, measured in response times, not errors). Yencken's confusion model makes confusion likeliest when the target is rare and its neighbour frequent (COLING 2008, section 4.2), and a reanalysis of Fay & Cutler's malapropisms finds more of them among high-frequency words with many similar words. A pair of two rare items is of little use. That its error has few consequences is a judgement call, not a finding.
+
+So each pair carries: whether the two share an on or kun reading (kanji), or how close their readings are (words); whether they share a meaning (a KANJIDIC label, or listed near-synonyms); whether they share a part of speech; and both items' frequency rank and JLPT level. A shared reading also admits a pair with weaker looks (benchmark 3's reading route).
+
+## Benchmark 3: no cap, routes judged per pair, axes on learners (2026-12-14, in progress)
+
+**Established:**
+
+- **Visual route alone, no cap:** 1,769 pairs, 48.6% of kanji with a list, a 90th percentile of 5 entries and a maximum of 14, with 88% of judged pairs confirmed by raters. This is a sound exhaustive core.
+- **Reading route:** admits pairs sharing an on reading whose glyph score is at least 0.7 and whose stroke score is at least 0.6 or which share a part, for example 粋 / 酔 (スイ) and 験 / 検 / 険 (ケン).
+- **Learner data cannot test the reading or frequency axes.** Kanji Tester's form questions show a meaning and ask for the written form, so sound plays no part. A shared reading changed nothing (look-alikes sharing an on reading: 1 pick in 95 offers), while a shared meaning raised the pick rate of non-look-alike options from 2.1% to 15.0% (9 of 60 offers), largely because that task cues meaning. Its options never include kanji outside the 2,000 most frequent. The reading and frequency weights therefore rest on the literature above, as judgement calls.
+- **Raters judged looks independently of sound:** they confirmed 46% of judged pairs sharing an on reading and 45% of those not sharing one.
+- **Words:** under the visual, shared-part and reading routes, 985 to 1,243 word pairs. 4% are homophones (意志 / 意思, 高級 / 高給), 7% have close readings (開ける / 聞ける, 限界 / 眼界), 3% are listed near-synonyms (連絡 / 連結), 93% share a part of speech, 48% have a member among the 5,000 most frequent words, and 15% have both outside the 20,000 most frequent (mostly fish names: 鯉 / 鮭).
+
+**Not yet solved: a large shared radical inflates both scores.** A pair sharing a big radical (木, 糸, 魚, 金) passes the visual route even when the parts that tell them apart look nothing alike: 棟 lists 株, 根 and 模, and 鯉 lists eight fish. Two tests of whether the differing parts look alike both failed:
+
+- their stroke-type sequences are too coarse at a part's size (東 and 朱 share most stroke kinds);
+- their rendered images correlate highly whatever they are, because two parts drawn in the same place overlap (the shared-part route grew to 13,118 pairs).
+
+Comparing the differing parts needs each one normalized to its own box before comparison, which is the component-level matching that Schuhmacher's distance performs. Until that is in place, the shared-part route and the radical rule are not settled, and D9's thresholds stay provisional.
 
 ## Open questions
 
