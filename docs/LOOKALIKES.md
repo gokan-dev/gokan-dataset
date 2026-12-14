@@ -1,6 +1,6 @@
 # Look-alikes: the "do not confuse with" model
 
-**Status: design decided 2026-12-14, not yet built.** The threshold is set after a first benchmark (see Method, step 6). Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
+**Status: scoring rule decided 2026-12-14 after two benchmarks (D9), not yet built.** Issue: gokan-dataset#76. Display in the apps: gokan-srs#338 (umbrella gokan-srs#339).
 
 This file records what `lookalikes` means, how it is computed, every decision taken about it and the evidence behind each one, so a consumer can judge the data and a maintainer can change it without undoing a reason they cannot see. Settle open questions here, in this file.
 
@@ -63,19 +63,79 @@ Compounds with their two kanji in reverse order (会社 "company" / 社会 "soci
 
 So the mechanism is plausible but the confusion is not measured, and listing these pairs would also mix a second relation into a field that means "looks alike". Revisit as a separate field (for example `transposed`) once there is direct evidence, or a measurement of our own.
 
+### D9. The scoring rule, from benchmark 2 (2026-12-14)
+
+Chosen with the maintainer from the configurations measured in benchmark 2 (the "broad" one). Two kanji are look-alikes when they pass the layout check (the same top-level structure, a single-block kanji matching any) and either:
+
+- their stroke score (stroke edit distance over KanjiVG base stroke types, normalized) is at least 0.75 **and** their glyph score (correlation of the blurred rendered strokes) is at least 0.7, lowered to 0.5 when the two stroke sequences are identical; or
+- they share a part in the same position, with the same number of parts, and their glyph score is at least 0.8.
+
+Kanji of 3 strokes or fewer also need identical stroke sequences. Of the candidates, a pair is kept only when each kanji is among the other's 3 closest, ranked by the mean of the two scores. A pair's `score` is that mean.
+
+This supersedes D2's "stroke edit distance as the base score" as the whole rule: the stroke score stays, but on its own it was not precise enough (benchmark 1). D3's part-by-part alignment was dropped because it measured no better. Measured result: 1,887 kanji pairs, 66% of kanji with a list of 1 to 3 (mean 1.8), 91% of judged pairs confirmed by native raters, learners picking them 3.6 times as often as an average one-kanji-apart option, and 505 word pairs.
+
+Known limits: a large phonetic family (険, 検, 験, 剣, 倹) exceeds the mutual top 3, so 険 / 検 is not listed. A few identical-sequence pairs are wrong (味 / 果, 仕 / 丘, 反 / 友). Both are candidates for a later curated layer (D5).
+
 ## Method
 
 1. KanjiVG supplies each kanji's stroke types and layout (to add to the source registry and README credits: CC BY-SA 3.0, Ulrich Apel).
-2. Score every kanji pair (D1, D2), pruned exactly by stroke count.
-3. Apply the filters (D3) and the absolute threshold (D4).
+2. Score every kanji pair by stroke score and glyph score (D1, D9).
+3. Apply D9's rule: layout, the two thresholds, the shared-part route, the short-kanji check and the mutual top 3.
 4. Derive word pairs (D7).
 5. Write `lookalikes` on `kanji/{id}.json` and `vocab/{id}.json`: symmetric, sorted by score, absent when empty, each entry carrying what a page needs to draw it (the kanji's character, or the word's written form, reading and short gloss). Threshold and filter parameters live in one config the build reads.
 6. **Benchmark, before the threshold is fixed:** precision and recall at each candidate threshold against Yencken's published data, plus samples to judge by eye, since that data is incomplete (even expert raters agreed only weakly, κ = 0.34). The data is used offline for evaluation only and is not shipped: the White Rabbit expert flashcard pairs (245 kanji), the pooled native-speaker judgements (100 pivots) and the Kanji Tester learner error logs, all CC BY 3.0. The chosen threshold, with its precision and recall, is recorded here and in docs/SCHEMA.md.
 
+## Benchmark 1: stroke edit distance alone (2026-12-14)
+
+Run on KanjiVG r20260714 (3,125 of the 3,128 kanji, missing 〇, 俠 and 蠟), all 4.9 million pairs in about 10 seconds. Measured against 561 gold pairs (the expert flashcards and the native-speaker pool picks), the 557 pool pairs the raters judged, and 28,271 Kanji Tester offers where a wrong option was one kanji away from the answer (learners picked such an option 2.2% of the time overall).
+
+**The reimplementation is faithful.** On 19,450 pairs from Yencken's published jōyō neighbour lists, 89% of our scores (KanjiVG's full stroke types) are within 0.05 of his.
+
+Representative configurations. "Pool precision" is the share of kept pairs, among those the raters judged, that they picked as confusable. "Learner pick rate" is how often Kanji Tester learners picked one kanji of a kept pair when the other was the answer.
+
+| configuration | pairs | kanji with a list | recall | pool precision | learner pick rate |
+|---|---|---|---|---|---|
+| raw score, T = 0.7 | 8,799 | 86.9% | 35.1% | 64% | 4.1% |
+| layout + short + mutual top 3, T = 0.75 | 1,977 | 60.0% | 20.5% | 70% | 5.6% |
+| the same, parts aligned, T = 0.75 | 1,768 | 54.2% | 18.2% | 73% | 5.8% |
+| the same, parts aligned, T = 0.85 | 299 | 14.2% | 6.1% | 87% | 4.7% |
+
+What it shows:
+
+- **The signal is real.** Kept pairs are picked by learners 2.5 times as often as an average one-kanji-apart option, and the D3 filters raise precision and the pick rate while cutting volume by three quarters.
+- **It is not good enough on its own.** At thresholds that keep the classic pairs, more than half of all kanji get a list, and about one kept pair in four was judged not confusable by the raters. Two systematic errors:
+  - **False look-alikes:** pairs with the same kinds of strokes in different shapes, such as 詩 / 博, 中 / 口, 骨 / 胃 and 作 / 任.
+  - **Missed families:** kanji sharing a large component whose differing part is drawn with different strokes, such as 険 / 検, 粋 / 酔, 輸 / 論, 券 / 巻, 崇 / 祟 and 右 / 石. This is the "same structure, one shared component" case that Yeh & Li (2002) found the most similar of all.
+- **Aligning strokes part by part (left part against left part) did not help** (D3's planned refinement): its precision is within noise of the plain score. This replicates Yencken's finding that tree edit and stroke edit distance perform alike.
+- **The layout check needed one correction:** KanjiVG marks some simple kanji as one block and their twin as top-bottom (午 / 牛, 天 / 夫). A kanji marked as one block is now compatible with any layout.
+- **The rater data cannot measure sparsity.** Every one of the 312 published pool answers picks at least one look-alike, and the flashcards give every kanji a neighbour by their format. How many kanji should have no list is therefore not measured by either source.
+
+So, per D5, the algorithm alone does not meet the bar this model sets.
+
+## Benchmark 2: a second, shape-aware signal (2026-12-14)
+
+Chosen with the maintainer after benchmark 1: add an independent measure that sees where strokes are, keep a pair only when both measures agree, and admit "same structure, one shared part" pairs (Yeh & Li's most similar case) through their own route. Still no hand curation.
+
+**The glyph score.** Each kanji is drawn from its KanjiVG strokes on a 32 x 32 grid, blurred (σ 1.2 px) and compared by correlation, for all 4.9 million pairs in 5 seconds. Rendered-image distance is Yencken's L1 metric in another form: "noisy for low-to-medium similarity pairs, but very useful in distinguishing near neighbours" (COLING 2008, section 3.1.2). Its medians: 0.53 for random pairs, 0.71 for gold pairs, 0.71 for pool pairs the raters picked, 0.54 for pool pairs they did not pick. So it separates what the raters accepted from what they rejected, which the stroke score alone did poorly.
+
+**Agreement.** Requiring both measures to agree (stroke score at least 0.75 and glyph score at least 0.7) raises pool precision from 70% to 93% and the learner pick rate from 5.6% to 7.3%, while the share of kanji with a list falls from 60% to 46%. It also removes the false look-alikes benchmark 1 found (詩 / 博, 断 / 粋, 中 / 口).
+
+**Identical stroke sequences.** 42 pairs share an identical stroke sequence. About half are true look-alikes, but KanjiVG draws them in different proportions, so their glyph score is low (人 / 入 0.68, 日 / 曰 0.53, 午 / 牛 0.53). The rest are not look-alikes (八 / 人 0.18, 申 / 叶 0.34, 味 / 果 0.52). For these pairs only, the glyph threshold is 0.5. This keeps 人 / 入, 日 / 曰 and 午 / 牛, and lets a few wrong pairs through (味 / 果, 仕 / 丘, 反 / 友).
+
+**Shared parts.** 97,268 pairs share a part in the same position. Admitting them with a glyph score of at least 0.8 recovers 券 / 巻, 概 / 慨 and 緑 / 縁 at 91% pool precision. 険 / 検 is still missed: its family (剣, 験, 倹...) is larger than the mutual top 3.
+
+| configuration | pairs | kanji with a list | recall | pool precision | pivot precision | learner pick rate | word pairs |
+|---|---|---|---|---|---|---|---|
+| benchmark 1, filtered stroke score, T = 0.75 | 1,977 | 60.0% | 20.5% | 70% | 27% | 5.6% | 641 |
+| strict: both signals, identical sequences, mutual top 3 | 1,164 | 46.0% | 15.5% | 93% | 43% | 8.0% | 363 |
+| broad: strict plus shared parts (glyph ≥ 0.8) | 1,887 | 66.4% | 18.2% | 91% | 38% | 7.8% | 505 |
+
+Both proposed configurations keep lists short (a mean of 1.6 to 1.8, at most 3), and their pairs are picked by Kanji Tester learners 3.6 times as often as an average one-kanji-apart option. The choice between them is how much volume the shared-part route is worth.
+
 ## Open questions
 
-- The benchmark's result: threshold, which D3 filters stay, whether a curated layer is needed (D5).
-- Whether tree edit distance over KanjiVG's component tree, equal to stroke edit in Yencken's tests and tunable through edit weights, does better on our data.
+- A curated layer (D5) for D9's known limits: large phonetic families such as 険 / 検, and the few wrong identical-sequence pairs.
+- Whether Schuhmacher's component transport distance, which models shape and position directly, would replace the two-signal rule. It is slow (up to seconds per pair), but the two-signal candidates are few enough to score.
 - Swapped compounds as a separate field (D8).
 
 ## References
