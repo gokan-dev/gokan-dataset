@@ -26,5 +26,39 @@
     "ハ",
     "｜",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "榛",
+      "look": 0.675,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2205
+    },
+    {
+      "character": "枕",
+      "look": 0.529,
+      "mixup": 0.133,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2084
+    },
+    {
+      "character": "塡",
+      "look": 0.773,
+      "mixup": 0.118,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "填",
+      "look": 0.709,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

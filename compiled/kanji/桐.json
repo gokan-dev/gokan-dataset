@@ -33,5 +33,89 @@
     "木",
     "冂",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "棟",
+      "look": 0.663,
+      "mixup": 0.544,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "樋",
+      "look": 0.654,
+      "mixup": 0.512,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1814
+    },
+    {
+      "character": "桃",
+      "look": 0.566,
+      "mixup": 0.488,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1784
+    },
+    {
+      "character": "桶",
+      "look": 0.656,
+      "mixup": 0.441,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2210
+    },
+    {
+      "character": "銅",
+      "look": 0.736,
+      "mixup": 0.431,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1505
+    },
+    {
+      "character": "胴",
+      "look": 0.692,
+      "mixup": 0.377,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1904
+    },
+    {
+      "character": "椙",
+      "look": 0.756,
+      "mixup": 0.321,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2437
+    },
+    {
+      "character": "櫂",
+      "look": 0.603,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "柵",
+      "look": 0.796,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "桔",
+      "look": 0.756,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -37,5 +37,42 @@
   "components": [
     "鳥",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "息",
+      "look": 0.78,
+      "mixup": 0.388,
+      "route": "visual",
+      "newspaperFrequency": 882
+    },
+    {
+      "character": "蔦",
+      "look": 0.81,
+      "mixup": 0.369,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2215
+    },
+    {
+      "character": "焦",
+      "look": 0.73,
+      "mixup": 0.364,
+      "route": "visual",
+      "newspaperFrequency": 973
+    },
+    {
+      "character": "烏",
+      "look": 0.894,
+      "mixup": 0.294,
+      "route": "visual",
+      "newspaperFrequency": 2042
+    },
+    {
+      "character": "鳶",
+      "look": 0.764,
+      "mixup": 0.078,
+      "route": "visual"
+    }
   ]
 }

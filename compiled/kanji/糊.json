@@ -27,5 +27,28 @@
     "口",
     "十",
     "米"
+  ],
+  "lookalikes": [
+    {
+      "character": "瑚",
+      "look": 0.776,
+      "mixup": 0.119,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "糎",
+      "look": 0.768,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "醐",
+      "look": 0.694,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

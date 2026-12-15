@@ -32,5 +32,71 @@
   "components": [
     "白",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "抽",
+      "look": 0.807,
+      "mixup": 0.497,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1437
+    },
+    {
+      "character": "拒",
+      "look": 0.772,
+      "mixup": 0.493,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 863
+    },
+    {
+      "character": "担",
+      "look": 0.749,
+      "mixup": 0.482,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 422
+    },
+    {
+      "character": "指",
+      "look": 0.748,
+      "mixup": 0.48,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 155
+    },
+    {
+      "character": "柏",
+      "look": 0.802,
+      "mixup": 0.47,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1606
+    },
+    {
+      "character": "伯",
+      "look": 0.716,
+      "mixup": 0.411,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1741
+    },
+    {
+      "character": "粕",
+      "look": 0.705,
+      "mixup": 0.385,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1905
+    },
+    {
+      "character": "狛",
+      "look": 0.711,
+      "mixup": 0.343,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2196
+    }
   ]
 }

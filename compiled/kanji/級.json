@@ -36,5 +36,32 @@
     "幺",
     "小",
     "及"
+  ],
+  "lookalikes": [
+    {
+      "character": "給",
+      "look": 0.657,
+      "mixup": 0.726,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "吸",
+      "look": 0.592,
+      "mixup": 0.495,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1054
+    },
+    {
+      "character": "扱",
+      "look": 0.564,
+      "mixup": 0.486,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1057
+    }
   ]
 }

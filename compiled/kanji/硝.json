@@ -32,5 +32,37 @@
     "口",
     "⺌",
     "石"
+  ],
+  "lookalikes": [
+    {
+      "character": "礁",
+      "look": 0.666,
+      "mixup": 0.454,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1977
+    },
+    {
+      "character": "梢",
+      "look": 0.742,
+      "mixup": 0.115,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "蛸",
+      "look": 0.704,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "鞘",
+      "look": 0.697,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

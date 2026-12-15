@@ -25,5 +25,25 @@
   "components": [
     "西",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "苫",
+      "look": 0.699,
+      "mixup": 0.417,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2028
+    },
+    {
+      "character": "薦",
+      "look": 0.545,
+      "mixup": 0.378,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1082
+    }
   ]
 }

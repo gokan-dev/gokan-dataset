@@ -43,5 +43,23 @@
     "二",
     "ハ",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "株",
+      "look": 0.796,
+      "mixup": 0.44,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 432
+    },
+    {
+      "character": "殊",
+      "look": 0.77,
+      "mixup": 0.435,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1361
+    }
   ]
 }

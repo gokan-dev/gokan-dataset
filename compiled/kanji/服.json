@@ -36,5 +36,32 @@
     "月",
     "又",
     "卩"
+  ],
+  "lookalikes": [
+    {
+      "character": "腹",
+      "look": 0.641,
+      "mixup": 0.629,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1286
+    },
+    {
+      "character": "股",
+      "look": 0.799,
+      "mixup": 0.364,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2212
+    },
+    {
+      "character": "肢",
+      "look": 0.811,
+      "mixup": 0.353,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2289
+    }
   ]
 }

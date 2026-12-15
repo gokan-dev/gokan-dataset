@@ -34,5 +34,25 @@
   "components": [
     "艮",
     "女"
+  ],
+  "lookalikes": [
+    {
+      "character": "嬢",
+      "look": 0.719,
+      "mixup": 0.556,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 2059
+    },
+    {
+      "character": "娠",
+      "look": 0.816,
+      "mixup": 0.462,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1623
+    }
   ]
 }

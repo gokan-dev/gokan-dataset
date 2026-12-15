@@ -33,5 +33,33 @@
     "ヨ",
     "日",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "躍",
+      "look": 0.765,
+      "mixup": 0.391,
+      "route": "visual",
+      "newspaperFrequency": 900
+    },
+    {
+      "character": "濯",
+      "look": 0.721,
+      "mixup": 0.275,
+      "route": "sharedPart",
+      "newspaperFrequency": 1698
+    },
+    {
+      "character": "擢",
+      "look": 0.693,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    },
+    {
+      "character": "櫂",
+      "look": 0.686,
+      "mixup": 0.072,
+      "route": "sharedPart"
+    }
   ]
 }

@@ -37,5 +37,25 @@
     "广",
     "麻",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "摩",
+      "look": 0.748,
+      "mixup": 0.613,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1252
+    },
+    {
+      "character": "磨",
+      "look": 0.728,
+      "mixup": 0.581,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1608
+    }
   ]
 }

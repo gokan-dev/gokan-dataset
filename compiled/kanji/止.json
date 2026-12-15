@@ -46,5 +46,36 @@
   },
   "components": [
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "士",
+      "look": 0.765,
+      "mixup": 0.586,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 526
+    },
+    {
+      "character": "土",
+      "look": 0.803,
+      "mixup": 0.414,
+      "route": "visual",
+      "newspaperFrequency": 307
+    },
+    {
+      "character": "正",
+      "look": 0.797,
+      "mixup": 0.407,
+      "route": "visual",
+      "newspaperFrequency": 143
+    },
+    {
+      "character": "上",
+      "look": 0.781,
+      "mixup": 0.401,
+      "route": "visual",
+      "newspaperFrequency": 35
+    }
   ]
 }

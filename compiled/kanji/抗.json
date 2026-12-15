@@ -34,5 +34,40 @@
     "亠",
     "几",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "控",
+      "look": 0.599,
+      "mixup": 0.701,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1000
+    },
+    {
+      "character": "坑",
+      "look": 0.805,
+      "mixup": 0.389,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2040
+    },
+    {
+      "character": "杭",
+      "look": 0.722,
+      "mixup": 0.331,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2329
+    },
+    {
+      "character": "撹",
+      "look": 0.561,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

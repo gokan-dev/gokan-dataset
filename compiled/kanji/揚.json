@@ -38,5 +38,86 @@
     "日",
     "扌",
     "勿"
+  ],
+  "lookalikes": [
+    {
+      "character": "掲",
+      "look": 0.821,
+      "mixup": 0.616,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 899
+    },
+    {
+      "character": "揺",
+      "look": 0.544,
+      "mixup": 0.586,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1079
+    },
+    {
+      "character": "擁",
+      "look": 0.549,
+      "mixup": 0.585,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1213
+    },
+    {
+      "character": "陽",
+      "look": 0.769,
+      "mixup": 0.509,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1071
+    },
+    {
+      "character": "提",
+      "look": 0.772,
+      "mixup": 0.506,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 254
+    },
+    {
+      "character": "楊",
+      "look": 0.822,
+      "mixup": 0.435,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1815
+    },
+    {
+      "character": "場",
+      "look": 0.884,
+      "mixup": 0.388,
+      "route": "visual",
+      "newspaperFrequency": 52
+    },
+    {
+      "character": "湯",
+      "look": 0.791,
+      "mixup": 0.34,
+      "route": "visual",
+      "newspaperFrequency": 1356
+    },
+    {
+      "character": "腸",
+      "look": 0.733,
+      "mixup": 0.266,
+      "route": "sharedPart",
+      "newspaperFrequency": 1807
+    },
+    {
+      "character": "暢",
+      "look": 0.772,
+      "mixup": 0.248,
+      "route": "sharedPart",
+      "newspaperFrequency": 2144
+    }
   ]
 }

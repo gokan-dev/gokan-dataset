@@ -37,5 +37,30 @@
     "釆",
     "米",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "寝",
+      "look": 0.522,
+      "mixup": 0.659,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1034
+    },
+    {
+      "character": "番",
+      "look": 0.797,
+      "mixup": 0.407,
+      "route": "visual",
+      "newspaperFrequency": 348
+    },
+    {
+      "character": "蕃",
+      "look": 0.849,
+      "mixup": 0.251,
+      "route": "visual",
+      "newspaperFrequency": 2361
+    }
   ]
 }

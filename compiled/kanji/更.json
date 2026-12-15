@@ -38,5 +38,43 @@
     "一",
     "日",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "貢",
+      "look": 0.704,
+      "mixup": 0.562,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 956
+    },
+    {
+      "character": "東",
+      "look": 0.823,
+      "mixup": 0.417,
+      "route": "visual",
+      "newspaperFrequency": 37
+    },
+    {
+      "character": "亘",
+      "look": 0.708,
+      "mixup": 0.405,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1728
+    },
+    {
+      "character": "昊",
+      "look": 0.691,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "吏",
+      "look": 0.867,
+      "mixup": 0.089,
+      "route": "visual"
+    }
   ]
 }

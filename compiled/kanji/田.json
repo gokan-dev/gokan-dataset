@@ -39,5 +39,20 @@
   },
   "components": [
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "回",
+      "look": 0.78,
+      "mixup": 0.395,
+      "route": "visual",
+      "newspaperFrequency": 50
+    },
+    {
+      "character": "曰",
+      "look": 0.824,
+      "mixup": 0.085,
+      "route": "visual"
+    }
   ]
 }

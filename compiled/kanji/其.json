@@ -28,5 +28,59 @@
     "一",
     "甘",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "貝",
+      "look": 0.736,
+      "mixup": 0.38,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1787
+    },
+    {
+      "character": "貴",
+      "look": 0.704,
+      "mixup": 0.375,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 970
+    },
+    {
+      "character": "基",
+      "look": 0.672,
+      "mixup": 0.364,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 241
+    },
+    {
+      "character": "真",
+      "look": 0.782,
+      "mixup": 0.268,
+      "route": "visual",
+      "newspaperFrequency": 279
+    },
+    {
+      "character": "貢",
+      "look": 0.769,
+      "mixup": 0.263,
+      "route": "visual",
+      "newspaperFrequency": 956
+    },
+    {
+      "character": "某",
+      "look": 0.799,
+      "mixup": 0.258,
+      "route": "visual",
+      "newspaperFrequency": 2106
+    },
+    {
+      "character": "甚",
+      "look": 0.752,
+      "mixup": 0.254,
+      "route": "visual",
+      "newspaperFrequency": 1961
+    }
   ]
 }

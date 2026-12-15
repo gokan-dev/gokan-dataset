@@ -20,5 +20,35 @@
     "禾",
     "木",
     "ノ"
+  ],
+  "lookalikes": [
+    {
+      "character": "米",
+      "look": 0.831,
+      "mixup": 0.085,
+      "route": "visual",
+      "newspaperFrequency": 61
+    },
+    {
+      "character": "木",
+      "look": 0.802,
+      "mixup": 0.082,
+      "route": "visual",
+      "newspaperFrequency": 317
+    },
+    {
+      "character": "未",
+      "look": 0.794,
+      "mixup": 0.081,
+      "route": "visual",
+      "newspaperFrequency": 650
+    },
+    {
+      "character": "朱",
+      "look": 0.786,
+      "mixup": 0.08,
+      "route": "visual",
+      "newspaperFrequency": 1788
+    }
   ]
 }

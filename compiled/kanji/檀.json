@@ -28,5 +28,40 @@
     "日",
     "木",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "楠",
+      "look": 0.646,
+      "mixup": 0.425,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1927
+    },
+    {
+      "character": "壇",
+      "look": 0.888,
+      "mixup": 0.381,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1512
+    },
+    {
+      "character": "橿",
+      "look": 0.875,
+      "mixup": 0.377,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2198
+    },
+    {
+      "character": "槽",
+      "look": 0.87,
+      "mixup": 0.375,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1809
+    }
   ]
 }

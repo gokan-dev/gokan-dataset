@@ -26,5 +26,30 @@
     "生",
     "竹",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "筈",
+      "look": 0.794,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "笛",
+      "look": 0.772,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1928
+    },
+    {
+      "character": "星",
+      "look": 0.625,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 844
+    }
   ]
 }

@@ -26,5 +26,30 @@
     "ハ",
     "忄",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "倶",
+      "look": 0.819,
+      "mixup": 0.388,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1842
+    },
+    {
+      "character": "慎",
+      "look": 0.812,
+      "mixup": 0.384,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 999
+    },
+    {
+      "character": "俱",
+      "look": 0.822,
+      "mixup": 0.123,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

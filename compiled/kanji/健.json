@@ -41,5 +41,32 @@
     "亻",
     "廴",
     "聿"
+  ],
+  "lookalikes": [
+    {
+      "character": "倹",
+      "look": 0.532,
+      "mixup": 0.367,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2479
+    },
+    {
+      "character": "鍵",
+      "look": 0.714,
+      "mixup": 0.366,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2029
+    },
+    {
+      "character": "倦",
+      "look": 0.535,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

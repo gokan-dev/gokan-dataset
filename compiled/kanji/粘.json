@@ -34,5 +34,21 @@
     "口",
     "米",
     "卜"
+  ],
+  "lookalikes": [
+    {
+      "character": "鮎",
+      "look": 0.622,
+      "mixup": 0.32,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2201
+    },
+    {
+      "character": "釉",
+      "look": 0.778,
+      "mixup": 0.08,
+      "route": "visual"
+    }
   ]
 }

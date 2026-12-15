@@ -36,5 +36,24 @@
     "一",
     "干",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "排",
+      "look": 0.697,
+      "mixup": 0.609,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1047
+    },
+    {
+      "character": "押",
+      "look": 0.744,
+      "mixup": 0.466,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 789
+    }
   ]
 }

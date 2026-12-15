@@ -32,5 +32,25 @@
     "目",
     "亠",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "眠",
+      "look": 0.628,
+      "mixup": 0.474,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1315
+    },
+    {
+      "character": "暝",
+      "look": 0.904,
+      "mixup": 0.152,
+      "route": "visual",
+      "sharedReading": true,
+      "sharedMeaning": true
+    }
   ]
 }

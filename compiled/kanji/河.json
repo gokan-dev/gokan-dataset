@@ -39,5 +39,30 @@
     "氵",
     "亅",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "何",
+      "look": 0.706,
+      "mixup": 0.561,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 340
+    },
+    {
+      "character": "阿",
+      "look": 0.717,
+      "mixup": 0.351,
+      "route": "sharedPart",
+      "newspaperFrequency": 1126
+    },
+    {
+      "character": "珂",
+      "look": 0.718,
+      "mixup": 0.34,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2227
+    }
   ]
 }

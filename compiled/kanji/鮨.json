@@ -26,5 +26,61 @@
     "日",
     "匕",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "鮪",
+      "look": 0.848,
+      "mixup": 0.163,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鰭",
+      "look": 0.792,
+      "mixup": 0.158,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鮒",
+      "look": 0.788,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鮎",
+      "look": 0.78,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2201
+    },
+    {
+      "character": "鮭",
+      "look": 0.762,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "鰐",
+      "look": 0.749,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "脂",
+      "look": 0.631,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1548
+    }
   ]
 }

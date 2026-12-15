@@ -24,5 +24,29 @@
     "亅",
     "戈",
     "手"
+  ],
+  "lookalikes": [
+    {
+      "character": "餓",
+      "look": 0.654,
+      "mixup": 0.323,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1754
+    },
+    {
+      "character": "俄",
+      "look": 0.77,
+      "mixup": 0.117,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "蛾",
+      "look": 0.755,
+      "mixup": 0.117,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

@@ -32,5 +32,61 @@
   "components": [
     "西",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "梨",
+      "look": 0.702,
+      "mixup": 0.585,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1331
+    },
+    {
+      "character": "票",
+      "look": 0.84,
+      "mixup": 0.486,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 489
+    },
+    {
+      "character": "裏",
+      "look": 0.68,
+      "mixup": 0.428,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 812
+    },
+    {
+      "character": "粟",
+      "look": 0.879,
+      "mixup": 0.398,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2146
+    },
+    {
+      "character": "某",
+      "look": 0.773,
+      "mixup": 0.367,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2106
+    },
+    {
+      "character": "東",
+      "look": 0.777,
+      "mixup": 0.309,
+      "route": "visual",
+      "newspaperFrequency": 37
+    },
+    {
+      "character": "茉",
+      "look": 0.773,
+      "mixup": 0.079,
+      "route": "visual"
+    }
   ]
 }

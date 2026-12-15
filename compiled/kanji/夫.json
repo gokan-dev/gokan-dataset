@@ -43,5 +43,35 @@
     "二",
     "大",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "失",
+      "look": 0.847,
+      "mixup": 0.436,
+      "route": "visual",
+      "newspaperFrequency": 447
+    },
+    {
+      "character": "天",
+      "look": 0.858,
+      "mixup": 0.428,
+      "route": "identical",
+      "newspaperFrequency": 512
+    },
+    {
+      "character": "矢",
+      "look": 0.781,
+      "mixup": 0.347,
+      "route": "visual",
+      "newspaperFrequency": 1294
+    },
+    {
+      "character": "丈",
+      "look": 0.74,
+      "mixup": 0.317,
+      "route": "visual",
+      "newspaperFrequency": 1375
+    }
   ]
 }

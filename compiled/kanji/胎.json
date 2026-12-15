@@ -32,5 +32,21 @@
     "月",
     "口",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "始",
+      "look": 0.661,
+      "mixup": 0.239,
+      "route": "sharedPart",
+      "newspaperFrequency": 244
+    },
+    {
+      "character": "殆",
+      "look": 0.663,
+      "mixup": 0.108,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

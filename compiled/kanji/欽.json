@@ -28,5 +28,32 @@
   "components": [
     "金",
     "欠"
+  ],
+  "lookalikes": [
+    {
+      "character": "欣",
+      "look": 0.679,
+      "mixup": 0.452,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2071
+    },
+    {
+      "character": "鉄",
+      "look": 0.857,
+      "mixup": 0.385,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 672
+    },
+    {
+      "character": "鈍",
+      "look": 0.735,
+      "mixup": 0.346,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1574
+    }
   ]
 }

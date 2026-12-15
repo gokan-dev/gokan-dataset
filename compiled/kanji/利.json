@@ -40,5 +40,22 @@
   "components": [
     "禾",
     "刂"
+  ],
+  "lookalikes": [
+    {
+      "character": "和",
+      "look": 0.737,
+      "mixup": 0.565,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 124
+    },
+    {
+      "character": "刹",
+      "look": 0.757,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

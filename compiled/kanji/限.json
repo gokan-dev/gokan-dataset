@@ -35,5 +35,37 @@
   "components": [
     "艮",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "眼",
+      "look": 0.651,
+      "mixup": 0.423,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1527
+    },
+    {
+      "character": "隈",
+      "look": 0.77,
+      "mixup": 0.341,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2311
+    },
+    {
+      "character": "恨",
+      "look": 0.739,
+      "mixup": 0.258,
+      "route": "visual",
+      "newspaperFrequency": 1877
+    },
+    {
+      "character": "狼",
+      "look": 0.758,
+      "mixup": 0.24,
+      "route": "visual",
+      "newspaperFrequency": 2129
+    }
   ]
 }

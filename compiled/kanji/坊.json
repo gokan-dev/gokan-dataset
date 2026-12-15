@@ -31,5 +31,31 @@
   "components": [
     "土",
     "方"
+  ],
+  "lookalikes": [
+    {
+      "character": "妨",
+      "look": 0.751,
+      "mixup": 0.406,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1482
+    },
+    {
+      "character": "防",
+      "look": 0.665,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 331
+    },
+    {
+      "character": "肪",
+      "look": 0.643,
+      "mixup": 0.366,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1878
+    }
   ]
 }

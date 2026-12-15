@@ -31,5 +31,31 @@
     "口",
     "立",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "培",
+      "look": 0.777,
+      "mixup": 0.403,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1431
+    },
+    {
+      "character": "倍",
+      "look": 0.774,
+      "mixup": 0.397,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 714
+    },
+    {
+      "character": "賠",
+      "look": 0.715,
+      "mixup": 0.388,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1243
+    }
   ]
 }

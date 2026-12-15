@@ -39,5 +39,30 @@
     "衤",
     "皮",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "彼",
+      "look": 0.695,
+      "mixup": 0.557,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 648
+    },
+    {
+      "character": "披",
+      "look": 0.657,
+      "mixup": 0.444,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1438
+    },
+    {
+      "character": "破",
+      "look": 0.695,
+      "mixup": 0.362,
+      "route": "sharedPart",
+      "newspaperFrequency": 590
+    }
   ]
 }

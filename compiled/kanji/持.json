@@ -39,5 +39,45 @@
     "寸",
     "土",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "捕",
+      "look": 0.772,
+      "mixup": 0.582,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 604
+    },
+    {
+      "character": "時",
+      "look": 0.697,
+      "mixup": 0.558,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 16
+    },
+    {
+      "character": "特",
+      "look": 0.826,
+      "mixup": 0.424,
+      "route": "visual",
+      "newspaperFrequency": 234
+    },
+    {
+      "character": "待",
+      "look": 0.742,
+      "mixup": 0.384,
+      "route": "sharedPart",
+      "newspaperFrequency": 391
+    },
+    {
+      "character": "侍",
+      "look": 0.726,
+      "mixup": 0.382,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1939
+    }
   ]
 }

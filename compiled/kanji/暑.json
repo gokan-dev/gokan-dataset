@@ -33,5 +33,51 @@
   "components": [
     "日",
     "耂"
+  ],
+  "lookalikes": [
+    {
+      "character": "署",
+      "look": 0.861,
+      "mixup": 0.52,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 725
+    },
+    {
+      "character": "書",
+      "look": 0.775,
+      "mixup": 0.485,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 169
+    },
+    {
+      "character": "著",
+      "look": 0.773,
+      "mixup": 0.33,
+      "route": "sharedPart",
+      "newspaperFrequency": 849
+    },
+    {
+      "character": "量",
+      "look": 0.774,
+      "mixup": 0.325,
+      "route": "visual",
+      "newspaperFrequency": 469
+    },
+    {
+      "character": "箸",
+      "look": 0.734,
+      "mixup": 0.238,
+      "route": "sharedPart",
+      "newspaperFrequency": 2156
+    },
+    {
+      "character": "薯",
+      "look": 0.737,
+      "mixup": 0.116,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -27,5 +27,52 @@
     "金",
     "口",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "銅",
+      "look": 0.812,
+      "mixup": 0.429,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1505
+    },
+    {
+      "character": "錦",
+      "look": 0.781,
+      "mixup": 0.416,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1440
+    },
+    {
+      "character": "禍",
+      "look": 0.768,
+      "mixup": 0.386,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2010
+    },
+    {
+      "character": "錮",
+      "look": 0.796,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錆",
+      "look": 0.775,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鋸",
+      "look": 0.758,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

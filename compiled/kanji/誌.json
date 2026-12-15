@@ -32,5 +32,32 @@
     "言",
     "士",
     "心"
+  ],
+  "lookalikes": [
+    {
+      "character": "認",
+      "look": 0.784,
+      "mixup": 0.59,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 198
+    },
+    {
+      "character": "諮",
+      "look": 0.573,
+      "mixup": 0.586,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1345
+    },
+    {
+      "character": "読",
+      "look": 0.769,
+      "mixup": 0.582,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 618
+    }
   ]
 }

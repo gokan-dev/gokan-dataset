@@ -35,5 +35,21 @@
   },
   "components": [
     "牛"
+  ],
+  "lookalikes": [
+    {
+      "character": "手",
+      "look": 0.76,
+      "mixup": 0.354,
+      "route": "visual",
+      "newspaperFrequency": 60
+    },
+    {
+      "character": "午",
+      "look": 0.767,
+      "mixup": 0.34,
+      "route": "identical",
+      "newspaperFrequency": 154
+    }
   ]
 }

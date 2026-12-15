@@ -32,5 +32,50 @@
     "金",
     "疋",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "鉄",
+      "look": 0.732,
+      "mixup": 0.378,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 672
+    },
+    {
+      "character": "錬",
+      "look": 0.739,
+      "mixup": 0.342,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2221
+    },
+    {
+      "character": "銑",
+      "look": 0.759,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鋲",
+      "look": 0.767,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "掟",
+      "look": 0.696,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "綻",
+      "look": 0.701,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    }
   ]
 }

@@ -31,5 +31,21 @@
     "川",
     "亠",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "琉",
+      "look": 0.853,
+      "mixup": 0.087,
+      "route": "visual",
+      "newspaperFrequency": 2036
+    },
+    {
+      "character": "硫",
+      "look": 0.683,
+      "mixup": 0.071,
+      "route": "sharedPart",
+      "newspaperFrequency": 1867
+    }
   ]
 }

@@ -39,5 +39,23 @@
     "ハ",
     "木",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "訟",
+      "look": 0.658,
+      "mixup": 0.523,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1061
+    },
+    {
+      "character": "桧",
+      "look": 0.755,
+      "mixup": 0.367,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2056
+    }
   ]
 }

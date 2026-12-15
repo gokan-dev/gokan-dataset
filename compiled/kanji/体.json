@@ -38,5 +38,24 @@
     "木",
     "一",
     "亻"
+  ],
+  "lookalikes": [
+    {
+      "character": "停",
+      "look": 0.588,
+      "mixup": 0.695,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 733
+    },
+    {
+      "character": "休",
+      "look": 0.867,
+      "mixup": 0.634,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 642
+    }
   ]
 }

@@ -35,5 +35,30 @@
     "石",
     "勹",
     "已"
+  ],
+  "lookalikes": [
+    {
+      "character": "胞",
+      "look": 0.661,
+      "mixup": 0.451,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1379
+    },
+    {
+      "character": "飽",
+      "look": 0.672,
+      "mixup": 0.387,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1780
+    },
+    {
+      "character": "鞄",
+      "look": 0.698,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

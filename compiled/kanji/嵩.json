@@ -34,5 +34,23 @@
     "山",
     "亠",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "崇",
+      "look": 0.548,
+      "mixup": 0.135,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1970
+    },
+    {
+      "character": "高",
+      "look": 0.812,
+      "mixup": 0.084,
+      "route": "visual",
+      "newspaperFrequency": 65
+    }
   ]
 }

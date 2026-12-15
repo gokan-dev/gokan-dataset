@@ -33,5 +33,36 @@
   "components": [
     "艮",
     "忄"
+  ],
+  "lookalikes": [
+    {
+      "character": "根",
+      "look": 0.663,
+      "mixup": 0.37,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 620
+    },
+    {
+      "character": "浪",
+      "look": 0.849,
+      "mixup": 0.295,
+      "route": "visual",
+      "newspaperFrequency": 1508
+    },
+    {
+      "character": "限",
+      "look": 0.739,
+      "mixup": 0.258,
+      "route": "visual",
+      "newspaperFrequency": 405
+    },
+    {
+      "character": "眼",
+      "look": 0.65,
+      "mixup": 0.233,
+      "route": "sharedPart",
+      "newspaperFrequency": 1527
+    }
   ]
 }

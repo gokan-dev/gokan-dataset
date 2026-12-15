@@ -24,5 +24,22 @@
     "米",
     "勹",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "採",
+      "look": 0.787,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 607
+    },
+    {
+      "character": "鞠",
+      "look": 0.633,
+      "mixup": 0.105,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

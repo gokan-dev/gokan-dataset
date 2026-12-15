@@ -31,5 +31,78 @@
   "components": [
     "土",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "棟",
+      "look": 0.783,
+      "mixup": 0.445,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "佳",
+      "look": 0.742,
+      "mixup": 0.287,
+      "route": "sharedPart",
+      "newspaperFrequency": 1643
+    },
+    {
+      "character": "鮭",
+      "look": 0.611,
+      "mixup": 0.284,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "柾",
+      "look": 0.852,
+      "mixup": 0.124,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "桔",
+      "look": 0.813,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "梧",
+      "look": 0.795,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "棲",
+      "look": 0.786,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "珪",
+      "look": 0.787,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "畦",
+      "look": 0.733,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "蛙",
+      "look": 0.789,
+      "mixup": 0.081,
+      "route": "visual"
+    }
   ]
 }

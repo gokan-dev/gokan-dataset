@@ -23,5 +23,62 @@
   "components": [
     "白",
     "犭"
+  ],
+  "lookalikes": [
+    {
+      "character": "伯",
+      "look": 0.746,
+      "mixup": 0.351,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1741
+    },
+    {
+      "character": "柏",
+      "look": 0.735,
+      "mixup": 0.35,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1606
+    },
+    {
+      "character": "狙",
+      "look": 0.744,
+      "mixup": 0.347,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 745
+    },
+    {
+      "character": "拍",
+      "look": 0.711,
+      "mixup": 0.343,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1373
+    },
+    {
+      "character": "粕",
+      "look": 0.676,
+      "mixup": 0.331,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1905
+    },
+    {
+      "character": "舶",
+      "look": 0.635,
+      "mixup": 0.32,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1753
+    },
+    {
+      "character": "珀",
+      "look": 0.659,
+      "mixup": 0.108,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

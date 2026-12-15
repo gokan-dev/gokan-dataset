@@ -29,5 +29,34 @@
     "一",
     "衤",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "祖",
+      "look": 0.758,
+      "mixup": 0.256,
+      "route": "visual",
+      "newspaperFrequency": 1226
+    },
+    {
+      "character": "抽",
+      "look": 0.711,
+      "mixup": 0.252,
+      "route": "sharedPart",
+      "newspaperFrequency": 1437
+    },
+    {
+      "character": "柚",
+      "look": 0.874,
+      "mixup": 0.247,
+      "route": "visual",
+      "newspaperFrequency": 2489
+    },
+    {
+      "character": "釉",
+      "look": 0.782,
+      "mixup": 0.08,
+      "route": "visual"
+    }
   ]
 }

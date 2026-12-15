@@ -35,5 +35,34 @@
     "木",
     "艹",
     "品"
+  ],
+  "lookalikes": [
+    {
+      "character": "蔵",
+      "look": 0.65,
+      "mixup": 0.452,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 468
+    },
+    {
+      "character": "草",
+      "look": 0.588,
+      "mixup": 0.434,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 967
+    },
+    {
+      "character": "蒼",
+      "look": 0.571,
+      "mixup": 0.406,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2276
+    }
   ]
 }

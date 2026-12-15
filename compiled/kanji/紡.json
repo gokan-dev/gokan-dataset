@@ -34,5 +34,47 @@
     "幺",
     "小",
     "方"
+  ],
+  "lookalikes": [
+    {
+      "character": "納",
+      "look": 0.791,
+      "mixup": 0.408,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 987
+    },
+    {
+      "character": "紛",
+      "look": 0.784,
+      "mixup": 0.405,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 994
+    },
+    {
+      "character": "糾",
+      "look": 0.763,
+      "mixup": 0.397,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1820
+    },
+    {
+      "character": "妨",
+      "look": 0.655,
+      "mixup": 0.371,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1482
+    },
+    {
+      "character": "肪",
+      "look": 0.62,
+      "mixup": 0.362,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1878
+    }
   ]
 }

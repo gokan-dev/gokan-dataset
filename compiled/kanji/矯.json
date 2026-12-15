@@ -36,5 +36,37 @@
     "冂",
     "大",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "橋",
+      "look": 0.869,
+      "mixup": 0.402,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 553
+    },
+    {
+      "character": "僑",
+      "look": 0.761,
+      "mixup": 0.367,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2044
+    },
+    {
+      "character": "稿",
+      "look": 0.748,
+      "mixup": 0.24,
+      "route": "visual",
+      "newspaperFrequency": 1400
+    },
+    {
+      "character": "嬌",
+      "look": 0.821,
+      "mixup": 0.124,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

@@ -35,5 +35,54 @@
     "亅",
     "一",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "駒",
+      "look": 0.786,
+      "mixup": 0.437,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1452
+    },
+    {
+      "character": "験",
+      "look": 0.779,
+      "mixup": 0.433,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 410
+    },
+    {
+      "character": "埼",
+      "look": 0.645,
+      "mixup": 0.391,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 971
+    },
+    {
+      "character": "崎",
+      "look": 0.639,
+      "mixup": 0.389,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 533
+    },
+    {
+      "character": "綺",
+      "look": 0.708,
+      "mixup": 0.319,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2413
+    },
+    {
+      "character": "駈",
+      "look": 0.746,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

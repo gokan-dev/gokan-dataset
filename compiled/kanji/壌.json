@@ -34,5 +34,57 @@
     "土",
     "ハ",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "場",
+      "look": 0.672,
+      "mixup": 0.611,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 52
+    },
+    {
+      "character": "城",
+      "look": 0.578,
+      "mixup": 0.577,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 795
+    },
+    {
+      "character": "譲",
+      "look": 0.798,
+      "mixup": 0.503,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 984
+    },
+    {
+      "character": "嬢",
+      "look": 0.887,
+      "mixup": 0.416,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2059
+    },
+    {
+      "character": "醸",
+      "look": 0.765,
+      "mixup": 0.409,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1838
+    },
+    {
+      "character": "穣",
+      "look": 0.851,
+      "mixup": 0.348,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2464
+    }
   ]
 }

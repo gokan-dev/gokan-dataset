@@ -36,5 +36,24 @@
     "干",
     "山",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "巌",
+      "look": 0.553,
+      "mixup": 0.447,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1986
+    },
+    {
+      "character": "巖",
+      "look": 0.535,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

@@ -33,5 +33,22 @@
     "車",
     "日",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "柚",
+      "look": 0.704,
+      "mixup": 0.308,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2489
+    },
+    {
+      "character": "輻",
+      "look": 0.745,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

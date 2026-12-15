@@ -36,5 +36,23 @@
     "一",
     "木",
     "亅"
+  ],
+  "lookalikes": [
+    {
+      "character": "村",
+      "look": 0.833,
+      "mixup": 0.613,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 253
+    },
+    {
+      "character": "財",
+      "look": 0.675,
+      "mixup": 0.545,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 494
+    }
   ]
 }

@@ -23,5 +23,31 @@
     "口",
     "車",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "幅",
+      "look": 0.737,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 641
+    },
+    {
+      "character": "軸",
+      "look": 0.745,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1261
+    },
+    {
+      "character": "福",
+      "look": 0.64,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 467
+    }
   ]
 }

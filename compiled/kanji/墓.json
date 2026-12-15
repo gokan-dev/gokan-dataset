@@ -35,5 +35,61 @@
     "土",
     "日",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "暮",
+      "look": 0.848,
+      "mixup": 0.541,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 978
+    },
+    {
+      "character": "募",
+      "look": 0.828,
+      "mixup": 0.532,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 809
+    },
+    {
+      "character": "基",
+      "look": 0.836,
+      "mixup": 0.527,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 241
+    },
+    {
+      "character": "慕",
+      "look": 0.785,
+      "mixup": 0.379,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2100
+    },
+    {
+      "character": "菩",
+      "look": 0.716,
+      "mixup": 0.36,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2086
+    },
+    {
+      "character": "幕",
+      "look": 0.783,
+      "mixup": 0.343,
+      "route": "visual",
+      "newspaperFrequency": 835
+    },
+    {
+      "character": "莫",
+      "look": 0.776,
+      "mixup": 0.118,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

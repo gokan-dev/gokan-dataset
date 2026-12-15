@@ -35,5 +35,30 @@
     "巾",
     "口",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "福",
+      "look": 0.814,
+      "mixup": 0.614,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 467
+    },
+    {
+      "character": "帽",
+      "look": 0.807,
+      "mixup": 0.439,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1742
+    },
+    {
+      "character": "輻",
+      "look": 0.737,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

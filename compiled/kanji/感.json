@@ -33,5 +33,24 @@
     "口",
     "心",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "患",
+      "look": 0.666,
+      "mixup": 0.728,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 796
+    },
+    {
+      "character": "惑",
+      "look": 0.791,
+      "mixup": 0.595,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 777
+    }
   ]
 }

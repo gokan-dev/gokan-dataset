@@ -26,5 +26,37 @@
     "二",
     "扌",
     "ユ"
+  ],
+  "lookalikes": [
+    {
+      "character": "扶",
+      "look": 0.888,
+      "mixup": 0.129,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1879
+    },
+    {
+      "character": "択",
+      "look": 0.839,
+      "mixup": 0.121,
+      "route": "identical",
+      "radicalOnly": true,
+      "newspaperFrequency": 847
+    },
+    {
+      "character": "訣",
+      "look": 0.634,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "快",
+      "look": 0.687,
+      "mixup": 0.072,
+      "route": "sharedPart",
+      "newspaperFrequency": 1074
+    }
   ]
 }

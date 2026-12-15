@@ -33,5 +33,24 @@
     "辶",
     "日",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "適",
+      "look": 0.638,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 670
+    },
+    {
+      "character": "迫",
+      "look": 0.809,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 773
+    }
   ]
 }

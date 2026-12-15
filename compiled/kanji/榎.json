@@ -30,5 +30,47 @@
     "木",
     "目",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "樺",
+      "look": 0.664,
+      "mixup": 0.485,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1982
+    },
+    {
+      "character": "模",
+      "look": 0.824,
+      "mixup": 0.411,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 668
+    },
+    {
+      "character": "棟",
+      "look": 0.792,
+      "mixup": 0.398,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "槙",
+      "look": 0.775,
+      "mixup": 0.386,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1983
+    },
+    {
+      "character": "梗",
+      "look": 0.827,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

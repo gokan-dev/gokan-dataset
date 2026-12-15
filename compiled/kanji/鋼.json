@@ -36,5 +36,23 @@
     "冂",
     "山",
     "岡"
+  ],
+  "lookalikes": [
+    {
+      "character": "綱",
+      "look": 0.766,
+      "mixup": 0.531,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1053
+    },
+    {
+      "character": "銅",
+      "look": 0.802,
+      "mixup": 0.481,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1505
+    }
   ]
 }

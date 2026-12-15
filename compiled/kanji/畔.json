@@ -40,5 +40,23 @@
     "二",
     "丷",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "伴",
+      "look": 0.674,
+      "mixup": 0.35,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 886
+    },
+    {
+      "character": "絆",
+      "look": 0.603,
+      "mixup": 0.31,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2220
+    }
   ]
 }

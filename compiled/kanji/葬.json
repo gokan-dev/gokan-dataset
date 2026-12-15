@@ -38,5 +38,34 @@
     "匕",
     "廾",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "草",
+      "look": 0.586,
+      "mixup": 0.696,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 967
+    },
+    {
+      "character": "薮",
+      "look": 0.609,
+      "mixup": 0.443,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2109
+    },
+    {
+      "character": "蒼",
+      "look": 0.599,
+      "mixup": 0.414,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2276
+    }
   ]
 }

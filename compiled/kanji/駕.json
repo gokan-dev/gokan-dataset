@@ -29,5 +29,38 @@
     "馬",
     "力",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "罵",
+      "look": 0.801,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2467
+    },
+    {
+      "character": "賀",
+      "look": 0.721,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1056
+    },
+    {
+      "character": "架",
+      "look": 0.612,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1555
+    },
+    {
+      "character": "袈",
+      "look": 0.618,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

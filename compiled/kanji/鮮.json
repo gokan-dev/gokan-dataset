@@ -36,5 +36,46 @@
     "丷",
     "羊",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "鱒",
+      "look": 0.709,
+      "mixup": 0.412,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2482
+    },
+    {
+      "character": "鯉",
+      "look": 0.801,
+      "mixup": 0.343,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2369
+    },
+    {
+      "character": "鮭",
+      "look": 0.771,
+      "mixup": 0.321,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "鮪",
+      "look": 0.747,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鮒",
+      "look": 0.736,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -42,5 +42,37 @@
   "components": [
     "口",
     "士"
+  ],
+  "lookalikes": [
+    {
+      "character": "告",
+      "look": 0.831,
+      "mixup": 0.613,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 188
+    },
+    {
+      "character": "占",
+      "look": 0.777,
+      "mixup": 0.583,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 694
+    },
+    {
+      "character": "苦",
+      "look": 0.761,
+      "mixup": 0.39,
+      "route": "visual",
+      "newspaperFrequency": 623
+    },
+    {
+      "character": "苫",
+      "look": 0.728,
+      "mixup": 0.24,
+      "route": "visual",
+      "newspaperFrequency": 2028
+    }
   ]
 }

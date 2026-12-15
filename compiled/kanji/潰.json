@@ -33,5 +33,31 @@
     "口",
     "｜",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "海",
+      "look": 0.567,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 200
+    },
+    {
+      "character": "漬",
+      "look": 0.869,
+      "mixup": 0.128,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1818
+    },
+    {
+      "character": "慣",
+      "look": 0.796,
+      "mixup": 0.081,
+      "route": "visual",
+      "newspaperFrequency": 1177
+    }
   ]
 }

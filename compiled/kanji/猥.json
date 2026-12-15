@@ -23,5 +23,30 @@
     "衣",
     "田",
     "犭"
+  ],
+  "lookalikes": [
+    {
+      "character": "隈",
+      "look": 0.832,
+      "mixup": 0.124,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2311
+    },
+    {
+      "character": "狼",
+      "look": 0.833,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2129
+    },
+    {
+      "character": "狽",
+      "look": 0.784,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

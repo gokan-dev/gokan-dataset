@@ -29,5 +29,24 @@
     "釆",
     "米",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "搬",
+      "look": 0.57,
+      "mixup": 0.418,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1664
+    },
+    {
+      "character": "幡",
+      "look": 0.807,
+      "mixup": 0.372,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1948
+    }
   ]
 }

@@ -27,5 +27,29 @@
   "components": [
     "爪",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "菜",
+      "look": 0.765,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1327
+    },
+    {
+      "character": "来",
+      "look": 0.79,
+      "mixup": 0.081,
+      "route": "visual",
+      "newspaperFrequency": 102
+    },
+    {
+      "character": "呆",
+      "look": 0.649,
+      "mixup": 0.068,
+      "route": "sharedPart",
+      "newspaperFrequency": 1848
+    }
   ]
 }

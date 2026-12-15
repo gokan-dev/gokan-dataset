@@ -33,5 +33,46 @@
   "components": [
     "干",
     "車"
+  ],
+  "lookalikes": [
+    {
+      "character": "転",
+      "look": 0.818,
+      "mixup": 0.503,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 327
+    },
+    {
+      "character": "軽",
+      "look": 0.759,
+      "mixup": 0.478,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 790
+    },
+    {
+      "character": "乾",
+      "look": 0.718,
+      "mixup": 0.457,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1453
+    },
+    {
+      "character": "斬",
+      "look": 0.812,
+      "mixup": 0.377,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2132
+    },
+    {
+      "character": "幹",
+      "look": 0.777,
+      "mixup": 0.329,
+      "route": "visual",
+      "newspaperFrequency": 364
+    }
   ]
 }

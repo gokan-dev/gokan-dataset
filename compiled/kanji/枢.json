@@ -35,5 +35,23 @@
   "components": [
     "木",
     "匚"
+  ],
+  "lookalikes": [
+    {
+      "character": "板",
+      "look": 0.762,
+      "mixup": 0.412,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 926
+    },
+    {
+      "character": "柊",
+      "look": 0.639,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

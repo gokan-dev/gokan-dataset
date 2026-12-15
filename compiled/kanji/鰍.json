@@ -28,5 +28,29 @@
     "魚",
     "田",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "鍬",
+      "look": 0.762,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "鮫",
+      "look": 0.772,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2244
+    },
+    {
+      "character": "鯵",
+      "look": 0.745,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

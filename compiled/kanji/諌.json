@@ -26,5 +26,105 @@
     "日",
     "木",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "課",
+      "look": 0.86,
+      "mixup": 0.369,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 455
+    },
+    {
+      "character": "謀",
+      "look": 0.853,
+      "mixup": 0.366,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1370
+    },
+    {
+      "character": "謙",
+      "look": 0.815,
+      "mixup": 0.358,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1582
+    },
+    {
+      "character": "諜",
+      "look": 0.876,
+      "mixup": 0.354,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2445
+    },
+    {
+      "character": "語",
+      "look": 0.777,
+      "mixup": 0.343,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 301
+    },
+    {
+      "character": "諏",
+      "look": 0.761,
+      "mixup": 0.338,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1949
+    },
+    {
+      "character": "環",
+      "look": 0.694,
+      "mixup": 0.324,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 409
+    },
+    {
+      "character": "観",
+      "look": 0.669,
+      "mixup": 0.317,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 476
+    },
+    {
+      "character": "錬",
+      "look": 0.795,
+      "mixup": 0.243,
+      "route": "sharedPart",
+      "newspaperFrequency": 2221
+    },
+    {
+      "character": "棟",
+      "look": 0.771,
+      "mixup": 0.236,
+      "route": "sharedPart",
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "練",
+      "look": 0.756,
+      "mixup": 0.233,
+      "route": "sharedPart",
+      "newspaperFrequency": 788
+    },
+    {
+      "character": "陳",
+      "look": 0.722,
+      "mixup": 0.222,
+      "route": "sharedPart",
+      "newspaperFrequency": 1323
+    },
+    {
+      "character": "煉",
+      "look": 0.673,
+      "mixup": 0.072,
+      "route": "sharedPart"
+    }
   ]
 }

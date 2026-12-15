@@ -29,5 +29,56 @@
     "日",
     "灬",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "鴎",
+      "look": 0.727,
+      "mixup": 0.463,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2187
+    },
+    {
+      "character": "鳴",
+      "look": 0.797,
+      "mixup": 0.419,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1279
+    },
+    {
+      "character": "嶋",
+      "look": 0.77,
+      "mixup": 0.411,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1633
+    },
+    {
+      "character": "鵜",
+      "look": 0.762,
+      "mixup": 0.362,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2118
+    },
+    {
+      "character": "鷗",
+      "look": 0.765,
+      "mixup": 0.156,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鸚",
+      "look": 0.654,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

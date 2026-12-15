@@ -25,5 +25,76 @@
     "口",
     "十",
     "囗"
+  ],
+  "lookalikes": [
+    {
+      "character": "鋸",
+      "look": 0.773,
+      "mixup": 0.156,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "銅",
+      "look": 0.805,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1505
+    },
+    {
+      "character": "鍋",
+      "look": 0.796,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1810
+    },
+    {
+      "character": "錯",
+      "look": 0.789,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1740
+    },
+    {
+      "character": "錐",
+      "look": 0.76,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鍾",
+      "look": 0.752,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2321
+    },
+    {
+      "character": "錘",
+      "look": 0.746,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錨",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "個",
+      "look": 0.689,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 451
+    }
   ]
 }

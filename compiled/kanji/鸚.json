@@ -25,5 +25,33 @@
     "女",
     "鳥",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "鷗",
+      "look": 0.689,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鴨",
+      "look": 0.654,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1797
+    },
+    {
+      "character": "鴎",
+      "look": 0.611,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2187
+    }
   ]
 }

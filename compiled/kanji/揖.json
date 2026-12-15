@@ -25,5 +25,48 @@
     "口",
     "耳",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "捜",
+      "look": 0.704,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 592
+    },
+    {
+      "character": "拾",
+      "look": 0.615,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1479
+    },
+    {
+      "character": "摺",
+      "look": 0.515,
+      "mixup": 0.133,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "撮",
+      "look": 0.8,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1023
+    },
+    {
+      "character": "輯",
+      "look": 0.678,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

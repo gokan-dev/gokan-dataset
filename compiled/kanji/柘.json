@@ -29,5 +29,34 @@
     "口",
     "石",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "桔",
+      "look": 0.781,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "柑",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "拓",
+      "look": 0.755,
+      "mixup": 0.078,
+      "route": "sharedPart",
+      "newspaperFrequency": 1526
+    },
+    {
+      "character": "妬",
+      "look": 0.709,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    }
   ]
 }

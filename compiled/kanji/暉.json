@@ -27,5 +27,30 @@
     "車",
     "日",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "輝",
+      "look": 0.764,
+      "mixup": 0.408,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1259
+    },
+    {
+      "character": "揮",
+      "look": 0.747,
+      "mixup": 0.342,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 946
+    },
+    {
+      "character": "渾",
+      "look": 0.74,
+      "mixup": 0.076,
+      "route": "sharedPart"
+    }
   ]
 }

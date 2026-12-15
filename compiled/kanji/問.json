@@ -37,5 +37,63 @@
   "components": [
     "口",
     "門"
+  ],
+  "lookalikes": [
+    {
+      "character": "聞",
+      "look": 0.747,
+      "mixup": 0.873,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 319
+    },
+    {
+      "character": "間",
+      "look": 0.912,
+      "mixup": 0.655,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 33
+    },
+    {
+      "character": "閣",
+      "look": 0.79,
+      "mixup": 0.594,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 444
+    },
+    {
+      "character": "閑",
+      "look": 0.789,
+      "mixup": 0.391,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1994
+    },
+    {
+      "character": "悶",
+      "look": 0.744,
+      "mixup": 0.154,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "閏",
+      "look": 0.794,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "閤",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

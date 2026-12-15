@@ -30,5 +30,64 @@
     "𠆢",
     "冊",
     "廾"
+  ],
+  "lookalikes": [
+    {
+      "character": "緩",
+      "look": 0.668,
+      "mixup": 0.147,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 933
+    },
+    {
+      "character": "綾",
+      "look": 0.643,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1759
+    },
+    {
+      "character": "編",
+      "look": 0.81,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 591
+    },
+    {
+      "character": "給",
+      "look": 0.795,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "倫",
+      "look": 0.712,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1322
+    },
+    {
+      "character": "輪",
+      "look": 0.701,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 693
+    },
+    {
+      "character": "論",
+      "look": 0.745,
+      "mixup": 0.078,
+      "route": "sharedPart",
+      "newspaperFrequency": 227
+    }
   ]
 }

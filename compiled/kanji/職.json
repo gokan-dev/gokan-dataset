@@ -37,5 +37,28 @@
     "日",
     "立",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "織",
+      "look": 0.766,
+      "mixup": 0.593,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 608
+    },
+    {
+      "character": "識",
+      "look": 0.761,
+      "mixup": 0.39,
+      "route": "sharedPart",
+      "newspaperFrequency": 496
+    },
+    {
+      "character": "幟",
+      "look": 0.797,
+      "mixup": 0.082,
+      "route": "visual"
+    }
   ]
 }

@@ -31,5 +31,75 @@
     "小",
     "亠",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "綱",
+      "look": 0.7,
+      "mixup": 0.408,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1053
+    },
+    {
+      "character": "続",
+      "look": 0.674,
+      "mixup": 0.403,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 141
+    },
+    {
+      "character": "絞",
+      "look": 0.635,
+      "mixup": 0.393,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1288
+    },
+    {
+      "character": "紘",
+      "look": 0.601,
+      "mixup": 0.384,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1685
+    },
+    {
+      "character": "稿",
+      "look": 0.806,
+      "mixup": 0.331,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1400
+    },
+    {
+      "character": "塙",
+      "look": 0.746,
+      "mixup": 0.317,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2340
+    },
+    {
+      "character": "結",
+      "look": 0.739,
+      "mixup": 0.31,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 162
+    },
+    {
+      "character": "絹",
+      "look": 0.737,
+      "mixup": 0.309,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1916
+    }
   ]
 }

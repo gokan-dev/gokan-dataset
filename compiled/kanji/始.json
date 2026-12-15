@@ -37,5 +37,51 @@
     "口",
     "女",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "姉",
+      "look": 0.614,
+      "mixup": 0.57,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1473
+    },
+    {
+      "character": "姑",
+      "look": 0.771,
+      "mixup": 0.378,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2041
+    },
+    {
+      "character": "胎",
+      "look": 0.661,
+      "mixup": 0.239,
+      "route": "sharedPart",
+      "newspaperFrequency": 1861
+    },
+    {
+      "character": "妬",
+      "look": 0.752,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "飴",
+      "look": 0.55,
+      "mixup": 0.098,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "殆",
+      "look": 0.726,
+      "mixup": 0.075,
+      "route": "sharedPart"
+    }
   ]
 }

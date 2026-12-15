@@ -28,5 +28,31 @@
     "大",
     "二",
     "勹"
+  ],
+  "lookalikes": [
+    {
+      "character": "裾",
+      "look": 0.629,
+      "mixup": 0.412,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2334
+    },
+    {
+      "character": "誇",
+      "look": 0.717,
+      "mixup": 0.349,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1272
+    },
+    {
+      "character": "跨",
+      "look": 0.672,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

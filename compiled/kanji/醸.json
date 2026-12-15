@@ -34,5 +34,46 @@
     "酉",
     "ハ",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "譲",
+      "look": 0.788,
+      "mixup": 0.421,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 984
+    },
+    {
+      "character": "壌",
+      "look": 0.765,
+      "mixup": 0.409,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1407
+    },
+    {
+      "character": "嬢",
+      "look": 0.758,
+      "mixup": 0.376,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2059
+    },
+    {
+      "character": "穣",
+      "look": 0.8,
+      "mixup": 0.335,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2464
+    },
+    {
+      "character": "穰",
+      "look": 0.73,
+      "mixup": 0.115,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

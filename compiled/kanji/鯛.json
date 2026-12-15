@@ -30,5 +30,46 @@
     "土",
     "冂",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "鯉",
+      "look": 0.787,
+      "mixup": 0.329,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2369
+    },
+    {
+      "character": "鮎",
+      "look": 0.786,
+      "mixup": 0.326,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2201
+    },
+    {
+      "character": "鮭",
+      "look": 0.765,
+      "mixup": 0.318,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "調",
+      "look": 0.661,
+      "mixup": 0.301,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 87
+    },
+    {
+      "character": "鮪",
+      "look": 0.787,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

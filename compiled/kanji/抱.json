@@ -37,5 +37,30 @@
     "勹",
     "已",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "拘",
+      "look": 0.755,
+      "mixup": 0.493,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1336
+    },
+    {
+      "character": "飽",
+      "look": 0.591,
+      "mixup": 0.361,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1780
+    },
+    {
+      "character": "鞄",
+      "look": 0.575,
+      "mixup": 0.1,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

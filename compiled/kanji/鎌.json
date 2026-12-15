@@ -38,5 +38,41 @@
     "ヨ",
     "丷",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "鍵",
+      "look": 0.755,
+      "mixup": 0.501,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2029
+    },
+    {
+      "character": "錬",
+      "look": 0.834,
+      "mixup": 0.491,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2221
+    },
+    {
+      "character": "謙",
+      "look": 0.806,
+      "mixup": 0.472,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1582
+    },
+    {
+      "character": "嫌",
+      "look": 0.778,
+      "mixup": 0.462,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1207
+    }
   ]
 }

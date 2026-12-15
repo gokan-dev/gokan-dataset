@@ -38,5 +38,30 @@
     "大",
     "｜",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "騎",
+      "look": 0.639,
+      "mixup": 0.389,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1696
+    },
+    {
+      "character": "綺",
+      "look": 0.714,
+      "mixup": 0.317,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2413
+    },
+    {
+      "character": "椅",
+      "look": 0.797,
+      "mixup": 0.246,
+      "route": "visual",
+      "newspaperFrequency": 2245
+    }
   ]
 }

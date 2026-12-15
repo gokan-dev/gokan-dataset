@@ -36,5 +36,44 @@
     "儿",
     "厶",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "峻",
+      "look": 0.808,
+      "mixup": 0.399,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1997
+    },
+    {
+      "character": "駿",
+      "look": 0.605,
+      "mixup": 0.361,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1817
+    },
+    {
+      "character": "唆",
+      "look": 0.753,
+      "mixup": 0.341,
+      "route": "sharedPart",
+      "newspaperFrequency": 1278
+    },
+    {
+      "character": "悛",
+      "look": 0.836,
+      "mixup": 0.125,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "竣",
+      "look": 0.735,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

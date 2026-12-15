@@ -34,5 +34,22 @@
   "components": [
     "土",
     "也"
+  ],
+  "lookalikes": [
+    {
+      "character": "池",
+      "look": 0.715,
+      "mixup": 0.563,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 827
+    },
+    {
+      "character": "他",
+      "look": 0.723,
+      "mixup": 0.373,
+      "route": "sharedPart",
+      "newspaperFrequency": 543
+    }
   ]
 }

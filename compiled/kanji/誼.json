@@ -27,5 +27,23 @@
     "言",
     "目",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "議",
+      "look": 0.605,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 25
+    },
+    {
+      "character": "舘",
+      "look": 0.735,
+      "mixup": 0.075,
+      "route": "visual",
+      "newspaperFrequency": 2281
+    }
   ]
 }

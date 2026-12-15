@@ -34,5 +34,24 @@
     "牛",
     "巾",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "剤",
+      "look": 0.565,
+      "mixup": 0.637,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1151
+    },
+    {
+      "character": "刷",
+      "look": 0.76,
+      "mixup": 0.492,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1352
+    }
   ]
 }

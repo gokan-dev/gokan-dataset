@@ -34,5 +34,45 @@
     "口",
     "十",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "植",
+      "look": 0.732,
+      "mixup": 0.406,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 699
+    },
+    {
+      "character": "杜",
+      "look": 0.758,
+      "mixup": 0.368,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2062
+    },
+    {
+      "character": "姑",
+      "look": 0.709,
+      "mixup": 0.361,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2041
+    },
+    {
+      "character": "桔",
+      "look": 0.843,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "柑",
+      "look": 0.817,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

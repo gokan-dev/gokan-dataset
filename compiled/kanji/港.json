@@ -35,5 +35,41 @@
     "ハ",
     "已",
     "井"
+  ],
+  "lookalikes": [
+    {
+      "character": "浩",
+      "look": 0.649,
+      "mixup": 0.671,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1149
+    },
+    {
+      "character": "溝",
+      "look": 0.705,
+      "mixup": 0.545,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1736
+    },
+    {
+      "character": "渚",
+      "look": 0.776,
+      "mixup": 0.354,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2226
+    },
+    {
+      "character": "濠",
+      "look": 0.582,
+      "mixup": 0.139,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

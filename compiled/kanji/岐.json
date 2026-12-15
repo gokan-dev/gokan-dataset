@@ -37,5 +37,29 @@
     "支",
     "又",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "技",
+      "look": 0.687,
+      "mixup": 0.456,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 434
+    },
+    {
+      "character": "伎",
+      "look": 0.759,
+      "mixup": 0.117,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "妓",
+      "look": 0.708,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

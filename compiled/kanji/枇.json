@@ -21,5 +21,40 @@
   "components": [
     "比",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "梶",
+      "look": 0.676,
+      "mixup": 0.147,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1355
+    },
+    {
+      "character": "批",
+      "look": 0.735,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 568
+    },
+    {
+      "character": "枕",
+      "look": 0.763,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2084
+    },
+    {
+      "character": "杖",
+      "look": 0.736,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2387
+    }
   ]
 }

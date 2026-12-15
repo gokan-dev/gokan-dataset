@@ -29,5 +29,46 @@
     "亠",
     "冂",
     "啇"
+  ],
+  "lookalikes": [
+    {
+      "character": "鐘",
+      "look": 0.817,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1681
+    },
+    {
+      "character": "嫡",
+      "look": 0.78,
+      "mixup": 0.12,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2130
+    },
+    {
+      "character": "鋸",
+      "look": 0.8,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "摘",
+      "look": 0.774,
+      "mixup": 0.119,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 564
+    },
+    {
+      "character": "滴",
+      "look": 0.719,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2019
+    }
   ]
 }

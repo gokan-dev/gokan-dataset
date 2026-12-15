@@ -26,5 +26,31 @@
     "馬",
     "爻",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "駿",
+      "look": 0.789,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1817
+    },
+    {
+      "character": "験",
+      "look": 0.784,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 410
+    },
+    {
+      "character": "駄",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1500
+    }
   ]
 }

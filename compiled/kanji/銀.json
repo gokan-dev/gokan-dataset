@@ -37,5 +37,47 @@
   "components": [
     "金",
     "艮"
+  ],
+  "lookalikes": [
+    {
+      "character": "鉄",
+      "look": 0.837,
+      "mixup": 0.616,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 672
+    },
+    {
+      "character": "録",
+      "look": 0.82,
+      "mixup": 0.609,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 546
+    },
+    {
+      "character": "銭",
+      "look": 0.793,
+      "mixup": 0.593,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1008
+    },
+    {
+      "character": "錬",
+      "look": 0.817,
+      "mixup": 0.366,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2221
+    },
+    {
+      "character": "錫",
+      "look": 0.746,
+      "mixup": 0.361,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2095
+    }
   ]
 }

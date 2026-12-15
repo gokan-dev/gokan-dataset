@@ -33,5 +33,21 @@
   "components": [
     "亻",
     "也"
+  ],
+  "lookalikes": [
+    {
+      "character": "地",
+      "look": 0.723,
+      "mixup": 0.373,
+      "route": "sharedPart",
+      "newspaperFrequency": 40
+    },
+    {
+      "character": "池",
+      "look": 0.629,
+      "mixup": 0.331,
+      "route": "sharedPart",
+      "newspaperFrequency": 827
+    }
   ]
 }

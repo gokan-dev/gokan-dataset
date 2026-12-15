@@ -37,5 +37,52 @@
     "土",
     "又",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "板",
+      "look": 0.807,
+      "mixup": 0.611,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 926
+    },
+    {
+      "character": "版",
+      "look": 0.734,
+      "mixup": 0.578,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 802
+    },
+    {
+      "character": "飯",
+      "look": 0.588,
+      "mixup": 0.496,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1046
+    },
+    {
+      "character": "抜",
+      "look": 0.806,
+      "mixup": 0.408,
+      "route": "visual",
+      "newspaperFrequency": 726
+    },
+    {
+      "character": "仮",
+      "look": 0.767,
+      "mixup": 0.388,
+      "route": "sharedPart",
+      "newspaperFrequency": 1039
+    },
+    {
+      "character": "叛",
+      "look": 0.635,
+      "mixup": 0.105,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

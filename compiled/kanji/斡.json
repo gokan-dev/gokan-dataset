@@ -27,5 +27,38 @@
     "斗",
     "日",
     "𠆢"
+  ],
+  "lookalikes": [
+    {
+      "character": "幹",
+      "look": 0.862,
+      "mixup": 0.127,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 364
+    },
+    {
+      "character": "乾",
+      "look": 0.732,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1453
+    },
+    {
+      "character": "韓",
+      "look": 0.678,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 445
+    },
+    {
+      "character": "翰",
+      "look": 0.68,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

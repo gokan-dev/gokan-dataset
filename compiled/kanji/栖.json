@@ -26,5 +26,23 @@
   "components": [
     "西",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "橇",
+      "look": 0.606,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "楢",
+      "look": 0.79,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2032
+    }
   ]
 }

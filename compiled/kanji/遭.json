@@ -35,5 +35,24 @@
     "一",
     "辶",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "送",
+      "look": 0.569,
+      "mixup": 0.539,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 311
+    },
+    {
+      "character": "遷",
+      "look": 0.856,
+      "mixup": 0.424,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1937
+    }
   ]
 }

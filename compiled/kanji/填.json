@@ -32,5 +32,60 @@
     "土",
     "ハ",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "堤",
+      "look": 0.788,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1658
+    },
+    {
+      "character": "埴",
+      "look": 0.779,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2150
+    },
+    {
+      "character": "槙",
+      "look": 0.786,
+      "mixup": 0.118,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1983
+    },
+    {
+      "character": "鎮",
+      "look": 0.729,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1617
+    },
+    {
+      "character": "槇",
+      "look": 0.709,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "慎",
+      "look": 0.785,
+      "mixup": 0.082,
+      "route": "sharedPart",
+      "newspaperFrequency": 999
+    },
+    {
+      "character": "項",
+      "look": 0.777,
+      "mixup": 0.079,
+      "route": "visual",
+      "newspaperFrequency": 884
+    }
   ]
 }

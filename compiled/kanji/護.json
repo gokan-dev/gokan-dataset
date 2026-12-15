@@ -36,5 +36,46 @@
     "又",
     "艹",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "語",
+      "look": 0.679,
+      "mixup": 0.737,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 301
+    },
+    {
+      "character": "獲",
+      "look": 0.755,
+      "mixup": 0.394,
+      "route": "sharedPart",
+      "newspaperFrequency": 964
+    },
+    {
+      "character": "誰",
+      "look": 0.771,
+      "mixup": 0.394,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1933
+    },
+    {
+      "character": "謹",
+      "look": 0.822,
+      "mixup": 0.391,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2068
+    },
+    {
+      "character": "穫",
+      "look": 0.806,
+      "mixup": 0.313,
+      "route": "visual",
+      "newspaperFrequency": 1642
+    }
   ]
 }

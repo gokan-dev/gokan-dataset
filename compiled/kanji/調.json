@@ -41,5 +41,39 @@
     "口",
     "土",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "詞",
+      "look": 0.798,
+      "mixup": 0.451,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1636
+    },
+    {
+      "character": "諜",
+      "look": 0.705,
+      "mixup": 0.417,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2445
+    },
+    {
+      "character": "鯛",
+      "look": 0.661,
+      "mixup": 0.301,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2446
+    },
+    {
+      "character": "凋",
+      "look": 0.666,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

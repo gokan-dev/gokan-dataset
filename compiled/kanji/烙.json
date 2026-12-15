@@ -23,5 +23,60 @@
     "火",
     "口",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "格",
+      "look": 0.809,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 281
+    },
+    {
+      "character": "絡",
+      "look": 0.784,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 806
+    },
+    {
+      "character": "焔",
+      "look": 0.778,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "洛",
+      "look": 0.735,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2302
+    },
+    {
+      "character": "焰",
+      "look": 0.752,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "酪",
+      "look": 0.64,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2012
+    },
+    {
+      "character": "略",
+      "look": 0.69,
+      "mixup": 0.073,
+      "route": "sharedPart",
+      "newspaperFrequency": 774
+    }
   ]
 }

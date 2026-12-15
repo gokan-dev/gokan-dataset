@@ -39,5 +39,24 @@
     "儿",
     "匕",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "壊",
+      "look": 0.68,
+      "mixup": 0.524,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 727
+    },
+    {
+      "character": "魂",
+      "look": 0.765,
+      "mixup": 0.41,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1748
+    }
   ]
 }

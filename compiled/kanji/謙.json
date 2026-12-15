@@ -38,5 +38,39 @@
     "言",
     "ハ",
     "丷"
+  ],
+  "lookalikes": [
+    {
+      "character": "鎌",
+      "look": 0.806,
+      "mixup": 0.472,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1587
+    },
+    {
+      "character": "課",
+      "look": 0.794,
+      "mixup": 0.461,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 455
+    },
+    {
+      "character": "嫌",
+      "look": 0.728,
+      "mixup": 0.445,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1207
+    },
+    {
+      "character": "諌",
+      "look": 0.815,
+      "mixup": 0.358,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2296
+    }
   ]
 }

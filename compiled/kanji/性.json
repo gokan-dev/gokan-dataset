@@ -34,5 +34,39 @@
   "components": [
     "生",
     "忄"
+  ],
+  "lookalikes": [
+    {
+      "character": "牲",
+      "look": 0.728,
+      "mixup": 0.502,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1274
+    },
+    {
+      "character": "憧",
+      "look": 0.647,
+      "mixup": 0.43,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2259
+    },
+    {
+      "character": "姓",
+      "look": 0.688,
+      "mixup": 0.417,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1628
+    },
+    {
+      "character": "注",
+      "look": 0.726,
+      "mixup": 0.369,
+      "route": "visual",
+      "newspaperFrequency": 497
+    }
   ]
 }

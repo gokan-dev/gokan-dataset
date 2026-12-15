@@ -29,5 +29,21 @@
   "components": [
     "鳥",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "鳥",
+      "look": 0.894,
+      "mixup": 0.294,
+      "route": "visual",
+      "newspaperFrequency": 1043
+    },
+    {
+      "character": "息",
+      "look": 0.782,
+      "mixup": 0.257,
+      "route": "visual",
+      "newspaperFrequency": 882
+    }
   ]
 }

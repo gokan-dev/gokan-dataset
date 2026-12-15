@@ -30,5 +30,21 @@
   "components": [
     "王",
     "口"
+  ],
+  "lookalikes": [
+    {
+      "character": "里",
+      "look": 0.913,
+      "mixup": 0.357,
+      "route": "identical",
+      "newspaperFrequency": 1096
+    },
+    {
+      "character": "星",
+      "look": 0.793,
+      "mixup": 0.315,
+      "route": "visual",
+      "newspaperFrequency": 844
+    }
   ]
 }

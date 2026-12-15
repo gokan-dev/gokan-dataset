@@ -39,5 +39,29 @@
     "二",
     "日",
     "丷"
+  ],
+  "lookalikes": [
+    {
+      "character": "晋",
+      "look": 0.815,
+      "mixup": 0.453,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1655
+    },
+    {
+      "character": "善",
+      "look": 0.766,
+      "mixup": 0.392,
+      "route": "visual",
+      "newspaperFrequency": 765
+    },
+    {
+      "character": "曾",
+      "look": 0.769,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

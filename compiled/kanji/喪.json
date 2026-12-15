@@ -36,5 +36,42 @@
     "一",
     "口",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "装",
+      "look": 0.629,
+      "mixup": 0.715,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 657
+    },
+    {
+      "character": "蔵",
+      "look": 0.654,
+      "mixup": 0.533,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 468
+    },
+    {
+      "character": "蓑",
+      "look": 0.812,
+      "mixup": 0.082,
+      "route": "visual"
+    },
+    {
+      "character": "莨",
+      "look": 0.798,
+      "mixup": 0.081,
+      "route": "visual"
+    },
+    {
+      "character": "莫",
+      "look": 0.742,
+      "mixup": 0.076,
+      "route": "visual"
+    }
   ]
 }

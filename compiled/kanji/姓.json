@@ -32,5 +32,31 @@
   "components": [
     "女",
     "生"
+  ],
+  "lookalikes": [
+    {
+      "character": "妊",
+      "look": 0.836,
+      "mixup": 0.465,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1413
+    },
+    {
+      "character": "牲",
+      "look": 0.695,
+      "mixup": 0.418,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1274
+    },
+    {
+      "character": "性",
+      "look": 0.688,
+      "mixup": 0.417,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 104
+    }
   ]
 }

@@ -43,5 +43,39 @@
     "自",
     "丷",
     "首"
+  ],
+  "lookalikes": [
+    {
+      "character": "透",
+      "look": 0.647,
+      "mixup": 0.714,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1035
+    },
+    {
+      "character": "逃",
+      "look": 0.573,
+      "mixup": 0.695,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 931
+    },
+    {
+      "character": "運",
+      "look": 0.782,
+      "mixup": 0.592,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 255
+    },
+    {
+      "character": "遁",
+      "look": 0.795,
+      "mixup": 0.082,
+      "route": "visual"
+    }
   ]
 }

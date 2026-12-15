@@ -44,5 +44,36 @@
   "components": [
     "十",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "昇",
+      "look": 0.728,
+      "mixup": 0.56,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 826
+    },
+    {
+      "character": "果",
+      "look": 0.756,
+      "mixup": 0.387,
+      "route": "visual",
+      "newspaperFrequency": 258
+    },
+    {
+      "character": "阜",
+      "look": 0.772,
+      "mixup": 0.312,
+      "route": "visual",
+      "newspaperFrequency": 1532
+    },
+    {
+      "character": "旱",
+      "look": 0.852,
+      "mixup": 0.125,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

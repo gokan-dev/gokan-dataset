@@ -38,5 +38,28 @@
     "亻",
     "日",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "使",
+      "look": 0.868,
+      "mixup": 0.632,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 219
+    },
+    {
+      "character": "硬",
+      "look": 0.777,
+      "mixup": 0.38,
+      "route": "visual",
+      "newspaperFrequency": 1101
+    },
+    {
+      "character": "梗",
+      "look": 0.749,
+      "mixup": 0.077,
+      "route": "sharedPart"
+    }
   ]
 }

@@ -37,5 +37,56 @@
     "言",
     "丷",
     "羊"
+  ],
+  "lookalikes": [
+    {
+      "character": "請",
+      "look": 0.689,
+      "mixup": 0.678,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 524
+    },
+    {
+      "character": "群",
+      "look": 0.823,
+      "mixup": 0.559,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1012
+    },
+    {
+      "character": "許",
+      "look": 0.805,
+      "mixup": 0.549,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 720
+    },
+    {
+      "character": "評",
+      "look": 0.78,
+      "mixup": 0.541,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 454
+    },
+    {
+      "character": "祥",
+      "look": 0.719,
+      "mixup": 0.501,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1273
+    },
+    {
+      "character": "詐",
+      "look": 0.748,
+      "mixup": 0.453,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1511
+    }
   ]
 }

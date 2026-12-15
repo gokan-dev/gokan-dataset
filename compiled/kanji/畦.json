@@ -23,5 +23,57 @@
   "components": [
     "田",
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "珪",
+      "look": 0.75,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "桂",
+      "look": 0.733,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1651
+    },
+    {
+      "character": "軽",
+      "look": 0.726,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 790
+    },
+    {
+      "character": "鮭",
+      "look": 0.7,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2477
+    },
+    {
+      "character": "蛙",
+      "look": 0.784,
+      "mixup": 0.081,
+      "route": "visual"
+    },
+    {
+      "character": "睦",
+      "look": 0.747,
+      "mixup": 0.076,
+      "route": "visual",
+      "newspaperFrequency": 1993
+    },
+    {
+      "character": "娃",
+      "look": 0.65,
+      "mixup": 0.068,
+      "route": "sharedPart"
+    }
   ]
 }

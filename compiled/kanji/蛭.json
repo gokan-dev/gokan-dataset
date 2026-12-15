@@ -29,5 +29,29 @@
     "土",
     "厶",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "虹",
+      "look": 0.726,
+      "mixup": 0.312,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2110
+    },
+    {
+      "character": "蛙",
+      "look": 0.84,
+      "mixup": 0.124,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "姪",
+      "look": 0.71,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

@@ -40,5 +40,23 @@
     "口",
     "亅",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "飼",
+      "look": 0.686,
+      "mixup": 0.325,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1392
+    },
+    {
+      "character": "詞",
+      "look": 0.656,
+      "mixup": 0.314,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1636
+    }
   ]
 }

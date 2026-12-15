@@ -25,5 +25,45 @@
     "一",
     "止",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "桂",
+      "look": 0.852,
+      "mixup": 0.124,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1651
+    },
+    {
+      "character": "杜",
+      "look": 0.793,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2062
+    },
+    {
+      "character": "梧",
+      "look": 0.774,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "柱",
+      "look": 0.757,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1119
+    },
+    {
+      "character": "征",
+      "look": 0.728,
+      "mixup": 0.075,
+      "route": "sharedPart",
+      "newspaperFrequency": 1578
+    }
   ]
 }

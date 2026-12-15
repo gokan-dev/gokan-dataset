@@ -22,5 +22,28 @@
     "口",
     "亠",
     "幺"
+  ],
+  "lookalikes": [
+    {
+      "character": "眩",
+      "look": 0.798,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "咳",
+      "look": 0.772,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "絃",
+      "look": 0.623,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

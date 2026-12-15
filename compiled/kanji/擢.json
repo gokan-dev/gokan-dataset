@@ -25,5 +25,58 @@
     "ヨ",
     "扌",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "摘",
+      "look": 0.632,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 564
+    },
+    {
+      "character": "櫂",
+      "look": 0.865,
+      "mixup": 0.128,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "濯",
+      "look": 0.668,
+      "mixup": 0.109,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1698
+    },
+    {
+      "character": "曜",
+      "look": 0.693,
+      "mixup": 0.073,
+      "route": "sharedPart",
+      "newspaperFrequency": 940
+    },
+    {
+      "character": "燿",
+      "look": 0.682,
+      "mixup": 0.072,
+      "route": "sharedPart"
+    },
+    {
+      "character": "耀",
+      "look": 0.666,
+      "mixup": 0.07,
+      "route": "sharedPart",
+      "newspaperFrequency": 2253
+    },
+    {
+      "character": "躍",
+      "look": 0.618,
+      "mixup": 0.065,
+      "route": "sharedPart",
+      "newspaperFrequency": 900
+    }
   ]
 }

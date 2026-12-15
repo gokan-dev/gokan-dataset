@@ -23,5 +23,22 @@
     "臼",
     "田",
     "力"
+  ],
+  "lookalikes": [
+    {
+      "character": "亀",
+      "look": 0.682,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1353
+    },
+    {
+      "character": "勇",
+      "look": 0.675,
+      "mixup": 0.071,
+      "route": "sharedPart",
+      "newspaperFrequency": 1319
+    }
   ]
 }

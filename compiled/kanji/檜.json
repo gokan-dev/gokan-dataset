@@ -28,5 +28,32 @@
     "木",
     "𠆢",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "械",
+      "look": 0.587,
+      "mixup": 0.442,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1321
+    },
+    {
+      "character": "槽",
+      "look": 0.81,
+      "mixup": 0.384,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1809
+    },
+    {
+      "character": "楷",
+      "look": 0.711,
+      "mixup": 0.151,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

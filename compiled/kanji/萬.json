@@ -33,5 +33,31 @@
     "冂",
     "禸",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "蕃",
+      "look": 0.573,
+      "mixup": 0.395,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2361
+    },
+    {
+      "character": "寓",
+      "look": 0.799,
+      "mixup": 0.239,
+      "route": "visual",
+      "newspaperFrequency": 2330
+    },
+    {
+      "character": "蔓",
+      "look": 0.708,
+      "mixup": 0.15,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

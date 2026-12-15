@@ -39,5 +39,41 @@
     "亠",
     "厂",
     "彡"
+  ],
+  "lookalikes": [
+    {
+      "character": "願",
+      "look": 0.727,
+      "mixup": 0.763,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 894
+    },
+    {
+      "character": "頑",
+      "look": 0.75,
+      "mixup": 0.689,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1247
+    },
+    {
+      "character": "頻",
+      "look": 0.813,
+      "mixup": 0.468,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1590
+    },
+    {
+      "character": "頬",
+      "look": 0.783,
+      "mixup": 0.331,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2424
+    }
   ]
 }

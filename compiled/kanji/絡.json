@@ -36,5 +36,92 @@
     "幺",
     "小",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "終",
+      "look": 0.796,
+      "mixup": 0.6,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 256
+    },
+    {
+      "character": "給",
+      "look": 0.802,
+      "mixup": 0.597,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "経",
+      "look": 0.779,
+      "mixup": 0.59,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 79
+    },
+    {
+      "character": "絶",
+      "look": 0.776,
+      "mixup": 0.588,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 784
+    },
+    {
+      "character": "結",
+      "look": 0.764,
+      "mixup": 0.581,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 162
+    },
+    {
+      "character": "紹",
+      "look": 0.748,
+      "mixup": 0.572,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 963
+    },
+    {
+      "character": "格",
+      "look": 0.773,
+      "mixup": 0.397,
+      "route": "visual",
+      "newspaperFrequency": 281
+    },
+    {
+      "character": "略",
+      "look": 0.724,
+      "mixup": 0.38,
+      "route": "sharedPart",
+      "newspaperFrequency": 774
+    },
+    {
+      "character": "酪",
+      "look": 0.659,
+      "mixup": 0.356,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2012
+    },
+    {
+      "character": "絢",
+      "look": 0.739,
+      "mixup": 0.33,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2315
+    },
+    {
+      "character": "烙",
+      "look": 0.784,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

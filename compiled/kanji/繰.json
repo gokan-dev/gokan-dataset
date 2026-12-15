@@ -38,5 +38,41 @@
     "小",
     "木",
     "品"
+  ],
+  "lookalikes": [
+    {
+      "character": "総",
+      "look": 0.529,
+      "mixup": 0.671,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 129
+    },
+    {
+      "character": "操",
+      "look": 0.754,
+      "mixup": 0.58,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1016
+    },
+    {
+      "character": "燥",
+      "look": 0.843,
+      "mixup": 0.439,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1819
+    },
+    {
+      "character": "綜",
+      "look": 0.648,
+      "mixup": 0.439,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2194
+    }
   ]
 }

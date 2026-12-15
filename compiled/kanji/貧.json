@@ -36,5 +36,31 @@
     "目",
     "刀",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "貿",
+      "look": 0.84,
+      "mixup": 0.56,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 652
+    },
+    {
+      "character": "賓",
+      "look": 0.659,
+      "mixup": 0.542,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1677
+    },
+    {
+      "character": "貪",
+      "look": 0.828,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

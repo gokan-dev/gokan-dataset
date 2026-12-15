@@ -23,5 +23,22 @@
     "十",
     "女",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "稗",
+      "look": 0.766,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "碑",
+      "look": 0.74,
+      "mixup": 0.116,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1792
+    }
   ]
 }

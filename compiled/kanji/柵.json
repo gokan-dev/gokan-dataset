@@ -37,5 +37,31 @@
     "冂",
     "冊",
     "廾"
+  ],
+  "lookalikes": [
+    {
+      "character": "桟",
+      "look": 0.576,
+      "mixup": 0.138,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2093
+    },
+    {
+      "character": "珊",
+      "look": 0.799,
+      "mixup": 0.121,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "桐",
+      "look": 0.796,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1668
+    }
   ]
 }

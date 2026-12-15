@@ -45,5 +45,65 @@
     "小",
     "土",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "続",
+      "look": 0.663,
+      "mixup": 0.732,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 141
+    },
+    {
+      "character": "継",
+      "look": 0.671,
+      "mixup": 0.731,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 743
+    },
+    {
+      "character": "絡",
+      "look": 0.779,
+      "mixup": 0.59,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 806
+    },
+    {
+      "character": "給",
+      "look": 0.779,
+      "mixup": 0.584,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "結",
+      "look": 0.734,
+      "mixup": 0.563,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 162
+    },
+    {
+      "character": "軽",
+      "look": 0.617,
+      "mixup": 0.524,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 790
+    },
+    {
+      "character": "径",
+      "look": 0.691,
+      "mixup": 0.458,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1435
+    }
   ]
 }

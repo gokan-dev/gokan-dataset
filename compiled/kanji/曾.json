@@ -26,5 +26,32 @@
   "components": [
     "日",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "曹",
+      "look": 0.764,
+      "mixup": 0.156,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1998
+    },
+    {
+      "character": "晋",
+      "look": 0.768,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1655
+    },
+    {
+      "character": "普",
+      "look": 0.769,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 757
+    }
   ]
 }

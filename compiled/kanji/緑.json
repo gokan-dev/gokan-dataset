@@ -38,5 +38,23 @@
     "小",
     "水",
     "隶"
+  ],
+  "lookalikes": [
+    {
+      "character": "録",
+      "look": 0.734,
+      "mixup": 0.53,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 546
+    },
+    {
+      "character": "禄",
+      "look": 0.762,
+      "mixup": 0.367,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2126
+    }
   ]
 }

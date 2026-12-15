@@ -36,5 +36,31 @@
     "一",
     "乙",
     "言"
+  ],
+  "lookalikes": [
+    {
+      "character": "記",
+      "look": 0.821,
+      "mixup": 0.597,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 149
+    },
+    {
+      "character": "許",
+      "look": 0.78,
+      "mixup": 0.579,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 720
+    },
+    {
+      "character": "詫",
+      "look": 0.736,
+      "mixup": 0.309,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2481
+    }
   ]
 }

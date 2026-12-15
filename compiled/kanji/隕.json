@@ -25,5 +25,46 @@
     "ハ",
     "口",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "陰",
+      "look": 0.633,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1393
+    },
+    {
+      "character": "隠",
+      "look": 0.613,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1089
+    },
+    {
+      "character": "隙",
+      "look": 0.75,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "唄",
+      "look": 0.743,
+      "mixup": 0.076,
+      "route": "visual",
+      "newspaperFrequency": 2051
+    },
+    {
+      "character": "損",
+      "look": 0.736,
+      "mixup": 0.075,
+      "route": "visual",
+      "newspaperFrequency": 807
+    }
   ]
 }

@@ -35,5 +35,39 @@
     "日",
     "罒",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "満",
+      "look": 0.573,
+      "mixup": 0.571,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 515
+    },
+    {
+      "character": "慢",
+      "look": 0.897,
+      "mixup": 0.54,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1368
+    },
+    {
+      "character": "温",
+      "look": 0.781,
+      "mixup": 0.484,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 838
+    },
+    {
+      "character": "饅",
+      "look": 0.66,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

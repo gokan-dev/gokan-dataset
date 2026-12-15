@@ -37,5 +37,37 @@
     "厶",
     "戈",
     "衣"
+  ],
+  "lookalikes": [
+    {
+      "character": "載",
+      "look": 0.71,
+      "mixup": 0.57,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 825
+    },
+    {
+      "character": "栽",
+      "look": 0.798,
+      "mixup": 0.485,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1496
+    },
+    {
+      "character": "哉",
+      "look": 0.702,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "截",
+      "look": 0.665,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

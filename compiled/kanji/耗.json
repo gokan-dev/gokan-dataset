@@ -35,5 +35,22 @@
     "木",
     "耒",
     "ノ"
+  ],
+  "lookalikes": [
+    {
+      "character": "耕",
+      "look": 0.722,
+      "mixup": 0.151,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1568
+    },
+    {
+      "character": "粍",
+      "look": 0.818,
+      "mixup": 0.084,
+      "route": "visual"
+    }
   ]
 }

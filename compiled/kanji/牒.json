@@ -24,5 +24,31 @@
     "片",
     "木",
     "世"
+  ],
+  "lookalikes": [
+    {
+      "character": "諜",
+      "look": 0.782,
+      "mixup": 0.12,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2445
+    },
+    {
+      "character": "喋",
+      "look": 0.78,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2403
+    },
+    {
+      "character": "蝶",
+      "look": 0.765,
+      "mixup": 0.119,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2011
+    }
   ]
 }

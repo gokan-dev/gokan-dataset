@@ -38,5 +38,35 @@
     "米",
     "夕",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "鱗",
+      "look": 0.719,
+      "mixup": 0.31,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2494
+    },
+    {
+      "character": "燐",
+      "look": 0.787,
+      "mixup": 0.121,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "麟",
+      "look": 0.687,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "憐",
+      "look": 0.861,
+      "mixup": 0.088,
+      "route": "visual"
+    }
   ]
 }

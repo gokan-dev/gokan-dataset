@@ -27,5 +27,30 @@
     "一",
     "金",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "錐",
+      "look": 0.771,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "蜂",
+      "look": 0.731,
+      "mixup": 0.116,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2223
+    },
+    {
+      "character": "峰",
+      "look": 0.642,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1836
+    }
   ]
 }

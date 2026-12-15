@@ -42,5 +42,23 @@
     "氵",
     "尸",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "決",
+      "look": 0.789,
+      "mixup": 0.578,
+      "route": "identical",
+      "radicalOnly": true,
+      "newspaperFrequency": 71
+    },
+    {
+      "character": "況",
+      "look": 0.726,
+      "mixup": 0.559,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 490
+    }
   ]
 }

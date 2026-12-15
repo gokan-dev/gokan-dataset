@@ -39,5 +39,24 @@
     "氵",
     "丷",
     "羊"
+  ],
+  "lookalikes": [
+    {
+      "character": "津",
+      "look": 0.764,
+      "mixup": 0.569,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1036
+    },
+    {
+      "character": "湧",
+      "look": 0.601,
+      "mixup": 0.446,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2070
+    }
   ]
 }

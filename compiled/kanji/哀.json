@@ -36,5 +36,29 @@
     "衣",
     "口",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "衰",
+      "look": 0.886,
+      "mixup": 0.47,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1432
+    },
+    {
+      "character": "表",
+      "look": 0.792,
+      "mixup": 0.297,
+      "route": "visual",
+      "newspaperFrequency": 77
+    },
+    {
+      "character": "衷",
+      "look": 0.83,
+      "mixup": 0.257,
+      "route": "visual",
+      "newspaperFrequency": 2229
+    }
   ]
 }

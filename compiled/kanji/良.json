@@ -43,5 +43,41 @@
   },
   "components": [
     "艮"
+  ],
+  "lookalikes": [
+    {
+      "character": "長",
+      "look": 0.776,
+      "mixup": 0.398,
+      "route": "visual",
+      "newspaperFrequency": 12
+    },
+    {
+      "character": "東",
+      "look": 0.763,
+      "mixup": 0.391,
+      "route": "visual",
+      "newspaperFrequency": 37
+    },
+    {
+      "character": "食",
+      "look": 0.767,
+      "mixup": 0.391,
+      "route": "visual",
+      "newspaperFrequency": 328
+    },
+    {
+      "character": "畏",
+      "look": 0.819,
+      "mixup": 0.239,
+      "route": "visual",
+      "newspaperFrequency": 2389
+    },
+    {
+      "character": "昊",
+      "look": 0.748,
+      "mixup": 0.076,
+      "route": "visual"
+    }
   ]
 }

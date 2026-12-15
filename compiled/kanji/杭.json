@@ -27,5 +27,81 @@
     "木",
     "亠",
     "几"
+  ],
+  "lookalikes": [
+    {
+      "character": "校",
+      "look": 0.75,
+      "mixup": 0.447,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 294
+    },
+    {
+      "character": "格",
+      "look": 0.563,
+      "mixup": 0.396,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 281
+    },
+    {
+      "character": "机",
+      "look": 0.765,
+      "mixup": 0.337,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1671
+    },
+    {
+      "character": "坑",
+      "look": 0.745,
+      "mixup": 0.333,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2040
+    },
+    {
+      "character": "抗",
+      "look": 0.722,
+      "mixup": 0.331,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 666
+    },
+    {
+      "character": "枚",
+      "look": 0.734,
+      "mixup": 0.327,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 911
+    },
+    {
+      "character": "杖",
+      "look": 0.752,
+      "mixup": 0.326,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2387
+    },
+    {
+      "character": "航",
+      "look": 0.603,
+      "mixup": 0.296,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 665
+    },
+    {
+      "character": "梗",
+      "look": 0.69,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

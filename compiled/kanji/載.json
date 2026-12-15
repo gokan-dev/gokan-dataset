@@ -38,5 +38,37 @@
     "車",
     "土",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "裁",
+      "look": 0.71,
+      "mixup": 0.57,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 297
+    },
+    {
+      "character": "栽",
+      "look": 0.743,
+      "mixup": 0.467,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1496
+    },
+    {
+      "character": "哉",
+      "look": 0.762,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "截",
+      "look": 0.766,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

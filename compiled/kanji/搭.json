@@ -32,5 +32,31 @@
     "扌",
     "艹",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "塔",
+      "look": 0.88,
+      "mixup": 0.471,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1708
+    },
+    {
+      "character": "措",
+      "look": 0.752,
+      "mixup": 0.464,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 818
+    },
+    {
+      "character": "撞",
+      "look": 0.628,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

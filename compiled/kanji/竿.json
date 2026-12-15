@@ -26,5 +26,22 @@
     "干",
     "竹",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "筆",
+      "look": 0.742,
+      "mixup": 0.319,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1132
+    },
+    {
+      "character": "旱",
+      "look": 0.584,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

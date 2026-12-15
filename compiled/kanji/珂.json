@@ -22,5 +22,30 @@
     "口",
     "亅",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "河",
+      "look": 0.718,
+      "mixup": 0.34,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 663
+    },
+    {
+      "character": "何",
+      "look": 0.695,
+      "mixup": 0.332,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 340
+    },
+    {
+      "character": "阿",
+      "look": 0.683,
+      "mixup": 0.216,
+      "route": "sharedPart",
+      "newspaperFrequency": 1126
+    }
   ]
 }

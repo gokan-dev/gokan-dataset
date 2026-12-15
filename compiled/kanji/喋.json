@@ -27,5 +27,30 @@
     "口",
     "木",
     "世"
+  ],
+  "lookalikes": [
+    {
+      "character": "蝶",
+      "look": 0.826,
+      "mixup": 0.349,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2011
+    },
+    {
+      "character": "諜",
+      "look": 0.767,
+      "mixup": 0.327,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2445
+    },
+    {
+      "character": "牒",
+      "look": 0.78,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

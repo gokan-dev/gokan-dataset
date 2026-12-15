@@ -41,5 +41,45 @@
     "人",
     "勹",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "償",
+      "look": 0.633,
+      "mixup": 0.719,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 854
+    },
+    {
+      "character": "働",
+      "look": 0.754,
+      "mixup": 0.574,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 417
+    },
+    {
+      "character": "場",
+      "look": 0.761,
+      "mixup": 0.388,
+      "route": "visual",
+      "newspaperFrequency": 52
+    },
+    {
+      "character": "楊",
+      "look": 0.777,
+      "mixup": 0.276,
+      "route": "visual",
+      "newspaperFrequency": 1815
+    },
+    {
+      "character": "腸",
+      "look": 0.739,
+      "mixup": 0.265,
+      "route": "visual",
+      "newspaperFrequency": 1807
+    }
   ]
 }

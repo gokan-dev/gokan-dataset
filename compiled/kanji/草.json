@@ -39,5 +39,92 @@
     "十",
     "日",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "葬",
+      "look": 0.586,
+      "mixup": 0.696,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 754
+    },
+    {
+      "character": "菓",
+      "look": 0.832,
+      "mixup": 0.45,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1719
+    },
+    {
+      "character": "藻",
+      "look": 0.588,
+      "mixup": 0.434,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2124
+    },
+    {
+      "character": "革",
+      "look": 0.838,
+      "mixup": 0.433,
+      "route": "visual",
+      "newspaperFrequency": 249
+    },
+    {
+      "character": "車",
+      "look": 0.824,
+      "mixup": 0.425,
+      "route": "visual",
+      "newspaperFrequency": 333
+    },
+    {
+      "character": "蒼",
+      "look": 0.638,
+      "mixup": 0.424,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2276
+    },
+    {
+      "character": "章",
+      "look": 0.761,
+      "mixup": 0.398,
+      "route": "sharedPart",
+      "newspaperFrequency": 990
+    },
+    {
+      "character": "卓",
+      "look": 0.805,
+      "mixup": 0.352,
+      "route": "visual",
+      "newspaperFrequency": 1348
+    },
+    {
+      "character": "葱",
+      "look": 0.502,
+      "mixup": 0.132,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "莫",
+      "look": 0.81,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "葺",
+      "look": 0.758,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

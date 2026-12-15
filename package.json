@@ -30,6 +30,8 @@
     "build:browse": "bun scripts/build.ts browse",
     "build:curriculum-doc": "bun scripts/build.ts curriculum-doc",
     "build:synonyms": "bun scripts/build.ts synonyms",
+    "build:lookalikes": "bun scripts/build.ts lookalikes",
+    "benchmark:lookalikes": "bun scripts/benchmark-lookalikes.ts",
     "build:media": "bun scripts/build.ts media",
     "fetch:media": "bun scripts/fetch-jiten.ts",
     "fetch:covers": "bun scripts/fetch-anilist-covers.ts",

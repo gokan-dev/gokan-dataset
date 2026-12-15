@@ -35,5 +35,23 @@
     "土",
     "厶",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "実",
+      "look": 0.632,
+      "mixup": 0.713,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 68
+    },
+    {
+      "character": "窒",
+      "look": 0.839,
+      "mixup": 0.307,
+      "route": "visual",
+      "newspaperFrequency": 1776
+    }
   ]
 }

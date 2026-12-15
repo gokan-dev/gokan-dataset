@@ -35,5 +35,32 @@
     "巾",
     "女",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "始",
+      "look": 0.614,
+      "mixup": 0.57,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 244
+    },
+    {
+      "character": "妨",
+      "look": 0.781,
+      "mixup": 0.475,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1482
+    },
+    {
+      "character": "柿",
+      "look": 0.717,
+      "mixup": 0.408,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1745
+    }
   ]
 }

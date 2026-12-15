@@ -36,5 +36,21 @@
     "口",
     "丷",
     "儿"
+  ],
+  "lookalikes": [
+    {
+      "character": "説",
+      "look": 0.742,
+      "mixup": 0.386,
+      "route": "sharedPart",
+      "newspaperFrequency": 326
+    },
+    {
+      "character": "税",
+      "look": 0.692,
+      "mixup": 0.361,
+      "route": "sharedPart",
+      "newspaperFrequency": 289
+    }
   ]
 }

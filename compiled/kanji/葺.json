@@ -26,5 +26,37 @@
     "口",
     "耳",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "蒐",
+      "look": 0.614,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "茸",
+      "look": 0.803,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "菖",
+      "look": 0.776,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "草",
+      "look": 0.758,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 967
+    }
   ]
 }

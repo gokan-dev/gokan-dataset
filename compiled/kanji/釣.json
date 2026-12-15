@@ -38,5 +38,39 @@
     "金",
     "丶",
     "勹"
+  ],
+  "lookalikes": [
+    {
+      "character": "鈴",
+      "look": 0.737,
+      "mixup": 0.442,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 880
+    },
+    {
+      "character": "釧",
+      "look": 0.779,
+      "mixup": 0.422,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1751
+    },
+    {
+      "character": "釘",
+      "look": 0.725,
+      "mixup": 0.412,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2496
+    },
+    {
+      "character": "杓",
+      "look": 0.611,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

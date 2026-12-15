@@ -30,5 +30,29 @@
     "亠",
     "ノ",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "呟",
+      "look": 0.772,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "該",
+      "look": 0.704,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1648
+    },
+    {
+      "character": "核",
+      "look": 0.73,
+      "mixup": 0.075,
+      "route": "sharedPart",
+      "newspaperFrequency": 475
+    }
   ]
 }

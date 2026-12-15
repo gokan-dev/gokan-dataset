@@ -47,5 +47,40 @@
     "日",
     "立",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "続",
+      "look": 0.649,
+      "mixup": 0.723,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 141
+    },
+    {
+      "character": "績",
+      "look": 0.807,
+      "mixup": 0.604,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 820
+    },
+    {
+      "character": "職",
+      "look": 0.766,
+      "mixup": 0.593,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 305
+    },
+    {
+      "character": "識",
+      "look": 0.761,
+      "mixup": 0.589,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 496
+    }
   ]
 }

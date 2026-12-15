@@ -27,5 +27,53 @@
     "口",
     "石",
     "頁"
+  ],
+  "lookalikes": [
+    {
+      "character": "頭",
+      "look": 0.78,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 433
+    },
+    {
+      "character": "硬",
+      "look": 0.771,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1101
+    },
+    {
+      "character": "頼",
+      "look": 0.759,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 708
+    },
+    {
+      "character": "積",
+      "look": 0.7,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 541
+    },
+    {
+      "character": "蹟",
+      "look": 0.689,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "傾",
+      "look": 0.78,
+      "mixup": 0.08,
+      "route": "visual",
+      "newspaperFrequency": 938
+    }
   ]
 }

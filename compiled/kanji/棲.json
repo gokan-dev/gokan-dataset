@@ -26,5 +26,39 @@
     "木",
     "ヨ",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "桂",
+      "look": 0.786,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1651
+    },
+    {
+      "character": "棟",
+      "look": 0.78,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "精",
+      "look": 0.745,
+      "mixup": 0.117,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 752
+    },
+    {
+      "character": "椙",
+      "look": 0.76,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2437
+    }
   ]
 }

@@ -36,5 +36,62 @@
     "金",
     "戈",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "銀",
+      "look": 0.793,
+      "mixup": 0.593,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 395
+    },
+    {
+      "character": "鉄",
+      "look": 0.787,
+      "mixup": 0.589,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 672
+    },
+    {
+      "character": "践",
+      "look": 0.746,
+      "mixup": 0.453,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1570
+    },
+    {
+      "character": "桟",
+      "look": 0.716,
+      "mixup": 0.358,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2093
+    },
+    {
+      "character": "錬",
+      "look": 0.758,
+      "mixup": 0.348,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2221
+    },
+    {
+      "character": "銑",
+      "look": 0.717,
+      "mixup": 0.15,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "賎",
+      "look": 0.753,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

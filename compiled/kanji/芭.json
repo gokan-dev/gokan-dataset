@@ -22,5 +22,29 @@
   "components": [
     "巴",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "琶",
+      "look": 0.688,
+      "mixup": 0.359,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1966
+    },
+    {
+      "character": "色",
+      "look": 0.663,
+      "mixup": 0.224,
+      "route": "sharedPart",
+      "newspaperFrequency": 621
+    },
+    {
+      "character": "邑",
+      "look": 0.709,
+      "mixup": 0.206,
+      "route": "sharedPart",
+      "newspaperFrequency": 2452
+    }
   ]
 }

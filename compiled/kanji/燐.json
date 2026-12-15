@@ -22,5 +22,36 @@
     "舛",
     "米",
     "夕"
+  ],
+  "lookalikes": [
+    {
+      "character": "隣",
+      "look": 0.787,
+      "mixup": 0.121,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1083
+    },
+    {
+      "character": "鱗",
+      "look": 0.7,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2494
+    },
+    {
+      "character": "麟",
+      "look": 0.688,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "憐",
+      "look": 0.824,
+      "mixup": 0.085,
+      "route": "visual"
+    }
   ]
 }

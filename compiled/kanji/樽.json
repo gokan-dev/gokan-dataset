@@ -27,5 +27,31 @@
     "酉",
     "丷",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "楢",
+      "look": 0.76,
+      "mixup": 0.375,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2032
+    },
+    {
+      "character": "噂",
+      "look": 0.773,
+      "mixup": 0.344,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2298
+    },
+    {
+      "character": "鱒",
+      "look": 0.729,
+      "mixup": 0.316,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2482
+    }
   ]
 }

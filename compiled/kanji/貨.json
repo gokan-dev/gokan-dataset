@@ -36,5 +36,31 @@
     "目",
     "ハ",
     "匕"
+  ],
+  "lookalikes": [
+    {
+      "character": "賃",
+      "look": 0.82,
+      "mixup": 0.613,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 961
+    },
+    {
+      "character": "貸",
+      "look": 0.779,
+      "mixup": 0.59,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 995
+    },
+    {
+      "character": "賀",
+      "look": 0.773,
+      "mixup": 0.57,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1056
+    }
   ]
 }

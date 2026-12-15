@@ -23,5 +23,23 @@
   "components": [
     "王",
     "巴"
+  ],
+  "lookalikes": [
+    {
+      "character": "芭",
+      "look": 0.688,
+      "mixup": 0.359,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2026
+    },
+    {
+      "character": "琵",
+      "look": 0.782,
+      "mixup": 0.336,
+      "route": "visual",
+      "sharedMeaning": true,
+      "newspaperFrequency": 1965
+    }
   ]
 }

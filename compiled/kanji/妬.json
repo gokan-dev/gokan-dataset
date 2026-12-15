@@ -29,5 +29,21 @@
     "口",
     "女",
     "石"
+  ],
+  "lookalikes": [
+    {
+      "character": "始",
+      "look": 0.752,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 244
+    },
+    {
+      "character": "柘",
+      "look": 0.709,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    }
   ]
 }

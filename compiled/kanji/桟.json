@@ -37,5 +37,62 @@
     "木",
     "戈",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "械",
+      "look": 0.826,
+      "mixup": 0.388,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1321
+    },
+    {
+      "character": "残",
+      "look": 0.796,
+      "mixup": 0.38,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 380
+    },
+    {
+      "character": "棋",
+      "look": 0.766,
+      "mixup": 0.368,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1311
+    },
+    {
+      "character": "銭",
+      "look": 0.716,
+      "mixup": 0.358,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1008
+    },
+    {
+      "character": "践",
+      "look": 0.696,
+      "mixup": 0.352,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1570
+    },
+    {
+      "character": "柵",
+      "look": 0.576,
+      "mixup": 0.138,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "賎",
+      "look": 0.723,
+      "mixup": 0.113,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

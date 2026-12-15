@@ -36,5 +36,21 @@
     "口",
     "石",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "拘",
+      "look": 0.725,
+      "mixup": 0.441,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1336
+    },
+    {
+      "character": "柘",
+      "look": 0.755,
+      "mixup": 0.078,
+      "route": "sharedPart"
+    }
   ]
 }

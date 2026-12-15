@@ -47,5 +47,36 @@
     "ハ",
     "臣",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "貴",
+      "look": 0.796,
+      "mixup": 0.556,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 970
+    },
+    {
+      "character": "覧",
+      "look": 0.794,
+      "mixup": 0.324,
+      "route": "visual",
+      "newspaperFrequency": 1510
+    },
+    {
+      "character": "腎",
+      "look": 0.815,
+      "mixup": 0.303,
+      "route": "visual",
+      "newspaperFrequency": 1755
+    },
+    {
+      "character": "竪",
+      "look": 0.759,
+      "mixup": 0.222,
+      "route": "visual",
+      "newspaperFrequency": 2370
+    }
   ]
 }

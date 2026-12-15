@@ -35,5 +35,46 @@
     "衤",
     "用",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "捕",
+      "look": 0.716,
+      "mixup": 0.57,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 604
+    },
+    {
+      "character": "舗",
+      "look": 0.693,
+      "mixup": 0.46,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1412
+    },
+    {
+      "character": "輔",
+      "look": 0.67,
+      "mixup": 0.374,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1898
+    },
+    {
+      "character": "哺",
+      "look": 0.693,
+      "mixup": 0.304,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2461
+    },
+    {
+      "character": "鋪",
+      "look": 0.737,
+      "mixup": 0.115,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

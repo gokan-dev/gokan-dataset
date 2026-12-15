@@ -38,5 +38,30 @@
     "丷",
     "𠆢",
     "儿"
+  ],
+  "lookalikes": [
+    {
+      "character": "鏡",
+      "look": 0.834,
+      "mixup": 0.493,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1506
+    },
+    {
+      "character": "鎖",
+      "look": 0.776,
+      "mixup": 0.489,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1250
+    },
+    {
+      "character": "銑",
+      "look": 0.815,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

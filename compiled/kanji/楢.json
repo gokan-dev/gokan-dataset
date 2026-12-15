@@ -26,5 +26,39 @@
     "酉",
     "丷",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "柚",
+      "look": 0.696,
+      "mixup": 0.408,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2489
+    },
+    {
+      "character": "猶",
+      "look": 0.795,
+      "mixup": 0.39,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1799
+    },
+    {
+      "character": "樽",
+      "look": 0.76,
+      "mixup": 0.375,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1981
+    },
+    {
+      "character": "栖",
+      "look": 0.79,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

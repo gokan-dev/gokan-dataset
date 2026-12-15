@@ -38,5 +38,29 @@
     "牛",
     "攵",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "攻",
+      "look": 0.802,
+      "mixup": 0.504,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 532
+    },
+    {
+      "character": "枚",
+      "look": 0.742,
+      "mixup": 0.329,
+      "route": "sharedPart",
+      "newspaperFrequency": 911
+    },
+    {
+      "character": "孜",
+      "look": 0.705,
+      "mixup": 0.298,
+      "route": "sharedPart",
+      "newspaperFrequency": 1457
+    }
   ]
 }

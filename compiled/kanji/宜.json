@@ -41,5 +41,38 @@
     "一",
     "目",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "官",
+      "look": 0.863,
+      "mixup": 0.452,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 230
+    },
+    {
+      "character": "宣",
+      "look": 0.833,
+      "mixup": 0.439,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 695
+    },
+    {
+      "character": "宴",
+      "look": 0.774,
+      "mixup": 0.418,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1675
+    },
+    {
+      "character": "盲",
+      "look": 0.737,
+      "mixup": 0.269,
+      "route": "visual",
+      "newspaperFrequency": 1767
+    }
   ]
 }

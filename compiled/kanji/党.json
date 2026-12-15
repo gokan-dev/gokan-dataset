@@ -36,5 +36,28 @@
     "⺌",
     "儿",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "覚",
+      "look": 0.8,
+      "mixup": 0.412,
+      "route": "visual",
+      "newspaperFrequency": 710
+    },
+    {
+      "character": "堂",
+      "look": 0.771,
+      "mixup": 0.395,
+      "route": "sharedPart",
+      "newspaperFrequency": 1010
+    },
+    {
+      "character": "賞",
+      "look": 0.681,
+      "mixup": 0.354,
+      "route": "sharedPart",
+      "newspaperFrequency": 426
+    }
   ]
 }

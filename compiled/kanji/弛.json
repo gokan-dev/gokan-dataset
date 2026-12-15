@@ -28,5 +28,22 @@
   "components": [
     "弓",
     "也"
+  ],
+  "lookalikes": [
+    {
+      "character": "池",
+      "look": 0.603,
+      "mixup": 0.278,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 827
+    },
+    {
+      "character": "馳",
+      "look": 0.525,
+      "mixup": 0.096,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

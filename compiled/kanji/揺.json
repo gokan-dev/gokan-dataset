@@ -42,5 +42,48 @@
     "爪",
     "凵",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "擁",
+      "look": 0.546,
+      "mixup": 0.611,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1213
+    },
+    {
+      "character": "揚",
+      "look": 0.544,
+      "mixup": 0.586,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1316
+    },
+    {
+      "character": "採",
+      "look": 0.772,
+      "mixup": 0.564,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 607
+    },
+    {
+      "character": "謡",
+      "look": 0.734,
+      "mixup": 0.446,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1580
+    },
+    {
+      "character": "瑶",
+      "look": 0.778,
+      "mixup": 0.117,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

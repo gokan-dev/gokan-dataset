@@ -31,5 +31,37 @@
   "components": [
     "斤",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "枠",
+      "look": 0.792,
+      "mixup": 0.589,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 922
+    },
+    {
+      "character": "栃",
+      "look": 0.787,
+      "mixup": 0.488,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1427
+    },
+    {
+      "character": "折",
+      "look": 0.753,
+      "mixup": 0.394,
+      "route": "sharedPart",
+      "newspaperFrequency": 962
+    },
+    {
+      "character": "祈",
+      "look": 0.761,
+      "mixup": 0.323,
+      "route": "sharedPart",
+      "newspaperFrequency": 1462
+    }
   ]
 }

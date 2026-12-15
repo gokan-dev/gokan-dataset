@@ -33,5 +33,55 @@
     "儿",
     "冫",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "提",
+      "look": 0.531,
+      "mixup": 0.67,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 254
+    },
+    {
+      "character": "眺",
+      "look": 0.712,
+      "mixup": 0.411,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1726
+    },
+    {
+      "character": "跳",
+      "look": 0.704,
+      "mixup": 0.41,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1716
+    },
+    {
+      "character": "銚",
+      "look": 0.687,
+      "mixup": 0.35,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2102
+    },
+    {
+      "character": "桃",
+      "look": 0.806,
+      "mixup": 0.299,
+      "route": "sharedPart",
+      "newspaperFrequency": 1784
+    },
+    {
+      "character": "掟",
+      "look": 0.621,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

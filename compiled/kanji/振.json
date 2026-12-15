@@ -38,5 +38,22 @@
     "辰",
     "厂",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "娠",
+      "look": 0.8,
+      "mixup": 0.458,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1623
+    },
+    {
+      "character": "賑",
+      "look": 0.651,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -35,5 +35,32 @@
     "言",
     "口",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "語",
+      "look": 0.675,
+      "mixup": 0.681,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 301
+    },
+    {
+      "character": "課",
+      "look": 0.752,
+      "mixup": 0.531,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 455
+    },
+    {
+      "character": "娯",
+      "look": 0.62,
+      "mixup": 0.364,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1827
+    }
   ]
 }

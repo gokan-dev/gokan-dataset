@@ -31,5 +31,22 @@
   "components": [
     "車",
     "九"
+  ],
+  "lookalikes": [
+    {
+      "character": "飢",
+      "look": 0.68,
+      "mixup": 0.41,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1659
+    },
+    {
+      "character": "乾",
+      "look": 0.778,
+      "mixup": 0.318,
+      "route": "visual",
+      "newspaperFrequency": 1453
+    }
   ]
 }

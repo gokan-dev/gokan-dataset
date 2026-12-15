@@ -35,5 +35,75 @@
     "口",
     "冂",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "鋼",
+      "look": 0.802,
+      "mixup": 0.481,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1246
+    },
+    {
+      "character": "銘",
+      "look": 0.759,
+      "mixup": 0.459,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1394
+    },
+    {
+      "character": "桐",
+      "look": 0.736,
+      "mixup": 0.431,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1668
+    },
+    {
+      "character": "鍋",
+      "look": 0.812,
+      "mixup": 0.429,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1810
+    },
+    {
+      "character": "胴",
+      "look": 0.703,
+      "mixup": 0.383,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1904
+    },
+    {
+      "character": "錮",
+      "look": 0.805,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "鋸",
+      "look": 0.784,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錆",
+      "look": 0.75,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "錐",
+      "look": 0.751,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

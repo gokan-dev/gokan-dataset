@@ -34,5 +34,21 @@
     "言",
     "尸",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "訊",
+      "look": 0.798,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "訣",
+      "look": 0.823,
+      "mixup": 0.119,
+      "route": "identical",
+      "radicalOnly": true
+    }
   ]
 }

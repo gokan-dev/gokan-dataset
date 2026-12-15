@@ -51,5 +51,30 @@
     "母",
     "毋",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "悔",
+      "look": 0.81,
+      "mixup": 0.489,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1460
+    },
+    {
+      "character": "侮",
+      "look": 0.731,
+      "mixup": 0.248,
+      "route": "sharedPart",
+      "newspaperFrequency": 2004
+    },
+    {
+      "character": "潰",
+      "look": 0.567,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

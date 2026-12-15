@@ -23,5 +23,61 @@
   "components": [
     "白",
     "米"
+  ],
+  "lookalikes": [
+    {
+      "character": "柏",
+      "look": 0.867,
+      "mixup": 0.436,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1606
+    },
+    {
+      "character": "粗",
+      "look": 0.819,
+      "mixup": 0.413,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1689
+    },
+    {
+      "character": "拍",
+      "look": 0.705,
+      "mixup": 0.385,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1373
+    },
+    {
+      "character": "伯",
+      "look": 0.68,
+      "mixup": 0.371,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1741
+    },
+    {
+      "character": "舶",
+      "look": 0.628,
+      "mixup": 0.355,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1753
+    },
+    {
+      "character": "狛",
+      "look": 0.676,
+      "mixup": 0.331,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2196
+    },
+    {
+      "character": "釉",
+      "look": 0.794,
+      "mixup": 0.082,
+      "route": "visual"
+    }
   ]
 }

@@ -44,5 +44,61 @@
     "二",
     "日",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "靖",
+      "look": 0.769,
+      "mixup": 0.655,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1390
+    },
+    {
+      "character": "精",
+      "look": 0.724,
+      "mixup": 0.564,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 752
+    },
+    {
+      "character": "情",
+      "look": 0.713,
+      "mixup": 0.556,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 235
+    },
+    {
+      "character": "請",
+      "look": 0.709,
+      "mixup": 0.554,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 524
+    },
+    {
+      "character": "睡",
+      "look": 0.755,
+      "mixup": 0.279,
+      "route": "visual",
+      "newspaperFrequency": 1739
+    },
+    {
+      "character": "鯖",
+      "look": 0.652,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "錆",
+      "look": 0.643,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

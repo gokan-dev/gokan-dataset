@@ -24,5 +24,29 @@
     "月",
     "⺌",
     "虫"
+  ],
+  "lookalikes": [
+    {
+      "character": "硝",
+      "look": 0.704,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2154
+    },
+    {
+      "character": "鞘",
+      "look": 0.69,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "梢",
+      "look": 0.679,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

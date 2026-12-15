@@ -34,5 +34,22 @@
     "又",
     "艹",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "穫",
+      "look": 0.882,
+      "mixup": 0.489,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1642
+    },
+    {
+      "character": "護",
+      "look": 0.755,
+      "mixup": 0.394,
+      "route": "sharedPart",
+      "newspaperFrequency": 351
+    }
   ]
 }

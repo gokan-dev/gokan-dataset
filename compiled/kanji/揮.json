@@ -33,5 +33,37 @@
     "車",
     "冖",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "輝",
+      "look": 0.746,
+      "mixup": 0.515,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1259
+    },
+    {
+      "character": "挿",
+      "look": 0.81,
+      "mixup": 0.413,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1908
+    },
+    {
+      "character": "暉",
+      "look": 0.747,
+      "mixup": 0.342,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2285
+    },
+    {
+      "character": "渾",
+      "look": 0.799,
+      "mixup": 0.081,
+      "route": "visual"
+    }
   ]
 }

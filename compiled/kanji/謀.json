@@ -37,5 +37,60 @@
     "甘",
     "言",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "課",
+      "look": 0.85,
+      "mixup": 0.525,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 455
+    },
+    {
+      "character": "講",
+      "look": 0.775,
+      "mixup": 0.495,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 653
+    },
+    {
+      "character": "諾",
+      "look": 0.733,
+      "mixup": 0.452,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1490
+    },
+    {
+      "character": "諌",
+      "look": 0.853,
+      "mixup": 0.366,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2296
+    },
+    {
+      "character": "諜",
+      "look": 0.919,
+      "mixup": 0.366,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2445
+    },
+    {
+      "character": "媒",
+      "look": 0.705,
+      "mixup": 0.253,
+      "route": "sharedPart",
+      "newspaperFrequency": 1900
+    },
+    {
+      "character": "煤",
+      "look": 0.752,
+      "mixup": 0.079,
+      "route": "sharedPart"
+    }
   ]
 }

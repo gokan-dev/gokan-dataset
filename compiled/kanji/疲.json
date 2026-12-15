@@ -35,5 +35,23 @@
     "皮",
     "又",
     "疒"
+  ],
+  "lookalikes": [
+    {
+      "character": "疫",
+      "look": 0.826,
+      "mixup": 0.459,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1661
+    },
+    {
+      "character": "痺",
+      "look": 0.595,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

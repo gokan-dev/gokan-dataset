@@ -22,5 +22,52 @@
   "components": [
     "干",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "早",
+      "look": 0.852,
+      "mixup": 0.125,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 402
+    },
+    {
+      "character": "昊",
+      "look": 0.753,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "昇",
+      "look": 0.748,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 826
+    },
+    {
+      "character": "竿",
+      "look": 0.584,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2416
+    },
+    {
+      "character": "阜",
+      "look": 0.819,
+      "mixup": 0.085,
+      "route": "visual",
+      "newspaperFrequency": 1532
+    },
+    {
+      "character": "具",
+      "look": 0.736,
+      "mixup": 0.075,
+      "route": "visual",
+      "newspaperFrequency": 629
+    }
   ]
 }

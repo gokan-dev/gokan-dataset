@@ -26,5 +26,39 @@
     "見",
     "口",
     "石"
+  ],
+  "lookalikes": [
+    {
+      "character": "研",
+      "look": 0.708,
+      "mixup": 0.408,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 336
+    },
+    {
+      "character": "硬",
+      "look": 0.799,
+      "mixup": 0.328,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1101
+    },
+    {
+      "character": "現",
+      "look": 0.79,
+      "mixup": 0.327,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 85
+    },
+    {
+      "character": "碍",
+      "look": 0.746,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -33,5 +33,31 @@
     "口",
     "刀",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "紹",
+      "look": 0.616,
+      "mixup": 0.521,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 963
+    },
+    {
+      "character": "詔",
+      "look": 0.638,
+      "mixup": 0.318,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2239
+    },
+    {
+      "character": "摺",
+      "look": 0.662,
+      "mixup": 0.146,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

@@ -37,5 +37,73 @@
     "言",
     "口",
     "刀"
+  ],
+  "lookalikes": [
+    {
+      "character": "請",
+      "look": 0.689,
+      "mixup": 0.445,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 524
+    },
+    {
+      "character": "証",
+      "look": 0.694,
+      "mixup": 0.444,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 306
+    },
+    {
+      "character": "話",
+      "look": 0.773,
+      "mixup": 0.351,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 134
+    },
+    {
+      "character": "詰",
+      "look": 0.767,
+      "mixup": 0.348,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1020
+    },
+    {
+      "character": "紹",
+      "look": 0.672,
+      "mixup": 0.33,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 963
+    },
+    {
+      "character": "招",
+      "look": 0.638,
+      "mixup": 0.318,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 840
+    },
+    {
+      "character": "昭",
+      "look": 0.643,
+      "mixup": 0.316,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 697
+    },
+    {
+      "character": "沼",
+      "look": 0.6,
+      "mixup": 0.305,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1467
+    }
   ]
 }

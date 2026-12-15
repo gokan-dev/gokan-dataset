@@ -37,5 +37,90 @@
     "一",
     "十",
     "｜"
+  ],
+  "lookalikes": [
+    {
+      "character": "港",
+      "look": 0.705,
+      "mixup": 0.545,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 495
+    },
+    {
+      "character": "浩",
+      "look": 0.633,
+      "mixup": 0.519,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1149
+    },
+    {
+      "character": "洪",
+      "look": 0.623,
+      "mixup": 0.506,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1778
+    },
+    {
+      "character": "清",
+      "look": 0.821,
+      "mixup": 0.441,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 705
+    },
+    {
+      "character": "満",
+      "look": 0.779,
+      "mixup": 0.427,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 515
+    },
+    {
+      "character": "講",
+      "look": 0.699,
+      "mixup": 0.403,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 653
+    },
+    {
+      "character": "購",
+      "look": 0.683,
+      "mixup": 0.4,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 945
+    },
+    {
+      "character": "情",
+      "look": 0.754,
+      "mixup": 0.279,
+      "route": "visual",
+      "newspaperFrequency": 235
+    },
+    {
+      "character": "濠",
+      "look": 0.623,
+      "mixup": 0.165,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true
+    },
+    {
+      "character": "滉",
+      "look": 0.633,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

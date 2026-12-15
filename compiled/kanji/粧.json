@@ -32,5 +32,40 @@
     "土",
     "米",
     "广"
+  ],
+  "lookalikes": [
+    {
+      "character": "精",
+      "look": 0.722,
+      "mixup": 0.591,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 752
+    },
+    {
+      "character": "糖",
+      "look": 0.762,
+      "mixup": 0.454,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1471
+    },
+    {
+      "character": "粒",
+      "look": 0.772,
+      "mixup": 0.442,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1635
+    },
+    {
+      "character": "粗",
+      "look": 0.744,
+      "mixup": 0.421,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1689
+    }
   ]
 }

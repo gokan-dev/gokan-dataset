@@ -32,5 +32,29 @@
     "小",
     "日",
     "大"
+  ],
+  "lookalikes": [
+    {
+      "character": "伶",
+      "look": 0.566,
+      "mixup": 0.137,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "燎",
+      "look": 0.797,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "瞭",
+      "look": 0.751,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

@@ -42,5 +42,51 @@
     "日",
     "里",
     "ノ"
+  ],
+  "lookalikes": [
+    {
+      "character": "程",
+      "look": 0.811,
+      "mixup": 0.601,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 514
+    },
+    {
+      "character": "腫",
+      "look": 0.748,
+      "mixup": 0.363,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2145
+    },
+    {
+      "character": "鍾",
+      "look": 0.798,
+      "mixup": 0.352,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2321
+    },
+    {
+      "character": "撞",
+      "look": 0.783,
+      "mixup": 0.12,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "稗",
+      "look": 0.789,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "糎",
+      "look": 0.788,
+      "mixup": 0.08,
+      "route": "visual"
+    }
   ]
 }

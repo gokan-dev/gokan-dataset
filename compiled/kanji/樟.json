@@ -24,5 +24,65 @@
     "日",
     "木",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "槍",
+      "look": 0.645,
+      "mixup": 0.432,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2261
+    },
+    {
+      "character": "様",
+      "look": 0.601,
+      "mixup": 0.421,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 493
+    },
+    {
+      "character": "障",
+      "look": 0.788,
+      "mixup": 0.359,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 742
+    },
+    {
+      "character": "鐘",
+      "look": 0.737,
+      "mixup": 0.344,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1681
+    },
+    {
+      "character": "憧",
+      "look": 0.714,
+      "mixup": 0.338,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2259
+    },
+    {
+      "character": "梢",
+      "look": 0.721,
+      "mixup": 0.151,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "樵",
+      "look": 0.639,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

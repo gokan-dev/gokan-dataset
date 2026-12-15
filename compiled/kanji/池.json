@@ -33,5 +33,39 @@
   "components": [
     "氵",
     "也"
+  ],
+  "lookalikes": [
+    {
+      "character": "治",
+      "look": 0.63,
+      "mixup": 0.716,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 109
+    },
+    {
+      "character": "地",
+      "look": 0.715,
+      "mixup": 0.563,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 40
+    },
+    {
+      "character": "他",
+      "look": 0.629,
+      "mixup": 0.331,
+      "route": "sharedPart",
+      "newspaperFrequency": 543
+    },
+    {
+      "character": "弛",
+      "look": 0.603,
+      "mixup": 0.278,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2497
+    }
   ]
 }

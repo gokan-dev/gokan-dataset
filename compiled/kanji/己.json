@@ -38,5 +38,28 @@
   },
   "components": [
     "已"
+  ],
+  "lookalikes": [
+    {
+      "character": "已",
+      "look": 0.942,
+      "mixup": 0.297,
+      "route": "identical",
+      "newspaperFrequency": 2140
+    },
+    {
+      "character": "巳",
+      "look": 0.929,
+      "mixup": 0.292,
+      "route": "identical",
+      "newspaperFrequency": 2142
+    },
+    {
+      "character": "巴",
+      "look": 0.784,
+      "mixup": 0.256,
+      "route": "visual",
+      "newspaperFrequency": 2082
+    }
   ]
 }

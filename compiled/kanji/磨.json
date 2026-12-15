@@ -38,5 +38,47 @@
     "木",
     "广",
     "麻"
+  ],
+  "lookalikes": [
+    {
+      "character": "摩",
+      "look": 0.758,
+      "mixup": 0.67,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1252
+    },
+    {
+      "character": "魔",
+      "look": 0.728,
+      "mixup": 0.581,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1514
+    },
+    {
+      "character": "歴",
+      "look": 0.777,
+      "mixup": 0.305,
+      "route": "visual",
+      "newspaperFrequency": 632
+    },
+    {
+      "character": "暦",
+      "look": 0.792,
+      "mixup": 0.293,
+      "route": "visual",
+      "newspaperFrequency": 1765
+    },
+    {
+      "character": "麿",
+      "look": 0.892,
+      "mixup": 0.129,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

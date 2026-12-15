@@ -32,5 +32,45 @@
   "components": [
     "一",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "普",
+      "look": 0.815,
+      "mixup": 0.453,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 757
+    },
+    {
+      "character": "昔",
+      "look": 0.802,
+      "mixup": 0.45,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1197
+    },
+    {
+      "character": "音",
+      "look": 0.797,
+      "mixup": 0.447,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 491
+    },
+    {
+      "character": "萱",
+      "look": 0.782,
+      "mixup": 0.243,
+      "route": "visual",
+      "newspaperFrequency": 2217
+    },
+    {
+      "character": "曾",
+      "look": 0.768,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -38,5 +38,40 @@
     "一",
     "亻",
     "口"
+  ],
+  "lookalikes": [
+    {
+      "character": "便",
+      "look": 0.868,
+      "mixup": 0.632,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 729
+    },
+    {
+      "character": "侍",
+      "look": 0.685,
+      "mixup": 0.496,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1939
+    },
+    {
+      "character": "倹",
+      "look": 0.822,
+      "mixup": 0.336,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2479
+    },
+    {
+      "character": "侠",
+      "look": 0.763,
+      "mixup": 0.33,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2385
+    }
   ]
 }

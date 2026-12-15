@@ -41,5 +41,40 @@
   "components": [
     "日",
     "門"
+  ],
+  "lookalikes": [
+    {
+      "character": "関",
+      "look": 0.797,
+      "mixup": 0.798,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 70
+    },
+    {
+      "character": "問",
+      "look": 0.912,
+      "mixup": 0.655,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 64
+    },
+    {
+      "character": "閑",
+      "look": 0.771,
+      "mixup": 0.516,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1994
+    },
+    {
+      "character": "閏",
+      "look": 0.817,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

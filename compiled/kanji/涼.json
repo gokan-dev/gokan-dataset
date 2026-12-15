@@ -42,5 +42,23 @@
     "氵",
     "小",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "漁",
+      "look": 0.632,
+      "mixup": 0.511,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1094
+    },
+    {
+      "character": "諒",
+      "look": 0.687,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

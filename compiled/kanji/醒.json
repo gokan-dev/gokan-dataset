@@ -26,5 +26,22 @@
     "生",
     "酉",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "醍",
+      "look": 0.798,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2303
+    },
+    {
+      "character": "惺",
+      "look": 0.65,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

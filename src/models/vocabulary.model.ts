@@ -1,5 +1,6 @@
 import type { AudioRef } from './audio.model';
 import type { KeigoEntry, KeigoForms } from './keigo.model';
+import type { VocabLookalike } from './lookalike.model';
 import type { TextByLanguage } from './text.model';
 
 export interface Vocabulary {
@@ -98,6 +99,12 @@ export interface Vocabulary {
 
     /** Its keigo forms, by the senses they stand for: the reverse of `keigo[].plain`. Absent when it has none. */
     keigoForms?: KeigoForms[];
+
+    /**
+     * The words one look-alike kanji apart from it, by mixup (scripts/build-lookalikes.ts,
+     * docs/LOOKALIKES.md). Absent when none qualifies.
+     */
+    lookalikes?: VocabLookalike[];
 }
 
 /** One of a word's common patterns: Japanese text and a count, so language-neutral (core). */

@@ -31,5 +31,28 @@
     "日",
     "勹",
     "歹"
+  ],
+  "lookalikes": [
+    {
+      "character": "絢",
+      "look": 0.708,
+      "mixup": 0.216,
+      "route": "sharedPart",
+      "newspaperFrequency": 2315
+    },
+    {
+      "character": "洵",
+      "look": 0.68,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "詢",
+      "look": 0.669,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -39,5 +39,38 @@
     "小",
     "刀",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "約",
+      "look": 0.77,
+      "mixup": 0.581,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 94
+    },
+    {
+      "character": "粉",
+      "look": 0.769,
+      "mixup": 0.476,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1484
+    },
+    {
+      "character": "紡",
+      "look": 0.784,
+      "mixup": 0.405,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1876
+    },
+    {
+      "character": "扮",
+      "look": 0.593,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

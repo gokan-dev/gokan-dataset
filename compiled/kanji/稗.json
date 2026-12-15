@@ -24,5 +24,46 @@
     "禾",
     "十",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "牌",
+      "look": 0.776,
+      "mixup": 0.119,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2247
+    },
+    {
+      "character": "種",
+      "look": 0.789,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 461
+    },
+    {
+      "character": "婢",
+      "look": 0.766,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "碑",
+      "look": 0.727,
+      "mixup": 0.114,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1792
+    },
+    {
+      "character": "程",
+      "look": 0.735,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 514
+    }
   ]
 }

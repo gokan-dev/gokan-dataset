@@ -27,5 +27,41 @@
     "土",
     "日",
     "匚"
+  ],
+  "lookalikes": [
+    {
+      "character": "垣",
+      "look": 0.747,
+      "mixup": 0.519,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1539
+    },
+    {
+      "character": "塩",
+      "look": 0.659,
+      "mixup": 0.495,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1148
+    },
+    {
+      "character": "堪",
+      "look": 0.78,
+      "mixup": 0.394,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1953
+    },
+    {
+      "character": "埴",
+      "look": 0.771,
+      "mixup": 0.363,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2150
+    }
   ]
 }

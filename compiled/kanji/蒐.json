@@ -28,5 +28,29 @@
     "匕",
     "艹",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "葺",
+      "look": 0.614,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鬼",
+      "look": 0.757,
+      "mixup": 0.077,
+      "route": "visual",
+      "newspaperFrequency": 1557
+    },
+    {
+      "character": "黄",
+      "look": 0.757,
+      "mixup": 0.077,
+      "route": "visual",
+      "newspaperFrequency": 1240
+    }
   ]
 }

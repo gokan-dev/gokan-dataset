@@ -36,5 +36,23 @@
   "components": [
     "方",
     "⻖"
+  ],
+  "lookalikes": [
+    {
+      "character": "坊",
+      "look": 0.665,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1832
+    },
+    {
+      "character": "肪",
+      "look": 0.654,
+      "mixup": 0.371,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1878
+    }
   ]
 }

@@ -29,5 +29,46 @@
     "ハ",
     "戈",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "賊",
+      "look": 0.851,
+      "mixup": 0.124,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2045
+    },
+    {
+      "character": "践",
+      "look": 0.805,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1570
+    },
+    {
+      "character": "銭",
+      "look": 0.753,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1008
+    },
+    {
+      "character": "賑",
+      "look": 0.771,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "桟",
+      "look": 0.723,
+      "mixup": 0.113,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2093
+    }
   ]
 }

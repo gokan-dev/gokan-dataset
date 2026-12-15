@@ -29,5 +29,37 @@
     "日",
     "耂",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "著",
+      "look": 0.735,
+      "mixup": 0.359,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 849
+    },
+    {
+      "character": "篭",
+      "look": 0.778,
+      "mixup": 0.354,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2237
+    },
+    {
+      "character": "署",
+      "look": 0.736,
+      "mixup": 0.239,
+      "route": "sharedPart",
+      "newspaperFrequency": 725
+    },
+    {
+      "character": "暑",
+      "look": 0.734,
+      "mixup": 0.238,
+      "route": "sharedPart",
+      "newspaperFrequency": 1442
+    }
   ]
 }

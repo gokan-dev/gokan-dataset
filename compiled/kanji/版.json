@@ -32,5 +32,53 @@
     "片",
     "又",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "坂",
+      "look": 0.734,
+      "mixup": 0.578,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 865
+    },
+    {
+      "character": "飯",
+      "look": 0.694,
+      "mixup": 0.545,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1046
+    },
+    {
+      "character": "販",
+      "look": 0.64,
+      "mixup": 0.535,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 627
+    },
+    {
+      "character": "阪",
+      "look": 0.623,
+      "mixup": 0.522,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 503
+    },
+    {
+      "character": "仮",
+      "look": 0.772,
+      "mixup": 0.389,
+      "route": "visual",
+      "newspaperFrequency": 1039
+    },
+    {
+      "character": "叛",
+      "look": 0.698,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

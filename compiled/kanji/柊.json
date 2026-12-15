@@ -27,5 +27,33 @@
     "木",
     "夂",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "枢",
+      "look": 0.639,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1791
+    },
+    {
+      "character": "株",
+      "look": 0.609,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 432
+    },
+    {
+      "character": "終",
+      "look": 0.725,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 256
+    }
   ]
 }

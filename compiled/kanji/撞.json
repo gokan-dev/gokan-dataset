@@ -25,5 +25,98 @@
     "里",
     "立",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "捜",
+      "look": 0.68,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 592
+    },
+    {
+      "character": "掟",
+      "look": 0.631,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "搭",
+      "look": 0.628,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1472
+    },
+    {
+      "character": "掃",
+      "look": 0.599,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1255
+    },
+    {
+      "character": "投",
+      "look": 0.52,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 236
+    },
+    {
+      "character": "憧",
+      "look": 0.833,
+      "mixup": 0.125,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2259
+    },
+    {
+      "character": "瞳",
+      "look": 0.787,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2069
+    },
+    {
+      "character": "種",
+      "look": 0.783,
+      "mixup": 0.12,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 461
+    },
+    {
+      "character": "棟",
+      "look": 0.7,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "腫",
+      "look": 0.711,
+      "mixup": 0.112,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2145
+    },
+    {
+      "character": "鐘",
+      "look": 0.751,
+      "mixup": 0.077,
+      "route": "sharedPart",
+      "newspaperFrequency": 1681
+    }
   ]
 }

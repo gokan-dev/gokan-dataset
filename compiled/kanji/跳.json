@@ -37,5 +37,31 @@
     "儿",
     "冫",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "眺",
+      "look": 0.783,
+      "mixup": 0.434,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1726
+    },
+    {
+      "character": "挑",
+      "look": 0.704,
+      "mixup": 0.41,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 989
+    },
+    {
+      "character": "銚",
+      "look": 0.715,
+      "mixup": 0.357,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2102
+    }
   ]
 }

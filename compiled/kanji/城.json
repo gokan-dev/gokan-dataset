@@ -47,5 +47,32 @@
     "ノ",
     "土",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "壌",
+      "look": 0.578,
+      "mixup": 0.577,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1407
+    },
+    {
+      "character": "成",
+      "look": 0.684,
+      "mixup": 0.545,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 116
+    },
+    {
+      "character": "誠",
+      "look": 0.673,
+      "mixup": 0.51,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1128
+    }
   ]
 }

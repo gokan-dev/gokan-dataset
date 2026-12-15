@@ -33,5 +33,49 @@
     "口",
     "氵",
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "港",
+      "look": 0.649,
+      "mixup": 0.671,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 495
+    },
+    {
+      "character": "活",
+      "look": 0.811,
+      "mixup": 0.556,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 171
+    },
+    {
+      "character": "溝",
+      "look": 0.633,
+      "mixup": 0.519,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1736
+    },
+    {
+      "character": "皓",
+      "look": 0.688,
+      "mixup": 0.306,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2428
+    },
+    {
+      "character": "濠",
+      "look": 0.562,
+      "mixup": 0.136,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

@@ -1,3 +1,4 @@
+import type { KanjiLookalike } from './lookalike.model';
 import type { TextByLanguage } from './text.model';
 
 export interface Kanji {
@@ -12,6 +13,8 @@ export interface Kanji {
     grade?: number; // school grade: 1-6 kyouiku, 8 the rest of the jouyou, 9-10 jinmeiyou (names)
     radical?: KanjiRadical; // absent only for 〇, which no radical classifies
     components: string[]; // visual components (KRADFILE), real forms: 海 -> 氵 母 毋 𠂉
+    /** The kanji that look like it, by mixup (scripts/build-lookalikes.ts, docs/LOOKALIKES.md). Absent when none qualifies. */
+    lookalikes?: KanjiLookalike[];
 }
 
 /**

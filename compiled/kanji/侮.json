@@ -36,5 +36,41 @@
     "母",
     "毋",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "悔",
+      "look": 0.833,
+      "mixup": 0.281,
+      "route": "visual",
+      "newspaperFrequency": 1460
+    },
+    {
+      "character": "梅",
+      "look": 0.759,
+      "mixup": 0.257,
+      "route": "sharedPart",
+      "newspaperFrequency": 1232
+    },
+    {
+      "character": "海",
+      "look": 0.731,
+      "mixup": 0.248,
+      "route": "sharedPart",
+      "newspaperFrequency": 200
+    },
+    {
+      "character": "侑",
+      "look": 0.737,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "晦",
+      "look": 0.614,
+      "mixup": 0.065,
+      "route": "sharedPart"
+    }
   ]
 }

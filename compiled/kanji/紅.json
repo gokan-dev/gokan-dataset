@@ -41,5 +41,41 @@
     "糸",
     "幺",
     "小"
+  ],
+  "lookalikes": [
+    {
+      "character": "絞",
+      "look": 0.666,
+      "mixup": 0.636,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1288
+    },
+    {
+      "character": "紘",
+      "look": 0.746,
+      "mixup": 0.569,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1685
+    },
+    {
+      "character": "結",
+      "look": 0.733,
+      "mixup": 0.49,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 162
+    },
+    {
+      "character": "虹",
+      "look": 0.632,
+      "mixup": 0.329,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2110
+    }
   ]
 }

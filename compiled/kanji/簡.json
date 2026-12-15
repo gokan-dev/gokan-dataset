@@ -37,5 +37,23 @@
     "日",
     "門",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "管",
+      "look": 0.662,
+      "mixup": 0.726,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 517
+    },
+    {
+      "character": "箇",
+      "look": 0.781,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

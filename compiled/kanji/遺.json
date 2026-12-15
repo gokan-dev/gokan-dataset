@@ -38,5 +38,32 @@
     "辶",
     "口",
     "｜"
+  ],
+  "lookalikes": [
+    {
+      "character": "違",
+      "look": 0.784,
+      "mixup": 0.793,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 344
+    },
+    {
+      "character": "遣",
+      "look": 0.859,
+      "mixup": 0.633,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 664
+    },
+    {
+      "character": "還",
+      "look": 0.811,
+      "mixup": 0.609,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 910
+    }
   ]
 }

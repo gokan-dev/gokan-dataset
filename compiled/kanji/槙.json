@@ -29,5 +29,85 @@
     "ハ",
     "木",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "榛",
+      "look": 0.683,
+      "mixup": 0.45,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2205
+    },
+    {
+      "character": "模",
+      "look": 0.846,
+      "mixup": 0.41,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 668
+    },
+    {
+      "character": "植",
+      "look": 0.831,
+      "mixup": 0.408,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 699
+    },
+    {
+      "character": "棋",
+      "look": 0.796,
+      "mixup": 0.394,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1311
+    },
+    {
+      "character": "棟",
+      "look": 0.794,
+      "mixup": 0.393,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "榎",
+      "look": 0.775,
+      "mixup": 0.386,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1945
+    },
+    {
+      "character": "慎",
+      "look": 0.711,
+      "mixup": 0.371,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 999
+    },
+    {
+      "character": "鎮",
+      "look": 0.738,
+      "mixup": 0.252,
+      "route": "sharedPart",
+      "newspaperFrequency": 1617
+    },
+    {
+      "character": "梗",
+      "look": 0.803,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "填",
+      "look": 0.786,
+      "mixup": 0.118,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

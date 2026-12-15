@@ -34,5 +34,28 @@
     "尸",
     "扌",
     "丶"
+  ],
+  "lookalikes": [
+    {
+      "character": "扶",
+      "look": 0.786,
+      "mixup": 0.402,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1879
+    },
+    {
+      "character": "抉",
+      "look": 0.839,
+      "mixup": 0.121,
+      "route": "identical",
+      "radicalOnly": true
+    },
+    {
+      "character": "呎",
+      "look": 0.661,
+      "mixup": 0.069,
+      "route": "sharedPart"
+    }
   ]
 }

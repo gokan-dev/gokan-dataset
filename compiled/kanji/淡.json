@@ -32,5 +32,23 @@
   "components": [
     "火",
     "氵"
+  ],
+  "lookalikes": [
+    {
+      "character": "湛",
+      "look": 0.539,
+      "mixup": 0.413,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2183
+    },
+    {
+      "character": "談",
+      "look": 0.678,
+      "mixup": 0.289,
+      "route": "sharedPart",
+      "newspaperFrequency": 272
+    }
   ]
 }

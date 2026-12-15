@@ -32,5 +32,23 @@
     "土",
     "儿",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "絞",
+      "look": 0.802,
+      "mixup": 0.432,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1288
+    },
+    {
+      "character": "綸",
+      "look": 0.643,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

@@ -34,5 +34,32 @@
     "口",
     "十",
     "囗"
+  ],
+  "lookalikes": [
+    {
+      "character": "価",
+      "look": 0.699,
+      "mixup": 0.749,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 250
+    },
+    {
+      "character": "伽",
+      "look": 0.615,
+      "mixup": 0.411,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2323
+    },
+    {
+      "character": "錮",
+      "look": 0.689,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

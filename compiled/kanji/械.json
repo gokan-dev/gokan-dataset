@@ -33,5 +33,32 @@
     "木",
     "廾",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "檜",
+      "look": 0.587,
+      "mixup": 0.442,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2090
+    },
+    {
+      "character": "桟",
+      "look": 0.826,
+      "mixup": 0.388,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2093
+    },
+    {
+      "character": "楷",
+      "look": 0.638,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

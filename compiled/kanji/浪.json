@@ -34,5 +34,46 @@
   "components": [
     "艮",
     "氵"
+  ],
+  "lookalikes": [
+    {
+      "character": "滝",
+      "look": 0.581,
+      "mixup": 0.553,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1478
+    },
+    {
+      "character": "混",
+      "look": 0.764,
+      "mixup": 0.458,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 824
+    },
+    {
+      "character": "狼",
+      "look": 0.706,
+      "mixup": 0.347,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2129
+    },
+    {
+      "character": "恨",
+      "look": 0.849,
+      "mixup": 0.295,
+      "route": "visual",
+      "newspaperFrequency": 1877
+    },
+    {
+      "character": "洩",
+      "look": 0.787,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

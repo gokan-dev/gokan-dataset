@@ -25,5 +25,41 @@
     "ヨ",
     "火",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "熔",
+      "look": 0.622,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "櫂",
+      "look": 0.729,
+      "mixup": 0.075,
+      "route": "sharedPart"
+    },
+    {
+      "character": "擢",
+      "look": 0.682,
+      "mixup": 0.072,
+      "route": "sharedPart"
+    },
+    {
+      "character": "濯",
+      "look": 0.657,
+      "mixup": 0.069,
+      "route": "sharedPart",
+      "newspaperFrequency": 1698
+    },
+    {
+      "character": "躍",
+      "look": 0.614,
+      "mixup": 0.065,
+      "route": "sharedPart",
+      "newspaperFrequency": 900
+    }
   ]
 }

@@ -38,5 +38,24 @@
     "宀",
     "｜",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "簡",
+      "look": 0.662,
+      "mixup": 0.726,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 983
+    },
+    {
+      "character": "菅",
+      "look": 0.77,
+      "mixup": 0.465,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1562
+    }
   ]
 }

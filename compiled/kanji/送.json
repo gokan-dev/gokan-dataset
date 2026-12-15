@@ -35,5 +35,24 @@
     "大",
     "一",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "遭",
+      "look": 0.569,
+      "mixup": 0.539,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1554
+    },
+    {
+      "character": "迭",
+      "look": 0.895,
+      "mixup": 0.44,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1907
+    }
   ]
 }

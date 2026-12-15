@@ -20,5 +20,62 @@
   "components": [
     "王",
     "門"
+  ],
+  "lookalikes": [
+    {
+      "character": "聞",
+      "look": 0.835,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 319
+    },
+    {
+      "character": "閉",
+      "look": 0.801,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 951
+    },
+    {
+      "character": "間",
+      "look": 0.817,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 33
+    },
+    {
+      "character": "開",
+      "look": 0.796,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 59
+    },
+    {
+      "character": "閑",
+      "look": 0.804,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1994
+    },
+    {
+      "character": "閤",
+      "look": 0.798,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "問",
+      "look": 0.794,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 64
+    }
   ]
 }

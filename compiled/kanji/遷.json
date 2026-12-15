@@ -36,5 +36,24 @@
     "西",
     "大",
     "已"
+  ],
+  "lookalikes": [
+    {
+      "character": "選",
+      "look": 0.599,
+      "mixup": 0.477,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 57
+    },
+    {
+      "character": "遭",
+      "look": 0.856,
+      "mixup": 0.424,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1554
+    }
   ]
 }

@@ -41,5 +41,64 @@
     "｜",
     "田",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "夏",
+      "look": 0.66,
+      "mixup": 0.536,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 659
+    },
+    {
+      "character": "東",
+      "look": 0.778,
+      "mixup": 0.4,
+      "route": "visual",
+      "newspaperFrequency": 37
+    },
+    {
+      "character": "県",
+      "look": 0.769,
+      "mixup": 0.392,
+      "route": "visual",
+      "newspaperFrequency": 140
+    },
+    {
+      "character": "早",
+      "look": 0.756,
+      "mixup": 0.387,
+      "route": "visual",
+      "newspaperFrequency": 402
+    },
+    {
+      "character": "具",
+      "look": 0.737,
+      "mixup": 0.376,
+      "route": "visual",
+      "newspaperFrequency": 629
+    },
+    {
+      "character": "味",
+      "look": 0.76,
+      "mixup": 0.371,
+      "route": "identical",
+      "newspaperFrequency": 442
+    },
+    {
+      "character": "呆",
+      "look": 0.88,
+      "mixup": 0.313,
+      "route": "visual",
+      "newspaperFrequency": 1848
+    },
+    {
+      "character": "畏",
+      "look": 0.768,
+      "mixup": 0.222,
+      "route": "visual",
+      "newspaperFrequency": 2389
+    }
   ]
 }

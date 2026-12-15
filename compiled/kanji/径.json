@@ -37,5 +37,22 @@
     "土",
     "又",
     "彳"
+  ],
+  "lookalikes": [
+    {
+      "character": "経",
+      "look": 0.691,
+      "mixup": 0.458,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 79
+    },
+    {
+      "character": "怪",
+      "look": 0.799,
+      "mixup": 0.311,
+      "route": "visual",
+      "newspaperFrequency": 1634
+    }
   ]
 }

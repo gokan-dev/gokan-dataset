@@ -25,5 +25,21 @@
     "十",
     "田",
     "片"
+  ],
+  "lookalikes": [
+    {
+      "character": "碑",
+      "look": 0.731,
+      "mixup": 0.227,
+      "route": "sharedPart",
+      "newspaperFrequency": 1792
+    },
+    {
+      "character": "稗",
+      "look": 0.776,
+      "mixup": 0.119,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

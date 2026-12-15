@@ -29,5 +29,21 @@
   "components": [
     "日",
     "比"
+  ],
+  "lookalikes": [
+    {
+      "character": "畏",
+      "look": 0.744,
+      "mixup": 0.214,
+      "route": "visual",
+      "newspaperFrequency": 2389
+    },
+    {
+      "character": "毘",
+      "look": 0.895,
+      "mixup": 0.13,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

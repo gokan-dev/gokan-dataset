@@ -36,5 +36,33 @@
     "丶",
     "幺",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "棋",
+      "look": 0.582,
+      "mixup": 0.599,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1311
+    },
+    {
+      "character": "磯",
+      "look": 0.843,
+      "mixup": 0.512,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1444
+    },
+    {
+      "character": "槻",
+      "look": 0.605,
+      "mixup": 0.464,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2008
+    }
   ]
 }

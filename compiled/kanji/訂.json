@@ -33,5 +33,23 @@
     "一",
     "言",
     "亅"
+  ],
+  "lookalikes": [
+    {
+      "character": "討",
+      "look": 0.808,
+      "mixup": 0.44,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 528
+    },
+    {
+      "character": "釘",
+      "look": 0.67,
+      "mixup": 0.3,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2496
+    }
   ]
 }

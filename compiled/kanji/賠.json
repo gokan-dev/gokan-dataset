@@ -33,5 +33,39 @@
     "ハ",
     "口",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "培",
+      "look": 0.681,
+      "mixup": 0.451,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1431
+    },
+    {
+      "character": "陪",
+      "look": 0.715,
+      "mixup": 0.388,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1917
+    },
+    {
+      "character": "賭",
+      "look": 0.762,
+      "mixup": 0.382,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1989
+    },
+    {
+      "character": "貼",
+      "look": 0.774,
+      "mixup": 0.324,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2444
+    }
   ]
 }

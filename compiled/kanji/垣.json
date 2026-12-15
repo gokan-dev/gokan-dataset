@@ -35,5 +35,61 @@
     "一",
     "土",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "塩",
+      "look": 0.696,
+      "mixup": 0.586,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1148
+    },
+    {
+      "character": "堰",
+      "look": 0.747,
+      "mixup": 0.519,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1913
+    },
+    {
+      "character": "埴",
+      "look": 0.788,
+      "mixup": 0.366,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2150
+    },
+    {
+      "character": "項",
+      "look": 0.768,
+      "mixup": 0.31,
+      "route": "visual",
+      "newspaperFrequency": 884
+    },
+    {
+      "character": "担",
+      "look": 0.748,
+      "mixup": 0.299,
+      "route": "visual",
+      "newspaperFrequency": 422
+    },
+    {
+      "character": "恒",
+      "look": 0.725,
+      "mixup": 0.295,
+      "route": "sharedPart",
+      "newspaperFrequency": 1314
+    },
+    {
+      "character": "坦",
+      "look": 0.823,
+      "mixup": 0.121,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

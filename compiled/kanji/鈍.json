@@ -37,5 +37,30 @@
   "components": [
     "金",
     "屯"
+  ],
+  "lookalikes": [
+    {
+      "character": "鉛",
+      "look": 0.743,
+      "mixup": 0.416,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1710
+    },
+    {
+      "character": "欽",
+      "look": 0.735,
+      "mixup": 0.346,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2181
+    },
+    {
+      "character": "銑",
+      "look": 0.786,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

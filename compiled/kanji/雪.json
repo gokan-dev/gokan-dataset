@@ -36,5 +36,31 @@
   "components": [
     "ヨ",
     "雨"
+  ],
+  "lookalikes": [
+    {
+      "character": "電",
+      "look": 0.8,
+      "mixup": 0.559,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 268
+    },
+    {
+      "character": "雲",
+      "look": 0.774,
+      "mixup": 0.52,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1256
+    },
+    {
+      "character": "雷",
+      "look": 0.856,
+      "mixup": 0.503,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1491
+    }
   ]
 }

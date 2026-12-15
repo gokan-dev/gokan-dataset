@@ -39,5 +39,22 @@
     "一",
     "山",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "蜂",
+      "look": 0.746,
+      "mixup": 0.35,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2223
+    },
+    {
+      "character": "鋒",
+      "look": 0.642,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

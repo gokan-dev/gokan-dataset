@@ -25,5 +25,30 @@
     "言",
     "白",
     "比"
+  ],
+  "lookalikes": [
+    {
+      "character": "楷",
+      "look": 0.746,
+      "mixup": 0.116,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "諸",
+      "look": 0.752,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 658
+    },
+    {
+      "character": "階",
+      "look": 0.707,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 513
+    }
   ]
 }

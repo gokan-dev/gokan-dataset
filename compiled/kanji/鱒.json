@@ -30,5 +30,24 @@
     "酉",
     "丷",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "鮮",
+      "look": 0.709,
+      "mixup": 0.412,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 355
+    },
+    {
+      "character": "樽",
+      "look": 0.729,
+      "mixup": 0.316,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1981
+    }
   ]
 }

@@ -39,5 +39,39 @@
     "一",
     "亅",
     "頁"
+  ],
+  "lookalikes": [
+    {
+      "character": "領",
+      "look": 0.766,
+      "mixup": 0.58,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 138
+    },
+    {
+      "character": "頂",
+      "look": 0.746,
+      "mixup": 0.484,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1350
+    },
+    {
+      "character": "頒",
+      "look": 0.755,
+      "mixup": 0.338,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2287
+    },
+    {
+      "character": "頚",
+      "look": 0.791,
+      "mixup": 0.327,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2470
+    }
   ]
 }

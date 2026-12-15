@@ -34,5 +34,23 @@
     "衣",
     "里",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "衰",
+      "look": 0.793,
+      "mixup": 0.49,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1432
+    },
+    {
+      "character": "栗",
+      "look": 0.68,
+      "mixup": 0.428,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1550
+    }
   ]
 }

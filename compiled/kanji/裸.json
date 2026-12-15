@@ -34,5 +34,36 @@
     "衤",
     "田",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "褐",
+      "look": 0.768,
+      "mixup": 0.356,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2186
+    },
+    {
+      "character": "視",
+      "look": 0.741,
+      "mixup": 0.267,
+      "route": "visual",
+      "newspaperFrequency": 362
+    },
+    {
+      "character": "課",
+      "look": 0.729,
+      "mixup": 0.267,
+      "route": "sharedPart",
+      "newspaperFrequency": 455
+    },
+    {
+      "character": "裡",
+      "look": 0.762,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

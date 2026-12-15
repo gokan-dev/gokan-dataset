@@ -30,5 +30,46 @@
     "大",
     "亅",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "給",
+      "look": 0.798,
+      "mixup": 0.336,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 615
+    },
+    {
+      "character": "埼",
+      "look": 0.722,
+      "mixup": 0.32,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 971
+    },
+    {
+      "character": "騎",
+      "look": 0.708,
+      "mixup": 0.319,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1696
+    },
+    {
+      "character": "崎",
+      "look": 0.714,
+      "mixup": 0.317,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 533
+    },
+    {
+      "character": "椅",
+      "look": 0.81,
+      "mixup": 0.234,
+      "route": "visual",
+      "newspaperFrequency": 2245
+    }
   ]
 }

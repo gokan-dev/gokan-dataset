@@ -34,5 +34,36 @@
     "日",
     "扌",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "拍",
+      "look": 0.807,
+      "mixup": 0.497,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1373
+    },
+    {
+      "character": "袖",
+      "look": 0.711,
+      "mixup": 0.252,
+      "route": "sharedPart",
+      "newspaperFrequency": 1960
+    },
+    {
+      "character": "柚",
+      "look": 0.799,
+      "mixup": 0.229,
+      "route": "sharedPart",
+      "newspaperFrequency": 2489
+    },
+    {
+      "character": "紬",
+      "look": 0.634,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

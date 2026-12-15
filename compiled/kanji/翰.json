@@ -27,5 +27,30 @@
     "日",
     "𠆢",
     "冫"
+  ],
+  "lookalikes": [
+    {
+      "character": "斡",
+      "look": 0.68,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "幹",
+      "look": 0.664,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 364
+    },
+    {
+      "character": "韓",
+      "look": 0.588,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 445
+    }
   ]
 }

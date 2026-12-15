@@ -37,5 +37,24 @@
     "丷",
     "木",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "檀",
+      "look": 0.646,
+      "mixup": 0.425,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2291
+    },
+    {
+      "character": "梓",
+      "look": 0.781,
+      "mixup": 0.345,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2301
+    }
   ]
 }

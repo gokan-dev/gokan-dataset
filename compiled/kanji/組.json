@@ -38,5 +38,84 @@
     "幺",
     "小",
     "目"
+  ],
+  "lookalikes": [
+    {
+      "character": "狙",
+      "look": 0.668,
+      "mixup": 0.545,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 745
+    },
+    {
+      "character": "祖",
+      "look": 0.739,
+      "mixup": 0.521,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1226
+    },
+    {
+      "character": "阻",
+      "look": 0.699,
+      "mixup": 0.494,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1280
+    },
+    {
+      "character": "粗",
+      "look": 0.79,
+      "mixup": 0.446,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1689
+    },
+    {
+      "character": "絹",
+      "look": 0.805,
+      "mixup": 0.405,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1916
+    },
+    {
+      "character": "租",
+      "look": 0.773,
+      "mixup": 0.376,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2089
+    },
+    {
+      "character": "紐",
+      "look": 0.808,
+      "mixup": 0.141,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedMeaning": true
+    },
+    {
+      "character": "紬",
+      "look": 0.836,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "姐",
+      "look": 0.659,
+      "mixup": 0.108,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "齟",
+      "look": 0.573,
+      "mixup": 0.1,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

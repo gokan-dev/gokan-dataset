@@ -32,5 +32,44 @@
     "日",
     "罒",
     "耂"
+  ],
+  "lookalikes": [
+    {
+      "character": "書",
+      "look": 0.681,
+      "mixup": 0.547,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 169
+    },
+    {
+      "character": "暑",
+      "look": 0.861,
+      "mixup": 0.52,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1442
+    },
+    {
+      "character": "著",
+      "look": 0.802,
+      "mixup": 0.412,
+      "route": "visual",
+      "newspaperFrequency": 849
+    },
+    {
+      "character": "箸",
+      "look": 0.736,
+      "mixup": 0.239,
+      "route": "sharedPart",
+      "newspaperFrequency": 2156
+    },
+    {
+      "character": "薯",
+      "look": 0.778,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

@@ -25,5 +25,71 @@
     "言",
     "木",
     "世"
+  ],
+  "lookalikes": [
+    {
+      "character": "調",
+      "look": 0.705,
+      "mixup": 0.417,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 87
+    },
+    {
+      "character": "謀",
+      "look": 0.919,
+      "mixup": 0.366,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1370
+    },
+    {
+      "character": "諌",
+      "look": 0.876,
+      "mixup": 0.354,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2296
+    },
+    {
+      "character": "課",
+      "look": 0.833,
+      "mixup": 0.343,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 455
+    },
+    {
+      "character": "蝶",
+      "look": 0.769,
+      "mixup": 0.33,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2011
+    },
+    {
+      "character": "喋",
+      "look": 0.767,
+      "mixup": 0.327,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2403
+    },
+    {
+      "character": "諾",
+      "look": 0.756,
+      "mixup": 0.32,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1490
+    },
+    {
+      "character": "牒",
+      "look": 0.782,
+      "mixup": 0.12,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

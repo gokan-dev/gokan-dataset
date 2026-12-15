@@ -38,5 +38,22 @@
     "口",
     "十",
     "氵"
+  ],
+  "lookalikes": [
+    {
+      "character": "潮",
+      "look": 0.799,
+      "mixup": 0.51,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1231
+    },
+    {
+      "character": "瑚",
+      "look": 0.784,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

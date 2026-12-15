@@ -28,5 +28,29 @@
     "寸",
     "足",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "蹴",
+      "look": 0.655,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2377
+    },
+    {
+      "character": "蹟",
+      "look": 0.796,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "禱",
+      "look": 0.779,
+      "mixup": 0.081,
+      "route": "sharedPart"
+    }
   ]
 }

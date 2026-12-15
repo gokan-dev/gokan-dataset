@@ -34,5 +34,30 @@
     "亡",
     "目",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "冒",
+      "look": 0.823,
+      "mixup": 0.44,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1317
+    },
+    {
+      "character": "妄",
+      "look": 0.607,
+      "mixup": 0.304,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2264
+    },
+    {
+      "character": "宜",
+      "look": 0.737,
+      "mixup": 0.269,
+      "route": "visual",
+      "newspaperFrequency": 1766
+    }
   ]
 }

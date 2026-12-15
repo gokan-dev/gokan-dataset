@@ -39,5 +39,29 @@
     "大",
     "二",
     "ユ"
+  ],
+  "lookalikes": [
+    {
+      "character": "沢",
+      "look": 0.789,
+      "mixup": 0.578,
+      "route": "identical",
+      "radicalOnly": true,
+      "newspaperFrequency": 296
+    },
+    {
+      "character": "快",
+      "look": 0.84,
+      "mixup": 0.413,
+      "route": "visual",
+      "newspaperFrequency": 1074
+    },
+    {
+      "character": "訣",
+      "look": 0.589,
+      "mixup": 0.101,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

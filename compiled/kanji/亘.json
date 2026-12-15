@@ -35,5 +35,65 @@
     "一",
     "二",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "更",
+      "look": 0.708,
+      "mixup": 0.405,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 861
+    },
+    {
+      "character": "宣",
+      "look": 0.687,
+      "mixup": 0.398,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 695
+    },
+    {
+      "character": "専",
+      "look": 0.687,
+      "mixup": 0.398,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 506
+    },
+    {
+      "character": "貢",
+      "look": 0.656,
+      "mixup": 0.389,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 956
+    },
+    {
+      "character": "目",
+      "look": 0.768,
+      "mixup": 0.282,
+      "route": "visual",
+      "newspaperFrequency": 76
+    },
+    {
+      "character": "直",
+      "look": 0.726,
+      "mixup": 0.269,
+      "route": "visual",
+      "newspaperFrequency": 246
+    },
+    {
+      "character": "旦",
+      "look": 0.823,
+      "mixup": 0.084,
+      "route": "visual"
+    },
+    {
+      "character": "且",
+      "look": 0.796,
+      "mixup": 0.081,
+      "route": "visual"
+    }
   ]
 }

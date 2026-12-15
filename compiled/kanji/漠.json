@@ -32,5 +32,37 @@
     "大",
     "日",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "漢",
+      "look": 0.951,
+      "mixup": 0.513,
+      "route": "identical",
+      "radicalOnly": true,
+      "newspaperFrequency": 1487
+    },
+    {
+      "character": "漬",
+      "look": 0.807,
+      "mixup": 0.424,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1818
+    },
+    {
+      "character": "嘆",
+      "look": 0.761,
+      "mixup": 0.296,
+      "route": "visual",
+      "newspaperFrequency": 1584
+    },
+    {
+      "character": "膜",
+      "look": 0.742,
+      "mixup": 0.269,
+      "route": "sharedPart",
+      "newspaperFrequency": 1804
+    }
   ]
 }

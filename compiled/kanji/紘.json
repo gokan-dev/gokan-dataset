@@ -33,5 +33,49 @@
     "幺",
     "小",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "紅",
+      "look": 0.746,
+      "mixup": 0.569,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1299
+    },
+    {
+      "character": "絞",
+      "look": 0.699,
+      "mixup": 0.551,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1288
+    },
+    {
+      "character": "絵",
+      "look": 0.758,
+      "mixup": 0.428,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 895
+    },
+    {
+      "character": "縞",
+      "look": 0.601,
+      "mixup": 0.384,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2491
+    },
+    {
+      "character": "絃",
+      "look": 0.822,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

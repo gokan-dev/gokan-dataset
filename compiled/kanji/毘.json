@@ -20,5 +20,32 @@
   "components": [
     "田",
     "比"
+  ],
+  "lookalikes": [
+    {
+      "character": "琵",
+      "look": 0.715,
+      "mixup": 0.151,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1965
+    },
+    {
+      "character": "昆",
+      "look": 0.895,
+      "mixup": 0.13,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1688
+    },
+    {
+      "character": "畏",
+      "look": 0.815,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2389
+    }
   ]
 }

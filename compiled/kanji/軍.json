@@ -33,5 +33,28 @@
   "components": [
     "車",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "車",
+      "look": 0.821,
+      "mixup": 0.423,
+      "route": "visual",
+      "newspaperFrequency": 333
+    },
+    {
+      "character": "単",
+      "look": 0.815,
+      "mixup": 0.419,
+      "route": "visual",
+      "newspaperFrequency": 586
+    },
+    {
+      "character": "卓",
+      "look": 0.785,
+      "mixup": 0.342,
+      "route": "visual",
+      "newspaperFrequency": 1348
+    }
   ]
 }

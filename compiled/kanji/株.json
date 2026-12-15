@@ -33,5 +33,70 @@
   "components": [
     "牛",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "林",
+      "look": 0.773,
+      "mixup": 0.583,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 656
+    },
+    {
+      "character": "根",
+      "look": 0.766,
+      "mixup": 0.579,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 620
+    },
+    {
+      "character": "殊",
+      "look": 0.813,
+      "mixup": 0.517,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1361
+    },
+    {
+      "character": "棟",
+      "look": 0.792,
+      "mixup": 0.497,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1406
+    },
+    {
+      "character": "珠",
+      "look": 0.796,
+      "mixup": 0.44,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1711
+    },
+    {
+      "character": "秩",
+      "look": 0.797,
+      "mixup": 0.358,
+      "route": "visual",
+      "newspaperFrequency": 1275
+    },
+    {
+      "character": "杵",
+      "look": 0.785,
+      "mixup": 0.339,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2355
+    },
+    {
+      "character": "柊",
+      "look": 0.609,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

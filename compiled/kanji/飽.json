@@ -38,5 +38,38 @@
     "食",
     "勹",
     "已"
+  ],
+  "lookalikes": [
+    {
+      "character": "砲",
+      "look": 0.672,
+      "mixup": 0.387,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1268
+    },
+    {
+      "character": "胞",
+      "look": 0.65,
+      "mixup": 0.382,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1379
+    },
+    {
+      "character": "抱",
+      "look": 0.591,
+      "mixup": 0.361,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 871
+    },
+    {
+      "character": "鞄",
+      "look": 0.686,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

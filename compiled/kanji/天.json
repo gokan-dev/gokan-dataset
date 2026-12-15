@@ -43,5 +43,35 @@
     "一",
     "大",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "夫",
+      "look": 0.858,
+      "mixup": 0.428,
+      "route": "identical",
+      "newspaperFrequency": 335
+    },
+    {
+      "character": "大",
+      "look": 0.785,
+      "mixup": 0.404,
+      "route": "visual",
+      "newspaperFrequency": 7
+    },
+    {
+      "character": "末",
+      "look": 0.751,
+      "mixup": 0.38,
+      "route": "visual",
+      "newspaperFrequency": 456
+    },
+    {
+      "character": "矢",
+      "look": 0.783,
+      "mixup": 0.348,
+      "route": "visual",
+      "newspaperFrequency": 1294
+    }
   ]
 }

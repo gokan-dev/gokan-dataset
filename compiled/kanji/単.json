@@ -34,5 +34,29 @@
     "十",
     "⺌",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "巣",
+      "look": 0.802,
+      "mixup": 0.461,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1588
+    },
+    {
+      "character": "軍",
+      "look": 0.815,
+      "mixup": 0.419,
+      "route": "visual",
+      "newspaperFrequency": 189
+    },
+    {
+      "character": "箪",
+      "look": 0.682,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

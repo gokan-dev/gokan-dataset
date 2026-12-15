@@ -37,5 +37,57 @@
   "components": [
     "氵",
     "聿"
+  ],
+  "lookalikes": [
+    {
+      "character": "清",
+      "look": 0.658,
+      "mixup": 0.716,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 705
+    },
+    {
+      "character": "深",
+      "look": 0.587,
+      "mixup": 0.682,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 484
+    },
+    {
+      "character": "浸",
+      "look": 0.659,
+      "mixup": 0.592,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1447
+    },
+    {
+      "character": "洋",
+      "look": 0.764,
+      "mixup": 0.569,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 763
+    },
+    {
+      "character": "律",
+      "look": 0.76,
+      "mixup": 0.388,
+      "route": "sharedPart",
+      "newspaperFrequency": 992
+    },
+    {
+      "character": "滲",
+      "look": 0.472,
+      "mixup": 0.129,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

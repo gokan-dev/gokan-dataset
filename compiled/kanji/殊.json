@@ -38,5 +38,23 @@
     "ハ",
     "木",
     "歹"
+  ],
+  "lookalikes": [
+    {
+      "character": "株",
+      "look": 0.813,
+      "mixup": 0.517,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 432
+    },
+    {
+      "character": "珠",
+      "look": 0.77,
+      "mixup": 0.435,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1711
+    }
   ]
 }

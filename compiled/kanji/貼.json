@@ -31,5 +31,31 @@
     "ハ",
     "口",
     "卜"
+  ],
+  "lookalikes": [
+    {
+      "character": "賠",
+      "look": 0.774,
+      "mixup": 0.324,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1243
+    },
+    {
+      "character": "賭",
+      "look": 0.742,
+      "mixup": 0.316,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1989
+    },
+    {
+      "character": "帖",
+      "look": 0.62,
+      "mixup": 0.289,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2208
+    }
   ]
 }

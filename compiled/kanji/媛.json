@@ -30,5 +30,37 @@
     "女",
     "爪",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "援",
+      "look": 0.821,
+      "mixup": 0.445,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 312
+    },
+    {
+      "character": "暖",
+      "look": 0.765,
+      "mixup": 0.288,
+      "route": "sharedPart",
+      "newspaperFrequency": 1371
+    },
+    {
+      "character": "緩",
+      "look": 0.759,
+      "mixup": 0.287,
+      "route": "sharedPart",
+      "newspaperFrequency": 933
+    },
+    {
+      "character": "婉",
+      "look": 0.571,
+      "mixup": 0.138,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

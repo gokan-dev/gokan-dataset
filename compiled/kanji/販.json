@@ -33,5 +33,38 @@
     "ハ",
     "又",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "敗",
+      "look": 0.801,
+      "mixup": 0.598,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 516
+    },
+    {
+      "character": "飯",
+      "look": 0.751,
+      "mixup": 0.571,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1046
+    },
+    {
+      "character": "版",
+      "look": 0.64,
+      "mixup": 0.535,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 802
+    },
+    {
+      "character": "叛",
+      "look": 0.638,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

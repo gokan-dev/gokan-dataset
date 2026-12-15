@@ -36,5 +36,28 @@
     "一",
     "矢",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "失",
+      "look": 0.897,
+      "mixup": 0.393,
+      "route": "identical",
+      "newspaperFrequency": 447
+    },
+    {
+      "character": "天",
+      "look": 0.783,
+      "mixup": 0.348,
+      "route": "visual",
+      "newspaperFrequency": 512
+    },
+    {
+      "character": "夫",
+      "look": 0.781,
+      "mixup": 0.347,
+      "route": "visual",
+      "newspaperFrequency": 335
+    }
   ]
 }

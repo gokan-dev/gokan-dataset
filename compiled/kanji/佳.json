@@ -34,5 +34,33 @@
   "components": [
     "亻",
     "土"
+  ],
+  "lookalikes": [
+    {
+      "character": "桂",
+      "look": 0.742,
+      "mixup": 0.287,
+      "route": "sharedPart",
+      "newspaperFrequency": 1651
+    },
+    {
+      "character": "娃",
+      "look": 0.772,
+      "mixup": 0.1,
+      "route": "visual",
+      "sharedMeaning": true
+    },
+    {
+      "character": "珪",
+      "look": 0.779,
+      "mixup": 0.081,
+      "route": "sharedPart"
+    },
+    {
+      "character": "蛙",
+      "look": 0.674,
+      "mixup": 0.07,
+      "route": "sharedPart"
+    }
   ]
 }

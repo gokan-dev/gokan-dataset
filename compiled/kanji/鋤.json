@@ -27,5 +27,31 @@
     "金",
     "目",
     "力"
+  ],
+  "lookalikes": [
+    {
+      "character": "錦",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1440
+    },
+    {
+      "character": "錫",
+      "look": 0.801,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2095
+    },
+    {
+      "character": "錬",
+      "look": 0.758,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2221
+    }
   ]
 }

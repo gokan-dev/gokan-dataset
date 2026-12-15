@@ -34,5 +34,37 @@
     "大",
     "二",
     "勹"
+  ],
+  "lookalikes": [
+    {
+      "character": "許",
+      "look": 0.739,
+      "mixup": 0.498,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 720
+    },
+    {
+      "character": "袴",
+      "look": 0.717,
+      "mixup": 0.349,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2175
+    },
+    {
+      "character": "詮",
+      "look": 0.75,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "跨",
+      "look": 0.719,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

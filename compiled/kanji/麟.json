@@ -25,5 +25,30 @@
     "米",
     "夕",
     "广"
+  ],
+  "lookalikes": [
+    {
+      "character": "鱗",
+      "look": 0.797,
+      "mixup": 0.122,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2494
+    },
+    {
+      "character": "燐",
+      "look": 0.688,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "隣",
+      "look": 0.687,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1083
+    }
   ]
 }

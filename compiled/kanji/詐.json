@@ -33,5 +33,31 @@
     "｜",
     "ノ",
     "言"
+  ],
+  "lookalikes": [
+    {
+      "character": "許",
+      "look": 0.829,
+      "mixup": 0.487,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 720
+    },
+    {
+      "character": "詳",
+      "look": 0.748,
+      "mixup": 0.453,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1178
+    },
+    {
+      "character": "作",
+      "look": 0.609,
+      "mixup": 0.408,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 103
+    }
   ]
 }

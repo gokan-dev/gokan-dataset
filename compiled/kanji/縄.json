@@ -38,5 +38,37 @@
     "田",
     "乙",
     "勹"
+  ],
+  "lookalikes": [
+    {
+      "character": "緯",
+      "look": 0.754,
+      "mixup": 0.473,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1430
+    },
+    {
+      "character": "縛",
+      "look": 0.779,
+      "mixup": 0.424,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1764
+    },
+    {
+      "character": "絹",
+      "look": 0.757,
+      "mixup": 0.388,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1916
+    },
+    {
+      "character": "蝿",
+      "look": 0.818,
+      "mixup": 0.085,
+      "route": "sharedPart"
+    }
   ]
 }

@@ -40,5 +40,99 @@
     "木",
     "扌",
     "品"
+  ],
+  "lookalikes": [
+    {
+      "character": "捜",
+      "look": 0.651,
+      "mixup": 0.718,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 592
+    },
+    {
+      "character": "掃",
+      "look": 0.633,
+      "mixup": 0.641,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1255
+    },
+    {
+      "character": "扱",
+      "look": 0.48,
+      "mixup": 0.629,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1057
+    },
+    {
+      "character": "損",
+      "look": 0.777,
+      "mixup": 0.584,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 807
+    },
+    {
+      "character": "繰",
+      "look": 0.754,
+      "mixup": 0.58,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 872
+    },
+    {
+      "character": "挿",
+      "look": 0.682,
+      "mixup": 0.503,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1908
+    },
+    {
+      "character": "燥",
+      "look": 0.801,
+      "mixup": 0.426,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1819
+    },
+    {
+      "character": "撒",
+      "look": 0.689,
+      "mixup": 0.148,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "捷",
+      "look": 0.668,
+      "mixup": 0.146,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "撰",
+      "look": 0.66,
+      "mixup": 0.146,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "掻",
+      "look": 0.625,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

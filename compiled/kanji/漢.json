@@ -37,5 +37,46 @@
     "一",
     "大",
     "二"
+  ],
+  "lookalikes": [
+    {
+      "character": "漠",
+      "look": 0.951,
+      "mixup": 0.513,
+      "route": "identical",
+      "radicalOnly": true,
+      "newspaperFrequency": 1611
+    },
+    {
+      "character": "慣",
+      "look": 0.708,
+      "mixup": 0.45,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1177
+    },
+    {
+      "character": "漬",
+      "look": 0.798,
+      "mixup": 0.421,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1818
+    },
+    {
+      "character": "嘆",
+      "look": 0.77,
+      "mixup": 0.304,
+      "route": "visual",
+      "newspaperFrequency": 1584
+    },
+    {
+      "character": "潅",
+      "look": 0.645,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

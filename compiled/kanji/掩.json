@@ -24,5 +24,24 @@
     "日",
     "扌",
     "奄"
+  ],
+  "lookalikes": [
+    {
+      "character": "援",
+      "look": 0.585,
+      "mixup": 0.139,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 312
+    },
+    {
+      "character": "俺",
+      "look": 0.808,
+      "mixup": 0.123,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1946
+    }
   ]
 }

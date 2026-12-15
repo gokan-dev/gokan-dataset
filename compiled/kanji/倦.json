@@ -31,5 +31,23 @@
     "丷",
     "卩",
     "ハ"
+  ],
+  "lookalikes": [
+    {
+      "character": "健",
+      "look": 0.535,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 572
+    },
+    {
+      "character": "捲",
+      "look": 0.78,
+      "mixup": 0.119,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

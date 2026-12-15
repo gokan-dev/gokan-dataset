@@ -47,5 +47,23 @@
     "羊",
     "ノ",
     "ヨ"
+  ],
+  "lookalikes": [
+    {
+      "character": "詳",
+      "look": 0.823,
+      "mixup": 0.559,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1178
+    },
+    {
+      "character": "郡",
+      "look": 0.679,
+      "mixup": 0.543,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 965
+    }
   ]
 }

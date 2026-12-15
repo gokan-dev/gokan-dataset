@@ -32,5 +32,27 @@
   "components": [
     "一",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "且",
+      "look": 0.941,
+      "mixup": 0.095,
+      "route": "identical"
+    },
+    {
+      "character": "目",
+      "look": 0.903,
+      "mixup": 0.091,
+      "route": "identical",
+      "newspaperFrequency": 76
+    },
+    {
+      "character": "亘",
+      "look": 0.823,
+      "mixup": 0.084,
+      "route": "visual",
+      "newspaperFrequency": 1728
+    }
   ]
 }

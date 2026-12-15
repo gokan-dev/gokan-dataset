@@ -29,5 +29,29 @@
     "小",
     "亠",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "椋",
+      "look": 0.808,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "損",
+      "look": 0.75,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 807
+    },
+    {
+      "character": "諒",
+      "look": 0.679,
+      "mixup": 0.11,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

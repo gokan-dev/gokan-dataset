@@ -27,5 +27,54 @@
     "金",
     "日",
     "勿"
+  ],
+  "lookalikes": [
+    {
+      "character": "錯",
+      "look": 0.676,
+      "mixup": 0.467,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1740
+    },
+    {
+      "character": "錦",
+      "look": 0.786,
+      "mixup": 0.376,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1440
+    },
+    {
+      "character": "銀",
+      "look": 0.746,
+      "mixup": 0.361,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 395
+    },
+    {
+      "character": "錬",
+      "look": 0.756,
+      "mixup": 0.348,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2221
+    },
+    {
+      "character": "賜",
+      "look": 0.78,
+      "mixup": 0.247,
+      "route": "sharedPart",
+      "newspaperFrequency": 2190
+    },
+    {
+      "character": "鋤",
+      "look": 0.801,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -34,5 +34,40 @@
   "components": [
     "耳",
     "門"
+  ],
+  "lookalikes": [
+    {
+      "character": "問",
+      "look": 0.747,
+      "mixup": 0.873,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 64
+    },
+    {
+      "character": "開",
+      "look": 0.806,
+      "mixup": 0.603,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 59
+    },
+    {
+      "character": "悶",
+      "look": 0.651,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "閏",
+      "look": 0.835,
+      "mixup": 0.123,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

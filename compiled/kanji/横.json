@@ -39,5 +39,39 @@
     "ハ",
     "木",
     "廾"
+  ],
+  "lookalikes": [
+    {
+      "character": "模",
+      "look": 0.837,
+      "mixup": 0.62,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 668
+    },
+    {
+      "character": "桜",
+      "look": 0.52,
+      "mixup": 0.594,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1237
+    },
+    {
+      "character": "棋",
+      "look": 0.795,
+      "mixup": 0.516,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1311
+    },
+    {
+      "character": "積",
+      "look": 0.821,
+      "mixup": 0.42,
+      "route": "visual",
+      "newspaperFrequency": 541
+    }
   ]
 }

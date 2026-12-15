@@ -33,5 +33,61 @@
     "爪",
     "又",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "授",
+      "look": 0.783,
+      "mixup": 0.592,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 535
+    },
+    {
+      "character": "採",
+      "look": 0.79,
+      "mixup": 0.59,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 607
+    },
+    {
+      "character": "媛",
+      "look": 0.821,
+      "mixup": 0.445,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1735
+    },
+    {
+      "character": "緩",
+      "look": 0.723,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "newspaperFrequency": 933
+    },
+    {
+      "character": "挨",
+      "look": 0.755,
+      "mixup": 0.343,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2258
+    },
+    {
+      "character": "暖",
+      "look": 0.771,
+      "mixup": 0.337,
+      "route": "sharedPart",
+      "newspaperFrequency": 1371
+    },
+    {
+      "character": "掩",
+      "look": 0.585,
+      "mixup": 0.139,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

@@ -41,5 +41,31 @@
   "components": [
     "辶",
     "車"
+  ],
+  "lookalikes": [
+    {
+      "character": "運",
+      "look": 0.873,
+      "mixup": 0.638,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 255
+    },
+    {
+      "character": "違",
+      "look": 0.831,
+      "mixup": 0.619,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 344
+    },
+    {
+      "character": "達",
+      "look": 0.817,
+      "mixup": 0.612,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 500
+    }
   ]
 }

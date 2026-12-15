@@ -25,5 +25,38 @@
     "馬",
     "灬",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "馴",
+      "look": 0.787,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "駐",
+      "look": 0.764,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 955
+    },
+    {
+      "character": "騎",
+      "look": 0.746,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1696
+    },
+    {
+      "character": "験",
+      "look": 0.742,
+      "mixup": 0.113,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 410
+    }
   ]
 }

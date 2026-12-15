@@ -40,5 +40,38 @@
     "口",
     "亅",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "河",
+      "look": 0.706,
+      "mixup": 0.561,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 663
+    },
+    {
+      "character": "侍",
+      "look": 0.74,
+      "mixup": 0.38,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1939
+    },
+    {
+      "character": "阿",
+      "look": 0.75,
+      "mixup": 0.36,
+      "route": "visual",
+      "newspaperFrequency": 1126
+    },
+    {
+      "character": "珂",
+      "look": 0.695,
+      "mixup": 0.332,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2227
+    }
   ]
 }

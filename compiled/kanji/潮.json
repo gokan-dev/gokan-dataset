@@ -38,5 +38,22 @@
     "十",
     "氵",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "湖",
+      "look": 0.799,
+      "mixup": 0.51,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1344
+    },
+    {
+      "character": "嘲",
+      "look": 0.737,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

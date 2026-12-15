@@ -29,5 +29,38 @@
     "殳",
     "几",
     "又"
+  ],
+  "lookalikes": [
+    {
+      "character": "服",
+      "look": 0.799,
+      "mixup": 0.364,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 873
+    },
+    {
+      "character": "肢",
+      "look": 0.785,
+      "mixup": 0.349,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2289
+    },
+    {
+      "character": "肌",
+      "look": 0.728,
+      "mixup": 0.339,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1559
+    },
+    {
+      "character": "投",
+      "look": 0.648,
+      "mixup": 0.207,
+      "route": "sharedPart",
+      "newspaperFrequency": 236
+    }
   ]
 }

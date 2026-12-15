@@ -33,5 +33,31 @@
     "口",
     "土",
     "戈"
+  ],
+  "lookalikes": [
+    {
+      "character": "載",
+      "look": 0.762,
+      "mixup": 0.118,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 825
+    },
+    {
+      "character": "栽",
+      "look": 0.754,
+      "mixup": 0.117,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1496
+    },
+    {
+      "character": "裁",
+      "look": 0.702,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 297
+    }
   ]
 }

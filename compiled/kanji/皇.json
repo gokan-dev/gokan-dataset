@@ -36,5 +36,38 @@
   "components": [
     "王",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "皐",
+      "look": 0.714,
+      "mixup": 0.448,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2240
+    },
+    {
+      "character": "畠",
+      "look": 0.793,
+      "mixup": 0.411,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1860
+    },
+    {
+      "character": "星",
+      "look": 0.779,
+      "mixup": 0.398,
+      "route": "visual",
+      "newspaperFrequency": 844
+    },
+    {
+      "character": "里",
+      "look": 0.744,
+      "mixup": 0.36,
+      "route": "visual",
+      "newspaperFrequency": 1096
+    }
   ]
 }

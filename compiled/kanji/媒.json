@@ -34,5 +34,21 @@
     "甘",
     "女",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "謀",
+      "look": 0.705,
+      "mixup": 0.253,
+      "route": "sharedPart",
+      "newspaperFrequency": 1370
+    },
+    {
+      "character": "煤",
+      "look": 0.831,
+      "mixup": 0.125,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

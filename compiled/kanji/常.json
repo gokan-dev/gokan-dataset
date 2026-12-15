@@ -41,5 +41,34 @@
     "口",
     "⺌",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "賞",
+      "look": 0.681,
+      "mixup": 0.354,
+      "route": "sharedPart",
+      "newspaperFrequency": 426
+    },
+    {
+      "character": "掌",
+      "look": 0.755,
+      "mixup": 0.282,
+      "route": "sharedPart",
+      "newspaperFrequency": 1757
+    },
+    {
+      "character": "嘗",
+      "look": 0.705,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "裳",
+      "look": 0.705,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    }
   ]
 }

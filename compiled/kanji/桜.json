@@ -38,5 +38,25 @@
     "女",
     "⺌",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "横",
+      "look": 0.52,
+      "mixup": 0.594,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 480
+    },
+    {
+      "character": "楊",
+      "look": 0.594,
+      "mixup": 0.491,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1815
+    }
   ]
 }

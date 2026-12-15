@@ -37,5 +37,36 @@
     "⺌",
     "田",
     "礻"
+  ],
+  "lookalikes": [
+    {
+      "character": "祥",
+      "look": 0.807,
+      "mixup": 0.411,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1273
+    },
+    {
+      "character": "弾",
+      "look": 0.763,
+      "mixup": 0.269,
+      "route": "sharedPart",
+      "newspaperFrequency": 853
+    },
+    {
+      "character": "蝉",
+      "look": 0.772,
+      "mixup": 0.118,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "蟬",
+      "look": 0.697,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

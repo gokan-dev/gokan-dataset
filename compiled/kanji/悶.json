@@ -23,5 +23,25 @@
   "components": [
     "心",
     "門"
+  ],
+  "lookalikes": [
+    {
+      "character": "問",
+      "look": 0.744,
+      "mixup": 0.154,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 64
+    },
+    {
+      "character": "聞",
+      "look": 0.651,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 319
+    }
   ]
 }

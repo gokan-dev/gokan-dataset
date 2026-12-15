@@ -32,5 +32,24 @@
   "components": [
     "月",
     "⺌"
+  ],
+  "lookalikes": [
+    {
+      "character": "青",
+      "look": 0.702,
+      "mixup": 0.512,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 589
+    },
+    {
+      "character": "宵",
+      "look": 0.75,
+      "mixup": 0.345,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2262
+    }
   ]
 }

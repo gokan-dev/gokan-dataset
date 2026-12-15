@@ -25,5 +25,37 @@
     "革",
     "月",
     "⺌"
+  ],
+  "lookalikes": [
+    {
+      "character": "鞍",
+      "look": 0.752,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2214
+    },
+    {
+      "character": "硝",
+      "look": 0.697,
+      "mixup": 0.111,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2154
+    },
+    {
+      "character": "蛸",
+      "look": 0.69,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "梢",
+      "look": 0.604,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

@@ -31,5 +31,29 @@
     "ハ",
     "木",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "沐",
+      "look": 0.808,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "抹",
+      "look": 0.736,
+      "mixup": 0.114,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2006
+    },
+    {
+      "character": "沃",
+      "look": 0.729,
+      "mixup": 0.112,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

@@ -25,5 +25,33 @@
   "components": [
     "毛",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "橿",
+      "look": 0.615,
+      "mixup": 0.142,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2198
+    },
+    {
+      "character": "橋",
+      "look": 0.6,
+      "mixup": 0.141,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 553
+    },
+    {
+      "character": "栖",
+      "look": 0.606,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

@@ -31,5 +31,30 @@
   "components": [
     "斗",
     "米"
+  ],
+  "lookalikes": [
+    {
+      "character": "科",
+      "look": 0.879,
+      "mixup": 0.637,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 531
+    },
+    {
+      "character": "粋",
+      "look": 0.778,
+      "mixup": 0.42,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1768
+    },
+    {
+      "character": "粁",
+      "look": 0.763,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

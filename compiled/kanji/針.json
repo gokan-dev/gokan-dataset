@@ -35,5 +35,23 @@
   "components": [
     "金",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "釧",
+      "look": 0.774,
+      "mixup": 0.42,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1751
+    },
+    {
+      "character": "釘",
+      "look": 0.82,
+      "mixup": 0.329,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2496
+    }
   ]
 }

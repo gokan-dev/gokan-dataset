@@ -28,5 +28,23 @@
     "土",
     "二",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "菌",
+      "look": 0.718,
+      "mixup": 0.151,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1586
+    },
+    {
+      "character": "董",
+      "look": 0.833,
+      "mixup": 0.124,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

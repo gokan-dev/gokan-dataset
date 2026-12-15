@@ -31,5 +31,22 @@
     "口",
     "門",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "問",
+      "look": 0.79,
+      "mixup": 0.594,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 64
+    },
+    {
+      "character": "閤",
+      "look": 0.861,
+      "mixup": 0.126,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

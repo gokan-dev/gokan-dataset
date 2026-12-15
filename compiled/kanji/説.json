@@ -39,5 +39,31 @@
     "口",
     "丷",
     "儿"
+  ],
+  "lookalikes": [
+    {
+      "character": "設",
+      "look": 0.643,
+      "mixup": 0.718,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 145
+    },
+    {
+      "character": "税",
+      "look": 0.708,
+      "mixup": 0.561,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 289
+    },
+    {
+      "character": "脱",
+      "look": 0.742,
+      "mixup": 0.386,
+      "route": "sharedPart",
+      "newspaperFrequency": 782
+    }
   ]
 }

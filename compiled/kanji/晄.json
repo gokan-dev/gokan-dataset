@@ -20,5 +20,22 @@
     "⺌",
     "日",
     "儿"
+  ],
+  "lookalikes": [
+    {
+      "character": "胱",
+      "look": 0.791,
+      "mixup": 0.12,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "洸",
+      "look": 0.676,
+      "mixup": 0.109,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2430
+    }
   ]
 }

@@ -40,5 +40,44 @@
     "竜",
     "田",
     "乙"
+  ],
+  "lookalikes": [
+    {
+      "character": "童",
+      "look": 0.807,
+      "mixup": 0.553,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1138
+    },
+    {
+      "character": "音",
+      "look": 0.832,
+      "mixup": 0.383,
+      "route": "visual",
+      "newspaperFrequency": 491
+    },
+    {
+      "character": "章",
+      "look": 0.816,
+      "mixup": 0.38,
+      "route": "visual",
+      "newspaperFrequency": 990
+    },
+    {
+      "character": "篭",
+      "look": 0.725,
+      "mixup": 0.343,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2237
+    },
+    {
+      "character": "辛",
+      "look": 0.677,
+      "mixup": 0.269,
+      "route": "sharedPart",
+      "newspaperFrequency": 1607
+    }
   ]
 }

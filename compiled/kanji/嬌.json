@@ -25,5 +25,31 @@
     "女",
     "大",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "橋",
+      "look": 0.836,
+      "mixup": 0.125,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 553
+    },
+    {
+      "character": "矯",
+      "look": 0.821,
+      "mixup": 0.124,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2105
+    },
+    {
+      "character": "僑",
+      "look": 0.822,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2044
+    }
   ]
 }

@@ -29,5 +29,63 @@
     "小",
     "日",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "細",
+      "look": 0.909,
+      "mixup": 0.13,
+      "route": "identical",
+      "radicalOnly": true,
+      "newspaperFrequency": 537
+    },
+    {
+      "character": "組",
+      "look": 0.836,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 204
+    },
+    {
+      "character": "紳",
+      "look": 0.781,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1790
+    },
+    {
+      "character": "絶",
+      "look": 0.758,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 784
+    },
+    {
+      "character": "結",
+      "look": 0.749,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 162
+    },
+    {
+      "character": "絢",
+      "look": 0.725,
+      "mixup": 0.112,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2315
+    },
+    {
+      "character": "抽",
+      "look": 0.634,
+      "mixup": 0.106,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1437
+    }
   ]
 }

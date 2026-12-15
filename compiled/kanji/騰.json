@@ -39,5 +39,22 @@
     "大",
     "二",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "謄",
+      "look": 0.782,
+      "mixup": 0.355,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2295
+    },
+    {
+      "character": "鵬",
+      "look": 0.776,
+      "mixup": 0.292,
+      "route": "visual",
+      "newspaperFrequency": 1707
+    }
   ]
 }

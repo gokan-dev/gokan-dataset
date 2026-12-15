@@ -32,5 +32,46 @@
   "components": [
     "月",
     "止"
+  ],
+  "lookalikes": [
+    {
+      "character": "青",
+      "look": 0.793,
+      "mixup": 0.421,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 589
+    },
+    {
+      "character": "育",
+      "look": 0.782,
+      "mixup": 0.417,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 369
+    },
+    {
+      "character": "胃",
+      "look": 0.76,
+      "mixup": 0.406,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1647
+    },
+    {
+      "character": "膏",
+      "look": 0.686,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "肴",
+      "look": 0.723,
+      "mixup": 0.114,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

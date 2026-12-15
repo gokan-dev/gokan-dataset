@@ -33,5 +33,52 @@
     "厶",
     "夂",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "俊",
+      "look": 0.605,
+      "mixup": 0.361,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1007
+    },
+    {
+      "character": "峻",
+      "look": 0.64,
+      "mixup": 0.348,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1997
+    },
+    {
+      "character": "馴",
+      "look": 0.675,
+      "mixup": 0.146,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "駁",
+      "look": 0.789,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "竣",
+      "look": 0.681,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "悛",
+      "look": 0.627,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

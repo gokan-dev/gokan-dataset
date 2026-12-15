@@ -39,5 +39,53 @@
     "一",
     "人",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "懐",
+      "look": 0.542,
+      "mixup": 0.543,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1493
+    },
+    {
+      "character": "海",
+      "look": 0.81,
+      "mixup": 0.489,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 200
+    },
+    {
+      "character": "怖",
+      "look": 0.771,
+      "mixup": 0.474,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1325
+    },
+    {
+      "character": "梅",
+      "look": 0.727,
+      "mixup": 0.309,
+      "route": "sharedPart",
+      "newspaperFrequency": 1232
+    },
+    {
+      "character": "侮",
+      "look": 0.833,
+      "mixup": 0.281,
+      "route": "visual",
+      "newspaperFrequency": 2004
+    },
+    {
+      "character": "晦",
+      "look": 0.656,
+      "mixup": 0.109,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

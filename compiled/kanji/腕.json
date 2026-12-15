@@ -35,5 +35,27 @@
     "夕",
     "卩",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "碗",
+      "look": 0.765,
+      "mixup": 0.118,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "椀",
+      "look": 0.752,
+      "mixup": 0.117,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "婉",
+      "look": 0.755,
+      "mixup": 0.078,
+      "route": "sharedPart"
+    }
   ]
 }

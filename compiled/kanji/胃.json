@@ -31,5 +31,41 @@
   "components": [
     "月",
     "田"
+  ],
+  "lookalikes": [
+    {
+      "character": "異",
+      "look": 0.727,
+      "mixup": 0.574,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 631
+    },
+    {
+      "character": "青",
+      "look": 0.767,
+      "mixup": 0.437,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 589
+    },
+    {
+      "character": "畏",
+      "look": 0.673,
+      "mixup": 0.418,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2389
+    },
+    {
+      "character": "肯",
+      "look": 0.76,
+      "mixup": 0.406,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1813
+    }
   ]
 }

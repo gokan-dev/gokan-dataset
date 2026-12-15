@@ -26,5 +26,46 @@
     "日",
     "宀",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "菅",
+      "look": 0.845,
+      "mixup": 0.494,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1562
+    },
+    {
+      "character": "繭",
+      "look": 0.583,
+      "mixup": 0.378,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2495
+    },
+    {
+      "character": "晋",
+      "look": 0.782,
+      "mixup": 0.243,
+      "route": "visual",
+      "newspaperFrequency": 1655
+    },
+    {
+      "character": "宣",
+      "look": 0.77,
+      "mixup": 0.239,
+      "route": "visual",
+      "newspaperFrequency": 695
+    },
+    {
+      "character": "菖",
+      "look": 0.766,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

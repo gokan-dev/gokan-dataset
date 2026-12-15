@@ -38,5 +38,30 @@
     "十",
     "目",
     "歹"
+  ],
+  "lookalikes": [
+    {
+      "character": "植",
+      "look": 0.831,
+      "mixup": 0.524,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 699
+    },
+    {
+      "character": "埴",
+      "look": 0.782,
+      "mixup": 0.369,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2150
+    },
+    {
+      "character": "値",
+      "look": 0.758,
+      "mixup": 0.328,
+      "route": "visual",
+      "newspaperFrequency": 518
+    }
   ]
 }

@@ -52,6 +52,7 @@ interface Vocabulary {
   }>;
   keigo?: KeigoEntry[];           // the senses in which it is keigo, with the kind and plain words. See below.
   keigoForms?: KeigoForms[];      // a plain word's keigo forms, by the senses they stand for. See below.
+  lookalikes?: VocabLookalike[];  // the words one look-alike kanji apart, by mixup. See "Look-alikes" below.
 }
 
 type KeigoKind = "sonkeigo" | "kenjougo" | "teineigo" | "bikago";
@@ -188,6 +189,7 @@ interface Kanji {
   grade?: number;               // 1-6 kyouiku, 8 the rest of the jouyou, 9-10 jinmeiyou
   radical?: { number: number; character: string };  // Kangxi radical; absent only for 〇
   components: string[];         // visual components (KRADFILE), real forms: 海 -> 氵 母 毋 𠂉
+  lookalikes?: KanjiLookalike[]; // the kanji that look like it, by mixup. See "Look-alikes" below.
 }
 
 interface KanjiSteps {          // 1 = taught first; absent when the order does not teach the kanji
@@ -602,6 +604,48 @@ A word (`vocab/{id}.json`), a sentence (in every `sentences/{vocabId}.json` it a
 **Near-synonyms are not an index file.** They are embedded on each `vocab/{id}.json` as `synonyms?: Array<{ id: string; relation: "interchangeable" | "confusable"; shared: string[]; overlap: number; curated?: true; w?: string[]; r?: string[]; pos?: string[]; u?: true }>`, symmetric, written by `scripts/build-synonyms.ts`. `w`/`r`/`pos` are the other word's answerable forms (written forms kanji-first, readings primary-first including merged homographs' readings, and only its inflecting POS codes), and `u` marks it `usuallyKana` (name it by `r[0]`), so a consumer can tell whether a typed answer is that word without fetching its vocab file: a word can list hundreds of pairs. They are absent only on a hand-added pair naming a word the scan skipped. Any two words sharing a normalized gloss (lowercased, leading "to"/article and parentheticals dropped) form a pair. `shared` lists those glosses and `overlap` is shared over the smaller word's gloss count. The pair is a synonym **in a given sense**, so a consumer is expected to check `shared` against the text it is quizzing on: a sentence or cue that uses a shared gloss makes the pair interchangeable there. `relation` is the out-of-context tier: `interchangeable` when the pair passes the ratio floor (0.30), sense coverage or the transitivity-pair rule, `confusable` otherwise. `curated: true` marks a tier set by `data/raw/vocab/synonyms.json`, which a consumer should not override from context (必ず / 常に share "always" and stay `confusable`). A word with no field has no near-synonym handling.
 
 **`nuance`** on a pair (gokan-srs#177): one line, the same on both words, saying how the two differ (register, connotation, typical use), in the style of Merriam-Webster's "Choose the right synonym": "奇妙 leans eerie or uneasy, while 不思議 can also be a pleasant wonder." The lines are English text, kept with the English synonyms, and written in `data/raw/synonym-nuances.json` (`{ nuances: [{ ids, words, nuance }] }`, `words` naming the pair for a reader of the file). A model drafts them from both words' meanings, their shared glosses and three example sentences of each; a person reads and edits every line in the PR that adds it, and nothing unreviewed ships. They cover the pairs a word page shows as its Closest synonyms (the first sense's section, up to 5, = or ≈), in batches by the word's frequency rank: the 1,000 most frequent words first (4,101 pairs). The build (`applyNuances`) fails on a line whose pair is no longer a synonym pair, a pair listed twice, `words` that do not name its ids, a line over 120 characters, a Japanese run over 12 characters (the app keeps each on one line, so a longer one would overflow a phone's row; the longest drafted is 毎度ありがとうございます), an em dash, or a semicolon (two clauses are joined by a comma and a word such as "while", or written as two sentences).
+
+## Look-alikes: `lookalikes` on kanji and words
+
+The kanji and words that look like a kanji or word, on its core file (`kanji/{character}.json`, `kanji.json` and `vocab/{id}.json`). The model, every decision behind it and its evidence are in [LOOKALIKES.md](LOOKALIKES.md). The benchmark figures for the shipped rule are in [lookalikes-benchmark.md](lookalikes-benchmark.md).
+
+```ts
+type LookalikeRoute = "visual" | "identical" | "sharedPart" | "reading";
+
+interface KanjiLookalike {
+  character: string;
+  look: number;                 // how alike they look, 0..1: mean of the stroke and glyph scores
+  mixup: number;                // how likely a learner is to confuse them, 0..1: rank and filter on this
+  route: LookalikeRoute;        // the rule that admitted the pair
+  radicalOnly?: true;           // the only part they share is the radical
+  sharedReading?: true;         // they share an on reading
+  sharedMeaning?: true;         // they share a KANJIDIC2 English meaning label (English-derived)
+  newspaperFrequency?: number;  // the other kanji's KANJIDIC2 newspaper rank, absent past 2,500
+}
+
+interface VocabLookalike {
+  id: string;                   // the other word
+  w: string;                    // its primary written form
+  r: string;                    // its primary reading
+  kanji: [string, string];      // the kanji the two differ by: this word's, then the other's
+  look: number;                 // the kanji pair's look
+  mixup: number;                // 0..1, from the kanji pair's looks and the words' own reading, meaning, part of speech and frequency
+  route: LookalikeRoute;        // the kanji pair's route
+  radicalOnly?: true;
+  homophone?: true;             // same reading (意志 / 意思)
+  closeReading?: true;          // kana edit distance at most a third of the longer reading (開ける / 聞ける)
+  synonyms?: true;              // listed near-synonyms of each other (English-derived)
+  samePos?: true;               // they share a part of speech
+  f: number;                    // the other word's frequency rank (kanjiRank)
+}
+```
+
+- **Membership** (LOOKALIKES.md D9 to D12): a pair is listed when it passes one route. `visual`: stroke score at least 0.75 and glyph score at least 0.7. `identical`: the same stroke sequence, glyph score at least 0.5 (人 / 入, 日 / 曰). `sharedPart`: a shared part, not the radical, covering at least half of each kanji's strokes, glyph score at least 0.75 (険 / 検). `reading`: a shared on reading, glyph score at least 0.7, and a stroke score of at least 0.6 or a shared part (粋 / 酔). Every route also needs a compatible layout, and kanji of 3 strokes or fewer an identical stroke sequence. There is no count cap (D10): a kanji lists every pair that passes, and an app shows as many as it wants, by `mixup`.
+- **Absent** when nothing qualifies: about a third of kanji, and most words, have no field. Variant forms of one character (頬 / 頰, 繋 / 繫) are never listed (D14).
+- **Symmetric**: when A lists B, B lists A with the same `look`, `mixup` and `route`. Sorted by `mixup`, highest first, then character or id.
+- **Words**: the primary written forms of two words learned in kanji (not `usuallyKana`), the same length and differing at one position only, where the two kanji are a look-alike pair. Their gloss is not embedded: it is English text, in the word's text file.
+- **Language**: core data. Two flags come from English (`sharedMeaning`, `synonyms`) and only weigh in `mixup` (D14).
+- **Source**: `scripts/build-lookalikes.ts` and `src/lookalikes/`, from KanjiVG (`data/raw/kanji/kanjivg-20260714.xml.gz`, CC BY-SA 3.0, Ulrich Apel), KANJIDIC2 and Unihan (variants), and the assembled kanji and words. Every threshold and weight is in `src/lookalikes/config.ts`.
 
 ## Notes for consumers
 

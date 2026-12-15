@@ -27,5 +27,32 @@
     "一",
     "金",
     "亅"
+  ],
+  "lookalikes": [
+    {
+      "character": "釣",
+      "look": 0.725,
+      "mixup": 0.412,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1542
+    },
+    {
+      "character": "針",
+      "look": 0.82,
+      "mixup": 0.329,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 505
+    },
+    {
+      "character": "訂",
+      "look": 0.67,
+      "mixup": 0.3,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1690
+    }
   ]
 }

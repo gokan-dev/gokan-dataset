@@ -36,5 +36,57 @@
   "components": [
     "扌",
     "及"
+  ],
+  "lookalikes": [
+    {
+      "character": "捜",
+      "look": 0.601,
+      "mixup": 0.687,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 592
+    },
+    {
+      "character": "操",
+      "look": 0.48,
+      "mixup": 0.629,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1016
+    },
+    {
+      "character": "吸",
+      "look": 0.614,
+      "mixup": 0.502,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1054
+    },
+    {
+      "character": "級",
+      "look": 0.564,
+      "mixup": 0.486,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 785
+    },
+    {
+      "character": "捷",
+      "look": 0.535,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "掻",
+      "look": 0.521,
+      "mixup": 0.134,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

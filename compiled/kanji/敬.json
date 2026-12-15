@@ -47,5 +47,32 @@
     "攵",
     "艹",
     "𠂉"
+  ],
+  "lookalikes": [
+    {
+      "character": "教",
+      "look": 0.695,
+      "mixup": 0.72,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 166
+    },
+    {
+      "character": "故",
+      "look": 0.727,
+      "mixup": 0.538,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 612
+    },
+    {
+      "character": "校",
+      "look": 0.691,
+      "mixup": 0.529,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 294
+    }
   ]
 }

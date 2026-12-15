@@ -38,5 +38,78 @@
     "口",
     "木",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "構",
+      "look": 0.615,
+      "mixup": 0.712,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 316
+    },
+    {
+      "character": "核",
+      "look": 0.568,
+      "mixup": 0.687,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 475
+    },
+    {
+      "character": "絡",
+      "look": 0.773,
+      "mixup": 0.397,
+      "route": "visual",
+      "newspaperFrequency": 806
+    },
+    {
+      "character": "杭",
+      "look": 0.563,
+      "mixup": 0.396,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2329
+    },
+    {
+      "character": "略",
+      "look": 0.727,
+      "mixup": 0.378,
+      "route": "sharedPart",
+      "newspaperFrequency": 774
+    },
+    {
+      "character": "桁",
+      "look": 0.658,
+      "mixup": 0.145,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "梗",
+      "look": 0.597,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "烙",
+      "look": 0.809,
+      "mixup": 0.122,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "袷",
+      "look": 0.689,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

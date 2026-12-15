@@ -41,5 +41,34 @@
     "白",
     "頁",
     "厂"
+  ],
+  "lookalikes": [
+    {
+      "character": "顔",
+      "look": 0.727,
+      "mixup": 0.763,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 676
+    },
+    {
+      "character": "頼",
+      "look": 0.812,
+      "mixup": 0.711,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 708
+    },
+    {
+      "character": "頑",
+      "look": 0.707,
+      "mixup": 0.669,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1247
+    }
   ]
 }

@@ -34,5 +34,33 @@
     "女",
     "立",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "挟",
+      "look": 0.727,
+      "mixup": 0.521,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1870
+    },
+    {
+      "character": "抄",
+      "look": 0.582,
+      "mixup": 0.401,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2328
+    },
+    {
+      "character": "摺",
+      "look": 0.546,
+      "mixup": 0.135,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

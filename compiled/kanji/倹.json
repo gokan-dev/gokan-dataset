@@ -37,5 +37,48 @@
     "人",
     "𠆢",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "健",
+      "look": 0.532,
+      "mixup": 0.367,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 572
+    },
+    {
+      "character": "使",
+      "look": 0.822,
+      "mixup": 0.336,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 219
+    },
+    {
+      "character": "険",
+      "look": 0.809,
+      "mixup": 0.333,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 707
+    },
+    {
+      "character": "検",
+      "look": 0.791,
+      "mixup": 0.33,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 290
+    },
+    {
+      "character": "験",
+      "look": 0.609,
+      "mixup": 0.282,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 410
+    }
   ]
 }

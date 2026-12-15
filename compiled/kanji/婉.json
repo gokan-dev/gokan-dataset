@@ -24,5 +24,35 @@
     "夕",
     "卩",
     "宀"
+  ],
+  "lookalikes": [
+    {
+      "character": "媛",
+      "look": 0.571,
+      "mixup": 0.138,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1735
+    },
+    {
+      "character": "椀",
+      "look": 0.784,
+      "mixup": 0.081,
+      "route": "visual"
+    },
+    {
+      "character": "腕",
+      "look": 0.755,
+      "mixup": 0.078,
+      "route": "sharedPart",
+      "newspaperFrequency": 1163
+    },
+    {
+      "character": "碗",
+      "look": 0.742,
+      "mixup": 0.077,
+      "route": "sharedPart"
+    }
   ]
 }

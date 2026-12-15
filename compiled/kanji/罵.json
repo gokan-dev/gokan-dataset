@@ -26,5 +26,29 @@
     "馬",
     "罒",
     "灬"
+  ],
+  "lookalikes": [
+    {
+      "character": "馬",
+      "look": 0.731,
+      "mixup": 0.316,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 639
+    },
+    {
+      "character": "篤",
+      "look": 0.761,
+      "mixup": 0.217,
+      "route": "sharedPart",
+      "newspaperFrequency": 1942
+    },
+    {
+      "character": "駕",
+      "look": 0.801,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

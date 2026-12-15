@@ -37,5 +37,38 @@
   "components": [
     "氵",
     "白"
+  ],
+  "lookalikes": [
+    {
+      "character": "治",
+      "look": 0.787,
+      "mixup": 0.532,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 109
+    },
+    {
+      "character": "油",
+      "look": 0.741,
+      "mixup": 0.509,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 690
+    },
+    {
+      "character": "伯",
+      "look": 0.69,
+      "mixup": 0.4,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1741
+    },
+    {
+      "character": "泪",
+      "look": 0.751,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

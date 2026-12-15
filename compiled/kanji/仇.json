@@ -27,5 +27,25 @@
   "components": [
     "亻",
     "九"
+  ],
+  "lookalikes": [
+    {
+      "character": "供",
+      "look": 0.575,
+      "mixup": 0.403,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 313
+    },
+    {
+      "character": "倶",
+      "look": 0.512,
+      "mixup": 0.385,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1842
+    }
   ]
 }

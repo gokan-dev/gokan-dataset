@@ -28,5 +28,38 @@
     "木",
     "亠",
     "冂"
+  ],
+  "lookalikes": [
+    {
+      "character": "梓",
+      "look": 0.739,
+      "mixup": 0.451,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2301
+    },
+    {
+      "character": "姉",
+      "look": 0.717,
+      "mixup": 0.408,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1473
+    },
+    {
+      "character": "肺",
+      "look": 0.663,
+      "mixup": 0.251,
+      "route": "sharedPart",
+      "newspaperFrequency": 1387
+    },
+    {
+      "character": "棉",
+      "look": 0.768,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

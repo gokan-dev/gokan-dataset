@@ -35,5 +35,30 @@
     "口",
     "丷",
     "羊"
+  ],
+  "lookalikes": [
+    {
+      "character": "繕",
+      "look": 0.787,
+      "mixup": 0.369,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2195
+    },
+    {
+      "character": "謄",
+      "look": 0.816,
+      "mixup": 0.247,
+      "route": "visual",
+      "newspaperFrequency": 2295
+    },
+    {
+      "character": "腺",
+      "look": 0.634,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

@@ -35,5 +35,49 @@
     "女",
     "ハ",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "娘",
+      "look": 0.719,
+      "mixup": 0.556,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "sharedMeaning": true,
+      "newspaperFrequency": 1145
+    },
+    {
+      "character": "壌",
+      "look": 0.887,
+      "mixup": 0.416,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1407
+    },
+    {
+      "character": "醸",
+      "look": 0.758,
+      "mixup": 0.376,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1838
+    },
+    {
+      "character": "譲",
+      "look": 0.749,
+      "mixup": 0.375,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 984
+    },
+    {
+      "character": "穣",
+      "look": 0.804,
+      "mixup": 0.335,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2464
+    }
   ]
 }

@@ -37,5 +37,20 @@
     "田",
     "力",
     "マ"
+  ],
+  "lookalikes": [
+    {
+      "character": "男",
+      "look": 0.752,
+      "mixup": 0.33,
+      "route": "visual",
+      "newspaperFrequency": 240
+    },
+    {
+      "character": "舅",
+      "look": 0.675,
+      "mixup": 0.071,
+      "route": "sharedPart"
+    }
   ]
 }

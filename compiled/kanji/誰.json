@@ -30,5 +30,102 @@
   "components": [
     "言",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "請",
+      "look": 0.787,
+      "mixup": 0.397,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 524
+    },
+    {
+      "character": "護",
+      "look": 0.771,
+      "mixup": 0.394,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 351
+    },
+    {
+      "character": "推",
+      "look": 0.723,
+      "mixup": 0.385,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 507
+    },
+    {
+      "character": "謹",
+      "look": 0.776,
+      "mixup": 0.375,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2068
+    },
+    {
+      "character": "稚",
+      "look": 0.734,
+      "mixup": 0.256,
+      "route": "sharedPart",
+      "newspaperFrequency": 1560
+    },
+    {
+      "character": "維",
+      "look": 0.72,
+      "mixup": 0.253,
+      "route": "sharedPart",
+      "newspaperFrequency": 643
+    },
+    {
+      "character": "碓",
+      "look": 0.806,
+      "mixup": 0.236,
+      "route": "visual",
+      "newspaperFrequency": 2364
+    },
+    {
+      "character": "惟",
+      "look": 0.747,
+      "mixup": 0.232,
+      "route": "sharedPart",
+      "newspaperFrequency": 2246
+    },
+    {
+      "character": "堆",
+      "look": 0.72,
+      "mixup": 0.228,
+      "route": "sharedPart",
+      "newspaperFrequency": 2184
+    },
+    {
+      "character": "錐",
+      "look": 0.78,
+      "mixup": 0.12,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "詮",
+      "look": 0.773,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "註",
+      "look": 0.76,
+      "mixup": 0.115,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "謂",
+      "look": 0.742,
+      "mixup": 0.114,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

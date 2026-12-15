@@ -23,5 +23,31 @@
     "土",
     "儿",
     "夂"
+  ],
+  "lookalikes": [
+    {
+      "character": "陵",
+      "look": 0.782,
+      "mixup": 0.12,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1746
+    },
+    {
+      "character": "稜",
+      "look": 0.754,
+      "mixup": 0.117,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2091
+    },
+    {
+      "character": "凌",
+      "look": 0.753,
+      "mixup": 0.116,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2423
+    }
   ]
 }

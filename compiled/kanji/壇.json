@@ -36,5 +36,54 @@
     "日",
     "亠",
     "囗"
+  ],
+  "lookalikes": [
+    {
+      "character": "堪",
+      "look": 0.646,
+      "mixup": 0.484,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1953
+    },
+    {
+      "character": "増",
+      "look": 0.797,
+      "mixup": 0.477,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 231
+    },
+    {
+      "character": "檀",
+      "look": 0.888,
+      "mixup": 0.381,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2291
+    },
+    {
+      "character": "槽",
+      "look": 0.785,
+      "mixup": 0.285,
+      "route": "visual",
+      "newspaperFrequency": 1809
+    },
+    {
+      "character": "橿",
+      "look": 0.814,
+      "mixup": 0.255,
+      "route": "visual",
+      "newspaperFrequency": 2198
+    },
+    {
+      "character": "坦",
+      "look": 0.602,
+      "mixup": 0.14,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    }
   ]
 }

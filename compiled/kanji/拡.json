@@ -36,5 +36,24 @@
     "厶",
     "广",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "控",
+      "look": 0.595,
+      "mixup": 0.698,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1000
+    },
+    {
+      "character": "鉱",
+      "look": 0.656,
+      "mixup": 0.453,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1376
+    }
   ]
 }

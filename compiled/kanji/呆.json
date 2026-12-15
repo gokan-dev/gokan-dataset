@@ -27,5 +27,33 @@
   "components": [
     "口",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "果",
+      "look": 0.88,
+      "mixup": 0.313,
+      "route": "visual",
+      "newspaperFrequency": 258
+    },
+    {
+      "character": "東",
+      "look": 0.808,
+      "mixup": 0.283,
+      "route": "visual",
+      "newspaperFrequency": 37
+    },
+    {
+      "character": "茉",
+      "look": 0.791,
+      "mixup": 0.081,
+      "route": "visual"
+    },
+    {
+      "character": "采",
+      "look": 0.649,
+      "mixup": 0.068,
+      "route": "sharedPart"
+    }
   ]
 }

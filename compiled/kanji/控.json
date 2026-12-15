@@ -36,5 +36,57 @@
     "儿",
     "宀",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "抗",
+      "look": 0.599,
+      "mixup": 0.701,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 666
+    },
+    {
+      "character": "拡",
+      "look": 0.595,
+      "mixup": 0.698,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 611
+    },
+    {
+      "character": "拘",
+      "look": 0.609,
+      "mixup": 0.605,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1336
+    },
+    {
+      "character": "搾",
+      "look": 0.797,
+      "mixup": 0.382,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2046
+    },
+    {
+      "character": "撹",
+      "look": 0.625,
+      "mixup": 0.143,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "腔",
+      "look": 0.709,
+      "mixup": 0.112,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

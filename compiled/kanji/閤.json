@@ -24,5 +24,30 @@
     "門",
     "𠆢",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "閣",
+      "look": 0.861,
+      "mixup": 0.126,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 444
+    },
+    {
+      "character": "閏",
+      "look": 0.798,
+      "mixup": 0.12,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "問",
+      "look": 0.792,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 64
+    }
   ]
 }

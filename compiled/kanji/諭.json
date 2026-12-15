@@ -37,5 +37,31 @@
     "言",
     "𠆢",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "論",
+      "look": 0.881,
+      "mixup": 0.519,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 227
+    },
+    {
+      "character": "輸",
+      "look": 0.743,
+      "mixup": 0.469,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 371
+    },
+    {
+      "character": "愉",
+      "look": 0.745,
+      "mixup": 0.383,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1974
+    }
   ]
 }

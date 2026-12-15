@@ -26,5 +26,32 @@
     "刀",
     "ハ",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "搬",
+      "look": 0.582,
+      "mixup": 0.138,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1664
+    },
+    {
+      "character": "粉",
+      "look": 0.643,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1484
+    },
+    {
+      "character": "紛",
+      "look": 0.593,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 994
+    }
   ]
 }

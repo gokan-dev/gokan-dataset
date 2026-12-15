@@ -105,6 +105,8 @@ src/models/               TypeScript types mirroring the compiled shape
 
 [docs/JLPT_COVERAGE.md](docs/JLPT_COVERAGE.md) shows where every JLPT level comes from (id list, deck fill, hand-set, derived), every hand correction, and the JLPT entries no compiled word answers, grouped by why. Regenerated on every `bun run build:data`.
 
+[docs/LOOKALIKES.md](docs/LOOKALIKES.md) is the model behind `lookalikes` (the kanji and words that look like each other): how it is scored, every decision taken and the research behind each one, including what was deliberately left out. [docs/lookalikes-benchmark.md](docs/lookalikes-benchmark.md) measures the shipped rule (`bun run benchmark:lookalikes`).
+
 For the grammar half specifically, three docs answer different questions:
 
 - **[docs/GRAMMAR_TEACHING_MODEL.md](docs/GRAMMAR_TEACHING_MODEL.md)** explains the model in plain English: what a point, chapter, family, lesson and case each are, how they relate, and why the curriculum is arranged the way it is. Start here.
@@ -184,6 +186,17 @@ Sentence linking runs through a Kuromoji-based tokenizer (`src/utils/tokenizer.t
 bun run test
 ```
 
+## How decisions are recorded
+
+What this dataset says is shaped by choices: a source taken or rejected, a threshold, a filter, what is included and what is deliberately left out, how ties are broken. Whoever uses the data inherits those choices, so each one is written down where they can find it, with its reasons.
+
+- **Every such decision is recorded** in the design doc for that part of the dataset (`docs/<MODEL>.md`, such as [docs/LOOKALIKES.md](docs/LOOKALIKES.md) or [docs/MULTILINGUAL.md](docs/MULTILINGUAL.md)): dated, saying what it decides, what it rules out and why. [docs/SCHEMA.md](docs/SCHEMA.md) says what a field is. The design doc says why it is that way.
+- **Its reasons are backed by evidence whenever possible:** a study (cited precisely enough to check, a table or a page, from the source itself, with its errata applied), a measurement on this dataset (a benchmark, counts, examples), or a source's documented behaviour.
+- **When there is no evidence, the doc says so:** it marks the decision a judgement call and names what would change it. An unsupported choice is never presented as a supported one.
+- **A decision changed later is amended in place**, with the new date and the reason for the change. The superseded reasoning stays, marked as such, so the history of why is not lost.
+
+A change that adds or alters such a decision updates its doc in the same pull request. No check can tell a decision from a detail, so a reviewer checks it: for every threshold, filter, inclusion or exclusion the diff introduces, the doc records it with its evidence or says there is none.
+
 ## License
 
 This repository's own content (the build scripts, types and documentation, its hand-written text, and the compiled dataset as a combined work) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), whose full text is in [LICENSE](LICENSE). The release archives carry the same terms.
@@ -194,6 +207,7 @@ The compiled output is a derivative work of several upstream sources, each with 
 |---|---|---|
 | [JMDict](https://www.edrdg.org/edrdg/licence.html) | Dictionary entries, glosses | CC BY-SA 4.0, attribution to EDRDG required |
 | [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project), [KRADFILE/RADKFILE](https://www.edrdg.org/krad/kradinf.html) | Kanji meanings, readings, strokes, grade, radical, book orders (`kanji.json`); components (`data/raw/kanji/`, as JSON from [jmdict-simplified](https://github.com/scriptin/jmdict-simplified) 3.6.2) | CC BY-SA 4.0, attribution to EDRDG required. KANJIDIC2's SKIP codes have commercial-use restrictions and are not used |
+| [KanjiVG](https://kanjivg.tagaini.net/) | Each kanji's strokes and parts, for its look-alikes (`lookalikes`, docs/LOOKALIKES.md; `data/raw/kanji/kanjivg-20260714.xml.gz`) | CC BY-SA 3.0, copyright Ulrich Apel, attribution required |
 | [Tatoeba](https://tatoeba.org/en/terms_of_use) | Example sentences | Per-sentence, mostly CC BY 2.0 FR |
 | [ppasupat/vocab-kanji](https://github.com/ppasupat/vocab-kanji) | KKLC step data | See that repository |
 | [JPDB](https://jpdb.io) | Frequency data | See their terms |

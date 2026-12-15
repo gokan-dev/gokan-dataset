@@ -36,5 +36,36 @@
     "手",
     "⺌",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "賞",
+      "look": 0.732,
+      "mixup": 0.413,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 426
+    },
+    {
+      "character": "常",
+      "look": 0.755,
+      "mixup": 0.282,
+      "route": "sharedPart",
+      "newspaperFrequency": 293
+    },
+    {
+      "character": "嘗",
+      "look": 0.756,
+      "mixup": 0.117,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "裳",
+      "look": 0.735,
+      "mixup": 0.115,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

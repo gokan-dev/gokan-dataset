@@ -40,5 +40,37 @@
     "𠆢",
     "冊",
     "廾"
+  ],
+  "lookalikes": [
+    {
+      "character": "輸",
+      "look": 0.88,
+      "mixup": 0.64,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 371
+    },
+    {
+      "character": "倫",
+      "look": 0.675,
+      "mixup": 0.47,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1322
+    },
+    {
+      "character": "論",
+      "look": 0.736,
+      "mixup": 0.381,
+      "route": "sharedPart",
+      "newspaperFrequency": 227
+    },
+    {
+      "character": "綸",
+      "look": 0.701,
+      "mixup": 0.113,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

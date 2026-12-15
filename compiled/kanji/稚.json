@@ -42,5 +42,101 @@
   "components": [
     "禾",
     "隹"
+  ],
+  "lookalikes": [
+    {
+      "character": "雑",
+      "look": 0.851,
+      "mixup": 0.482,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 839
+    },
+    {
+      "character": "雄",
+      "look": 0.805,
+      "mixup": 0.47,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 669
+    },
+    {
+      "character": "雌",
+      "look": 0.767,
+      "mixup": 0.388,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1951
+    },
+    {
+      "character": "維",
+      "look": 0.846,
+      "mixup": 0.34,
+      "route": "visual",
+      "newspaperFrequency": 643
+    },
+    {
+      "character": "推",
+      "look": 0.786,
+      "mixup": 0.318,
+      "route": "sharedPart",
+      "newspaperFrequency": 507
+    },
+    {
+      "character": "椎",
+      "look": 0.897,
+      "mixup": 0.31,
+      "route": "visual",
+      "newspaperFrequency": 1911
+    },
+    {
+      "character": "唯",
+      "look": 0.75,
+      "mixup": 0.302,
+      "route": "sharedPart",
+      "newspaperFrequency": 1292
+    },
+    {
+      "character": "誰",
+      "look": 0.734,
+      "mixup": 0.256,
+      "route": "sharedPart",
+      "newspaperFrequency": 1933
+    },
+    {
+      "character": "堆",
+      "look": 0.807,
+      "mixup": 0.254,
+      "route": "visual",
+      "newspaperFrequency": 2184
+    },
+    {
+      "character": "惟",
+      "look": 0.75,
+      "mixup": 0.232,
+      "route": "sharedPart",
+      "newspaperFrequency": 2246
+    },
+    {
+      "character": "碓",
+      "look": 0.757,
+      "mixup": 0.224,
+      "route": "sharedPart",
+      "newspaperFrequency": 2364
+    },
+    {
+      "character": "雉",
+      "look": 0.862,
+      "mixup": 0.164,
+      "route": "visual",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "錐",
+      "look": 0.805,
+      "mixup": 0.083,
+      "route": "visual"
+    }
   ]
 }

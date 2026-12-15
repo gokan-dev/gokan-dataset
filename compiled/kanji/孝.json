@@ -36,5 +36,23 @@
   "components": [
     "子",
     "耂"
+  ],
+  "lookalikes": [
+    {
+      "character": "厚",
+      "look": 0.727,
+      "mixup": 0.562,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 768
+    },
+    {
+      "character": "享",
+      "look": 0.674,
+      "mixup": 0.37,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1893
+    }
   ]
 }

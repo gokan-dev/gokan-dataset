@@ -27,5 +27,52 @@
     "幺",
     "小",
     "亠"
+  ],
+  "lookalikes": [
+    {
+      "character": "紘",
+      "look": 0.822,
+      "mixup": 0.122,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1685
+    },
+    {
+      "character": "統",
+      "look": 0.784,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 125
+    },
+    {
+      "character": "絵",
+      "look": 0.774,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 895
+    },
+    {
+      "character": "舷",
+      "look": 0.669,
+      "mixup": 0.109,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "眩",
+      "look": 0.641,
+      "mixup": 0.107,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "呟",
+      "look": 0.623,
+      "mixup": 0.104,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

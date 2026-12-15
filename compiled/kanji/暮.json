@@ -39,5 +39,65 @@
     "大",
     "日",
     "艹"
+  ],
+  "lookalikes": [
+    {
+      "character": "募",
+      "look": 0.816,
+      "mixup": 0.619,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 809
+    },
+    {
+      "character": "墓",
+      "look": 0.848,
+      "mixup": 0.541,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1337
+    },
+    {
+      "character": "幕",
+      "look": 0.817,
+      "mixup": 0.419,
+      "route": "visual",
+      "newspaperFrequency": 835
+    },
+    {
+      "character": "慕",
+      "look": 0.784,
+      "mixup": 0.379,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 2100
+    },
+    {
+      "character": "菩",
+      "look": 0.725,
+      "mixup": 0.363,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2086
+    },
+    {
+      "character": "莫",
+      "look": 0.738,
+      "mixup": 0.115,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "菖",
+      "look": 0.808,
+      "mixup": 0.083,
+      "route": "visual"
+    },
+    {
+      "character": "薯",
+      "look": 0.8,
+      "mixup": 0.082,
+      "route": "visual"
+    }
   ]
 }

@@ -33,5 +33,39 @@
   "components": [
     "非",
     "扌"
+  ],
+  "lookalikes": [
+    {
+      "character": "抜",
+      "look": 0.565,
+      "mixup": 0.672,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 726
+    },
+    {
+      "character": "拝",
+      "look": 0.697,
+      "mixup": 0.609,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1443
+    },
+    {
+      "character": "琲",
+      "look": 0.771,
+      "mixup": 0.117,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "誹",
+      "look": 0.69,
+      "mixup": 0.111,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

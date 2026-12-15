@@ -26,5 +26,21 @@
     "巾",
     "口",
     "卜"
+  ],
+  "lookalikes": [
+    {
+      "character": "貼",
+      "look": 0.62,
+      "mixup": 0.289,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2444
+    },
+    {
+      "character": "站",
+      "look": 0.697,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    }
   ]
 }

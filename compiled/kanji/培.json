@@ -33,5 +33,39 @@
     "口",
     "土",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "倍",
+      "look": 0.807,
+      "mixup": 0.498,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 714
+    },
+    {
+      "character": "境",
+      "look": 0.745,
+      "mixup": 0.466,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 346
+    },
+    {
+      "character": "賠",
+      "look": 0.681,
+      "mixup": 0.451,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1243
+    },
+    {
+      "character": "陪",
+      "look": 0.777,
+      "mixup": 0.403,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1917
+    }
   ]
 }

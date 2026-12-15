@@ -38,5 +38,61 @@
     "𠆢",
     "卩",
     "一"
+  ],
+  "lookalikes": [
+    {
+      "character": "齢",
+      "look": 0.611,
+      "mixup": 0.517,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 770
+    },
+    {
+      "character": "釣",
+      "look": 0.737,
+      "mixup": 0.442,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1542
+    },
+    {
+      "character": "鉛",
+      "look": 0.786,
+      "mixup": 0.435,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1710
+    },
+    {
+      "character": "玲",
+      "look": 0.622,
+      "mixup": 0.349,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 1931
+    },
+    {
+      "character": "怜",
+      "look": 0.582,
+      "mixup": 0.278,
+      "route": "reading",
+      "sharedReading": true,
+      "newspaperFrequency": 2450
+    },
+    {
+      "character": "羚",
+      "look": 0.674,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    },
+    {
+      "character": "伶",
+      "look": 0.596,
+      "mixup": 0.102,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

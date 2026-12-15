@@ -28,5 +28,41 @@
     "辛",
     "木",
     "立"
+  ],
+  "lookalikes": [
+    {
+      "character": "柿",
+      "look": 0.739,
+      "mixup": 0.451,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1745
+    },
+    {
+      "character": "枝",
+      "look": 0.595,
+      "mixup": 0.409,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1401
+    },
+    {
+      "character": "棒",
+      "look": 0.78,
+      "mixup": 0.346,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1455
+    },
+    {
+      "character": "楠",
+      "look": 0.781,
+      "mixup": 0.345,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1927
+    }
   ]
 }

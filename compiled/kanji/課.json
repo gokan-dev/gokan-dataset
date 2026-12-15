@@ -32,5 +32,68 @@
     "言",
     "田",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "誤",
+      "look": 0.752,
+      "mixup": 0.531,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1150
+    },
+    {
+      "character": "謀",
+      "look": 0.85,
+      "mixup": 0.525,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1370
+    },
+    {
+      "character": "謙",
+      "look": 0.794,
+      "mixup": 0.461,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1582
+    },
+    {
+      "character": "諌",
+      "look": 0.86,
+      "mixup": 0.369,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2296
+    },
+    {
+      "character": "諜",
+      "look": 0.833,
+      "mixup": 0.343,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2445
+    },
+    {
+      "character": "裸",
+      "look": 0.729,
+      "mixup": 0.267,
+      "route": "sharedPart",
+      "newspaperFrequency": 1796
+    },
+    {
+      "character": "謂",
+      "look": 0.786,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "謁",
+      "look": 0.767,
+      "mixup": 0.116,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

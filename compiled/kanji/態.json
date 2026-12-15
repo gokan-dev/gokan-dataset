@@ -35,5 +35,23 @@
     "心",
     "匕",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "怠",
+      "look": 0.638,
+      "mixup": 0.526,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1703
+    },
+    {
+      "character": "熊",
+      "look": 0.859,
+      "mixup": 0.412,
+      "route": "visual",
+      "newspaperFrequency": 1105
+    }
   ]
 }

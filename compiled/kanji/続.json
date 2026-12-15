@@ -44,5 +44,67 @@
     "小",
     "儿",
     "冖"
+  ],
+  "lookalikes": [
+    {
+      "character": "経",
+      "look": 0.663,
+      "mixup": 0.732,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 79
+    },
+    {
+      "character": "織",
+      "look": 0.649,
+      "mixup": 0.723,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 608
+    },
+    {
+      "character": "綱",
+      "look": 0.607,
+      "mixup": 0.684,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1053
+    },
+    {
+      "character": "絞",
+      "look": 0.747,
+      "mixup": 0.673,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1288
+    },
+    {
+      "character": "統",
+      "look": 0.834,
+      "mixup": 0.621,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 125
+    },
+    {
+      "character": "縞",
+      "look": 0.674,
+      "mixup": 0.403,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 2491
+    },
+    {
+      "character": "読",
+      "look": 0.709,
+      "mixup": 0.372,
+      "route": "sharedPart",
+      "newspaperFrequency": 618
+    }
   ]
 }

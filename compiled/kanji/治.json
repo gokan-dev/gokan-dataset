@@ -44,5 +44,38 @@
     "口",
     "氵",
     "厶"
+  ],
+  "lookalikes": [
+    {
+      "character": "池",
+      "look": 0.63,
+      "mixup": 0.716,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 827
+    },
+    {
+      "character": "泊",
+      "look": 0.787,
+      "mixup": 0.532,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1233
+    },
+    {
+      "character": "沼",
+      "look": 0.733,
+      "mixup": 0.456,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1467
+    },
+    {
+      "character": "冶",
+      "look": 0.84,
+      "mixup": 0.085,
+      "route": "visual"
+    }
   ]
 }

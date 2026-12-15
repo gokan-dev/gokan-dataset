@@ -23,5 +23,33 @@
   "components": [
     "疋",
     "木"
+  ],
+  "lookalikes": [
+    {
+      "character": "埜",
+      "look": 0.745,
+      "mixup": 0.115,
+      "route": "visual",
+      "sharedReading": true
+    },
+    {
+      "character": "焚",
+      "look": 0.762,
+      "mixup": 0.078,
+      "route": "visual"
+    },
+    {
+      "character": "禁",
+      "look": 0.734,
+      "mixup": 0.076,
+      "route": "sharedPart",
+      "newspaperFrequency": 681
+    },
+    {
+      "character": "梵",
+      "look": 0.701,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    }
   ]
 }

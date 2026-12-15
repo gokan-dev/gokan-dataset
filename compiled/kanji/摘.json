@@ -40,5 +40,30 @@
     "冂",
     "扌",
     "啇"
+  ],
+  "lookalikes": [
+    {
+      "character": "嫡",
+      "look": 0.849,
+      "mixup": 0.392,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 2130
+    },
+    {
+      "character": "擢",
+      "look": 0.632,
+      "mixup": 0.144,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "鏑",
+      "look": 0.774,
+      "mixup": 0.119,
+      "route": "sharedPart",
+      "sharedReading": true
+    }
   ]
 }

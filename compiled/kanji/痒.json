@@ -25,5 +25,23 @@
     "丷",
     "羊",
     "疒"
+  ],
+  "lookalikes": [
+    {
+      "character": "瘍",
+      "look": 0.692,
+      "mixup": 0.149,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true
+    },
+    {
+      "character": "痛",
+      "look": 0.779,
+      "mixup": 0.118,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 903
+    }
   ]
 }

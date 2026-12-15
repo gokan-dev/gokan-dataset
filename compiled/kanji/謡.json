@@ -36,5 +36,22 @@
     "言",
     "爪",
     "凵"
+  ],
+  "lookalikes": [
+    {
+      "character": "揺",
+      "look": 0.734,
+      "mixup": 0.446,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1079
+    },
+    {
+      "character": "瑶",
+      "look": 0.695,
+      "mixup": 0.11,
+      "route": "reading",
+      "sharedReading": true
+    }
   ]
 }

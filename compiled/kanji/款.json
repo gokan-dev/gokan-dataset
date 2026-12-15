@@ -36,5 +36,32 @@
     "示",
     "二",
     "小"
+  ],
+  "lookalikes": [
+    {
+      "character": "歓",
+      "look": 0.628,
+      "mixup": 0.497,
+      "route": "reading",
+      "radicalOnly": true,
+      "sharedReading": true,
+      "newspaperFrequency": 1065
+    },
+    {
+      "character": "欺",
+      "look": 0.82,
+      "mixup": 0.421,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1541
+    },
+    {
+      "character": "軟",
+      "look": 0.787,
+      "mixup": 0.412,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1269
+    }
   ]
 }

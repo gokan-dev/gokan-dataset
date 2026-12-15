@@ -38,5 +38,37 @@
     "寸",
     "土",
     "日"
+  ],
+  "lookalikes": [
+    {
+      "character": "持",
+      "look": 0.697,
+      "mixup": 0.558,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 119
+    },
+    {
+      "character": "侍",
+      "look": 0.687,
+      "mixup": 0.37,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1939
+    },
+    {
+      "character": "特",
+      "look": 0.702,
+      "mixup": 0.366,
+      "route": "sharedPart",
+      "newspaperFrequency": 234
+    },
+    {
+      "character": "待",
+      "look": 0.691,
+      "mixup": 0.36,
+      "route": "sharedPart",
+      "newspaperFrequency": 391
+    }
   ]
 }

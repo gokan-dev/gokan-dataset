@@ -24,5 +24,29 @@
     "月",
     "口",
     "十"
+  ],
+  "lookalikes": [
+    {
+      "character": "湖",
+      "look": 0.784,
+      "mixup": 0.119,
+      "route": "visual",
+      "sharedReading": true,
+      "newspaperFrequency": 1344
+    },
+    {
+      "character": "糊",
+      "look": 0.776,
+      "mixup": 0.119,
+      "route": "sharedPart",
+      "sharedReading": true
+    },
+    {
+      "character": "醐",
+      "look": 0.76,
+      "mixup": 0.117,
+      "route": "visual",
+      "sharedReading": true
+    }
   ]
 }

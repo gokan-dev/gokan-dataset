@@ -51,5 +51,43 @@
     "ハ",
     "川",
     "頁"
+  ],
+  "lookalikes": [
+    {
+      "character": "傾",
+      "look": 0.814,
+      "mixup": 0.414,
+      "route": "visual",
+      "newspaperFrequency": 938
+    },
+    {
+      "character": "頒",
+      "look": 0.786,
+      "mixup": 0.349,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 2287
+    },
+    {
+      "character": "頗",
+      "look": 0.791,
+      "mixup": 0.119,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "頌",
+      "look": 0.772,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    },
+    {
+      "character": "頓",
+      "look": 0.786,
+      "mixup": 0.117,
+      "route": "visual",
+      "radicalOnly": true
+    }
   ]
 }

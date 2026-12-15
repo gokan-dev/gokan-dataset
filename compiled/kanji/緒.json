@@ -40,5 +40,60 @@
     "小",
     "日",
     "耂"
+  ],
+  "lookalikes": [
+    {
+      "character": "績",
+      "look": 0.811,
+      "mixup": 0.608,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 820
+    },
+    {
+      "character": "結",
+      "look": 0.796,
+      "mixup": 0.592,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 162
+    },
+    {
+      "character": "諸",
+      "look": 0.738,
+      "mixup": 0.582,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 658
+    },
+    {
+      "character": "猪",
+      "look": 0.761,
+      "mixup": 0.439,
+      "route": "sharedPart",
+      "sharedReading": true,
+      "newspaperFrequency": 1684
+    },
+    {
+      "character": "紺",
+      "look": 0.762,
+      "mixup": 0.405,
+      "route": "visual",
+      "radicalOnly": true,
+      "newspaperFrequency": 1825
+    },
+    {
+      "character": "賭",
+      "look": 0.753,
+      "mixup": 0.259,
+      "route": "sharedPart",
+      "newspaperFrequency": 1989
+    },
+    {
+      "character": "堵",
+      "look": 0.696,
+      "mixup": 0.073,
+      "route": "sharedPart"
+    }
   ]
 }
