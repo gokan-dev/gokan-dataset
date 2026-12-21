@@ -293,7 +293,7 @@ describe.skipIf(!built)('point kinds', () => {
         // of these silently becomes a 'construction', it goes back to being drilled
         // by blanking a fixed kana instead of asking for the conjugation.
         const byId = new Map(points.map(p => [p.id, p]));
-        for (const id of ['n5-046', 'n4-021', 'n4-063', 'n4-020', 'n1-178']) {
+        for (const id of ['n5-046', 'n4-021', 'n4-063', 'n4-020', 'n4-906']) {
             expect(byId.get(id)?.kind, `${id} should be an inflection`).toBe('inflection');
         }
     });

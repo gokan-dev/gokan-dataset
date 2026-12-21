@@ -41,9 +41,8 @@ const INVENTORY_SCAN_LIMIT = 4000;
  * out of `derives`, so a new inflection point cannot silently arrive without a
  * form - the coverage assertion below turns that into a build failure.
  *
- * `n4-063` teaches "passive / potential" and is drilled as the PASSIVE, because
- * `n1-178` already drills the potential and the two are homophonous for ichidan
- * verbs (see PREFERRED_CLASSES).
+ * `n4-063` is the passive and `n4-906` the potential: the two are homophonous for
+ * ichidan verbs, so both drill godan verbs only (see PREFERRED_CLASSES).
  */
 export const POINT_FORMS: Record<string, ConjugationForm> = {
     'n5-046': 'te',
@@ -54,7 +53,6 @@ export const POINT_FORMS: Record<string, ConjugationForm> = {
     'n4-021': 'causative',
     'n4-020': 'causative-passive',
     'n4-063': 'passive',
-    'n1-178': 'potential',
     'n5-014': 'i-adj-adverbial',
     'n4-005': 'i-adj-adverbial',
     'n5-017': 'i-adj-te',
@@ -73,6 +71,7 @@ export const POINT_FORMS: Record<string, ConjugationForm> = {
     'n4-902': 'imperative',
     'n4-903': 'prohibitive',
     'n4-904': 'ba',
+    'n4-906': 'potential',
     'n5-919': 'negative-te',
     'n5-920': 'i-adj-negative-te',
     'n5-921': 'na-adj-negative-te',

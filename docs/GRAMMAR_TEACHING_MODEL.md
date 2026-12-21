@@ -36,7 +36,7 @@ POINT ──── belongs to exactly one ────► CHAPTER   (when you me
 
 ## Point
 
-One grammar item: a title, explanations, a formation template, and 3 to 5 example sentences. 766 of them: 740 from the vendored upstream snapshot, after 88 upstream entries that repeat another point (the same pattern ingested at two levels, or one suffix ingested once per inflection, like ぶる / ぶった / ぶって) are retired as duplicates and aliased onto their canonical rather than kept as cards, plus 26 authored inflection points that teach conjugation (see "Inflection points and conjugation" below).
+One grammar item: a title, explanations, a formation template, and 3 to 5 example sentences. 766 of them: 739 from the vendored upstream snapshot, after 89 upstream entries that repeat another point (the same pattern ingested at two levels, or one suffix ingested once per inflection, like ぶる / ぶった / ぶって) are retired as duplicates and aliased onto their canonical rather than kept as cards, plus 27 authored inflection points that teach conjugation (see "Inflection points and conjugation" below).
 
 Some points are **realization variants** of another point: the same construction with one slot filled differently, which upstream listed separately. The contraction では → じゃ gives じゃ on its own, and それじゃ once the anaphoric それ is fronted, so それでは / それじゃ / じゃ are not three things to learn but one thing written three ways. それじゃ and じゃ are both marked `variantOf: "n5-006"` (それでは). It is not a one-off: 25 points across 20 canonicals are variants, spanning contractions (じゃ, なくちゃ, んです, ありゃしない), plain/polite pairs (だから → ですから, になる → になります), particle alternations (どこにも / どこへも / どこも), and rendaku softenings (くらい → ぐらい).
 
@@ -61,9 +61,9 @@ The forms themselves are **computed, never authored**. `src/utils/conjugator.ts`
 
 There are two sources of inflection points:
 
-1. **14 upstream points** the snapshot happened to include (て-form, たい, causative, passive, potential, adjective adverbials, and a few more), reclassified as `inflection` in `kinds.json`.
-2. **26 authored points** (`data/raw/grammar/inflection-points.json`) for the base conjugation paradigm the snapshot never taught as its own items: it only ever taught patterns built *on* conjugation (Verb た ことがある) while assuming the learner could already form た. These fill that gap:
-   - **Verbs**: polite ます / ました / ません / ませんでした; plain past た, plain negative ない, plain past-negative なかった; volitional, imperative, prohibitive, the ば conditional, and the negative て-form なくて.
+1. **13 upstream points** the snapshot happened to include (て-form, たい, causative, passive, causative-passive, adjective adverbials, and a few more), reclassified as `inflection` in `kinds.json`.
+2. **27 authored points** (`data/raw/grammar/inflection-points.json`) for the base conjugation paradigm the snapshot never taught as its own items: it only ever taught patterns built *on* conjugation (Verb た ことがある) while assuming the learner could already form た. These fill that gap:
+   - **Verbs**: polite ます / ました / ません / ませんでした; plain past た, plain negative ない, plain past-negative なかった; volitional, imperative, prohibitive, the ば conditional, the negative て-form なくて, and the potential (`n4-906`, which replaced the upstream `n1-178`: see D1 below).
    - **い-adjectives**: negative くない, past かった, past-negative くなかった, ば conditional ければ, negative て-form くなくて.
    - **Copula** (covers な-adjectives *and* nouns, since a な-adjective is just noun + copula): だ / だった / じゃない / じゃなかった / です / でした / じゃないです / て-form で / negative て-form じゃなくて.
 
@@ -74,6 +74,15 @@ There are two sources of inflection points:
 An inflection point is only *teachable* once `conjugations.json` actually carries drill items for it, so the app filters out any that have none rather than serving an ungradable card.
 
 An inflection point is also asked **inside a sentence**. Its mined pool (`compiled/grammar/mined/{id}.json`, see SCHEMA.md) holds corpus sentences that write the form, with the conjugated word marked as the example's `host`, so the app can blank it and give its dictionary form: the bare drill for the first reviews, the sentence after.
+
+### Formations are checked against the conjugator
+
+The drill's answers come from the conjugator, but the formation a learner reads beside it is text, and upstream text was wrong in ways no reader of the JSON would catch: the causative's "Group 1 Verbs: change the last hiragana to ～せる" gives 書せる, never 書かせる. So every inflection point's formation is checked against the same conjugator (`src/utils/formationCheck.ts`, run over the raw sources by `scripts/inflection-formations.test.ts`):
+
+- **Every worked example agrees.** Each `X → Y` in the formation must start from a dictionary form, and `Y` must be the point's form of `X` as the conjugator makes it (an accepted alternative counts, as the short causative-passive 待たされる does), or a stem of it, the start of that form (書く → 書き, the stem ます attaches to).
+- **Every class is shown.** A verb form shows at least one godan, one ichidan and one irregular verb, an adjective form one adjective of its class. A rule stated only in prose is always backed by an example the check reads.
+
+A formation therefore shows only its own point's form: a comparison with another form belongs in the explanation, not in `→`.
 
 ## Chapter
 
@@ -186,6 +195,32 @@ Those get an **interchangeable note**, not a lesson, and authoring a lesson that
 - **Lessons cover the worst confusions, not every family.** Since the family-coverage pass nearly every confusable point has a family and a usage note (which is what the quiz card shows), but only 68 of the 123 families have an authored lesson. A family with no lesson still gets its related points and differentiator on the detail page.
 - **The 76 unfamilied points are unfamilied on purpose**: 40 conjugation drills, and one-off constructions (を, ずつ, すぎる, …) with no sibling to confuse them with. A new upstream point with a real sibling should get a family in the same change that adds it.
 
+## Decisions
+
+Dated, as the README's "How decisions are recorded" asks. Earlier choices are described in the sections above. New ones go here.
+
+### D1. The potential is an authored N4 point, and n1-178 is retired onto it (2026-12-21)
+
+The one point teaching the potential form was the upstream `n1-178` (～が Verb られる), in an N1 theme chapter ("Not impossible, not unheard of"), with a usage note calling it "literary". The potential is everyday N4 grammar: Genki II (3rd edition) teaches potential verbs in lesson 13, well before the passive (lesson 21), the causative (22) and the causative-passive (23). It is also the form a learner confuses with exactly those three (書ける, 書かれる, 書かせる), which the N4 chapter `n4-c02` "Potential, passive, causative" teaches without it.
+
+So the potential is now `n4-906`, authored like the other conjugation points (formation, explanations, drilled by the conjugator over godan verbs only, since an ichidan potential is the same string as its passive), first in `n4-c02`, in the `ability` family beside ことができる. `n1-178` is retired onto it in `duplicates.json`, so a learner's progress on it carries over through `aliases.json`.
+
+Rejected: keeping `n1-178` and correcting its level through an override. Its title, formation, explanations and usage note would all have needed replacing, leaving nothing upstream to keep, and its examples are no better than the mined sentences every inflection point already gets.
+
+### D2. Inflection formations show a worked example for every class, checked against the conjugator (2026-12-21)
+
+See "Formations are checked against the conjugator" above. Measured on the raw sources when the check was added: 31 of the 40 inflection points failed it. None of their worked examples disagreed with the conjugator. Every failure was a class shown only in prose (the causative's 書せる rule, the passive's う-verbs-only rule, the ず-form's missing する → せず), or a worked example that started from a form other than the dictionary form (食べてしまった → 食べちゃった). Each was rewritten (upstream points through `overrides.json`, authored points in `inflection-points.json`).
+
+A stem counts as a worked example (書く → 書き), because a formation often names the stem a suffix attaches to. This is a judgement call: a stem passes if it is the start of the conjugator's form, so a wrong stem (書せ) still fails, but a stem that is too short to teach anything (書) would pass. If one ever shows up, the rule should require a stem to end where the conjugator's stem ends.
+
+### D3. The short causative-passive is offered for godan verbs except those ending in す (2026-12-21)
+
+The conjugator accepted 話さされる as the short causative-passive of 話す. It is not Japanese: the contraction of させられる to される applies to godan verbs whose あ-row is not さ, and Genki II lesson 23 teaches it that way (待たされる, but 話させられる). Ichidan and irregular verbs have only the full form. The conjugator now gives a す-verb the full form only, and `n4-020`'s formation says so.
+
+### D4. An upstream explanation can be overridden (2026-12-21)
+
+`overrides.json` could replace a formation, a title or the examples, but not the explanations. `n4-063` (られる) was explained as "passive or potential", which contradicts D1: the potential is its own point, and `n4-063` is drilled as the passive. Its `shortExplanation` and `longExplanation` are now replaced by Gokan's (the passive, with the ichidan overlap named). Like a formation, an overriding explanation must differ from the upstream text, and it is recorded with source `gokan`.
+
 ## Where each thing is authored
 
 | File | Hand-written? | What it holds |
@@ -196,8 +231,10 @@ Those get an **interchangeable note**, not a lesson, and authoring a lesson that
 | `data/raw/grammar/contrasts.json` | yes | Lessons and cases |
 | `data/raw/grammar/variants.json` | yes | Which points are realizations of another |
 | `data/raw/grammar/duplicates.json` | yes | Which points are dropped as duplicates (retired, aliased to a canonical) |
-| `data/raw/grammar/inflection-points.json` | yes | Authored conjugation points (base paradigm, mood, conditionals) |
+| `data/raw/grammar/inflection-points.json` | yes | Authored conjugation points (base paradigm, mood, conditionals, the potential) |
+| `data/raw/grammar/overrides.json` | yes | Corrections to upstream points: formation, explanations, title, examples |
 | `src/utils/conjugator.ts` | code | The conjugation engine: dictionary form + class -> any form |
+| `src/utils/formationCheck.ts` | code | Checks every inflection formation's worked examples against the conjugator |
 | `compiled/grammar/index/teaching-order.json` | generated | The chapters and the flat order |
 | `compiled/grammar/conjugations.json` | generated | Drill items per inflection point, computed by the conjugator |
 | `compiled/grammar/index/contrasts.json` | generated | Lessons, validated and anchored |

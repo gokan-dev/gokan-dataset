@@ -37,7 +37,7 @@ import { occurrenceReading } from '../src/utils/sentenceReading';
  * run at least once, so compiled/index/search.json exists).
  */
 
-const RAW_DIR = './data/raw/grammar';
+export const RAW_DIR = './data/raw/grammar';
 const SEARCH_INDEX_PATH = './build/assembled/index/search.json';
 const VOCAB_DIR = './build/assembled/vocab';
 const OUTPUT_DIR = './build/assembled/grammar';
@@ -45,14 +45,14 @@ const FORMALITY_PATH = './data/raw/grammar/formality.json';
 const DUPLICATES_PATH = './data/raw/grammar/duplicates.json';
 const KINDS_PATH = './data/raw/grammar/kinds.json';
 const VARIANTS_PATH = './data/raw/grammar/variants.json';
-const OVERRIDES_PATH = './data/raw/grammar/overrides.json';
+export const OVERRIDES_PATH = './data/raw/grammar/overrides.json';
 const CONTRASTS_PATH = './data/raw/grammar/contrasts.json';
-const INFLECTION_POINTS_PATH = './data/raw/grammar/inflection-points.json';
+export const INFLECTION_POINTS_PATH = './data/raw/grammar/inflection-points.json';
 
 /** The language hanabira's snapshot and Gokan's authored grammar files are written in. */
 const SOURCE_LANG: LanguageTag = 'en';
 
-const LEVEL_FILES: Record<number, string> = {
+export const LEVEL_FILES: Record<number, string> = {
     5: 'grammar_ja_N5_full_alphabetical_0001.json',
     4: 'grammar_ja_N4_full_alphabetical_0001.json',
     3: 'grammar_ja_N3_full_alphabetical_0001.json',
@@ -175,6 +175,13 @@ interface OverrideEntry {
     examples?: RawGrammarEntry['examples'];
     /** Replaces the upstream formation string. Must differ from it. */
     formation?: string;
+    /**
+     * Replace the upstream explanations, for a point whose explanation teaches something the
+     * rest of the dataset says it does not (n4-063's "passive or potential", when the potential is
+     * its own point). Each must differ from the upstream text.
+     */
+    shortExplanation?: string;
+    longExplanation?: string;
     /** Example `jp` values to drop, matched exactly. */
     removeExamples?: string[];
     note: string;
@@ -397,7 +404,7 @@ export function duplicateTopLevelKeys(text: string): string[] {
 }
 
 /** Reads a hand-authored grammar file, refusing one that repeats a top-level key. */
-function readAuthoredJson<T>(filePath: string): T {
+export function readAuthoredJson<T>(filePath: string): T {
     const text = fs.readFileSync(filePath, 'utf-8');
     const duplicates = duplicateTopLevelKeys(text);
     if (duplicates.length > 0) {
@@ -1240,6 +1247,19 @@ async function main() {
         }
     }
 
+    /** A point's family as compiled (its id, its siblings, its axis), for upstream and authored points alike. */
+    const familyOf = (id: string): GrammarPoint['family'] => {
+        const formality = formalityMap[id];
+        if (!formality?.family) return undefined;
+        const familyEntry = familyMembers.get(formality.family.id);
+        if (!familyEntry) throw new Error(`formality.json: "${id}" declares family "${formality.family.id}", which has no members.`);
+        return {
+            id: formality.family.id,
+            relatedPoints: familyEntry.ids.filter(memberId => memberId !== id),
+            ...(formality.axis ? { axis: formality.axis } : {}),
+        };
+    };
+
     // Pre-pass over the raw files, collecting what each 'contrast' merge donates
     // to its canonical. Separate from the emit loop below because a donor can sit
     // in a level file that is read AFTER its canonical's - N3 donates to N4 here.
@@ -1396,6 +1416,9 @@ async function main() {
                 }
                 overriddenFormations++;
             }
+            if (override?.shortExplanation === entry.short_explanation || override?.longExplanation === entry.long_explanation) {
+                throw new Error(`overrides.json: "${id}" restates an upstream explanation verbatim - drop that field.`);
+            }
 
             // Where each text was read from: the entry this point's content came from (its own, or
             // the one overrides.json adopts), or Gokan where an override wrote it.
@@ -1438,14 +1461,7 @@ async function main() {
             if (formality) pointsWithFormality++;
 
             const familyEntry = formality?.family ? familyMembers.get(formality.family.id) : undefined;
-            if (formality?.family && !familyEntry) throw new Error(`formality.json: "${id}" declares family "${formality.family.id}", which has no members.`);
-            const family = formality?.family
-                ? {
-                    id: formality.family.id,
-                    relatedPoints: (familyEntry?.ids ?? []).filter(memberId => memberId !== id),
-                    ...(formality.axis ? { axis: formality.axis } : {}),
-                }
-                : undefined;
+            const family = familyOf(id);
 
             const upstream = splitTitle(sanitizeGlyphs(entry.title));
             if (!upstream.romaji) pointsWithNoTitleRomaji.push(`${id}: ${entry.title}`);
@@ -1457,8 +1473,8 @@ async function main() {
 
             const derives = kindMap[id]?.derives;
             const { title, romaji, text } = pointTitleAndText(id, upstream, override?.title ? gokanFrom : contentFrom, [
-                ['shortExplanation', sanitizeGlyphs(entry.short_explanation), contentFrom],
-                ['longExplanation', sanitizeGlyphs(entry.long_explanation), contentFrom],
+                ['shortExplanation', sanitizeGlyphs(override?.shortExplanation ?? entry.short_explanation), override?.shortExplanation ? gokanFrom : contentFrom],
+                ['longExplanation', sanitizeGlyphs(override?.longExplanation ?? entry.long_explanation), override?.longExplanation ? gokanFrom : contentFrom],
                 ['formation', sanitizeGlyphs(entryFormation), override?.formation ? gokanFrom : contentFrom],
                 ['usageNote', usageNote, gokanFrom],
             ], derives ? [grammarLabel('grammar', id, SOURCE_LANG, 'derives', derives, gokanFrom)] : []);
@@ -1517,11 +1533,18 @@ async function main() {
         if (seenIds.has(id)) throw new Error(`inflection-points.json: "${id}" collides with an existing point id.`);
         if (!index[entry.level]) throw new Error(`inflection-points.json: "${id}" has an unknown level ${entry.level}.`);
         const from: GrammarTextSource = { source: 'gokan', ref: id };
+        // An authored point may have a family too (the potential, n4-906, is one way to say 'can').
+        const formality = formalityMap[id];
+        if (formality) pointsWithFormality++;
+        const family = familyOf(id);
         const { title, romaji, text } = pointTitleAndText(id, splitTitle(sanitizeGlyphs(entry.title)), from, [
             ['shortExplanation', sanitizeGlyphs(entry.shortExplanation), from],
             ['longExplanation', sanitizeGlyphs(entry.longExplanation), from],
             ['formation', sanitizeGlyphs(entry.formation), from],
+            ['usageNote', formality?.usageNote ? sanitizeGlyphs(formality.usageNote) : undefined, from],
         ], [grammarLabel('grammar', id, SOURCE_LANG, 'derives', entry.derives, from)]);
+        const familyText = family ? familyMembers.get(family.id)?.text ?? {} : {};
+        for (const [lang, { renderings }] of Object.entries(familyText)) addRenderings(text, lang, renderings.map(r => sharedFrom(r, 'family', family?.id ?? '')));
         const exampleIds = new Set<string>();
         const point: GrammarPoint = {
             id,
@@ -1529,6 +1552,9 @@ async function main() {
             ...(romaji !== undefined ? { romaji } : {}),
             jlptLevel: entry.level,
             examples: (entry.examples ?? []).map(ex => assembledExample(id, ex, ex, from, exampleIds)),
+            ...(formality?.formalityLevel ? { formalityLevel: formality.formalityLevel } : {}),
+            ...(formality?.slot ? { slot: formality.slot } : {}),
+            ...(family ? { family } : {}),
             kind: 'inflection',
             text,
         };
