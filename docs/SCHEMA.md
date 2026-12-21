@@ -399,7 +399,7 @@ type GrammarConjugations = Record<string, {   // grammar point id
 }>;
 ```
 
-**Trap verbs.** 帰る, 入る, 走る, 知る and 切る are godan verbs that end in いる or える and so look ichidan: the conjugations learners get wrong most (帰ない for 帰らない). Every drill that asks godan verbs carries two of them, rotating over the drills, at fixed places among its first items, marked `looksIchidan` so an app can say why the answer is what it is. The build fails if one does not make it in.
+**Trap verbs.** 帰る, 入る, 走る, 知る and 切る are godan verbs that end in いる or える and so look ichidan: the conjugations learners get wrong most (帰ない for 帰らない). Every drill that asks godan verbs is given two of them, rotating over the drills, at fixed places among its first items. A drill may hold a third, which frequency put there anyway (知る often is). Each is marked `looksIchidan` so an app can say why the answer is what it is. The build fails if a given one does not make it in.
 
 **No authored Japanese.** Lemmas come from the frequency-ordered vocab index; targets are computed by `src/utils/conjugator.ts`, which is tested per form × class.
 

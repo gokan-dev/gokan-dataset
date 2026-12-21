@@ -95,7 +95,7 @@ Most grammar attaches to a conjugated word, so a point is only learnable once it
 
 Every conjugation point has an entry, and the build refuses a teaching order that introduces a point before anything it names. A test reads every example whose host is a verb or an い-adjective and checks that the host is written in one of the point's bases, so a base named by mistake shows up as a sentence that does not use it.
 
-The conjugation drills lean on the same idea from the other side: 帰る, 入る, 走る, 知る and 切る look ichidan and are godan, so every drill that asks godan verbs carries two of them (`looksIchidan`).
+The conjugation drills lean on the same idea from the other side: 帰る, 入る, 走る, 知る and 切る look ichidan and are godan, so every drill that asks godan verbs carries at least two of them (`looksIchidan`).
 
 ## Chapter
 
