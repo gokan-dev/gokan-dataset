@@ -970,6 +970,19 @@ export function keptHost(
 }
 
 /**
+ * The formation an upstream point's examples are located against. A construction's corrected
+ * formation fixes its anchor too (a wrong attachment in `formation` is a wrong anchor), so it is
+ * the one read. An inflection point's is not: its blank is found by conjugating
+ * (inflectionBlank), and its corrected formation is written for a learner, with worked examples
+ * and the forms around it (書かずに, 高くなる and 高くする), each a literal the matcher would take
+ * for the pattern. Read, they moved n3-025's blank onto the ない of 良くない and n4-005's onto
+ * the し of 明るくします, so an inflection point keeps the formation upstream wrote.
+ */
+export function formationToLocate(id: string, upstream: string, corrected: string | undefined): string {
+    return POINT_FORMS[id] ? upstream : corrected ?? upstream;
+}
+
+/**
  * What a curated example of an inflection point asks for. In order:
  * 1. the word before a located ending, with it (笑わ + ずに): the matcher found
  *    the point's marker and a conjugated word in front of it;
@@ -1387,8 +1400,8 @@ async function main() {
             // lands on the same string either way, which is exactly why the two
             // points collapsed.
             // Upstream corrections. Applied to the raw entry before anything else
-            // reads it, so locatePattern sees the corrected formation too - a
-            // wrong attachment in `formation` is a wrong anchor waiting to happen.
+            // reads it, so locatePattern sees a construction's corrected formation
+            // too (formationToLocate).
             const override = overrideMap[id];
             const entryFormation = override?.formation ?? entry.formation;
             const removed = new Set(override?.removeExamples ?? []);
@@ -1427,7 +1440,7 @@ async function main() {
 
             const donated = absorbed.get(id) ?? [];
             const sourceExamples: { ex: RawGrammarEntry['examples'][number]; formation: string; title: string; from: GrammarTextSource }[] = [
-                ...keptExamples.map(ex => ({ ex, formation: entryFormation, title: entry.title, from: override?.examples ? gokanFrom : contentFrom })),
+                ...keptExamples.map(ex => ({ ex, formation: formationToLocate(id, entry.formation, override?.formation), title: entry.title, from: override?.examples ? gokanFrom : contentFrom })),
                 ...donated.flatMap(d => d.examples.map(ex => ({
                     ex, formation: donorFormations[d.donorId], title: donorTitles[d.donorId], from: { source: 'hanabira', ref: d.donorId },
                 }))),

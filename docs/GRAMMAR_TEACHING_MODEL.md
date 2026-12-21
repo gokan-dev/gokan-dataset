@@ -84,6 +84,8 @@ The drill's answers come from the conjugator, but the formation a learner reads 
 
 A formation therefore shows only its own point's form: a comparison with another form belongs in the explanation, not in `→`.
 
+A corrected formation is text for a learner, not an anchor: an inflection point's examples are still located against the formation upstream wrote (`formationToLocate`, D5).
+
 ## Chapter
 
 A run of points meant to be met together, and the unit of the introduction order. 148 of them.
@@ -220,6 +222,12 @@ The conjugator accepted 話さされる as the short causative-passive of 話す
 ### D4. An upstream explanation can be overridden (2026-12-21)
 
 `overrides.json` could replace a formation, a title or the examples, but not the explanations. `n4-063` (られる) was explained as "passive or potential", which contradicts D1: the potential is its own point, and `n4-063` is drilled as the passive. Its `shortExplanation` and `longExplanation` are now replaced by Gokan's (the passive, with the ichidan overlap named). Like a formation, an overriding explanation must differ from the upstream text, and it is recorded with source `gokan`.
+
+### D5. An inflection point's examples are located against its upstream formation (2026-12-21)
+
+The pattern matcher finds a point's blank by searching each example for the formation's literal strings. A construction's corrected formation is meant to move its anchor (that is why the 13 corrections before D2 were written), so it is still the one read. The formations D2 rewrote are different: they teach, so they name worked examples and the forms around the point (書かずに, 高くなる and 高くする, "ずに replaces ない"), and the matcher took those for the pattern. Built once that way, 22 examples of 10 points moved. Among them, n3-025's 食べずに寝るのは良くないです blanked the ない of 良くない, n4-005's 明るくします blanked し, and one n4-020 example lost its blank. Stripping the worked examples alone fixed almost none of them, since the prose names forms too.
+
+An inflection point's blank is found by conjugating (`inflectionBlank`), and the formation's literal is only its fallback, so the inflection points keep the formation upstream wrote, and their anchors are what they were. One gain is given up: under the new formation, n4-063's 選ばれました found its passive, which it does not under the upstream one.
 
 ## Where each thing is authored
 
