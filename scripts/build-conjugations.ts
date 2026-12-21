@@ -177,6 +177,43 @@ const GUARANTEED_LEMMAS: { vocabId: string; lemma: string; lemmaReading: string 
 const STATIVE_VERBS = new Set(['見える', '聞こえる', '分かる', '要る', 'できる', '思う', '感じる']);
 const NEEDS_VOLITION: ConjugationForm[] = ['tai', 'causative', 'causative-passive', 'potential', 'volitional', 'imperative'];
 
+/**
+ * Verbs whose answer in a form is, in practice, another word, so the drill cannot mark it fairly.
+ * 知れる is the potential of 知る but means "to become known" (a learner says 分かる), and 入れる
+ * (はいれる) is written as 入れる (いれる), "to put in".
+ */
+const AMBIGUOUS_IN: Partial<Record<ConjugationForm, string[]>> = { potential: ['知る', '入る'] };
+
+/**
+ * Godan verbs that end in いる or える, and so look ichidan: 帰る gives 帰らない, never 帰ない.
+ * The verbs learners get wrong most (gokan-dev/gokan-srs#360), so every drill that asks godan
+ * verbs carries TRAPS_PER_POINT of them, rotating over the drills so each appears in several.
+ */
+export const TRAP_VERBS = ['帰る', '入る', '走る', '知る', '切る'];
+const TRAPS_PER_POINT = 2;
+/** Where the traps sit among a drill's items: spread, and inside the first ITEMS_PER_POINT. */
+const TRAP_POSITIONS = [2, 7];
+
+/** Whether a verb can be drilled in a form at all. */
+function drillable(lemma: string, form: ConjugationForm): boolean {
+    if (NEEDS_VOLITION.includes(form) && STATIVE_VERBS.has(lemma)) return false;
+    return !AMBIGUOUS_IN[form]?.includes(lemma);
+}
+
+/** The trap verbs a drill carries, rotating with the drill's index among the points. */
+export function trapsFor(pointIndex: number, form: ConjugationForm): string[] {
+    const eligible = TRAP_VERBS.filter(v => drillable(v, form));
+    const count = Math.min(TRAPS_PER_POINT, eligible.length);
+    return Array.from({ length: count }, (_, k) => eligible[(pointIndex * TRAPS_PER_POINT + k) % eligible.length]);
+}
+
+/** A pool with the traps moved to TRAP_POSITIONS, and nowhere else. */
+export function placeTraps<T extends { lemma: string }>(pool: T[], traps: T[]): T[] {
+    const out = pool.filter(c => !traps.some(t => t.lemma === c.lemma));
+    traps.forEach((t, k) => out.splice(Math.min(out.length, TRAP_POSITIONS[k]), 0, t));
+    return out;
+}
+
 type DrillItem = GrammarDrillItem;
 
 /** A point's drill: the form, its Japanese marker, and Gokan's name for the form as text. */
@@ -293,20 +330,29 @@ async function main() {
         console.log(`       ${key.padEnd(13)} ${byClass.get(key)?.length ?? 0}`);
     }
 
+    // The trap verbs, found the way every godan candidate is: each must be godan, or it is no trap.
+    const godanByLemma = new Map((byClass.get('godan') ?? []).map(c => [c.lemma, c]));
+    const trapCandidates = new Map(TRAP_VERBS.map((lemma): [string, Candidate] => {
+        const scanned = godanByLemma.get(lemma);
+        if (scanned) return [lemma, scanned];
+        const entry = searchIndex.find(e => e.w === lemma);
+        const t = tokenizer.tokenize(lemma)[0];
+        const cls = t ? classify(lemma, t.pos, t.pos_detail_1, t.conjugated_type) : null;
+        if (!entry || cls?.kind !== 'godan') throw new Error(`TRAP_VERBS: "${lemma}" is not a godan verb in the vocab index.`);
+        return [lemma, { vocabId: entry.id, lemma, lemmaReading: entry.r, cls, key: 'godan' as const, row: cls.row }];
+    }));
+
     const output: GrammarConjugations = {};
     const failures: string[] = [];
 
-    for (const point of inflectionPoints) {
+    for (const [pointIndex, point] of inflectionPoints.entries()) {
         const form = POINT_FORMS[point.id];
         const classes = PREFERRED_CLASSES[form];
 
         // Interleave the eligible classes, and within godan spread across
         // euphony rows, so a point's items are not all the same shape.
-        const needsVolition = NEEDS_VOLITION.includes(form);
-        const pool: Candidate[] = [];
-        const perClass = classes.map(k =>
-            (byClass.get(k) ?? []).filter(c => !(needsVolition && STATIVE_VERBS.has(c.lemma)))
-        );
+        let pool: Candidate[] = [];
+        const perClass = classes.map(k => (byClass.get(k) ?? []).filter(c => drillable(c.lemma, form)));
         if (classes.includes('godan')) {
             const godanIdx = classes.indexOf('godan');
             const seenRows = new Set<string>();
@@ -325,6 +371,8 @@ async function main() {
             if (next) pool.push(next);
             i++;
         }
+        const traps = classes.includes('godan') ? trapsFor(pointIndex, form).map(lemma => trapCandidates.get(lemma)!) : [];
+        pool = placeTraps(pool, traps);
 
         const items: DrillItem[] = [];
         for (const candidate of pool) {
@@ -349,9 +397,14 @@ async function main() {
                     ? { alternatives: result.alternatives.flatMap(a => [a.written, a.reading]) }
                     : {}),
                 wordClass: candidate.key,
+                ...(TRAP_VERBS.includes(candidate.lemma) ? { looksIchidan: true as const } : {}),
             });
         }
 
+        const missingTraps = traps.filter(t => !items.some(item => item.lemma === t.lemma)).map(t => t.lemma);
+        if (missingTraps.length > 0) {
+            failures.push(`${point.id} (${form}): trap verb(s) ${missingTraps.join(', ')} did not make it into the drill`);
+        }
         if (items.length < MIN_ITEMS_PER_POINT) {
             failures.push(`${point.id} (${form}): only ${items.length} item(s), need ${MIN_ITEMS_PER_POINT}`);
         }

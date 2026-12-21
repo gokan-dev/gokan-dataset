@@ -86,6 +86,17 @@ A formation therefore shows only its own point's form: a comparison with another
 
 A corrected formation is text for a learner, not an anchor: an inflection point's examples are still located against the formation upstream wrote (`formationToLocate`, D5).
 
+### Building blocks: what a point is made of
+
+Most grammar attaches to a conjugated word, so a point is only learnable once its form is known: ないでください needs the ない-form, ちゃう is てしまう said quickly. Each point names what it is built on (`builtOn`, authored in `data/raw/grammar/building-blocks.json`, D6):
+
+- its **base**, the form it attaches to: `dictionary` for a conjugation made straight from the dictionary form, otherwise the point that teaches the form, taken whole (食べて + いる) or as a stem (食べ + ながら, 書か + ずに);
+- its **parts**, the points it is made of beyond that (ばいい is ば and いい).
+
+Every conjugation point has an entry, and the build refuses a teaching order that introduces a point before anything it names. A test reads every example whose host is a verb or an い-adjective and checks that the host is written in one of the point's bases, so a base named by mistake shows up as a sentence that does not use it.
+
+The conjugation drills lean on the same idea from the other side: 帰る, 入る, 走る, 知る and 切る look ichidan and are godan, so every drill that asks godan verbs carries two of them (`looksIchidan`).
+
 ## Chapter
 
 A run of points meant to be met together, and the unit of the introduction order. 148 of them.
@@ -229,6 +240,22 @@ The pattern matcher finds a point's blank by searching each example for the form
 
 An inflection point's blank is found by conjugating (`inflectionBlank`), and the formation's literal is only its fallback, so the inflection points keep the formation upstream wrote, and their anchors are what they were. One gain is given up: under the new formation, n4-063's 選ばれました found its passive, which it does not under the upstream one.
 
+### D6. Points name what they are built on, and the teaching order respects it (2026-12-21)
+
+The entries were seeded by measurement, then read one by one: for every N5-N3 construction, the form its examples' host words are in (151 of the 701 constructions have a host), and its formation. Where the two disagreed, the sentence won unless it was a fault of the host's recording. Only points whose base is a form some point teaches got an entry: a construction after a noun or a plain form is built on nothing a learner has to learn first.
+
+- **A chunk is not made of what it looks like.** てもいい (`n4-096`) is taught whole first and ても (`n4-097`) on its own later, so it is not listed as made of ても: its `note` says why. Three notes like it explain the entries a reader would question (`n4-025` たほうがいい also takes the ない-form, because ないほうがいい was merged into it).
+- **A verb derived from the host carries the base too.** 行われている is the て-form of the passive of 行う: the host is recorded as 行う, the base applies to 行われる. The check accepts any base of the host's causative, passive, potential or causative-passive.
+- **Bases can be several.** ても follows 食べて, 高くて and 書かなくて, so its base lists the て-forms of the verb, the adjective and the negative.
+- **Conjugation points are not checked against their hosts.** Their own host is in their own form (させる, 食べちゃった), which is not spelled from the base. The drill and the formation check (D2) cover them.
+- **One example is excused**, 雨が降り始めたとたん, whose host is recorded as 降る for the compound 降り始める. It is listed in the test with that reason, and the test fails once the sentence is gone.
+
+The first build against the chapters as they were found four points introduced before their base. Each moved, and each move matches the order textbooks use (Genki I teaches the short forms and ないでください together, in lesson 8, two lessons after the て-form):
+
+- `n5-050` ないでください left the て-form chapter for the end of `n5-c27`, after the plain negative.
+- `n4-051` ないことにする and `n4-052` ないことになる follow ることにする and ることになる, in one chapter `n4-c16`.
+- `n4-c11` "Quoting and embedding" (と思う) now comes before `n4-c09` "Intention and purpose" (ようと思う).
+
 ## Where each thing is authored
 
 | File | Hand-written? | What it holds |
@@ -241,6 +268,8 @@ An inflection point's blank is found by conjugating (`inflectionBlank`), and the
 | `data/raw/grammar/duplicates.json` | yes | Which points are dropped as duplicates (retired, aliased to a canonical) |
 | `data/raw/grammar/inflection-points.json` | yes | Authored conjugation points (base paradigm, mood, conditionals, the potential) |
 | `data/raw/grammar/overrides.json` | yes | Corrections to upstream points: formation, explanations, title, examples |
+| `data/raw/grammar/building-blocks.json` | yes | What each point is built on: its base form, its parts (D6) |
+| `src/utils/buildingBlocks.ts` | code | Checks the building blocks: ids, the teaching order, the examples' hosts |
 | `src/utils/conjugator.ts` | code | The conjugation engine: dictionary form + class -> any form |
 | `src/utils/formationCheck.ts` | code | Checks every inflection formation's worked examples against the conjugator |
 | `compiled/grammar/index/teaching-order.json` | generated | The chapters and the flat order |

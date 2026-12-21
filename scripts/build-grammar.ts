@@ -16,6 +16,7 @@ import { POINT_FORMS } from './build-conjugations';
 import type { ConjugationForm } from '../src/utils/conjugator';
 import { toMorphToken } from '../src/utils/formationMiner';
 import { demandsHostForm, hostHead } from '../src/utils/hostWord';
+import { buildingBlockProblems, builtOnOf, type BuildingBlockEntry } from '../src/utils/buildingBlocks';
 import { correctedTokenizer, SentenceTokenizer } from '../src/utils/tokenizer';
 import { occurrenceReading } from '../src/utils/sentenceReading';
 
@@ -48,6 +49,7 @@ const VARIANTS_PATH = './data/raw/grammar/variants.json';
 export const OVERRIDES_PATH = './data/raw/grammar/overrides.json';
 const CONTRASTS_PATH = './data/raw/grammar/contrasts.json';
 export const INFLECTION_POINTS_PATH = './data/raw/grammar/inflection-points.json';
+export const BUILDING_BLOCKS_PATH = './data/raw/grammar/building-blocks.json';
 
 /** The language hanabira's snapshot and Gokan's authored grammar files are written in. */
 const SOURCE_LANG: LanguageTag = 'en';
@@ -1119,6 +1121,14 @@ async function main() {
         ).filter(([id]) => !id.startsWith('_')))
         : {};
 
+    // What each point is built on (src/utils/buildingBlocks.ts). Required: every conjugation
+    // point needs an entry. Validated once every point is emitted, below.
+    const buildingBlocks: Record<string, BuildingBlockEntry> = Object.fromEntries(Object.entries(
+        readAuthoredJson<Record<string, BuildingBlockEntry>>(BUILDING_BLOCKS_PATH)
+    ).filter(([id]) => !id.startsWith('_')));
+    const builtOn = (id: string): Pick<GrammarPoint, 'builtOn'> => buildingBlocks[id] ? { builtOn: builtOnOf(buildingBlocks[id]) } : {};
+    const emittedPoints = new Map<string, { kind: string; variantOf?: string }>();
+
     const duplicateMap: DuplicateMap = fs.existsSync(DUPLICATES_PATH)
         ? readAuthoredJson(DUPLICATES_PATH)
         : {};
@@ -1507,12 +1517,14 @@ async function main() {
                 // requiring an entry for all 788 points.
                 kind: kindMap[id]?.kind ?? 'construction',
                 ...(variantMap[id] ? { variantOf: variantMap[id].variantOf, variantRelation: variantMap[id].relation } : {}),
+                ...builtOn(id),
                 text,
             };
 
             fs.writeFileSync(path.join(pointsDir, `${id}.json`), JSON.stringify(point));
             index[level].push(id);
             emittedIds.add(id);
+            emittedPoints.set(id, { kind: point.kind, variantOf: point.variantOf });
             totalPoints++;
         });
 
@@ -1569,16 +1581,24 @@ async function main() {
             ...(formality?.slot ? { slot: formality.slot } : {}),
             ...(family ? { family } : {}),
             kind: 'inflection',
+            ...builtOn(id),
             text,
         };
         fs.writeFileSync(path.join(pointsDir, `${id}.json`), JSON.stringify(point));
         index[entry.level].push(id);
         seenIds.add(id);
         emittedIds.add(id);
+        emittedPoints.set(id, { kind: point.kind });
         totalPoints++;
         authoredInflectionCount++;
     }
     if (authoredInflectionCount) console.log(`   - authored inflection points: ${authoredInflectionCount}`);
+
+    const blockProblems = buildingBlockProblems(buildingBlocks, emittedPoints);
+    if (blockProblems.length > 0) {
+        throw new Error(`${BUILDING_BLOCKS_PATH}:\n  ${blockProblems.join('\n  ')}`);
+    }
+    console.log(`   - building blocks: ${Object.keys(buildingBlocks).length} points name what they are built on (from ${BUILDING_BLOCKS_PATH})`);
 
     fs.mkdirSync(path.join(OUTPUT_DIR, 'index'), { recursive: true });
     fs.writeFileSync(path.join(OUTPUT_DIR, 'index', 'jlpt.json'), JSON.stringify(index));
