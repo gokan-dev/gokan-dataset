@@ -720,9 +720,9 @@ How to say “even if” and “as it is”: 高くても買う, buy it even if 
 | `n4-123` | 文A。それに 文B | N4 | addition (register) | それに is for everyday talk. そのうえ is a little more formal. しかも adds something surprising: 安くて、しかもおいしい. |
 | `n4-001` | A とか B とか | N4 | listing (register) | とか is for talking. や～など does the same job, and suits writing better: 犬や猫など. |
 
-### n2-fam-before (N2) Before (Prior To)
+### n2-fam-before (N2) Before it starts, and before anyone else
 
-Several ways to say the same thing, from the most casual to the most formal. Learn the first one well. For each of the others, you only need to know how formal it sounds.
+に先立ち is “before” an important event: 試合に先立ち, before the match. に先駆けて is doing something before anyone else: 他の店に先駆けて, before any other shop.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -733,9 +733,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **に先立ち / に先駆けて** (family `before`, 1 case): ～に先立ち / Noun に先駆けて
 
-### n3-fam-capacity (N3) Capacity (As / In The Role Of)
+### n3-fam-capacity (N3) As a doctor, as a friend
 
-Several ways to say the same thing, from the most casual to the most formal. Learn the first one well. For each of the others, you only need to know how formal it sounds.
+として says what role someone has: 医者として働く, work as a doctor. を～として says what you see someone as: 彼を友達として見ている, I see him as a friend.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -746,9 +746,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **として / を〜として** (family `capacity`, 1 case): ～として / ～を～として
 
-### n3-fam-no-need-to (N3) No Need To
+### n3-fam-no-need-to (N3) You don't need to
 
-Several ways to say the same thing, from the most casual to the most formal. Learn the first one well. For each of the others, you only need to know how formal it sounds.
+Four ways to say that something is not needed. Start with ことはない: 心配することはない, there is no need to worry. The others sound more serious, and you will mostly read them.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -761,9 +761,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **ことはない / までもない / にはあたらない** (family `no-need-to`, 2 cases): ～ことはない / Verbる にはあたらない / Verbる までもない / ～には及ばない
 
-### n2-fam-occasion (N2) Occasion (While Doing / On The Occasion Of)
+### n2-fam-occasion (N2) When something important happens
 
-Several ways to say the same thing, from the most casual to the most formal. Learn the first one well. For each of the others, you only need to know how formal it sounds.
+The first four are formal ways to say “when”: 入国の際に, when you enter the country. がてら and かたがた are for doing two things at once: 散歩がてら, while out for a walk.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -779,9 +779,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 - **際に / にあたり / に際して** (family `occasion`, 2 cases): ～にあたり / ～に際して / ～折には / ～際に
 - **かたがた / がてら** (family `occasion`, 1 case): Noun かたがた / Noun がてら
 
-### n2-fam-starting-with (N2) Starting With (Including)
+### n2-fam-starting-with (N2) Starting with this one
 
-Several ways to say the same thing, from the most casual to the most formal. Learn the first one well. For each of the others, you only need to know how formal it sounds.
+をはじめ names the main one of a group: 母をはじめ、家族みんな, my whole family, starting with my mother. を皮切りに is the first of many: 東京を皮切りに, starting with Tokyo.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -794,9 +794,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **をはじめ / を皮切りに** (family `starting-with`, 2 cases): Noun を はじめ / Noun を はじめとして / Noun を はじめとする Noun / Noun を皮切りに / を皮切りにして
 
-### n3-fam-causality (N3) N3: Causality (Because / Since / Due to)
+### n3-fam-causality (N3) Thanks to you, and because I'm sleepy
 
-2 ways to say this at N3. You will meet others at other levels, and you can see them all together on the family page.
+Two reasons with a feeling in them. おかげで says thank you: 先生のおかげで合格した, I passed thanks to my teacher. んだもん gives an excuse, the way a child does.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -807,9 +807,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **おかげで / んだもん** (family `causality`, 1 case): ～おかげで / ～んだもん
 
-### n3-fam-concession (N3) N3: Even Though (Although / Despite)
+### n3-fam-concession (N3) Not what you would expect
 
-4 ways to say this at N3. You will meet others at other levels, and you can see them all together on the family page.
+Four ways to say that two things do not fit together. 値段のわりにはおいしい, it is good for the price. 知っているくせに教えてくれない, you know, but you won't tell me.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -822,9 +822,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **くせに / ところが / わりには** (family `concession`, 2 cases): ～くせに / ～といっても / ～ところが / ～わりには
 
-### n3-fam-conditional (N3) N3: Conditional (If / Assuming That)
+### n3-fam-conditional (N3) “If”, with もし in front
 
-2 ways to say this at N3. You will meet others at other levels, and you can see them all together on the family page.
+もし tells the listener that an “if” is coming: もし雨が降ったなら, if it rained. もしも is for something you think is unlikely: もしも鳥なら, if I were a bird.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -835,9 +835,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **もし〜たなら / もしも〜なら** (family `conditional`, 1 case): もし～たなら / もしも～なら
 
-### n3-fam-even-if (N3) N3: Even If (No Matter What)
+### n3-fam-even-if (N3) Even if
 
-4 ways to say this at N3. You will meet others at other levels, and you can see them all together on the family page.
+How to say that something changes nothing: たとえ失敗しても、後悔しない, even if I fail, I won't regret it. Most of these end in ても, with a word in front to make it stronger.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -850,9 +850,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **たとえ〜ても / どんなに〜ても / にしても** (family `even-if`, 2 cases): ～たとえ～ても / どんなに～ても / ～にしても / もし～ても
 
-### n3-fam-exclusivity (N3) N3: Exclusivity (Only / Nothing But)
+### n3-fam-exclusivity (N3) Only this, no other choice
 
-2 ways to say this at N3. You will meet others at other levels, and you can see them all together on the family page.
+しかない says that there is no other choice: 歩くしかない, there is no choice but to walk. だけしか is a very strong “only”: 一回だけしか会っていない, I have met them only once.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -863,9 +863,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **しかない / だけしか** (family `exclusivity`, 1 case): ～しかない / ～だけしか
 
-### n3-fam-inference (N3) N3: Inference (It Seems / Probably)
+### n3-fam-inference (N3) I heard, and maybe
 
-3 ways to say this at N3. You will meet others at other levels, and you can see them all together on the family page.
+らしい and ということだ pass on what you heard: 彼は病気らしい, I heard he is ill. もしかすると is a guess: もしかすると間違いかもしれない, it might just be a mistake.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -877,9 +877,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **らしい / ということだ** (family `inference`, 2 cases): ～ということだ / もしかすると〜かもしれない / ～らしい
 
-### n3-fam-instead-of (N3) Instead Of (In Place Of)
+### n3-fam-instead-of (N3) Instead of
 
-2 ways to say this at N3. They look alike, so read how each one differs before you practise.
+かわりに is one thing instead of another: 肉のかわりに魚を食べる, eat fish instead of meat. にかわって is mostly for people: 父にかわって私が話します, I will speak in place of my father.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -890,9 +890,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **かわりに / にかわって** (family `instead-of`, 1 case): ～かわりに / ～にかわって
 
-### n3-fam-negation-intensity (N3) Negation Intensity (Not Very / Not At All)
+### n3-fam-negation-intensity (N3) Never, not even a little
 
-2 ways to say this at N3. They look alike, so read how each one differs before you practise.
+Two words that make a “not” stronger: 決して忘れません, I will never forget. すこしも怖くない, I'm not scared in the least.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -903,9 +903,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **すこしも〜ない / 決して〜ない** (family `negation-intensity`, 1 case): すこしも〜ない / 決して～ない
 
-### n3-fam-should (N3) N3: Should (Advice / Expectation)
+### n3-fam-should (N3) You should, and it should be
 
-2 ways to say this at N3. You will meet others at other levels, and you can see them all together on the family page.
+English says “should” for both. ことだ gives advice: 早く寝ることだ, you should go to bed early. はずだ is what you expect: もう着いたはずだ, they should be there by now.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -916,9 +916,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 - **ことだ / はずだ** (family `should`, 1 case): ～ことだ / ～はずだ
 
-### n3-fam-topic-shift (N3) N3: Topic Shift (By The Way)
+### n3-fam-topic-shift (N3) By the way, and while you're at it
 
-2 ways to say this at N3. You will meet others at other levels, and you can see them all together on the family page.
+ところで changes the subject: ところで、お仕事は何ですか, by the way, what do you do for work? ついでに adds one more thing to do: 散歩のついでに, while out for a walk.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1078,9 +1078,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 | `n3-019` | ～ことは…が | N3 | concession (constraint) | ことは～が admits the first point, then brings the real one. のに shows surprise, and けど is a plain 'but'. |
 | `n3-092` | ～はもちろん～も | N3 | not-only-but-also (register) | はもちろん is for everyday use. はもとより means the same, but is for writing and speeches. |
 
-### n2-fam-as-long-as (N2) N2: As Long As (To That Extent)
+### n2-fam-as-long-as (N2) As long as, and since this is so
 
-2 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+限り means “as long as”: ここにいる限り、安全だ, as long as you stay here, you are safe. 以上 comes before a duty: お金をもらう以上、ちゃんと働く, since I am paid, I will work properly.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1091,9 +1091,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **以上 / 限り** (family `as-long-as`, 1 case): ～以上 / ～限り
 
-### n2-fam-as-soon-as (N2) N2: As Soon As (The Moment That)
+### n2-fam-as-soon-as (N2) As soon as, just when
 
-3 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+次第 is for what you will do next: 着き次第、電話します, I will call as soon as I arrive. The other two tell what happened, one thing right after another.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1105,9 +1105,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **か〜ないかのうちに / 次第** (family `as-soon-as`, 2 cases): ～か～ないかのうちに / ～たかと思ったら / ～次第
 
-### n2-fam-cant-help-but (N2) N2: Can't Help But (Overwhelming Feeling)
+### n2-fam-cant-help-but (N2) A feeling you can't hold back
 
-4 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+How to say that a feeling is too strong: 暇でたまらない, I am so bored that I cannot stand it. 笑わずにはいられない, I cannot help laughing.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1120,9 +1120,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **ずにはいられない / ていられない / でならない** (family `cant-help-but`, 2 cases): ～ずにはいられない / ～ていられない / ～でたまらない / ～でならない
 
-### n2-fam-causality (N2) N2: Causality (Because / Since / Due to)
+### n2-fam-causality (N2) Just because, and other excuses
 
-3 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+ばかりに is “just because”, before a bad result: 寝坊したばかりに, just because I overslept. だって and ものだから are for when you explain yourself.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1135,9 +1135,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 - **おかげで / ばかりに** (family `causality`, 1 case): ～おかげで / ～ばかりに
 - **だって / ものだから** (family `causality`, 1 case): A。だって B。 / ～ばかりに / ～ものだから
 
-### n2-fam-concession (N2) N2: Even Though (Although / Despite)
+### n2-fam-concession (N2) In spite of that, and yet
 
-3 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+How to say that it did not go as expected: 日曜日にもかかわらず, in spite of it being Sunday. 期待に反して、彼は負けた, against all hopes, he lost.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1149,9 +1149,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **それなのに / にもかかわらず / に反して** (family `concession`, 2 cases): A。それなのに B。 / ～にもかかわらず / ～に反して
 
-### n2-fam-conditional (N2) N2: Conditional (If / Assuming That)
+### n2-fam-conditional (N2) And then, and now that
 
-3 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+すると tells what happened next: 窓を開けた。すると、鳥が入ってきた, I opened the window, and then a bird came in. からには and 上は mean “now that”: 始めたからには, now that I have started.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1163,9 +1163,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **すると / からには / 上は** (family `conditional`, 2 cases): A。すると B。 / ～からには / ～上は
 
-### n2-fam-contradiction (N2) Contradiction (But / However)
+### n2-fam-contradiction (N2) It's just that, and even so
 
-4 ways to say this at N2. They look alike, so read how each one differs before you practise.
+Four words that start a sentence and mean “but”, each in its own way: 行きたい。ただ、お金がない, I want to go. It's just that I have no money.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1179,13 +1179,13 @@ Short forms and set phrases you will hear between friends: checking something yo
 - **でも / それでも** (family `contradiction`, 1 case): A。でも、～B。 / A。それでも B。
 - **ただ / ただし / もっとも** (family `contradiction`, 2 cases): A。それでも B。 / A。ただB。 / A。ただしB。 / A。もっとも B。
 
-### n2-fam-depending-on (N2) N2: Depending On (Varies With)
+### n2-fam-depending-on (N2) It depends
 
-3 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+How to say that one thing decides another: 値段次第で, depending on the price. 成功は努力次第です, success depends on effort. 人数に応じて, to fit the number of people.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-125` | ～に応じて | N2 | depending-on (constraint) | に応じて changes something so that it fits. 次第で says that one thing decides the result: 天気次第で中止, cancelled depending on the weather. |
+| `n2-125` | ～に応じて | N2 | depending-on (constraint) | に応じて changes something so that it fits. 次第で says that one thing decides the result: 天気次第で中止, canceled depending on the weather. |
 | `n2-187` | ～次第で | N2 | depending-on (constraint) | 次第で goes in the middle of a sentence. 次第です ends it: 値段次第です, it depends on the price. |
 | `n2-188` | ～次第です | N2 | depending-on (register) | 次第です ends the sentence. 次第で comes in the middle: 天気次第で決める, I will decide depending on the weather. |
 
@@ -1193,9 +1193,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **に応じて / 次第で / 次第です** (family `depending-on`, 2 cases): ～に応じて / ～次第で / ～次第です
 
-### n2-fam-emphasis-even (N2) N2: Emphasis (Even)
+### n2-fam-emphasis-even (N2) Going so far as to, and until
 
-2 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+てまで means that someone goes very far for something: 仕事を休んでまで, even taking a day off work. まで～て is only “until”, then what comes next: 朝まで話して, we talked until morning.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1206,9 +1206,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **てまで / まで〜て** (family `emphasis-even`, 1 case): ～てまで / ～まで～て
 
-### n2-fam-exclusivity (N2) N2: Exclusivity (Only / Nothing But)
+### n2-fam-exclusivity (N2) Only this, nothing more
 
-4 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+に過ぎない says that it is not much: これは始まりに過ぎない, this is only the beginning. に限り is “only” in rules: 一回に限り, only once. ばかりだ is for what just keeps going.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1221,9 +1221,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **に過ぎない / に限り / にほかならない** (family `exclusivity`, 2 cases): ～にほかならない / ～に過ぎない / ～に限り / ～ばかりだ
 
-### n2-fam-inevitable (N2) N2: Inevitable (Cannot Help But)
+### n2-fam-inevitable (N2) There is no other way
 
-2 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+How to say that you have to, even if you do not want to: 中止せざるを得ない, we have to cancel. 謝るよりほかない, all I can do is apologize.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1234,9 +1234,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **ざるを得ない / よりほかない** (family `inevitable`, 1 case): ～ざるを得ない / ～よりほかない
 
-### n2-fam-not-only-but-also (N2) N2: Not Only But Also (Emphatic Addition)
+### n2-fam-not-only-but-also (N2) Not only that, but this too
 
-2 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+国内のみならず、海外でも, not only in Japan but also abroad. のみならず is for writing. ばかりか adds something more surprising: 名前ばかりか顔も, not only the name, but even the face.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1247,9 +1247,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **のみならず / ばかりか** (family `not-only-but-also`, 1 case): ～のみならず～も / ～ばかりか〜も
 
-### n2-fam-perspective (N2) N2: Perspective (From The Standpoint Of)
+### n2-fam-perspective (N2) Seen from this side
 
-4 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+How to say whose side you are looking from: 子供から見ると、大人はとても大きい, to a child, adults look very big. Or what you are looking at: 地図の上では近い, it is close on the map.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1262,9 +1262,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **から見ると / から言うと / の上では** (family `perspective`, 2 cases): ～から見ると / ～から言うと / ～にしたら / 〜の上では
 
-### n2-fam-proportional-change (N2) N2: Proportional Change (As X, So Y)
+### n2-fam-proportional-change (N2) When one thing changes, so does another
 
-2 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+暗くなるにつれて、寒くなった, as it got dark, it got cold. にともなって is for one change that brings another: 引っ越しにともなって, along with my move.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1275,9 +1275,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **につれて / にともなって** (family `proportional-change`, 1 case): ～につれて / ～にともなって
 
-### n2-fam-regarding (N2) N2: Regarding (Concerning)
+### n2-fam-regarding (N2) A fight over money, a notice about rain
 
-3 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+Three words that show what something is connected to. をめぐる is for what people fight about: お金をめぐる争い, a fight over money. につき gives the reason on a sign: 雨天につき, because of rain.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1289,9 +1289,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **につき / をめぐる / に関わって** (family `regarding`, 2 cases): Noun につき / Noun を めぐる Noun / ～に関わって
 
-### n2-fam-regardless-a-or-b (N2) N2: Regardless (Whether A Or B)
+### n2-fam-regardless-a-or-b (N2) A or B
 
-2 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+あるいは is a formal “or”: 電話あるいはメールで, by phone or email. にしろ～にしろ says that it is the same either way: 勝つにしろ負けるにしろ, win or lose.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1302,9 +1302,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **あるいは / にしろ〜にしろ** (family `regardless-a-or-b`, 1 case): A あるいは B / ～にしろ～にしろ
 
-### n2-fam-regardless-of (N2) N2: Regardless Of (No Matter)
+### n2-fam-regardless-of (N2) It makes no difference
 
-2 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+How to say that something does not matter: 値段にかかわらず, no matter the price. 経験を問わず、応募できます, you can apply with or without experience.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1315,9 +1315,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **にかかわらず / を問わず** (family `regardless-of`, 1 case): ～にかかわらず / ～を問わず
 
-### n2-fam-risk-of (N2) Risk Of (Might Lead To)
+### n2-fam-risk-of (N2) Something bad could happen
 
-2 ways to say this at N2. They look alike, so read how each one differs before you practise.
+かねない is what someone says when they are worried: 倒れかねない, he might collapse. 恐れがある is for the news and warnings: 川があふれる恐れがある, there is a risk that the river will overflow.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1328,9 +1328,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **かねない / 恐れがある** (family `risk-of`, 1 case): ～かねない / ～恐れがある
 
-### n2-fam-sequence-after (N2) N2: Sequence (After / As A Result)
+### n2-fam-sequence-after (N2) After all that
 
-5 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+Five ways to say “after”, each with its own feeling. あげく has a bad ending, 末 comes after a long effort, and 以来 means “ever since”: 入社して以来, ever since I joined the company.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1344,9 +1344,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **あげく / 上で / 末** (family `sequence-after`, 3 cases): ～あげく / ～たきり / ～上で / ～以来 / ～末
 
-### n2-fam-therefore (N2) N2: Therefore (Formal Cause-Result)
+### n2-fam-therefore (N2) So, and therefore
 
-2 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+したがって is “therefore”, in writing: 安い。したがって、客が多い, it is cheap. Therefore, it has many customers. そこで is what someone did about it: そこで、バスで帰った, so I went home by bus.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1357,9 +1357,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **したがって / そこで** (family `therefore`, 1 case): A。したがって B。 / A。そこで B。
 
-### n2-fam-through (N2) N2: Through (Via / Over A Range)
+### n2-fam-through (N2) Through a friend, over three days
 
-3 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+友達を通じて知り合った, we met through a friend. 三日にわたって続いた, it went on for three days. により gives a cause, in formal Japanese: 台風により, because of the typhoon.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1367,9 +1367,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 | `n2-119` | ～にわたって | N2 | through (constraint) | にわたって says how long or how wide. を通じて says 'all through': 一年を通じて, all year round. |
 | `n2-171` | ～を通じて | N2 | through (constraint) | を通じて needs a link between two sides. によって gives the cause or the means: 風によって, by the wind. |
 
-### n2-fam-topic-shift (N2) N2: Topic Shift (By The Way)
+### n2-fam-topic-shift (N2) Now then, and come to think of it
 
-4 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+Four words that move the conversation on: さて、始めましょうか, now then, shall we begin? そういえば is for what you just remembered, and ちなみに adds a small extra fact.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1382,9 +1382,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **さて / そういえば / ちなみに** (family `topic-shift`, 2 cases): A。さて B。 / A。そういえば B。 / A それはそうと B。 / A。ちなみに B。
 
-### n2-fam-unlikely-impossible (N2) N2: Unlikely / Impossible
+### n2-fam-unlikely-impossible (N2) No way
 
-4 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+How to say that something will not happen: 誰も信じっこない, there is no way anyone will believe it. Or that you will never do it: 二度と行くものか, I will never go there again.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1397,9 +1397,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 - **そうにない / っこない / ようがない** (family `unlikely-impossible`, 2 cases): ～そうにない / ～っこない / ～ものか / ～ようがない
 
-### n2-fam-wish (N2) N2: Wish And Hope (I Hope / If Only)
+### n2-fam-wish (N2) If only this one thing
 
-2 ways to say this at N2. You will meet others at other levels, and you can see them all together on the family page.
+さえ～ば means that one thing is enough: 水さえあれば育つ, as long as there is water, it grows. ものなら is for what you can hardly do: 会えるものなら会いたい, if I could meet them, I would.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1412,7 +1412,7 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 ### n2-t-restating-and-implication (N2) In other words, which means
 
-Words that say the same thing more exactly, or say what it means for the rest.
+How to say the same thing more simply, or what it means for the rest: 要するに、お金が足りないんだ, in short, we don't have enough money. ということは、家にいるんだ, so that means they are home.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1429,9 +1429,9 @@ Words that say the same thing more exactly, or say what it means for the rest.
 
 - **つまり / すなわち** (family `restatement`, 1 case): ～つまり / A すなわち B。
 
-### n2-t-based-on-and-centred-on (N2) Based on, centred on, in line with
+### n2-t-based-on-and-centred-on (N2) Based on this, along with that
 
-The を- and に-marked phrases that name what something was built from, organised around, or made to follow.
+How to say what you start from or follow: 規則に基づいて決める, decide based on the rules. 海に沿って走る, run along the sea. 月の光を頼りに歩く, walk by the light of the moon.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1447,7 +1447,7 @@ The を- and に-marked phrases that name what something was built from, organis
 
 ### n2-t-worth-and-effort (N2) Worth the effort, or in vain
 
-Whether the effort paid off: がい for something worth doing, かいがあって for effort rewarded, かいもなく for effort wasted.
+Did the effort pay off? 待ったかいがあって、会えた, it was worth the wait, because I got to meet them. 急いだかいもなく、遅刻した, I hurried, but I was late anyway.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1457,9 +1457,9 @@ Whether the effort paid off: がい for something worth doing, かいがあっ�
 | `n2-170` | ～を込めて | N2 |  |  |
 | `n2-180` | ～切る | N2 | aspect-verbs (constraint) | 終わる only says that you finished. ぬく says that it was hard, but you did not give up. 切る says that nothing is left. |
 
-### n2-t-partway-and-tendency (N2) Halfway, gradually, prone to
+### n2-t-partway-and-tendency (N2) Little by little, a little too often
 
-How to say that something is half done, that it is slowly changing, or that it tends to happen.
+How to say that something is slowly changing: 雪が溶けつつある, the snow is slowly melting. Or that it happens too often: 朝ご飯を抜きがちだ, I tend to skip breakfast.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1472,9 +1472,9 @@ How to say that something is half done, that it is slowly changing, or that it t
 | `n2-174` | ～一方だ | N2 | direction-of-change (constraint) | ていく only says that a change goes on: 増えていく, it will keep growing. 一方だ adds that it does not stop, often with worry. |
 | `n2-173` | ～一方 | N2 | contrast-toward (constraint) | 反面 is for two sides of the same thing, often one good and one bad. 一方 can also compare two different people or things. |
 
-### n2-t-cannot-and-refusal (N2) Can't, won't, and polite refusal
+### n2-t-cannot-and-refusal (N2) I can't, I won't, I can't stand it
 
-かねる for a refusal phrased as inability, and the patterns for what cannot be endured or cannot be afforded.
+かねる is a polite “I can't”: お答えしかねます, I am afraid I can't answer. てかなわない is for what you can't stand: うるさくてかなわない, it is so noisy that I can't stand it.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1486,9 +1486,9 @@ How to say that something is half done, that it is slowly changing, or that it t
 | `n2-146` | ～まい | N2 | inference (constraint) | ないだろう is the everyday guess: 来ないだろう, probably won't come. 来るまい says the same in stiff, written words. |
 | `n2-144` | ～は抜きにして | N2 | one-thing-but-another (constraint) | はともかく only puts a thing in second place. は抜きにして takes it out of the talk completely. |
 
-### n2-t-dilemma-and-indecision (N2) Torn between two options
+### n2-t-dilemma-and-indecision (N2) Yes or no? Not always
 
-Weighing one course against another, and the forms for a wish that something could be made possible.
+For when the answer is not clear: 行こうか行くまいか迷う, I can't decide whether to go or not. 高ければいいというものでもない, expensive does not always mean good.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1499,9 +1499,9 @@ Weighing one course against another, and the forms for a wish that something cou
 | `n2-101` | ～とは限らない | N2 | not-necessarily (constraint) | 必ずしも～とは限らない is the same, a little stronger and more formal. からといって names the reason that is not enough. |
 | `n2-103` | ～ないこともない | N2 | not-impossible (constraint) | なくはない and ないことはない mean almost the same. ないこともない sounds a little softer and less sure. |
 
-### n2-t-precisely-because (N2) Precisely because, and just because
+### n2-t-precisely-because (N2) Exactly because, and just because
 
-からこそ for a reason you are insisting on, からといって for one you are rejecting, and the からsurrounding judgements in between.
+All of these are built on から or て, and they are easy to mix up. 好きだからこそ怒る, I get angry exactly because I care. 高いからといって, just because it is expensive.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1513,9 +1513,9 @@ Weighing one course against another, and the forms for a wish that something cou
 | `n2-081` | ～てからでないと | N2 | without-x (constraint) | ないことには says that nothing works without the first thing. てからでないと is about order: first this, then that. |
 | `n2-028` | Noun の ことだから | N2 | befitting (constraint) | だけあって praises a result you can see: プロだけあって上手だ, good, as a pro should be. のことだから guesses what someone will do. |
 
-### n2-t-as-expected (N2) As you would expect of it
+### n2-t-as-expected (N2) As you would expect
 
-だけあって for something living up to its reputation, にかけては for where someone excels, and the patterns for a saving grace.
+How to judge someone or something: プロだけあって、歌がうまい, they sing well, as you would expect from a pro. 雨が降らないだけましだ, at least it is not raining.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1526,9 +1526,9 @@ Weighing one course against another, and the forms for a wish that something cou
 | `n2-158` | ～も同然だ | N2 | resemblance (constraint) | みたいだ says that something looks or feels like something else. も同然だ says that there is almost no difference. |
 | `n2-126` | ～に決まっている | N2 | inference (constraint) | だろう is a soft guess: 来るだろう, they will probably come. に決まっている leaves no doubt: 来るに決まっている, they are sure to come. |
 
-### n2-t-far-from-it (N2) Far from it, let alone that
+### n2-t-far-from-it (N2) Far from it, and on top of that
 
-どころか and its neighbours: correcting an assumption by overshooting it, and setting one thing aside to get to another.
+How to add something, or to say that the truth is very different: 泳げるどころか、水が怖い, far from being able to swim, I am afraid of water. 安い上に、おいしい, it is cheap, and on top of that, good.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1540,9 +1540,9 @@ Weighing one course against another, and the forms for a wish that something cou
 | `n2-087` | ～ではないか | N2 | rhetorical (constraint) | でなくてなんだろう is for books and strong feelings: 愛でなくてなんだろう, what is it, if not love? ではないか is for any opinion. |
 | `n2-181` | ～反面 | N2 | contrast-toward (constraint) | 一方 can also compare two different people. 反面 is always about two sides of one person or thing. |
 
-### n2-t-alongside-and-following (N2) Along with, in step with
+### n2-t-alongside-and-following (N2) Together with, and what started it
 
-Two things moving together, one following the other, and the markers for what preceded or triggered an event.
+How to say that two things go together: 家族とともに暮らす, live together with my family. Or what started something: 旅行をきっかけに、日本語を始めた, a trip got me started on Japanese.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1552,9 +1552,9 @@ Two things moving together, one following the other, and the markers for what pr
 | `n2-166` | ～をきっかけに | N2 | turning-point (constraint) | をきっかけに can be any small event that started something. を機にして is more formal, for a chance you decide to take. |
 | `n2-099` | ～としても | N2 | even-if (constraint) | どんなに～ても says 'no matter how much': どんなに走っても, no matter how much I run. としても asks you to imagine one case. |
 
-### n2-t-emotion-and-reaction (N2) Reacting, feeling, finding it unbearable
+### n2-t-emotion-and-reaction (N2) Showing how you feel
 
-ことに for the feeling a fact provokes, ものがある for an impression you cannot name, and the forms for excess and indifference.
+How to put a feeling into what you say: 残念なことに、中止になった, sadly, it was canceled. 緊張のあまり、声が出なかった, I was so nervous that I could not speak.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1566,9 +1566,9 @@ Two things moving together, one following the other, and the markers for what pr
 | `n2-154` | ～ものではない | N2 | prohibition (constraint) | てはいけない is for any rule: 入ってはいけない, you must not go in. ものではない teaches how people should behave. |
 | `n2-148` | ～ままに | N2 | left-as-is (constraint) | まま says that a state stays the same: 立ったまま話す, talk while still standing. ままに says that you follow something. |
 
-### n2-t-conditions-and-prerequisites (N2) Not without, not unless
+### n2-t-conditions-and-prerequisites (N2) Without doing, and unless you do
 
-The double-negative conditions: what cannot happen until something else does, and what has to be got out of the way first.
+ことなく is “without doing”: 迷うことなく, without a moment of doubt. ないことには is “unless”: 会わないことには分からない, you can't know unless you meet them. にて and 向け are two useful extras.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1577,9 +1577,9 @@ The double-negative conditions: what cannot happen until something else does, an
 | `n2-027` | Noun にて | N2 | formal-location (register) | において means the same for a place or an event, and is common in the news. にて also works for tools: 電話にて, by phone. |
 | `n2-182` | ～向け | N2 |  |  |
 
-### n1-fam-as-soon-as (N1) N1: As Soon As (The Moment That)
+### n1-fam-as-soon-as (N1) The very moment, and no way back
 
-4 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+なり and や否や mean “the very moment”: 座るなり寝てしまった, he fell asleep the moment he sat down. たが最後 means that there is no way back once it happens.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1592,9 +1592,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **なり / や否や / たが最後** (family `as-soon-as`, 2 cases): Verb たが最後 / Verb たら最後 / Verbる なり / Verbる や否や
 
-### n1-fam-based-on (N1) N1: Based On (In Accordance With)
+### n1-fam-based-on (N1) In line with the facts
 
-3 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+に即して means that you follow something closely: 事実に即して書く, write in line with the facts. を前提として takes something as already decided: 結婚を前提として, with marriage in mind.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1606,9 +1606,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **によれば / に基づいて / を前提として** (family `based-on`, 3 cases): ～によれば / ～に基づいて / Noun に即した Noun / Noun に即して Verb / Noun を前提として
 
-### n1-fam-cant-help-but (N1) N1: Can't Help But (Overwhelming Feeling)
+### n1-fam-cant-help-but (N1) I can't get away without it, I never stop
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+ずにはすまない is a duty you can't escape: お金を返さずにはすまない, I can't get away without paying the money back. てやまない is a deep feeling that never stops.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1619,9 +1619,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **ずにはすまない / てやまない** (family `cant-help-but`, 1 case): Verb ずにはすまない / Verb てやまない
 
-### n1-fam-causality (N1) N1: Causality (Because / Since / Due to)
+### n1-fam-causality (N1) Because, in serious writing
 
-3 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+You will mostly read these: 若いがゆえに失敗した, they failed because they were young. がゆえの goes before a noun, and こととて asks people to understand.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1633,9 +1633,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **がゆえに / こととて** (family `causality`, 2 cases): ～がゆえに / ～がゆえの Noun / ～こととて
 
-### n1-fam-concession (N1) N1: Even Though (Although / Despite)
+### n1-fam-concession (N1) Even a doctor, and that said
 
-4 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+How to say “it is true, but”: 夏とはいえ、夜は寒い, it is summer, but the nights are cold. 医者といえども、病気になる, even a doctor gets sick.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1648,9 +1648,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **といえども / とはいえ / ながらも** (family `concession`, 2 cases): Noun にして / ～といえども / ～とはいえ / ～ながらも
 
-### n1-fam-conditional (N1) N1: Conditional (If / Assuming That)
+### n1-fam-conditional (N1) If that is so, then of course
 
-3 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+Three kinds of “if”: 全員来るとすると, if everyone comes. 子どものためとあれば、何でもする, if it is for my child, I will do anything.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1662,9 +1662,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **ともなれば / とあれば / とすると** (family `conditional`, 2 cases): Noun ともなれば / ～とあれば / ～とすると
 
-### n1-fam-emphasis-even (N1) N1: Emphasis (Even)
+### n1-fam-emphasis-even (N1) Not even one, not even you
 
-4 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+How to say “even” with more force: 一秒たりとも休まない, they don't rest for even one second. 親にすら言えない, I can't tell even my parents.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1677,9 +1677,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **ですら / たりとも / にもまして** (family `emphasis-even`, 3 cases): Noun たりとも～ない / Noun ですら / Noun にすら / Noun にもまして
 
-### n1-fam-even-if (N1) N1: Even If (No Matter What)
+### n1-fam-even-if (N1) Even if not that much
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+ないまでも asks for a little less: 走れないまでも、歩きたい, even if I can't run, I want at least to walk. としたところで says that it would change nothing.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1690,9 +1690,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **ないまでも / としたところで** (family `even-if`, 1 case): Verb ないまでも / ～としたところで
 
-### n1-fam-extremity (N1) N1: Extremity (Extremely / Utterly)
+### n1-fam-extremity (N1) So much that I can't describe it
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+How to say that something is extreme: 失礼極まりない, extremely rude. 寒さといったらありはしない, I can't tell you how cold it is.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1703,9 +1703,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **でしょうがない / 極まりない** (family `extremity`, 2 cases): ～でしょうがない / ～といったらありはしない / ～極まりない
 
-### n1-fam-formal-location (N1) N1: At / In (Formal)
+### n1-fam-formal-location (N1) As of today, and after today
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+Two formal ways to say when something ends: 本日をもって閉店します, as of today, this shop is closed for good. 今日を限りに酒をやめる, after today, no more alcohol for me.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1716,9 +1716,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **にて / をもって / を限りに** (family `formal-location`, 2 cases): Noun にて / Noun をもって / Noun を限りに
 
-### n1-fam-inevitable (N1) N1: Inevitable (Cannot Help But)
+### n1-fam-inevitable (N1) I have to, and it is sure to
 
-4 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+How to say that there is no way around it: 中止せざるを得ない, we have no choice but to cancel. ずにはおかない is different: 人を泣かせずにはおかない, it never fails to make people cry.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1731,9 +1731,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **ざるを得ない / ずにはおかない / ないではすまない** (family `inevitable`, 3 cases): Noun を禁じ得ない / Verb ざるを得ない / Verb ずにはおかない / Verb ないではすまない
 
-### n1-fam-inference (N1) N1: Inference (It Seems / Probably)
+### n1-fam-inference (N1) I was told, and it seems
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+とのことだ passes on a message: 少し遅れるとのことです, they say they will be a little late. とみえて is a guess from what you see: 疲れたとみえて, they must have been tired.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1744,9 +1744,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **とのことだ / とみえて** (family `inference`, 1 case): ～とのことだ / ～とみえて
 
-### n1-fam-not-only-but-also (N1) N1: Not Only But Also (Emphatic Addition)
+### n1-fam-not-only-but-also (N1) It does not stop there
 
-3 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+にとどまらず means “not only that”: 国内にとどまらず、海外でも, not only here, but also abroad. もさることながら says that the second thing is even better.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1758,9 +1758,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **にとどまらず / もさることながら** (family `not-only-but-also`, 2 cases): Noun にとどまらず～も / Noun もさることながら Noun も / Verbる にとどまらず～も
 
-### n1-fam-not-only-limited (N1) N1: Not Only Limited To (Far From)
+### n1-fam-not-only-limited (N1) It is not only this one
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+Two ways to say almost the same thing: 遅刻は今日に限ったことではない, being late is not only a thing of today. The one with でも is a little softer.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1771,9 +1771,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **に限ったことではない / に限ったことでもない** (family `not-only-limited`, 1 case): Noun に限ったことではない / Noun に限ったことでもない
 
-### n1-fam-purpose (N1) N1: Purpose (In Order To / So That)
+### n1-fam-purpose (N1) In order to win
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+Two strong ways to say why someone does something: 優勝するべく、毎日練習している, they practice every day in order to win. んがために is stronger still, and you will mostly read it.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1784,9 +1784,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **べく / んがために** (family `purpose`, 1 case): Verbる べく / ～んがために
 
-### n1-fam-regardless-a-or-b (N1) N1: Regardless (Whether A Or B)
+### n1-fam-regardless-a-or-b (N1) Whether A or B
 
-10 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+Ten patterns that name two things. Many say that it makes no difference: 犬であれ猫であれ, dog or cat. Others say “both”: 色といい形といい, the color, the shape. Learn a few well, and just recognize the rest.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1801,9 +1801,9 @@ The double-negative conditions: what cannot happen until something else does, an
 | `n1-041` | Noun といわず Noun といわず | N1 | regardless-a-or-b (variant) | といわず～といわず means 'everywhere' or 'always'. といい～といい gives two points for an opinion: 色といい形といい. |
 | `n1-053` | Noun なり Noun なり | N1 | regardless-a-or-b (register) | なり～なり offers choices. であれ～であれ says that the choice makes no difference. |
 
-### n1-fam-regardless-of (N1) N1: Regardless Of (No Matter)
+### n1-fam-regardless-of (N1) Whatever it may be
 
-6 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+How to say that something changes nothing: 天気によらず毎日走る, I run every day, whatever the weather. The ones with のいかん are for rules and official letters.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1814,9 +1814,9 @@ The double-negative conditions: what cannot happen until something else does, an
 | `n1-186` | ～だろうとなかろうと | N1 | regardless-of (register) | だろうとなかろうと has only two sides: it is, or it is not. はどうであれ means 'whatever it is', with many possible answers. |
 | `n1-210` | どんなに～うが | N1 | regardless-of (constraint) | どんなに～うが is about how much. はどうであれ is about what kind: 理由はどうであれ, whatever the reason. |
 
-### n1-fam-totality (N1) N1: Totality (Entirely / Full Of / Covered In)
+### n1-fam-totality (N1) Nothing but this, nothing beats this
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+ずくめ means “nothing but”: 黒ずくめの人, a person dressed all in black. に限る means that it is the best: 夏はビールに限る, in summer, nothing beats beer.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1827,9 +1827,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **ずくめ / に限る** (family `totality`, 1 case): Noun ずくめ / Noun に限る
 
-### n1-fam-whether-or-not (N1) N1: Whether Or Not (To Do X)
+### n1-fam-whether-or-not (N1) Should I or not, and whether I do or not
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+か and が change everything here. 行こうか行くまいか, should I go or not? 笑おうが笑うまいが、私はやる, laugh or don't, I will do it.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1840,9 +1840,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **ようかまいか / ようがまいが** (family `whether-or-not`, 1 case): Verb ようか Verbるまいか / Verb ようが Verb るまいが
 
-### n1-fam-widely-believed (N1) Widely Believed (Is Considered)
+### n1-fam-widely-believed (N1) People say, and people expect
 
-2 ways to say this at N1. They look alike, so read how each one differs before you practise.
+Both are for the news and for reports. とされる is what people hold to be true: お茶は体にいいとされる, tea is said to be good for you. とみられる is a guess about what will happen or what happened.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1853,9 +1853,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **とされる / とみられる** (family `widely-believed`, 1 case): ～とされる / ～とみられる
 
-### n1-fam-without-x (N1) N1: Without X (Cannot Do Without)
+### n1-fam-without-x (N1) Not without this
 
-2 ways to say this at N1. You will meet others at other levels, and you can see them all together on the family page.
+How to say that you need something: 眼鏡なしでは読めない, I can't read without my glasses. なくして is for big ideas: 信頼なくして友情はない, without trust, there is no friendship.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1866,9 +1866,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 - **なくして〜はない / なしでは〜ない** (family `without-x`, 1 case): Noun なくして～はない / Noun なしでは～ない
 
-### n1-t-whether-and-alternatives (N1) Whether one or the other
+### n1-t-whether-and-alternatives (N1) Is it A, or is it B?
 
-The paired literary patterns for listing alternatives, and for admitting you cannot tell which of them applies.
+How to name two things when you can't tell, or when it does not matter: 泣こうが笑おうが、明日は試験だ, cry or laugh, the exam is tomorrow. 明るいというかうるさいというか, cheerful, or maybe noisy.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1880,7 +1880,7 @@ The paired literary patterns for listing alternatives, and for admitting you can
 
 ### n1-t-parallel-and-combined (N1) Two things at once, two things alike
 
-Doing one thing alongside another, roles held together, and the matched pairs that say two facts are of a piece.
+How to do one thing beside another: 仕事と観光を兼ねて, for both work and sightseeing. And how to say that two people are just as bad: 親が親なら、子も子だ, the child is as bad as the parent.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1896,7 +1896,7 @@ Doing one thing alongside another, roles held together, and the matched pairs th
 
 ### n1-t-only-and-unique (N1) Only this, and nothing else
 
-ならでは for what only one thing can offer, をおいて他に for the one remaining candidate, and the patterns that dismiss the alternatives.
+How to say that there is only one: 北海道ならではの味, a taste you only find in Hokkaido. 頼める人は彼をおいて他にいない, there is no one but him I can ask.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1907,9 +1907,9 @@ Doing one thing alongside another, roles held together, and the matched pairs th
 | `n1-235` | ～もなんでもない | N1 |  |  |
 | `n1-234` | ～までだ | N1 |  |  |
 
-### n1-t-scale-and-extent (N1) Scale, quantity and extent
+### n1-t-scale-and-extent (N1) How much, how far, how long
 
-How to say that a number is large (からある) or small (というところだ), and how to say “the whole of”.
+How to say how big or how many: 三十キロからある荷物, a bag that weighs as much as thirty kilos. 完成まであと二日というところだ, it will take about two more days to finish.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1923,9 +1923,9 @@ How to say that a number is large (からある) or small (というところだ
 | `n1-043` | Noun とは比べものにならない | N1 | comparison (constraint) | より only says 'more than'. とは比べものにならない says that the gap is huge. |
 | `n1-232` | ～ぶり | N1 |  |  |
 
-### n1-t-standpoint-literary (N1) From whose standpoint, on what grounds
+### n1-t-standpoint-literary (N1) If you ask me, and based on that
 
-The literary からの/から言わせれば forms for whose view a statement is, and the phrases that name the basis it rests on.
+How to say whose opinion it is: 私から言わせれば、高すぎる, if you ask me, it is too expensive. And what you start from: 意見を踏まえて直す, fix it with the comments in mind.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1944,9 +1944,9 @@ The literary からの/から言わせれば forms for whose view a statement is
 
 - **としたら / ものとして** (family `assuming`, 1 case): ～としたら / ～ものとして
 
-### n1-t-emphatic-though (N1) Granted that, but
+### n1-t-emphatic-though (N1) This, yes, but not that
 
-こそ paired with a contrast: conceding one point emphatically in order to deny another.
+こそ makes one side strong, to compare it with the other: 見た目こそ悪いが、味はいい, it looks bad, yes, but it tastes good. You will mostly read these.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1956,9 +1956,9 @@ The literary からの/から言わせれば forms for whose view a statement is
 | `n1-115` | Verb こそすれ | N1 | koso (constraint) | A verb loses its ます first: 増えこそすれ, it may grow. A noun comes right before it: 感謝こそすれ, I am thankful, if anything. |
 | `n1-059` | Noun にして初めて | N1 | sequence-after (constraint) | てから only says what comes first. にして初めて says that it took this person, or this age, for it to happen. |
 
-### n1-t-likeness-and-pretence (N1) As if, seeming like, putting it on
+### n1-t-likeness-and-pretence (N1) As if, and acting like
 
-How to say that something is like something else, and that someone acts as if they were something they are not.
+How to say that something is like something else: 風のごとく走る, run like the wind. Or that someone acts as if it were: いい人ぶる, act like a nice person.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1971,9 +1971,9 @@ How to say that something is like something else, and that someone acts as if th
 | `n1-212` | ～と言わんばかりの Noun | N1 | pretending (constraint) | と言わんばかりの goes before a noun, like 顔, a face. と言わんばかりに goes with an action, like 見る, to look. |
 | `n1-238` | ～んばかりに | N1 | pretending (constraint) | んばかりに is 'as if about to do': 倒れんばかりに, as if about to fall. と言わんばかりに is 'as if to say'. |
 
-### n1-t-its-not-as-if (N1) It's not as if, it won't do
+### n1-t-its-not-as-if (N1) It's not as if, and that won't be enough
 
-あるまいし for dismissing a premise, ではすまない for what cannot be left at that, and the forms for a duty that will not go away.
+ではあるまいし means “it's not as if”: 神様ではあるまいし, I'm not a god. ではすまない says that this will not settle it: 冗談ではすまない, you can't just call it a joke.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -1983,9 +1983,9 @@ How to say that something is like something else, and that someone acts as if th
 | `n1-033` | Noun でなくてなんだろう | N1 | rhetorical (constraint) | ではないか says 'isn't it?' and is common in speeches. でなくてなんだろう is stronger and full of feeling. |
 | `n1-146` | Verb やしない | N1 | unlikely-impossible (constraint) | っこない says that there is no chance: できっこない, no way you can. やしない says that it just does not happen, and it often sounds annoyed. |
 
-### n1-t-status-and-conduct (N1) Befitting the position, or not
+### n1-t-status-and-conduct (N1) What we expect from a doctor, a parent, a king
 
-たる for the standing something holds, ともあろう and にあるまじき for conduct that falls short of it.
+How to say that someone does, or does not do, what their role asks: 医者ともあろう人がうそをつくなんて, a doctor, of all people, telling a lie. 親にあるまじき行為, an act no parent should ever do.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2002,9 +2002,9 @@ How to say that something is like something else, and that someone acts as if th
 
 - **に対して / にひきかえ** (family `contrast-toward`, 1 case): ～に対して / Noun にひきかえ Noun は
 
-### n1-t-turning-points (N1) Turning points and starting points
+### n1-t-turning-points (N1) The moment everything changed
 
-The moment a situation changed: を境に for the pivot, を皮切りに for the first of a series, を経て for the process passed through.
+How to say what came before and after a change: 結婚を境にして、彼は変わった, after getting married, he was a different person. 三年の練習を経て, after three years of practice.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2019,9 +2019,9 @@ The moment a situation changed: を境に for the pivot, を皮切りに for the
 
 - **により / にわたって / を通じて** (family `through`, 2 cases): ～により / ～にわたって / ～を通じて / Noun を経て
 
-### n1-t-forced-and-unavoidable (N1) Forced into it, and the state it left
+### n1-t-forced-and-unavoidable (N1) No choice, and as bad as it gets
 
-How to say that you had no choice (を余儀なくされる), that things ended badly (始末だ), and that something is extreme.
+を余儀なくされる means that events force you: 延期を余儀なくされる, to be forced to put it off. The others say that something is extreme: 寂しい限りだ, I feel so lonely.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2033,9 +2033,9 @@ How to say that you had no choice (を余儀なくされる), that things ended 
 | `n1-242` | ～極まる | N1 | extremity (constraint) | It means the same as 極まりない, which is more common. The ない there does not mean 'not': 失礼極まる and 失礼極まりない are both 'very rude'. |
 | `n1-195` | ～といったらない | N1 | extremity (constraint) | でしょうがない is about your own feeling. といったらない can be about anything. といったらありはしない is mostly for bad things. |
 
-### n1-t-despite-and-regardless (N1) Unfazed by it, aside from it
+### n1-t-despite-and-regardless (N1) Not stopped by it, leaving it aside
 
-をものともせずに for pressing on regardless, をよそに for ignoring it, はさておき for setting it aside.
+How to say that something does not stop you: 雨をものともせずに走る, run on, not stopped by the rain. Or that you leave it for later: 冗談はさておき、始めよう, joking aside, let's start.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2047,9 +2047,9 @@ How to say that you had no choice (を余儀なくされる), that things ended 
 | `n1-072` | Noun ぬいた Noun | N1 |  |  |
 | `n1-197` | ～ところを | N1 |  |  |
 
-### n1-t-endless-and-repeated (N1) No end to it
+### n1-t-endless-and-repeated (N1) It never ends
 
-The きりがない patterns for something that cannot be exhausted, and ては/そばから for a cycle that keeps restarting.
+きりがない means “there is no end”: 文句を言ったらきりがない, once you start complaining, there is no end. ては is for doing things over and over: 書いては消す, write, then erase, again and again.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2063,7 +2063,7 @@ The きりがない patterns for something that cannot be exhausted, and ては/
 
 ### n1-t-without-and-unintended (N1) Without doing, without meaning to
 
-The literary 'without' forms, ずじまい for a chance missed, and ともなく for something done without intending it.
+Many ways to say “without”: 聞かずとも分かる, I know without asking. ともなく is for what you do without thinking about it: 見るともなく見ていた, I was looking without really watching.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2080,9 +2080,9 @@ The literary 'without' forms, ずじまい for a chance missed, and ともなく
 | `n1-214` | ～ながらの Noun | N1 | simultaneous (constraint) | ながら links two actions: 歩きながら話す, talk while walking. ながらの goes before a noun: 歩きながらの会話, a talk while walking. |
 | `n1-159` | Verbる ことのないように | N1 | purpose (constraint) | ように is for any aim. ことのないように is only for keeping something bad from happening, and it sounds formal. |
 
-### n1-t-not-impossible (N1) Not impossible, not unheard of
+### n1-t-not-impossible (N1) Maybe, maybe not, and do not
 
-The hedged double negatives that concede a possibility without endorsing it, and べからず for a flat prohibition.
+A weak “yes” in Japanese often says “not” twice: 食べられなくはない, I can eat it, more or less. べからず is the opposite, a hard “no” on old signs: 触るべからず, do not touch.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2097,9 +2097,9 @@ The hedged double negatives that concede a possibility without endorsing it, and
 | `n1-157` | Verbる くらいなら | N1 | comparison (constraint) | より compares calmly: 肉より魚が好き, I like fish more than meat. くらいなら says that you really don't want the first choice. |
 | `n1-218` | ～なら～なりに | N1 |  |  |
 
-### n1-t-worth-and-endurance (N1) Worth it, or unbearable
+### n1-t-worth-and-endurance (N1) Good enough, or too hard to bear
 
-に堪える and に堪えない for what does or does not repay the attention, 足る and 足りない for what measures up.
+に堪える is “good enough to”: 読むに堪える本, a book that is good enough to read. に堪えない is too bad to see or hear. に耐える sounds the same, and is for pain: 痛みに耐える, stand the pain.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2112,9 +2112,9 @@ The hedged double negatives that concede a possibility without endorsing it, and
 | `n1-225` | ～に難くない | N1 | ease (constraint) | やすい works with most verbs: 読みやすい, easy to read. に難くない is only for imagining or understanding, in formal writing. |
 | `n1-176` | Verbる 嫌いがある | N1 | tendency (constraint) | がち is everyday: 遅れがち, often late. 嫌いがある is formal, and it judges a bad side of someone or something. |
 
-### n1-t-reaching-the-point (N1) When it comes to that
+### n1-t-reaching-the-point (N1) If it comes to that
 
-The となると/となれば family for a situation reaching a threshold, and the conditionals that follow from it.
+Many kinds of “if”: 買うとなったら、いいものがほしい, if I am really going to buy one, I want a good one. 言えば手伝ったものを, if you had told me, I would have helped.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2127,9 +2127,9 @@ The となると/となれば family for a situation reaching a threshold, and t
 | `n1-113` | Verbる / Noun(である) + 限り(は) | N1 | as-long-as (constraint) | 以上 is 'now that': 約束した以上, now that you promised. 限り is 'for as long as', so it can end one day. |
 | `n1-227` | ～ば～ものを | N1 | wish (register) | ば～のに is the everyday way to say it. ば～ものを sounds older, and blames someone a little more. ばよかった is regret about what you did. |
 
-### n1-t-depends-on (N1) Depending on how it turns out
+### n1-t-depends-on (N1) It all depends
 
-The のいかん set: one noun, three grammatical slots, all saying the outcome hangs on this.
+いかん means “how it is”. After it come three endings: 成功は努力のいかんだ, success all depends on effort. 点数のいかんでは, depending on the score. You will mostly read these.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2137,9 +2137,9 @@ The のいかん set: one noun, three grammatical slots, all saying the outcome 
 | `n1-076` | Noun のいかんでは | N1 | depending-on (constraint) | のいかんでは picks one case that could happen. のいかんによっては means the same. のいかんで, without は, covers every case. |
 | `n1-078` | Noun のいかんによっては | N1 | depending-on (constraint) | It means the same as のいかんでは, and is just as formal. In everyday Japanese, によっては is enough: 日によっては, on some days. |
 
-### n1-t-naming-and-going-through-with-it (N1) Naming a thing, and seeing it through
+### n1-t-naming-and-going-through-with-it (N1) Life is hard, and going to the very end
 
-The という forms that name or generalise, ぬく for carrying something through to the end, and the phrases for what you did it in spite of.
+Five patterns that do not belong together, so take them one at a time: 人生というものは難しい, life is a hard thing. 最後まで戦いぬく, fight to the very end.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
