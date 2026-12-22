@@ -108,7 +108,7 @@ The page a learner reads before the first question on a point. The order was set
 5. **In a sentence**: two or three short examples, the point highlighted. This is the part that shows how the form is used, so no lesson goes without it.
 6. **Grammar points with the same meaning**, a section of its own under a line, with its own heading and no box: the points in `family.sameMeaning`, the current one in dark bold text and the others in grey. When they differ in how formal they sound, each says so. When none means the same, the section is "How it differs from similar points", with the `usageNote`.
 
-A related point is not always one with the same meaning: ないでください is in the family of てください, and asks for the opposite. Only `sameMeaning` goes under that heading.
+A related point is not always one with the same meaning: ないでください is in the family of てください, and asks for the opposite. Only `sameMeaning` goes under that heading. Its groups are written by hand in `same-meaning.json`, because nothing else in the data says it: かもしれない (might) and んだって (I heard) are in one family, both marked as differing by how formal they are.
 
 ### Plain words
 
@@ -319,6 +319,7 @@ Reading all of the N5-N3 ones for that showed that many taught something nobody 
 | `data/raw/grammar/duplicates.json` | yes | Which points are dropped as duplicates (retired, aliased to a canonical) |
 | `data/raw/grammar/lessons.json` | yes | The lesson of every conjugation point: name, meaning, steps, sentences (D7) |
 | `data/raw/grammar/inflection-points.json` | yes | Which conjugation points are authored: level, pattern, what each derives |
+| `data/raw/grammar/same-meaning.json` | yes | Which points mean the same, so a lesson lists them together |
 | `data/raw/grammar/authored-points.json` | yes | Authored constructions the snapshot lacks (たら, なら, D8) |
 | `data/raw/grammar/overrides.json` | yes | Corrections to upstream points: formation, explanations, title, examples |
 | `data/raw/grammar/building-blocks.json` | yes | What each point is built on: its base form, its parts (D6) |

@@ -53,6 +53,7 @@ export const OVERRIDES_PATH = './data/raw/grammar/overrides.json';
 const CONTRASTS_PATH = './data/raw/grammar/contrasts.json';
 export const LESSONS_PATH = './data/raw/grammar/lessons.json';
 export const AUTHORED_POINTS_PATH = './data/raw/grammar/authored-points.json';
+export const SAME_MEANING_PATH = './data/raw/grammar/same-meaning.json';
 export const INFLECTION_POINTS_PATH = './data/raw/grammar/inflection-points.json';
 export const BUILDING_BLOCKS_PATH = './data/raw/grammar/building-blocks.json';
 
@@ -1052,6 +1053,26 @@ export function inflectedWordIn(
 }
 
 /**
+ * Each point's group in same-meaning.json, itself included. `familyIdOf` gives a canonical point's
+ * family, and undefined for an id that is not one: a group must sit in one family, where a lesson
+ * compares its points.
+ */
+export function sameMeaningGroupsOf(groups: { means: string; points: string[] }[], familyIdOf: (id: string) => string | undefined): Map<string, string[]> {
+    const groupOf = new Map<string, string[]>();
+    for (const { means, points } of groups) {
+        const families = new Set(points.map(familyIdOf));
+        if (points.length < 2 || families.size !== 1 || families.has(undefined)) {
+            throw new Error(`same-meaning.json: "${means}" must name two or more canonical points of one family: ${points.map(id => `${id} (${familyIdOf(id) ?? 'none'})`).join(', ')}`);
+        }
+        for (const id of points) {
+            if (groupOf.has(id)) throw new Error(`same-meaning.json: "${id}" is in two groups.`);
+            groupOf.set(id, points);
+        }
+    }
+    return groupOf;
+}
+
+/**
  * The blank of a sentence a lesson gives its own point (lessons.json): the words of its `target`,
  * and, when it names the word's dictionary form, the host a quiz asks to conjugate. `target` must
  * then be exactly the form taught, or the quiz would ask for one form and expect another.
@@ -1304,14 +1325,17 @@ async function main() {
         }
     }
 
+    const familyIds = new Map([...familyMembers].flatMap(([familyId, { ids }]) => ids.map((id): [string, string] => [id, familyId])));
+    const sameMeaningGroups = sameMeaningGroupsOf(
+        readAuthoredJson<{ groups: { means: string; points: string[] }[] }>(SAME_MEANING_PATH).groups, id => familyIds.get(id));
+
     /** A point's family as compiled (its id, its siblings, its axis), for upstream and authored points alike. */
     const familyOf = (id: string): GrammarPoint['family'] => {
         const formality = formalityMap[id];
         if (!formality?.family) return undefined;
         const familyEntry = familyMembers.get(formality.family.id);
         if (!familyEntry) throw new Error(`formality.json: "${id}" declares family "${formality.family.id}", which has no members.`);
-        const interchangeable = (memberId: string): boolean => ['register', 'variant'].includes(formalityMap[memberId]?.axis ?? '');
-        const sameMeaning = interchangeable(id) ? familyEntry.ids.filter(memberId => memberId !== id && interchangeable(memberId)) : [];
+        const sameMeaning = (sameMeaningGroups.get(id) ?? []).filter(memberId => memberId !== id);
         return {
             id: formality.family.id,
             relatedPoints: familyEntry.ids.filter(memberId => memberId !== id),
