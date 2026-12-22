@@ -36,13 +36,13 @@ POINT ──── belongs to exactly one ────► CHAPTER   (when you me
 
 ## Point
 
-One grammar item: a title, explanations, a formation template, and 3 to 5 example sentences. 766 of them: 739 from the vendored upstream snapshot, after 89 upstream entries that repeat another point (the same pattern ingested at two levels, or one suffix ingested once per inflection, like ぶる / ぶった / ぶって) are retired as duplicates and aliased onto their canonical rather than kept as cards, plus 27 authored inflection points that teach conjugation (see "Inflection points and conjugation" below).
+One grammar item: a title, explanations, a formation template, and 2 to 5 example sentences. 768 of them: 739 from the vendored upstream snapshot, after 89 upstream entries that repeat another point (the same pattern ingested at two levels, or one suffix ingested once per inflection, like ぶる / ぶった / ぶって) are retired as duplicates and aliased onto their canonical rather than kept as cards, plus 27 authored inflection points that teach conjugation (see "Inflection points and conjugation" below) and 2 authored constructions the snapshot lacks (たら and なら, D8).
 
 Some points are **realization variants** of another point: the same construction with one slot filled differently, which upstream listed separately. The contraction では → じゃ gives じゃ on its own, and それじゃ once the anaphoric それ is fronted, so それでは / それじゃ / じゃ are not three things to learn but one thing written three ways. それじゃ and じゃ are both marked `variantOf: "n5-006"` (それでは). It is not a one-off: 25 points across 20 canonicals are variants, spanning contractions (じゃ, なくちゃ, んです, ありゃしない), plain/polite pairs (だから → ですから, になる → になります), particle alternations (どこにも / どこへも / どこも), and rendaku softenings (くらい → ぐらい).
 
 Note what that field does and does not claim. A variant may not point at another variant, because the build rejects chains, so every realization is recorded against the group's canonical regardless of how it is actually derived. じゃ is filed under それでは, but it does not come *from* それでは: the contraction is では → じゃ, and それ is a separate prefix. `variantOf` says "same card as", not "descends from".
 
-A variant is never introduced on its own and never gets its own SRS card; it rotates inside the canonical's card instead. 25 points are variants, so 741 are actually introduced.
+A variant is never introduced on its own and never gets its own SRS card; it rotates inside the canonical's card instead. 25 points are variants, so 743 are actually introduced.
 
 This matters for confusion: if you find yourself mixing up two forms and it turns out one is `variantOf` the other, **you were never supposed to tell them apart**.
 
@@ -69,7 +69,7 @@ There are two sources of inflection points:
 
    The negative て-form (なくて / くなくて / じゃなくて) is the counterpart of the て-form: because the negative ない conjugates like an い-adjective, its て-form is なくて (parallel to 高い → 高くて). Deliberately distinct from ないで ("without doing"), which the snapshot already teaches as its own construction.
 
-   Their ids use the per-level `9xx` range (`n5-901`, `n4-901`, …) so they cannot collide with the upstream snapshot, and they carry no example sentences: the drill is generated, so there is nothing to author or tokenize. The form each one drills is mapped in `build-conjugations.ts`; a few forms the snapshot already teaches as constructions (たら via `n4-087`, ましょう via `n5-054`) are deliberately NOT duplicated here.
+   Their ids use the per-level `9xx` range (`n5-901`, `n4-901`, …) so they cannot collide with the upstream snapshot, and what a learner reads, two sentences or more included, is their lesson in `lessons.json` (see "What a lesson looks like"). The drill is generated. The form each one drills is mapped in `build-conjugations.ts`; a few forms the snapshot already teaches as constructions (たら, `n4-907`, whose たら is a fixed word a quiz can blank, and ましょう, `n5-054`) are deliberately NOT duplicated here.
 
 An inflection point is only *teachable* once `conjugations.json` actually carries drill items for it, so the app filters out any that have none rather than serving an ungradable card.
 
@@ -77,7 +77,7 @@ An inflection point is also asked **inside a sentence**. Its mined pool (`compil
 
 ### Formations are checked against the conjugator
 
-The drill's answers come from the conjugator, but the formation a learner reads beside it is text, and upstream text was wrong in ways no reader of the JSON would catch: the causative's "Group 1 Verbs: change the last hiragana to ～せる" gives 書せる, never 書かせる. So every inflection point's formation is checked against the same conjugator (`src/utils/formationCheck.ts`, run over the raw sources by `scripts/inflection-formations.test.ts`):
+The drill's answers come from the conjugator, but the formation a learner reads beside it is text, and upstream text was wrong in ways no reader of the JSON would catch: the causative's "Group 1 Verbs: change the last hiragana to ～せる" gives 書せる, never 書かせる. So a lesson's steps name dictionary forms only, and the build computes what each becomes with that conjugator (`src/utils/lessonSteps.ts`), then writes the point's `formation` from the steps. The result is checked too (`src/utils/formationCheck.ts`, run over the raw sources by `scripts/inflection-formations.test.ts`):
 
 - **Every worked example agrees.** Each `X → Y` in the formation must start from a dictionary form, and `Y` must be the point's form of `X` as the conjugator makes it (an accepted alternative counts, as the short causative-passive 待たされる does), or a stem of it, the start of that form (書く → 書き, the stem ます attaches to).
 - **Every class is shown.** A verb form shows at least one godan, one ichidan and one irregular verb, an adjective form one adjective of its class. A rule stated only in prose is always backed by an example the check reads.
@@ -96,6 +96,31 @@ Most grammar attaches to a conjugated word, so a point is only learnable once it
 Every conjugation point has an entry, and the build refuses a teaching order that introduces a point before anything it names. A test reads every example whose host is a verb or an い-adjective and checks that the host is written in one of the point's bases, so a base named by mistake shows up as a sentence that does not use it.
 
 The conjugation drills lean on the same idea from the other side: 帰る, 入る, 走る, 知る and 切る look ichidan and are godan, so every drill that asks godan verbs carries at least two of them (`looksIchidan`).
+
+## What a lesson looks like
+
+The page a learner reads before the first question on a point. The order was settled with the maintainer on 2026-12-22, on a mock-up of the potential form, and every point follows it:
+
+1. **The chapter, on its first point only.** At the very top, above a line: its title, then its `summary`, one or two sentences with an example for each thing the chapter teaches. Never in the middle of the lesson.
+2. **The name of the form** (`name`, "Potential form") as the title, and the pattern (Verb える／られる) smaller, under it. A point with no name has its pattern as the title.
+3. **The meaning** (`shortExplanation`): one short sentence on what it lets you say. It never shows a form the lesson has not explained yet, unless the example is translated right there.
+4. **How to form it** (`steps`): one step per kind of word, each with its rule and its words, the changed ending underlined (書く → 書ける). Then `stepNote`, the question a learner asks next ("Why not 書けられる?"). A construction shows what it starts from (`builtOn`) and its `formation`.
+5. **In a sentence**: two or three short examples, the point highlighted. This is the part that shows how the form is used, so no lesson goes without it.
+6. **Grammar points with the same meaning**, a section of its own under a line, with its own heading and no box: the points in `family.sameMeaning`, the current one in dark bold text and the others in grey. When they differ in how formal they sound, each says so. When none means the same, the section is "How it differs from similar points", with the `usageNote`.
+
+A related point is not always one with the same meaning: ないでください is in the family of てください, and asks for the opposite. Only `sameMeaning` goes under that heading.
+
+### Plain words
+
+A lesson explains something new, so it never explains it with another new thing. Write as if to someone who has never studied grammar:
+
+- **Say what it does, not what it is called.** "だ means 'is'" teaches. "The plain copula" does not.
+- **When it is hard to explain, show it.** One example with its translation is worth more than a definition: 早い, early, becomes 早く起きる, get up early.
+- **Compare with English when it helps**: 'quick' becomes 'quickly' by adding '-ly', and 早い becomes 早く.
+- **Short sentences, one idea each.** Start with what the learner can already say, then what is new.
+- **The names of the forms stay** (て-form, potential form, passive form), because textbooks and teachers use them. The lesson gives the name, then the meaning. Godan and ichidan stay for the same reason, always with example verbs beside them.
+
+The words to avoid, and what to write instead, are listed in `src/utils/plainWords.ts`. `scripts/plain-words.test.ts` refuses them in every text Gokan wrote for a learner, and in every N5-N3 explanation (D7).
 
 ## Chapter
 
@@ -124,7 +149,7 @@ The rule: **absorb a pure register ladder of 6 members or fewer, level-gate ever
 - *6 or fewer* because concession absorbed would be 11 forms in one chapter, which is not a chapter, it is a wall.
 - The count is over the **whole family**, not just its register members. Splitting a mixed family into an absorbed half and a level-gated half fragments it worse than either rule on its own.
 
-Currently 5 families are absorbed and 65 level-gated. A level-gated family puts the level in its chapter titles (`"N2: Concession (Even Though / Although / Despite)"`) so three chapters do not share one name.
+Currently 5 families are absorbed and 65 level-gated. A level-gated family puts the level in its chapter titles (`"N2: Even Though (Although / Despite)"`) so three chapters do not share one name.
 
 ### A theme keeps the points it lists
 
@@ -134,7 +159,7 @@ It used to be the other way round, and that was right while families covered a c
 
 ## Family
 
-The near-synonym group: points a learner asking "how do I say X?" would be shown together. 123 families covering 665 points, hand-assigned in `data/raw/grammar/formality.json`. Of the 76 points with no family, 40 are conjugation drills and the rest are one-off constructions with no sibling a learner would confuse them with.
+The near-synonym group: points a learner asking "how do I say X?" would be shown together. 123 families covering 668 points, hand-assigned in `data/raw/grammar/formality.json`. Of the 75 points with no family, 38 are conjugation drills and the rest are one-off constructions with no sibling a learner would confuse them with.
 
 Each member carries an **axis**, saying what it adds over its siblings:
 
@@ -206,7 +231,9 @@ Those get an **interchangeable note**, not a lesson, and authoring a lesson that
 - **Confusion sets that cross families cannot be expressed.** A lesson lives inside one family. If a learner mixes up それでは (sequence-then) with しかし (contradiction), no lesson can pair them, because they are in different families. This is a real limitation of the model, not an authoring backlog.
 - **`axis` is heuristic-seeded and only partly hand-reviewed.** It was seeded from the wording of each point's usage note, which over-assigns `register` to anything whose note happens to mention only formality. The absorb rule is capped at 3 JLPT levels of distance as a guardrail, and points held back by that cap are printed at build time as hand-correction candidates.
 - **Lessons cover the worst confusions, not every family.** Since the family-coverage pass nearly every confusable point has a family and a usage note (which is what the quiz card shows), but only 68 of the 123 families have an authored lesson. A family with no lesson still gets its related points and differentiator on the detail page.
-- **The 76 unfamilied points are unfamilied on purpose**: 40 conjugation drills, and one-off constructions (を, ずつ, すぎる, …) with no sibling to confuse them with. A new upstream point with a real sibling should get a family in the same change that adds it.
+- **The upstream N2 and N1 explanations are not in plain words yet.** The check covers the text Gokan wrote at every level and all of N5-N3. The rest is the imported text, to be rewritten level by level, then added to the check.
+- **A construction's `formation` is still a template** ("Verb-ますstem + にくい"), because the pattern matcher and the sentence miner read it. Its explanation says the same in plain words ("take the ます-form and change ます to にくい").
+- **The 75 unfamilied points are unfamilied on purpose**: 38 conjugation drills, and one-off constructions (を, ずつ, すぎる, …) with no sibling to confuse them with. A new upstream point with a real sibling should get a family in the same change that adds it.
 
 ## Decisions
 
@@ -218,7 +245,9 @@ The one point teaching the potential form was the upstream `n1-178` (～が Verb
 
 So the potential is now `n4-906`, authored like the other conjugation points (formation, explanations, drilled by the conjugator over godan verbs only, since an ichidan potential is the same string as its passive), first in `n4-c02`, in the `ability` family beside ことができる. `n1-178` is retired onto it in `duplicates.json`, so a learner's progress on it carries over through `aliases.json`.
 
-Rejected: keeping `n1-178` and correcting its level through an override. Its title, formation, explanations and usage note would all have needed replacing, leaving nothing upstream to keep, and its examples are no better than the mined sentences every inflection point already gets.
+Rejected: keeping `n1-178` and correcting its level through an override. Its title, formation, explanations and usage note would all have needed replacing, leaving nothing upstream to keep, and it had two examples.
+
+Corrected 2026-12-22: this entry said that the mined sentences every inflection point gets would do for examples. The potential gets none (`build-grammar-sentences.ts` leaves it out, because the tokenizer reads 話せる as a verb of its own), so it shipped with no sentence at all. Its lesson now has four, and the build refuses an authored conjugation point with fewer than two.
 
 ### D2. Inflection formations show a worked example for every class, checked against the conjugator (2026-12-21)
 
@@ -256,6 +285,22 @@ The first build against the chapters as they were found four points introduced b
 - `n4-051` ないことにする and `n4-052` ないことになる follow ることにする and ることになる, in one chapter `n4-c16`.
 - `n4-c11` "Quoting and embedding" (と思う) now comes before `n4-c09` "Intention and purpose" (ようと思う).
 
+### D7. Lessons are written in plain words, and a check refuses the others (2026-12-22)
+
+The maintainer never understood what a "copula" is from the lessons, and expected most learners not to either: "The plain copula." reads as noise. The rule is in "Plain words" above. Every conjugation lesson and every N5 and N4 chapter introduction was rewritten to it, with the N3 themes, and so was every N5-N3 explanation, usage note, family name and contrast case that used one of the words now refused.
+
+The conjugation lessons moved to one file, `lessons.json`, with their steps as data. Before, a rule was a paragraph of up to 346 characters covering three kinds of verbs at once. The formation text is now written from the steps, so `overrides.json` can no longer hold a conjugation point's text.
+
+- **The sentences of the 27 authored conjugation points are Gokan's own**, short and with everyday words. Sentences from the corpus were tried first. Too many had a loose translation ("A Mr Smith came to see you" for スミスさんが来ました) or a word harder than the form.
+- **Kept: godan and ichidan.** "う-verbs and る-verbs" looks simpler, and is wrong for the verbs that matter most here (帰る ends in る and is godan).
+
+### D8. たら, なら, させてください and ことだ (2026-12-22)
+
+- **たら (`n4-907`) and なら (`n4-908`) are new points**, in `authored-points.json`. The snapshot teaches only what is built on them (たらいい, もしも～なら). Genki II (3rd edition) teaches なら in lesson 13 and たら in lesson 17. They follow ば in `n4-c19`, and たらいい, たらどうですか and たらいかがですか are now built on たら.
+- **The upstream `n3-027` (させてください) is folded into `n4-080`, not `n5-049`.** As a contrast inside てください, it put three causative sentences (帰らせてください) in an N5 lesson, an entire level before the causative. `n4-080` teaches exactly that pattern.
+- **ことだ (`n3-016`) follows the dictionary form or the ない-form.** Upstream said the ます-stem, and none of its examples does that.
+- **ことができる (`n5-059`) is marked formal**, as the potential's own note says. Both were neutral.
+
 ## Where each thing is authored
 
 | File | Hand-written? | What it holds |
@@ -266,11 +311,15 @@ The first build against the chapters as they were found four points introduced b
 | `data/raw/grammar/contrasts.json` | yes | Lessons and cases |
 | `data/raw/grammar/variants.json` | yes | Which points are realizations of another |
 | `data/raw/grammar/duplicates.json` | yes | Which points are dropped as duplicates (retired, aliased to a canonical) |
-| `data/raw/grammar/inflection-points.json` | yes | Authored conjugation points (base paradigm, mood, conditionals, the potential) |
+| `data/raw/grammar/lessons.json` | yes | The lesson of every conjugation point: name, meaning, steps, sentences (D7) |
+| `data/raw/grammar/inflection-points.json` | yes | Which conjugation points are authored: level, pattern, what each derives |
+| `data/raw/grammar/authored-points.json` | yes | Authored constructions the snapshot lacks (たら, なら, D8) |
 | `data/raw/grammar/overrides.json` | yes | Corrections to upstream points: formation, explanations, title, examples |
 | `data/raw/grammar/building-blocks.json` | yes | What each point is built on: its base form, its parts (D6) |
 | `src/utils/buildingBlocks.ts` | code | Checks the building blocks: ids, the teaching order, the examples' hosts |
 | `src/utils/conjugator.ts` | code | The conjugation engine: dictionary form + class -> any form |
+| `src/utils/lessonSteps.ts` | code | Computes what each word of a step becomes, and writes the formation from the steps |
+| `src/utils/plainWords.ts` | code | The words a lesson never uses, and what to write instead |
 | `src/utils/formationCheck.ts` | code | Checks every inflection formation's worked examples against the conjugator |
 | `compiled/grammar/index/teaching-order.json` | generated | The chapters and the flat order |
 | `compiled/grammar/conjugations.json` | generated | Drill items per inflection point, computed by the conjugator |

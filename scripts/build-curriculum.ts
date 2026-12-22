@@ -162,23 +162,23 @@ interface GeneratedChapterTemplates {
     further(level: string, part: number, total: number): ChapterWords;
 }
 
-const GENERATED_CHAPTERS: Record<LanguageTag, GeneratedChapterTemplates> = {
+export const GENERATED_CHAPTERS: Record<LanguageTag, GeneratedChapterTemplates> = {
     en: {
         ladder: family => ({
             title: family,
-            summary: `The whole ${family.replace(/\s*\(.*\)$/, '').toLowerCase()} ladder in one place, easiest register first. These differ only by formality, so they are taught together rather than one level at a time: once you know the first, each of the rest is a one-line register fact.`,
+            summary: `Several ways to say the same thing, from the most casual to the most formal. Learn the first one well. For each of the others, you only need to know how formal it sounds.`,
         }),
         levelGated: (level, family, members) => ({
             title: `${level}: ${family}`,
-            summary: `The ${level} members of this family. The rest of it is taught at other levels - these ${members} are the ones worth telling apart from each other now, and the family page carries the full set.`,
+            summary: `${members === 1 ? 'One way' : `${members} ways`} to say this at ${level}. You will meet others at other levels, and you can see them all together on the family page.`,
         }),
         family: (level, family, members) => ({
             title: family,
-            summary: `${members} ways to express this at ${level}. What separates them is in each point's usage note - read that before drilling them, or they blur together.`,
+            summary: `${members === 1 ? 'One way' : `${members} ways`} to say this at ${level}. They look alike, so read how each one differs before you practise.`,
         }),
         further: (level, part, total) => ({
             title: `Further ${level} patterns (${part} of ${total})`,
-            summary: `Independent ${level} patterns with no close synonym in the set. Not sequenced against each other - order here carries no pedagogical claim.`,
+            summary: `More ${level} patterns, each with its own meaning. You can learn them in any order.`,
         }),
     },
 };

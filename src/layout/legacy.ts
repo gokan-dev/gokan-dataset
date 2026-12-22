@@ -4,7 +4,7 @@
 // phase 2); scripts/check-english.ts now proves the view changes only on purpose.
 import type {
     GrammarBrowseIndex, GrammarBrowseRow, GrammarBrowseText, GrammarBrowseTexts, GrammarChapter, GrammarConjugation, GrammarContrastCase,
-    GrammarContrastIndex, GrammarContrastLesson, GrammarExample, GrammarFamilyIndex, GrammarPoint, GrammarTeachingOrder, GrammarVariantGroups,
+    GrammarContrastIndex, GrammarContrastLesson, GrammarExample, GrammarFamilyIndex, GrammarPoint, GrammarStep, GrammarTeachingOrder, GrammarVariantGroups,
 } from '../models/grammar.model';
 import type { Kanji } from '../models/kanji.model';
 import type { MediaEpisode, MediaIndexEntry } from '../models/media.model';
@@ -12,7 +12,7 @@ import type { Sentence } from '../models/sentence.model';
 import type { EntityText, Label, TextByLanguage, TextFile, VocabSynonym } from '../models/text.model';
 import type { MergedVocabInfo, Sense, Vocabulary } from '../models/vocabulary.model';
 import { romajiIn, titleIn, type SlotLabels } from '../text/grammarSlots';
-import { contrastCaseId, grammarExampleId } from '../text/grammarText';
+import { contrastCaseId, grammarExampleId, stepField } from '../text/grammarText';
 import { jmdictDefinitions, jmdictSenses } from '../text/jmdict';
 import { episodeId, MEDIA_FIELDS } from '../text/media';
 import { labelsOf, proseOf, translationsOf, valueText } from '../text/renderings';
@@ -66,7 +66,12 @@ export type GrammarTeachingOrderCore = Omit<GrammarTeachingOrder, 'chapters'> & 
 export type GrammarConjugationsCore = Record<string, Core<GrammarConjugation>>;
 
 export type LegacyGrammarExample = GrammarExampleCore & { en: string };
-export type LegacyGrammarPoint = Omit<GrammarPointCore, 'examples' | 'family'> & {
+export type LegacyGrammarStep = GrammarStep & { rule: string };
+export type LegacyGrammarPoint = Omit<GrammarPointCore, 'examples' | 'family' | 'steps'> & {
+    /** What a conjugation point's form is called ("Potential form"), apart from the title that carries it too. */
+    name?: string;
+    steps?: LegacyGrammarStep[];
+    stepNote?: string;
     shortExplanation: string;
     longExplanation: string;
     formation: string;
@@ -101,10 +106,12 @@ export function legacyGrammarExamples(pointId: string, cores: GrammarExampleCore
 
 /** A grammar point as it was: its title and romaji in English, its prose and labels as fields. */
 export function legacyGrammarPoint(core: GrammarPointCore, en: TextFile | undefined, slots: SlotLabels): LegacyGrammarPoint {
-    const { examples, family, ...rest } = core;
+    const { examples, family, steps, ...rest } = core;
     const text = englishOf(en, core.id);
     const usageNote = proseOf(text, 'en', 'usageNote');
     const derives = labelIn(text, 'derives');
+    const name = steps ? labelIn(text, 'name') : undefined;
+    const stepNote = proseOf(text, 'en', 'stepNote');
     return {
         ...rest,
         title: titleIn({ title: core.title, text }, 'en', slots) ?? core.title,
@@ -114,6 +121,9 @@ export function legacyGrammarPoint(core: GrammarPointCore, en: TextFile | undefi
         formation: proseOf(text, 'en', 'formation') ?? '',
         ...(usageNote !== undefined ? { usageNote } : {}),
         ...(derives !== undefined ? { derives } : {}),
+        ...(name !== undefined ? { name } : {}),
+        ...(steps ? { steps: steps.map((s, i) => ({ ...s, rule: proseOf(text, 'en', stepField(i)) ?? '' })) } : {}),
+        ...(stepNote !== undefined ? { stepNote } : {}),
         ...(family ? { family: { ...family, name: labelIn(text, 'family') ?? '' } } : {}),
         examples: legacyGrammarExamples(core.id, examples, en),
     };
