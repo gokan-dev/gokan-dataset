@@ -28,9 +28,9 @@ The two small words you will see in almost every sentence: は says what you are
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-040` | Noun は～ | N5 | topic (constraint) | は marks the topic, what the sentence is about (私は学生です). |
+| `n5-040` | Noun は～ | N5 | topic (constraint) | は names what the whole sentence is about. In a は b が, a second thing with が gives a detail about it: 兄は目が大きい, my brother has big eyes. |
 | `n5-125` | ～の | N5 |  |  |
-| `n5-011` | A は B が〜 | N5 | topic (constraint) | A は B が + description: a feature of A (彼女は髪が長い). が marks the feature. |
+| `n5-011` | A は B が〜 | N5 | topic (constraint) | With は alone, you describe the whole thing: 兄は優しい, my brother is kind. With は and が, you describe one part of it: 兄は足が速い, my brother runs fast. |
 
 ### n5-c24 (N5) Saying what something is: だ and です
 
@@ -66,8 +66,8 @@ How to say that something is there, and where: 机の上に本があります, t
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
 | `n5-064` | ～あります | N5 |  |  |
-| `n5-032` | Noun に～ | N5 | place-particles (constraint) | に: a destination, a time, where something exists, or a recipient (日本に行く). |
-| `n5-030` | Nounで～ | N5 | place-particles (constraint) | で: where an action happens (図書館で勉強する), or the means (バスで). |
+| `n5-032` | Noun に～ | N5 | place-particles (constraint) | に is the place you arrive at, or where something is: 部屋にいる, be in the room. で is the place where you do something: 部屋で寝る, sleep in the room. |
+| `n5-030` | Nounで～ | N5 | place-particles (constraint) | で is where you do something: 駅で待つ, wait at the station. に is where you go, or where something is: 駅に行く, go to the station. |
 
 ### n5-c03 (N5) Objects and going places
 
@@ -76,10 +76,10 @@ How to say what you do something to, and where you go: パンを食べる, eat b
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
 | `n5-043` | Noun を〜 | N5 |  |  |
-| `n5-037` | Noun に 行きます | N5 | returning (constraint) | 行く: move toward somewhere away from where you are now (学校に行く). The に differs in role: Noun + に + 行きます marks the destination (駅に行きます, 'go to the station'), Verb-ますstem + に + 行きます marks the purpose (見に行きます, 'go in order to watch'). |
-| `n5-036` | Noun に 来ます | N5 | returning (constraint) | 来る: move toward the speaker's place (友達が家に来る). The に differs in role: Noun + に + 来ます marks the destination (家に来ます, 'come to the house'), Verb-ますstem + に + 来ます marks the purpose (会いに来ます, 'come in order to meet'). |
-| `n5-033` | Noun に 帰ります | N5 | returning (constraint) | Returning to a place you belong: home, your hometown, your country. |
-| `n5-051` | Noun に 戻ります | N5 | returning (constraint) | Reverse back to a place or state you were at before: your desk, an earlier state. |
+| `n5-037` | Noun に 行きます | N5 | returning (constraint) | 行く moves away from where you are now, and 来る moves toward it. To go back home, use 帰る. The に differs in role: Noun + に + 行きます marks the destination (駅に行きます, 'go to the station'), Verb-ますstem + に + 行きます marks the purpose (見に行きます, 'go in order to watch'). |
+| `n5-036` | Noun に 来ます | N5 | returning (constraint) | 来る moves toward where you are, and 行く moves away from it. English says 'I'm coming', but Japanese says 行きます. The に differs in role: Noun + に + 来ます marks the destination (家に来ます, 'come to the house'), Verb-ますstem + に + 来ます marks the purpose (会いに来ます, 'come in order to meet'). |
+| `n5-033` | Noun に 帰ります | N5 | returning (constraint) | 帰る is for home, or a place where you belong. 戻る is for any place you were at before: 席に戻る, go back to your seat. |
+| `n5-051` | Noun に 戻ります | N5 | returning (constraint) | 戻る goes back to where you were before. 帰る goes home. 会社に戻る is fine after lunch, but you say 家に帰る in the evening. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -91,15 +91,15 @@ The question words: who, what, where, when, which and how many. 何を食べま�
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-090` | だれ～ | N5 | who (register) | The everyday 'who', fine with friends and in most questions. Polite: どなた. |
-| `n5-115` | なに～ | N5 | what (constraint) | なに before を, が, も and most particles (なにを食べますか). Before です, a counter, or で/の, use なん. |
-| `n5-119` | なん～ | N5 | what (constraint) | なん before です, a counter, or で/の/と (なんですか, なん歳). Elsewhere, なに. |
-| `n5-101` | どこ～ | N5 | nowhere (constraint) | 'Where': asks for a place (どこに行きますか). Polite: どちら. |
-| `n5-110` | どちら～ | N5 | comparison (constraint) | 'Which (of two)', and the polite 'where / which way'. For three or more, どれ or どの. |
-| `n5-111` | どなた～ | N5 | who (register) | Polite 'who': strangers, customers, superiors, on the phone or at the door (どなたですか). |
-| `n5-112` | どの Noun | N5 | comparison (constraint) | 'Which' among three or more, always before a noun (どの本). Of two, どちら. |
-| `n5-114` | どんな Noun | N5 | what-kind (constraint) | Everyday 'what kind of' (どんな食べ物が好きですか). |
-| `n5-066` | いくつ～ | N5 | what (constraint) | 'How many' for things counted without a special counter, and 'how old'. With a counter, なん + counter. |
+| `n5-090` | だれ～ | N5 | who (register) | だれ is fine with friends and in most questions. どなた means the same, and is for people you must be polite to. |
+| `n5-115` | なに～ | N5 | what (constraint) | Say なに before を, が and も: なにを買う？ Say なん before です, で, の and counters: なんですか, なん人. |
+| `n5-119` | なん～ | N5 | what (constraint) | なん comes before です, で, と, の and counters: なん時, what time. Before を and が, say なに: なにが好き？ |
+| `n5-101` | どこ～ | N5 | nowhere (constraint) | どこ asks for a place. どこか does not ask, it means 'somewhere': どこか行きたい, I want to go somewhere. |
+| `n5-110` | どちら～ | N5 | comparison (constraint) | どちら chooses between two things. With three or more, use どの and a noun: どの本, which book. |
+| `n5-111` | どなた～ | N5 | who (register) | It means the same as だれ, but is more polite. With friends, どなた sounds too stiff. |
+| `n5-112` | どの Noun | N5 | comparison (constraint) | どの chooses among three or more. When there are only two, use どちら or どっち. |
+| `n5-114` | どんな Noun | N5 | what-kind (constraint) | どんな asks what something is like, and そんな means 'like that': そんな人, a person like that. どういう asks for an explanation. |
+| `n5-066` | いくつ～ | N5 | what (constraint) | いくつ is for things counted 一つ, 二つ. For other things, put なん before the counter: なん人, なん枚. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -112,12 +112,12 @@ How to ask how and why, and how to say a word in another language: どうして,
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-097` | どうやって～ | N5 | how (constraint) | 'How, by what means': asks for the method (どうやって行きますか). |
-| `n5-120` | なんで～ | N5 | what (constraint) | Casual 'why' (なんで遅れたの？). Same sound as なに + で, 'by what means', so context decides. |
-| `n5-095` | ～どう しますか。 | N5 | how (constraint) | 'What will you do?': asks for a decision (どうしますか), not a method. |
-| `n5-096` | ～どうですか。 | N5 | invitation (register) | Neutral 'how about / how is it' (コーヒーはどうですか). Polite: いかがですか. |
-| `n5-098` | ～どう 言いますか。 | N5 | how (constraint) | Asks for the wording in a language (「ありがとう」は英語でどう言いますか). |
-| `n5-122` | ～なんと 言いますか。 | N5 | how (constraint) | Asks what something is called, its name (この花はなんと言いますか). |
+| `n5-097` | どうやって～ | N5 | how (constraint) | どうやって asks for the way to do something. どうしますか asks what you decide to do. |
+| `n5-120` | なんで～ | N5 | what (constraint) | なんで asks for a reason. なん and なに ask for a thing. |
+| `n5-095` | ～どう しますか。 | N5 | how (constraint) | どうしますか asks for a decision. どうやって asks for the way to do something. |
+| `n5-096` | ～どうですか。 | N5 | invitation (register) | どうですか and いかがですか mean the same. いかがですか is more polite, and is what a shop or a restaurant says. |
+| `n5-098` | ～どう 言いますか。 | N5 | how (constraint) | どう言いますか asks how to say something you already understand. なんと言いますか asks for the name of a thing. |
+| `n5-122` | ～なんと 言いますか。 | N5 | how (constraint) | なんと言いますか asks for a name. どう言いますか asks how to say something, for example in another language. |
 
 ### n5-c06 (N5) Someone, anyone, everyone
 
@@ -125,15 +125,15 @@ Add か to a question word to say “some”, and でも to say “any”: 誰, 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-091` | だれか〜 | N5 | who (constraint) | 'Someone': a person you do not name (だれか来ました). A statement, not a question. |
-| `n5-102` | どこか～ | N5 | nowhere (constraint) | 'Somewhere': a place you do not name (どこかに行きたい). A statement, not a question. |
-| `n5-116` | なにか～ | N5 | what (constraint) | 'Something': a thing you do not name (なにか食べたい). A statement, not a question. |
-| `n5-067` | いつか～ | N5 | always (constraint) | 'Someday, at some point': a time you do not name (いつか日本に行きたい). |
-| `n5-092` | だれでも～ | N5 | who (constraint) | 'Anyone at all', whoever it is, with an affirmative verb (だれでもできます). |
-| `n5-103` | どこでも～ | N5 | nowhere (constraint) | 'Anywhere at all', wherever it is, with an affirmative verb (どこでも寝られます). |
-| `n5-121` | なんでも～ | N5 | what (constraint) | 'Anything at all', whatever it is, with an affirmative verb (なんでも食べます). |
+| `n5-091` | だれか〜 | N5 | who (constraint) | だれ asks 'who'. だれか means 'someone'. だれが来た？, who came? だれか来た？, did someone come? |
+| `n5-102` | どこか～ | N5 | nowhere (constraint) | どこ asks 'where'. どこか means 'somewhere'. どこに行く？, where are you going? どこか行く？, are you going anywhere? |
+| `n5-116` | なにか～ | N5 | what (constraint) | なに asks 'what'. なにか means 'something'. なにを食べる？, what will you eat? なにか食べる？, will you eat something? |
+| `n5-067` | いつか～ | N5 | always (constraint) | いつか is one day you can't name. いつも is all the time, and いつでも is any time you like. |
+| `n5-092` | だれでも～ | N5 | who (constraint) | だれでも means 'anyone', no matter who. だれか means one person: だれか手伝って, someone help me. |
+| `n5-103` | どこでも～ | N5 | nowhere (constraint) | どこでも means 'anywhere you like'. どこか is one place you don't name: どこかで食べよう, let's eat somewhere. |
+| `n5-121` | なんでも～ | N5 | what (constraint) | なんでも means 'anything', no matter what. なにか is one thing you don't name: なにか食べよう, let's eat something. |
 | `n5-113` | どれでも～ | N5 |  | 'Any of them, whichever' with an affirmative verb (どれでもいいです). |
-| `n5-068` | いつでも～ | N5 | always (constraint) | "Anytime/always" - emphasizes availability at any moment. |
+| `n5-068` | いつでも～ | N5 | always (constraint) | いつでも means 'any time you like'. いつも means 'always': いつも忙しい, always busy. |
 
 ### n5-c07 (N5) Nobody, nothing, nowhere
 
@@ -141,9 +141,9 @@ How to say nobody, nothing and nowhere: a question word + も, with a negative v
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-094` | だれも～ません <br>*(also だれも～ないです)* | N5 | who (constraint) | 'No one': だれも needs a negative verb (だれも来ませんでした). With an affirmative, だれでも. |
-| `n5-118` | なにも～ません <br>*(also なにも～ないです)* | N5 | what (constraint) | 'Nothing': なにも needs a negative verb (なにも食べませんでした). With an affirmative, なんでも. |
-| `n5-105` | どこにも + Verb + ません <br>*(also どこにも + Verb + ないです, どこへも Verb ないです, どこへも Verb ません, どこも Verb ないです, どこも Verb ません)* | N5 | nowhere (constraint) | 'Nowhere': どこにも + a negative verb (どこにも行きません). With an affirmative, どこでも. |
+| `n5-094` | だれも～ません <br>*(also だれも～ないです)* | N5 | who (constraint) | だれも goes with a negative: だれも食べない, nobody eats it. だれでも does not: だれでも食べる, anyone eats it. |
+| `n5-118` | なにも～ません <br>*(also なにも～ないです)* | N5 | what (constraint) | なにも goes with a negative: なにも食べない, eat nothing. なんでも does not: なんでも食べる, eat anything. |
+| `n5-105` | どこにも + Verb + ません <br>*(also どこにも + Verb + ないです, どこへも Verb ないです, どこへも Verb ません, どこも Verb ないです, どこも Verb ません)* | N5 | nowhere (constraint) | どこにも goes with a negative: どこにもない, it is nowhere. どこでも does not: どこでも買える, you can buy it anywhere. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -159,7 +159,7 @@ How adjectives change to say “not” (高くない), to say how you do somethi
 | `n5-014` | Adjective before a verb: い-Adjective く + Verb | N5 | adverbial-form (constraint) | い-adjectives: drop い, add く (早く起きる). な-adjectives take に. |
 | `n5-017` | て-form: い-Adjective て | N5 | joining-adjectives (constraint) | い-adjectives join with くて (安くておいしい). な-adjectives and nouns take で. |
 | `n5-018` | Adjective before a verb: な-Adjective に + Verb | N5 | adverbial-form (constraint) | な-adjectives: add に (静かに話す). い-adjectives take く. |
-| `n5-019` | な-Adjective で～ | N5 | joining-adjectives (constraint) | な-adjectives and nouns join with で (静かできれい). い-adjectives take くて. |
+| `n5-019` | な-Adjective で～ | N5 | joining-adjectives (constraint) | A な-adjective or a noun takes で: きれいで安い, pretty and cheap. An い-adjective takes くて: 安くておいしい, cheap and tasty. |
 
 ### n5-c26 (N5) い-Adjectives: past and negative
 
@@ -178,11 +178,11 @@ How adjectives change to say “not” (高くない), to say how you do somethi
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-015` | い-Adjective く します | N5 | change-of-state (constraint) | くする: you MAKE it so (部屋を明るくする). くなる: it BECOMES so. |
-| `n5-020` | な-Adjective に します | N5 | change-of-state (constraint) | にする: you make it so (静かにする). になる: it becomes so. |
-| `n5-021` | な-Adjective に なります | N5 | change-of-state (constraint) | になる: it becomes so, by itself or over time (元気になる). にする: you make it so. |
-| `n5-034` | Noun に します <br>*(also Noun に する)* | N5 | change-of-state (constraint) | 'I'll have / go with X': a choice (寿司にします), not a change. |
-| `n5-035` | Noun に なります <br>*(also Noun に なる)* | N5 | change-of-state (constraint) | 'Become X' (医者になる); also a time arriving (春になる). |
+| `n5-015` | い-Adjective く します | N5 | change-of-state (constraint) | くする: someone makes the change. くなる: it changes. 部屋を暖かくする, heat the room. 部屋が暖かくなる, the room gets warm. |
+| `n5-020` | な-Adjective に します | N5 | change-of-state (constraint) | にする: someone makes the change. になる: it changes. 町をきれいにする, make the town clean. 町がきれいになる, the town becomes clean. |
+| `n5-021` | な-Adjective に なります | N5 | change-of-state (constraint) | になる: it changes. にする: someone changes it. 静かになる, it gets quiet. 静かにする, be quiet or make it quiet. |
+| `n5-034` | Noun に します <br>*(also Noun に する)* | N5 | change-of-state (constraint) | にする is your choice: 医者にする, choose a doctor. になる is a change: 医者になる, become a doctor. |
+| `n5-035` | Noun に なります <br>*(also Noun に なる)* | N5 | change-of-state (constraint) | になる is a change: 春になる, spring comes. にする is a choice: 春にする, I choose spring. |
 
 ### n5-c10 (N5) The て-form
 
@@ -191,8 +191,8 @@ The て-form joins a verb to what comes after it. You need it to ask for somethi
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
 | `n5-046` | て-form: Verb て～ | N5 |  |  |
-| `n5-047` | Verb て います <br>*(also Verb て いる)* | N5 | resulting-state (constraint) | ている: an action in progress, or the state left by a change (結婚している). |
-| `n5-049` | Verb て ください | N5 | polite-request (register) | The standard 'please do' (見てください). Softer: てくださいませんか. |
+| `n5-047` | Verb て います <br>*(also Verb て いる)* | N5 | resulting-state (constraint) | ている is what is happening now, or how things are after a change: 窓が開いている, the window is open. てある says that someone did it on purpose: 窓が開けてある. |
+| `n5-049` | Verb て ください | N5 | polite-request (register) | てください is the usual 'please do'. てくれませんか is softer, like 'could you', and better for a bigger favor. |
 
 ### n5-c27 (N5) Casual verb forms: past and negative
 
@@ -204,7 +204,7 @@ The casual forms of verbs, for friends and inside longer sentences: 食べた, a
 | `n5-906` | Casual negative (ない-form): Verb ない | N5 |  |  |
 | `n5-907` | Casual past negative: Verb なかった | N5 |  |  |
 | `n5-919` | Negative て-form: Verb なくて | N5 |  |  |
-| `n5-050` | Verb ないで ください | N5 | polite-request (constraint) | 'Please don't': the negative request (見ないでください). |
+| `n5-050` | Verb ないで ください | N5 | polite-request (constraint) | It is the opposite of てください. 開けてください, please open it. 開けないでください, please don't open it. |
 
 ### n5-c11 (N5) Before, after, when
 
@@ -212,12 +212,12 @@ How to say what comes first and what comes next: 食べる前に, before eating.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-039` | Noun の 前に | N5 | before (constraint) | Noun の前に: in front of a place (駅の前に), or before an event (食事の前に). |
-| `n5-061` | Verb る 前に | N5 | before (register) | The everyday "before doing X". |
-| `n5-038` | Noun の あとで | N5 | sequence-after (register) | The everyday, plain "after X" - simple sequencing. |
-| `n5-044` | Verb た あとで | N5 | sequence-after (constraint) | Verb た + あとで: after doing (食べたあとで). With a noun: のあとで. |
-| `n5-048` | Verb てから～ | N5 | sequence-after (register) | The everyday "after doing X, then..." - simple sequencing, doubles as "since" for a state that began at that point. |
-| `n5-099` | ～とき | N5 | temporal-when (register) | The standard "when" - the everyday default for stating the time something happens. |
+| `n5-039` | Noun の 前に | N5 | before (constraint) | After a noun, say の前に: 旅行の前に, before the trip. After a verb, there is no の: 旅行に行く前に, before going on a trip. |
+| `n5-061` | Verb る 前に | N5 | before (register) | 前に says what comes first. までに is a time limit: 五時までに帰る, go home by five. |
+| `n5-038` | Noun の あとで | N5 | sequence-after (register) | After a noun, say のあとで: 食事のあとで. After a verb, use the た-form: 食べたあとで. |
+| `n5-044` | Verb た あとで | N5 | sequence-after (constraint) | たあとで only says which comes later. てから says that you do the first thing, and then, right away, the next one. |
+| `n5-048` | Verb てから～ | N5 | sequence-after (register) | てから makes the order clear: this first, then that. たあとで only says that something comes later. |
+| `n5-099` | ～とき | N5 | temporal-when (register) | とき is the usual 'when'. With に after it, ときに points at that exact moment. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -229,9 +229,9 @@ How to say from when to when (九時から五時まで, from nine to five) and h
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-025` | Noun から Noun まで | N5 | time-range (register) | The everyday "from X to Y" range marker. |
-| `n5-028` | Noun ごろ～ | N5 | approximation (constraint) | Same idea as くらい/ぐらい but specifically for a POINT IN TIME ("around 3 o'clock"), not a quantity - doesn't substitute for くらい/ぐらい on quantities. |
-| `n5-026` | Noun くらい～ <br>*(also Noun ぐらい～)* | N5 | approximation (register) | Neutral, standard way to express an approximate quantity or degree. (Near-duplicate of n3-012 - same word, taught at both N3 and N5.) |
+| `n5-025` | Noun から Noun まで | N5 | time-range (register) | から～まで gives a clear start and end. から～にかけて is less exact: 夜から朝にかけて, some time between night and morning. |
+| `n5-028` | Noun ごろ～ | N5 | approximation (constraint) | ごろ is for when: 三時ごろ, around three o'clock. くらい is for how much: 三時間くらい, about three hours. |
+| `n5-026` | Noun くらい～ <br>*(also Noun ぐらい～)* | N5 | approximation (register) | くらい is for how much, and goes after the number: 百円くらい. だいたい goes before it: だいたい百円. ごろ is only for a time. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -244,11 +244,11 @@ How to say what you want and what you can do: 食べたい, want to eat. でき�
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
 | `n5-045` | Want to do (たい-form): Verb たいです | N5 | wanting (constraint) | たい: want to DO something yourself (食べたい). A thing is ほしい. |
-| `n5-024` | Noun がほしいです | N5 | wanting (constraint) | ほしい: want a THING (車がほしい). Wanting to DO something is たい. |
-| `n5-023` | Noun が できます | N5 | ability (constraint) | Noun + ができる: can do an activity or skill (日本語ができる). |
+| `n5-024` | Noun がほしいです | N5 | wanting (constraint) | ほしい is for a thing: 車がほしい, I want a car. たい is for doing: 車を買いたい, I want to buy a car. |
+| `n5-023` | Noun が できます | N5 | ability (constraint) | After a noun, use ができる: 料理ができる, can cook. After a verb, say ことができる, or use the potential form: 作れる, can make. |
 | `n5-057` | Verb ること～ | N5 |  |  |
-| `n5-060` | Verb る の～ | N5 | explanation (register) | Casual sentence-final の: explains, or asks for an explanation. Polite: のです / んです. |
-| `n5-059` | Verb る こと ができる <br>*(also Verb る こと が できます)* | N5 | ability (register) | Means the same as the potential form (話せる), and sounds more formal: 話すことができる. |
+| `n5-060` | Verb る の～ | N5 | explanation (register) | の is for friends and family. のです and んです do the same job in polite speech: 頭が痛いんです. |
+| `n5-059` | Verb る こと ができる <br>*(also Verb る こと が できます)* | N5 | ability (register) | It means the same as the potential form, but sounds more formal: 泳ぐことができる and 泳げる are both 'can swim'. |
 
 ### n5-c14 (N5) Comparing
 
@@ -256,11 +256,11 @@ How to compare two things and pick the best one: 犬より猫のほうが好き,
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-012` | A は B より～ | N5 | comparison (constraint) | 'A is more ~ than B': より marks the thing A is measured against. |
-| `n5-013` | A より B のほうが～ | N5 | comparison (constraint) | 'B is more ~ than A': the usual answer to a どちら question (Bのほうが好きです). |
-| `n5-001` | A が いちばん～ | N5 | comparison (constraint) | 'The most': among three or more, often after の中で or では (Aがいちばん好きです). |
-| `n5-009` | Aと Bと どちら～ | N5 | comparison (register) | Asks which of two (AとBとどちらが～ですか). Casual: どっち. |
-| `n5-010` | AとBと どっち〜 | N5 | comparison (register) | Casual どちら, with friends and family (AとBとどっちが好き？). |
+| `n5-012` | A は B より～ | N5 | comparison (constraint) | A は B より talks about A. A より B のほうが chooses B: use it to answer 'which one?'. |
+| `n5-013` | A より B のほうが～ | N5 | comparison (constraint) | のほうが marks the one you choose. A は B より only describes A: 犬は猫より大きい. |
+| `n5-001` | A が いちばん～ | N5 | comparison (constraint) | いちばん is for the first among three or more: クラスでいちばん高い, the tallest in the class. For two things, use のほうが. |
+| `n5-009` | Aと Bと どちら～ | N5 | comparison (register) | どちら is polite, and どっち is for friends. Both are for two things only. |
+| `n5-010` | AとBと どっち〜 | N5 | comparison (register) | どっち is casual. In a polite question, say どちら: 海と山とどちらが好きですか. |
 
 ### n5-c15 (N5) Listing and limiting
 
@@ -268,15 +268,15 @@ How to list things, and how to say “also” and “only”: パンと卵, brea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-041` | Noun も〜 | N5 | also (register) | The plain particle "also/too". (Near-duplicate of n4-118 - same particle, taught at both N4 and N5.) |
-| `n5-031` | Noun と～ | N5 | together-with (register) | The plain particle "and/with" for connecting nouns. |
-| `n5-042` | Noun や Noun など～ | N5 | listing (constraint) | "And, such as" - pairs や (partial "and") with など (etc.). |
-| `n5-022` | Noun か Noun か～ | N5 | or-choice (register) | Neutral, everyday "A or B" for simple choices. |
-| `n5-029` | Noun だけ〜 | N5 | exclusivity (register) | Simple, neutral "only/just" - the everyday default for stating a plain restriction. |
-| `n5-089` | ～たり、～たり します <br>*(also ～たり～たり)* | N5 | listing (constraint) | Lists representative actions rather than nouns/examples - "does things like X and Y" - a different construction from とか/など but the same non-exhaustive-listing idea. |
-| `n3-073` | ～など | N3 | listing (register) | The standard, everyday non-exhaustive list marker - "such as/etc.". |
-| `n3-074` | ～なんか | N3 | listing (register) | Casual など, often dismissive (お金なんかいらない). |
-| `n3-030` | ～それと～ | N3 | also (register) | Casual "and also" - a conversational way to add an afterthought. |
+| `n5-041` | Noun も〜 | N5 | also (register) | も goes right after the thing you add: 犬も好き, I like dogs too. それと starts a new sentence, like 'oh, and'. |
+| `n5-031` | Noun と～ | N5 | together-with (register) | と is the everyday 'with': 友達と行く. とともに means the same, but belongs to writing and speeches. |
+| `n5-042` | Noun や Noun など～ | N5 | listing (constraint) | や～など is for things. For actions, use たり: 食べたり飲んだりする, eat, drink and so on. With friends, とか is more common. |
+| `n5-022` | Noun か Noun か～ | N5 | or-choice (register) | か joins two words in one sentence. それとも joins two questions: 行く？それとも帰る？, are we going, or going home? |
+| `n5-029` | Noun だけ〜 | N5 | exclusivity (register) | だけ says 'only' and stays neutral. しか～ない means the same, but feels like it is not enough: 百円しかない, I only have 100 yen. |
+| `n5-089` | ～たり、～たり します <br>*(also ～たり～たり)* | N5 | listing (constraint) | たり is for actions. For things, use や～など: 本や雑誌など, books, magazines and so on. |
+| `n3-073` | ～など | N3 | listing (register) | など goes once, after the last example. とか goes after each one, and is more casual: 肉とか魚とか. なんか is the casual など. |
+| `n3-074` | ～なんか | N3 | listing (register) | なんか is the casual など. It often looks down on the thing, or on yourself: 私なんか, someone like me. |
+| `n3-030` | ～それと～ | N3 | also (register) | それと starts a new sentence: 'oh, and'. も goes right after the word you add: パンもください. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -288,11 +288,11 @@ Two ways to give a reason: 雨だから、行かない, it is raining, so I won�
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-073` | ～から、～ | N5 | causality (register) | Everyday spoken default for stating a reason; emphasizes the speaker's subjective reason. |
-| `n5-074` | ～からです | N5 | causality (register) | Polite (です) form of から, typically answering "why?" directly. |
-| `n5-088` | A。だから、～B。 <br>*(also ですから～)* | N5 | causality (register) | Blunt, conversational "so"; can sound abrupt or child-like if overused in formal contexts. |
-| `n3-072` | ～なぜなら | N3 | causality (register) | Formal, for writing: it starts the sentence that gives the reason ('the reason is...'). |
-| `n2-060` | ～ことから | N2 | causality (register) | Descriptive/explanatory - "based on the fact that...", common in written explanations rather than casual speech. |
+| `n5-073` | ～から、～ | N5 | causality (register) | から joins two parts of one sentence. だから starts a new sentence: 寒い。だから行かない, it's cold. So I'm not going. |
+| `n5-074` | ～からです | N5 | causality (register) | からです ends the sentence, to answer 'why?'. から in the middle gives the reason first, then the result. |
+| `n5-088` | A。だから、～B。 <br>*(also ですから～)* | N5 | causality (register) | だから starts a new sentence. から goes after the reason, inside one sentence: 雨だから行かない. |
+| `n3-072` | ～なぜなら | N3 | causality (register) | なぜなら comes before the reason, and から after it. In everyday talk, から alone is enough. |
+| `n2-060` | ～ことから | N2 | causality (register) | ことから points to a fact and suits written explanations. から is the everyday 'because', for any reason. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -304,15 +304,15 @@ Two ways to give a reason: 雨だから、行かない, it is raining, so I won�
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-071` | ～が | N5 | contradiction (register) | The plain particle "but"; natural in both speech and writing, softer/more neutral-sounding than けど. |
-| `n5-077` | ～けど、～ | N5 | contradiction (register) | Casual, mid-sentence; the everyday spoken default among the "but" family. |
-| `n5-078` | ～けれど、～ | N5 | contradiction (register) | Slightly more formal than けど but still conversational; safe in most spoken contexts. |
-| `n5-008` | A。でも、～B。 | N5 | contradiction (register) | Casual speech; fine with friends and family, avoid in writing or formal settings. |
-| `n5-003` | A。しかし、～B。 | N5 | contradiction (register) | Formal/written; essays, news, presentations. Rare in casual spoken conversation. |
-| `n5-002` | A。けれども、～B。 | N5 | contradiction (register) | Formal writing or very polite speech; a business email or public speech, not casual conversation. |
-| `n3-033` | だけど | N3 | contradiction (register) | だ + けど, used after nouns/na-adjectives instead of bare けど. Same tone as けど. |
-| `n2-016` | A。だが B。 | N2 | contradiction (register) | Blunt, assertive "but"; common in writing, speeches, and narration - less soft than けど, less formal-sounding than しかし. |
-| `n2-156` | ～ものの、～ | N2 | contradiction (register) | Formal, written tone - common in essays and news reporting; rare in casual speech. |
+| `n5-071` | ～が | N5 | contradiction (register) | As 'but', が is more formal than けど. With friends, say けど: 高いけど、おいしい. |
+| `n5-077` | ～けど、～ | N5 | contradiction (register) | けど is the one you hear most when people talk. In writing, use が or しかし. |
+| `n5-078` | ～けれど、～ | N5 | contradiction (register) | けれど and けど mean the same. けど is more casual, and けれど suits both speech and writing. |
+| `n5-008` | A。でも、～B。 | N5 | contradiction (register) | でも starts a new sentence, and けど stays inside one. しかし starts a new sentence too, but is for writing. |
+| `n5-003` | A。しかし、～B。 | N5 | contradiction (register) | しかし is for writing, news and speeches. When you talk, でも does the same job. |
+| `n5-002` | A。けれども、～B。 | N5 | contradiction (register) | けれども is more careful than でも, and softer than しかし. You hear it in polite talks and speeches. |
+| `n3-033` | だけど | N3 | contradiction (register) | After a noun or a な-adjective, say だけど: 静かだけど. After a verb or an い-adjective, say けど: 寒いけど. |
+| `n2-016` | A。だが B。 | N2 | contradiction (register) | だが is a firm 'but' for writing. でも is the one to use in conversation. |
+| `n2-156` | ～ものの、～ | N2 | contradiction (register) | けど is the everyday 'but'. ものの is for writing, and says that the expected result did not follow. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -324,14 +324,14 @@ Words that start a new sentence and link it to the one before: それから, and
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-083` | そして、～ | N5 | sequence-then (register) | The standard connector for sequential sentences - "and/and then"; common in writing too. |
-| `n5-085` | それから、～ | N5 | sequence-then (register) | Casual, everyday "after that/and then" - simple narrative sequencing. |
-| `n5-006` | A。それでは、～B。 <br>*(also A。じゃ、～B。, A。それじゃ、～B。)* | N5 | sequence-then (constraint) | "Well then/in that case" - acts on what was just said. Also heard as それじゃ, or as bare じゃ. |
-| `n5-007` | A。 では、～B。 | N5 | comparison (constraint) | は picks out one thing among several: 'as for X'. It is not それでは, 'well then', which looks similar. |
-| `n3-001` | A その上 B | N3 | addition (register) | Neutral "on top of that" - conversational-to-written. |
-| `n2-002` | A。おまけに B。 | N2 | addition (register) | Casual, conversational "on top of that". |
-| `n2-004` | A。しかも B。 | N2 | addition (register) | Formal-leaning "moreover" - common in both speech and writing, often for a surprising addition. |
-| `n2-023` | A。なおB。 | N2 | addition (register) | Formal, written "additionally/note that" - common in official notices and documents. |
+| `n5-083` | そして、～ | N5 | sequence-then (register) | そして adds one more thing, in any order. それから is about time: first this, and after that, the next. |
+| `n5-085` | それから、～ | N5 | sequence-then (register) | それから is about what comes next in time. そして can also just add something: 安い。そして、おいしい. |
+| `n5-006` | A。それでは、～B。 <br>*(also A。じゃ、～B。, A。それじゃ、～B。)* | N5 | sequence-then (constraint) | それでは moves on to the next thing. それで gives a result: 雨だった。それで休んだ, it rained, so I took the day off. |
+| `n5-007` | A。 では、～B。 | N5 | comparison (constraint) | では names the group you choose from: 果物では. より and のほうが compare two things with each other. |
+| `n3-001` | A その上 B | N3 | addition (register) | その上 starts a new sentence. 上に joins two parts of one sentence: 高い上に、まずい. それに is the everyday word. |
+| `n2-002` | A。おまけに B。 | N2 | addition (register) | おまけに is casual, and often about bad things. そのうえ says the same and also suits writing. |
+| `n2-004` | A。しかも B。 | N2 | addition (register) | しかも makes the second point the surprising one. それに just adds one more point to a list. |
+| `n2-023` | A。なおB。 | N2 | addition (register) | なお adds a practical detail to a notice. それに and しかも add one more reason or one more quality. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -344,10 +344,10 @@ How to suggest something or invite someone: 行きましょう, let’s go. 行�
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-054` | Verb ましょう | N5 | invitation (register) | Neutral, direct "let's..." - a plain suggestion/invitation. |
-| `n5-055` | Verb ましょうか。 | N5 | invitation (constraint) | Neutral "shall we.../shall I..." - offers to do something together or for someone. |
-| `n5-056` | Verb ませんか。 | N5 | invitation (register) | Slightly more polite/deferential "won't you..." - invites without presuming agreement. |
-| `n5-065` | ～いかがですか。 | N5 | invitation (register) | Polite "how about..." - asks for a preference/opinion rather than proposing an action directly. |
+| `n5-054` | Verb ましょう | N5 | invitation (register) | ましょう sounds like you have decided: 行きましょう, let's go. ませんか asks first, and leaves room to say no: 行きませんか, would you like to go? |
+| `n5-055` | Verb ましょうか。 | N5 | invitation (constraint) | With か, you ask what the other person thinks. ましょう alone is a clearer 'let's', and only ましょうか can offer help. |
+| `n5-056` | Verb ませんか。 | N5 | invitation (register) | ませんか is the best way to invite, because it is easy to say no. ましょう is for when you both already agree. |
+| `n5-065` | ～いかがですか。 | N5 | invitation (register) | いかがですか is a more polite どうですか. With friends, どう？ is enough. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -359,10 +359,10 @@ Three verbs for giving and receiving. The one you choose depends on who gives: �
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-123` | ～に あげます | N5 | giving (register) | The plain "give". (Polite ます-form of n4-013's あげる.) |
-| `n5-124` | ～に もらいます | N5 | receiving (register) | Neutral, polite (ます) form - the standard textbook way to say "receive". |
-| `n5-076` | ～が 私に くれます | N5 | giving (register) | Neutral - someone giving TO the speaker. (Polite ます-form of n4-016's くれる.) |
-| `n5-075` | ～から もらいます | N5 | receiving (register) | The everyday, polite "receive". (から-marked source variant of the もらう family.) |
+| `n5-123` | ～に あげます | N5 | giving (register) | あげる goes from me to others. くれる comes from others to me. Both are 'give' in English. |
+| `n5-124` | ～に もらいます | N5 | receiving (register) | にもらう and からもらう both mean 'get from'. A person takes either one. A company or a school takes から. |
+| `n5-076` | ～が 私に くれます | N5 | giving (register) | くれる comes toward me, and あげる goes to someone else. もらう tells the same story from my side: 母に時計をもらった. |
+| `n5-075` | ～から もらいます | N5 | receiving (register) | から and に both work for a person. For a company, a school or an office, use から. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -375,17 +375,17 @@ Words that say how often or how much: いつも, always. 時々, sometimes. あ�
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-069` | いつも～ | N5 | always (constraint) | "Always/usually" - describes a habitual state or repeated occurrence. |
-| `n5-135` | よく～ | N5 | frequency (constraint) | 'Often' with a verb (よく行く); also 'well' (よく分かる). |
-| `n5-100` | ときどき～ | N5 | frequency (constraint) | 'Sometimes': less often than よく. |
-| `n5-087` | たいてい～ | N5 | frequency (constraint) | 'Usually, most of the time': more often than よく, less than いつも. |
-| `n5-086` | だいたい〜 | N5 | approximation (constraint) | A freestanding adverb ("roughly, for the most part"), not attached to a number like くらい/ぐらい - broader, less precise approximation. |
-| `n5-127` | ほとんど〜 | N5 | almost (register) | "Almost/nearly all" - the standard degree-based "almost". |
-| `n5-062` | あまり～ありません <br>*(also あまり～ないです)* | N5 | negation-intensity (constraint) | 'Not very, not much': a partial negative. 'Not at all' is ぜんぜん. |
-| `n5-082` | ぜんぜん～ | N5 | negation-intensity (register) | The everyday, common "not at all" - very frequent in speech. |
+| `n5-069` | いつも～ | N5 | always (constraint) | いつも means 'every time'. いつでも means 'any time you like': いつでも電話して, call me any time. |
+| `n5-135` | よく～ | N5 | frequency (constraint) | From most to least often: いつも, たいてい, よく, ときどき. よく is many times, and ときどき is sometimes. |
+| `n5-100` | ときどき～ | N5 | frequency (constraint) | ときどき is less than よく, often, and more than めったに～ない, almost never. |
+| `n5-087` | たいてい～ | N5 | frequency (constraint) | たいてい is just under いつも, always. It is more than よく, often. |
+| `n5-086` | だいたい〜 | N5 | approximation (constraint) | だいたい goes before the number, and くらい goes after it: だいたい十人, 十人くらい. だいたい can also stand before a verb. |
+| `n5-127` | ほとんど〜 | N5 | almost (register) | ほとんど is about how much: almost all. ところだった is about something that nearly happened: 遅れるところだった, I was almost late. |
+| `n5-062` | あまり～ありません <br>*(also あまり～ないです)* | N5 | negation-intensity (constraint) | あまり is 'not very', and ぜんぜん is 'not at all': あまり食べない, don't eat much. ぜんぜん食べない, don't eat at all. |
+| `n5-082` | ぜんぜん～ | N5 | negation-intensity (register) | ぜんぜん and まったく both mean 'not at all'. ぜんぜん is for talking, and まったく suits writing too. |
 | `n5-128` | まあまあ～ | N5 |  |  |
-| `n5-134` | もっと〜 | N5 | comparison (constraint) | 'More' of a quality or amount (もっと大きい). Comparing two named things uses より. |
-| `n3-098` | まったく～ない | N3 | negation-intensity (register) | まったく～ない: not at all; less casual than ぜんぜん. |
+| `n5-134` | もっと〜 | N5 | comparison (constraint) | もっと just says 'more'. When you name what you compare with, use より: 犬は猫より大きい. |
+| `n3-098` | まったく～ない | N3 | negation-intensity (register) | まったく and ぜんぜん both mean 'not at all'. ぜんぜん is for talking, and まったく suits writing too. |
 
 ### n5-c22 (N5) Already, still, soon
 
@@ -393,12 +393,12 @@ Short words about time: もう, already. まだ, not yet. すぐに, right away.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n5-132` | もう～ | N5 | already-still (constraint) | 'Already' (もう食べた); with a negative, 'not anymore' (もう行かない). |
-| `n5-129` | まだ〜 | N5 | already-still (constraint) | 'Still', with an affirmative verb (まだ寝ている). |
-| `n5-131` | まだ～ません <br>*(also まだ〜ないです)* | N5 | already-still (constraint) | 'Not yet' (まだ食べていません): the answer to もう～ましたか. |
-| `n5-133` | もうすぐ〜 | N5 | soon (constraint) | 'Soon': an event is coming up (もうすぐ夏休み). |
-| `n5-081` | すぐに～ | N5 | soon (constraint) | 'Right away, immediately' (すぐに行きます). |
-| `n5-080` | さっき～ | N5 | soon (constraint) | 'A moment ago, just now': the past (さっき食べた). |
+| `n5-132` | もう～ | N5 | already-still (constraint) | もう says that things have changed: もう寝た, already asleep. まだ says that they have not: まだ起きている, still awake. |
+| `n5-129` | まだ〜 | N5 | already-still (constraint) | まだ says that nothing has changed: まだ雨だ, it's still raining. もう says that it has: もう晴れた, it's already sunny. |
+| `n5-131` | まだ～ません <br>*(also まだ〜ないです)* | N5 | already-still (constraint) | It is the usual answer to もう～ましたか. もう食べましたか, have you eaten already? まだ食べていません, not yet. |
+| `n5-133` | もうすぐ〜 | N5 | soon (constraint) | もうすぐ says that something is coming soon. すぐに says that you do it at once, without waiting. |
+| `n5-081` | すぐに～ | N5 | soon (constraint) | すぐに is at once: すぐに出る, leave right now. もうすぐ is soon, after a short wait: もうすぐ出る, leaving soon. |
+| `n5-080` | さっき～ | N5 | soon (constraint) | さっき looks back: a moment ago. すぐに and もうすぐ look ahead. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -420,8 +420,8 @@ What the casual past (行った) lets you say, starting with experience: 行っ�
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-022` | Verb た ことがある | N4 | experience (constraint) | た + ことがある: 'have done before', an experience (行ったことがある). |
-| `n4-064` | Verb る ことがある | N4 | experience (constraint) | Dictionary form + ことがある: 'sometimes does' (遅れることがある). Polarity is the only difference: Verb-dictionary + ことがある is 'there are times when I do', Verb-ない + ことがある is 'there are times when I don't'. |
+| `n4-022` | Verb た ことがある | N4 | experience (constraint) | With the た-form, it is something you have done: 遅れたことがある, I have been late. With the dictionary form, it still happens sometimes: 遅れることがある. |
+| `n4-064` | Verb る ことがある | N4 | experience (constraint) | With the dictionary form, it happens sometimes: 行くことがある. With the た-form, you have done it before: 行ったことがある. Polarity is the only difference: Verb-dictionary + ことがある is 'there are times when I do', Verb-ない + ことがある is 'there are times when I don't'. |
 
 ### n4-c02 (N4) Potential, passive, causative
 
@@ -433,7 +433,7 @@ Four ways to change a verb, to say who can do, does or is made to do something: 
 | `n4-063` | Passive form: Verb られる | N4 | voice (constraint) | られる: passive, be done to (先生にほめられる); for ichidan verbs also 'can'. |
 | `n4-021` | Causative form: Verb させる | N4 | voice (constraint) | させる: make or let someone do (子供に野菜を食べさせる). |
 | `n4-020` | Causative-passive form: Verb させられる | N4 | voice (constraint) | させられる: be made to do, against your will (待たせられる). |
-| `n4-080` | ～させてください | N4 | polite-request (constraint) | 'Please let ME do it': asks permission for your own action (行かせてください). |
+| `n4-080` | ～させてください | N4 | polite-request (constraint) | Look at who does it. 待ってください: you wait, please. 待たせてください: let me wait, please. |
 
 ### n4-c18 (N4) Let’s, do it, don’t
 
@@ -462,12 +462,12 @@ Short verbs added after the て-form, to say how an action goes: 食べてみる
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-029` | Verb て ある | N4 | resulting-state (constraint) | てある: someone did it on purpose and the result remains (窓が開けてある). |
-| `n4-037` | Verb ておく | N4 | resulting-state (constraint) | ておく: do it in advance, to be ready (予約しておく). |
+| `n4-029` | Verb て ある | N4 | resulting-state (constraint) | てある means that someone did it on purpose: 電気がつけてある, someone left the light on. ている only says how it is: 電気がついている, the light is on. |
+| `n4-037` | Verb ておく | N4 | resulting-state (constraint) | ておく is what you do to be ready: ビールを冷やしておく, put beer in the fridge. てある is the result: ビールが冷やしてある, the beer is cold and ready. |
 | `n4-044` | Verb てしまう | N4 |  | て + しまう: done completely, or done with regret (忘れてしまった). |
-| `n4-046` | Verb てみる | N4 | trying (constraint) | て + みる: try doing it to see how it goes (食べてみる). |
-| `n4-030` | Verb て いく | N4 | direction-of-change (constraint) | ていく: change continuing from now on, or moving away (増えていく). |
-| `n4-040` | Verb て くる | N4 | direction-of-change (constraint) | てくる: change up to now, or moving toward the speaker (寒くなってきた). |
+| `n4-046` | Verb てみる | N4 | trying (constraint) | てみる: you do it, to see how it is. ようとする: you make an effort, and it may fail. |
+| `n4-030` | Verb て いく | N4 | direction-of-change (constraint) | ていく goes from now into the future: 増えていく, will keep growing. てくる comes from the past up to now: 増えてきた, has been growing. |
+| `n4-040` | Verb て くる | N4 | direction-of-change (constraint) | てくる comes up to now: 寒くなってきた, it has got cold. ていく goes on from now: 寒くなっていく, it will get colder. |
 
 ### n4-c04 (N4) Giving and receiving, revisited
 
@@ -475,12 +475,12 @@ Giving and receiving again, now with the very polite verbs you use for someone y
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-013` | Noun を あげる | N4 | giving (register) | The plain "give" - speaker giving to someone at equal/lower status. |
-| `n4-016` | Noun を くれる | N4 | giving (constraint) | Neutral - someone giving TO the speaker (or the speaker's in-group), equal/lower status giver. |
-| `n4-018` | Noun もらう | N4 | receiving (register) | Neutral, plain-form counterpart of もらいます - the everyday "receive/get". |
-| `n4-014` | Nounをいただく | N4 | receiving (register) | Very polite: use it when someone you look up to gives you something. |
-| `n4-015` | Nounをくださる | N4 | giving (constraint) | Very polite: someone you look up to gives you something. |
-| `n4-017` | Noun を さしあげる | N4 | giving (constraint) | Very polite: you give something to someone you look up to. |
+| `n4-013` | Noun を あげる | N4 | giving (register) | あげる goes away from me: 妹にあげる. くれる comes to me: 妹がくれる. さしあげる is あげる for someone you look up to. |
+| `n4-016` | Noun を くれる | N4 | giving (constraint) | くれる comes to me: 友達がくれた. あげる goes to someone else: 友達にあげた. For someone you look up to, くれる becomes くださる. |
+| `n4-018` | Noun もらう | N4 | receiving (register) | もらう starts from me: 父にもらった, I got it from my father. くれる starts from the giver: 父がくれた, my father gave it to me. |
+| `n4-014` | Nounをいただく | N4 | receiving (register) | いただく is もらう for someone you look up to: 友達にもらう, but 先生にいただく. |
+| `n4-015` | Nounをくださる | N4 | giving (constraint) | くださる is くれる for someone you look up to: 友達がくれる, but 先生がくださる. |
+| `n4-017` | Noun を さしあげる | N4 | giving (constraint) | さしあげる is あげる for someone you look up to: 友達にあげる, but お客様にさしあげる. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -493,12 +493,12 @@ How to say who does something for whom: 教えてあげる, I teach someone. 教
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-028` | Verb てあげる | N4 | benefactive-action (constraint) | Neutral - doing something for someone at equal/lower status, as a favor. |
-| `n4-042` | Verb て くれる | N4 | benefactive-action (constraint) | Neutral - someone doing something for the speaker, as a favor. |
-| `n4-048` | Verb て もらう | N4 | benefactive-action (constraint) | Neutral - the speaker receiving the favor of someone doing something. |
-| `n4-032` | Verb ていただく | N4 | benefactive-action (constraint) | Very polite: someone you look up to does something for you. |
-| `n4-039` | Verb て くださる | N4 | benefactive-action (constraint) | Very polite: someone you look up to does something for you. |
-| `n4-043` | Verb て + さしあげる | N4 | benefactive-action (constraint) | Very polite: you do something for someone you look up to. |
+| `n4-028` | Verb てあげる | N4 | benefactive-action (constraint) | てあげる: I do it for someone. てくれる: someone does it for me. 手伝ってあげた, I helped them. 手伝ってくれた, they helped me. |
+| `n4-042` | Verb て くれる | N4 | benefactive-action (constraint) | てくれる starts from the person who helps: 友達が教えてくれた. てもらう starts from me: 友達に教えてもらった. Both mean that a friend taught me. |
+| `n4-048` | Verb て もらう | N4 | benefactive-action (constraint) | てもらう starts from me, and I often asked. てくれる starts from the other person, who may have done it without being asked: 友達が撮ってくれた. |
+| `n4-032` | Verb ていただく | N4 | benefactive-action (constraint) | ていただく is てもらう for someone you look up to: 友達に教えてもらう, but 先生に教えていただく. |
+| `n4-039` | Verb て くださる | N4 | benefactive-action (constraint) | てくださる is てくれる for someone you look up to: 友達が教えてくれる, but 先生が教えてくださる. |
+| `n4-043` | Verb て + さしあげる | N4 | benefactive-action (constraint) | てさしあげる is てあげる for someone you look up to. Don't say it to that person, or it sounds as if you want thanks. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -510,12 +510,12 @@ Ways to ask someone to do something, from polite to very polite: 教えてくれ
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-041` | Verb てくれませんか | N4 | polite-request (register) | Neutral, everyday "could you..." - casual-to-neutral request. |
-| `n4-049` | Verb てもらえませんか | N4 | polite-request (register) | Neutral "could you..." - similar tone to てくれませんか, slightly softer. |
-| `n4-047` | Verb てもらいたい | N4 | polite-request (register) | Neutral "I'd like you to..." - less formal than ていただきたい. |
-| `n4-031` | Verb ていただきたい | N4 | polite-request (register) | Polite "I would like you to..." - a statement of desire rather than a direct question. |
-| `n4-033` | Verb て いただけませんか | N4 | polite-request (register) | The most polite request: 'could you possibly...'. |
-| `n4-038` | Verb て くださいませんか | N4 | polite-request (register) | Formal but common - "would you please...". |
+| `n4-041` | Verb てくれませんか | N4 | polite-request (register) | From softer to more polite: てくれませんか, てくださいませんか, ていただけませんか. てください sounds more like an instruction. |
+| `n4-049` | Verb てもらえませんか | N4 | polite-request (register) | It is close to てくれませんか, and a little softer, because you ask if you can receive the help. The more polite one is ていただけませんか. |
+| `n4-047` | Verb てもらいたい | N4 | polite-request (register) | てもらいたい and てほしい both mean 'I want someone to do it'. For someone you look up to, say ていただきたい. |
+| `n4-031` | Verb ていただきたい | N4 | polite-request (register) | ていただきたい says what you wish. ていただけませんか asks a question, so it is easier to say no to. |
+| `n4-033` | Verb て いただけませんか | N4 | polite-request (register) | It is the most polite of the group. With someone you know well, てくれませんか is enough. |
+| `n4-038` | Verb て くださいませんか | N4 | polite-request (register) | てくださいませんか is softer than てください, because it is a question. ていただけませんか is a little more polite still. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -527,18 +527,18 @@ How to say what you must do and what you may do: 行かないといけない, mu
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-103` | ～ないといけない | N4 | obligation (register) | Conversational but not as casual as なきゃ/なくちゃ; common in everyday polite speech. |
-| `n4-104` | ～なきゃいけない | N4 | obligation (register) | Casual, short for なければ. The most common way to say 'must' in conversation. |
-| `n4-106` | ～なくてはいけない <br>*(also ～なくちゃいけない)* | N4 | obligation (register) | Slightly less stiff than なければならない, still fine in most polite contexts. |
-| `n4-108` | ～なければ ならない | N4 | obligation (register) | The full form, safe in writing and formal speech. |
-| `n4-107` | ～なくてもいい | N4 | no-need-to (register) | The everyday 'don't have to' (行かなくてもいい). Not permission: that is てもいい. |
-| `n4-096` | ～てもいい | N4 | prohibition (constraint) | 'May, it's OK to': permission (入ってもいい). Refusing it: てはいけない. |
-| `n4-095` | ～てはいけない | N4 | prohibition (register) | Everyday prohibition; common in daily instructions and rules (including for children) - less stiff than てはならない. |
-| `n3-071` | ～ないと | N3 | obligation (register) | Casual 'I have to', the rest (いけない) left off (もう行かないと). |
-| `n2-132` | ～ねばならない | N2 | obligation (register) | Sounds like a law or an essay: 'must'. It is a short form of なければならない, rare in conversation. |
-| `n2-088` | ～てはならない | N2 | prohibition (register) | Strong, formal prohibition; common in rules, warnings, and formal speech. |
-| `n2-145` | ～べきではない | N2 | prohibition (register) | Formal normative judgment - "should not", based on what's proper or expected, not a hard rule. |
-| `n1-239` | ～差し支えない | N1 | prohibition (register) | て(も)差し支えない: formal 'it is fine to', permission. |
+| `n4-103` | ～ないといけない | N4 | obligation (register) | All of these mean 'must'. ないといけない is for everyday talk, なきゃいけない is more casual, and なければならない is for rules and writing. |
+| `n4-104` | ～なきゃいけない | N4 | obligation (register) | なきゃ is short for なければ, and is the one you hear most between friends. In writing, use なければならない. |
+| `n4-106` | ～なくてはいけない <br>*(also ～なくちゃいけない)* | N4 | obligation (register) | なくてはいけない is fine in most situations. なければならない is stiffer, for rules and writing, and なきゃいけない is for friends. |
+| `n4-108` | ～なければ ならない | N4 | obligation (register) | なければならない is the full form, for rules, duties and writing. When people talk, なきゃいけない is more common. |
+| `n4-107` | ～なくてもいい | N4 | no-need-to (register) | なくてもいい: you don't have to. てはいけない: you must not. 食べなくてもいい, you don't have to eat it. 食べてはいけない, you must not eat it. |
+| `n4-096` | ～てもいい | N4 | prohibition (constraint) | てもいい says that it is allowed: 入ってもいい, you may come in. てはいけない says that it is not: 入ってはいけない. |
+| `n4-095` | ～てはいけない | N4 | prohibition (register) | てはいけない is for everyday rules. てはならない is stronger, and belongs to writing and serious matters. てもいい is the opposite: it is allowed. |
+| `n3-071` | ～ないと | N3 | obligation (register) | At the end of a sentence, ないと is a casual 'I have to': もう寝ないと. The full form is ないといけない. |
+| `n2-132` | ～ねばならない | N2 | obligation (register) | It means the same as なければならない, but it is for writing and speeches. なきゃいけない is for conversation. |
+| `n2-088` | ～てはならない | N2 | prohibition (register) | てはならない sounds like a law. てはいけない is what a parent or teacher says. |
+| `n2-145` | ～べきではない | N2 | prohibition (register) | べきではない is an opinion: it is not right. てはいけない is a rule: it is not allowed. |
+| `n1-239` | ～差し支えない | N1 | prohibition (register) | てもいい is the everyday way to say 'you may'. 差し支えない is for work and polite talk. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -551,13 +551,13 @@ How to give advice: 行ったほうがいい, you should go. 行かないほう�
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-025` | Verb たほうがいい | N4 | should (constraint) | Direct advice, 'you'd better' (休んだほうがいい); stronger than たらいい. Polarity is the only difference: Verb-た + ほうがいい advises doing it, Verb-ない + ほうがいい advises against it. |
-| `n4-087` | ～たらいい | N4 | should (register) | Casual, softer suggestion - "it'd be good if.../I hope...". |
-| `n4-088` | ～たら いかがですか | N4 | should (register) | Polite, formal suggestion - "how about...?" - much more formal than たらいい/ばいい, used with someone you should be respectful toward. |
-| `n4-089` | ～たら どうですか | N4 | should (register) | Neutral suggestion, 'why don't you' (聞いたらどうですか). Polite: たらいかがですか. |
-| `n4-098` | ～といい | N4 | should (register) | Casual "I hope.../it'd be nice if..." - similar tone to たらいい/ばいい. |
-| `n4-113` | ～ばいい | N4 | should (register) | Casual, softer suggestion - "it'd be good if...", as casual as たらいい. |
-| `n4-055` | Verb なさい | N4 | polite-request (constraint) | A command from a parent, teacher or exam: too bossy for a request to an equal. |
+| `n4-025` | Verb たほうがいい | N4 | should (constraint) | たほうがいい is clear advice, and hints that something bad may happen if you don't. たらどうですか is a softer idea. To advise against it, use ないほうがいい. Polarity is the only difference: Verb-た + ほうがいい advises doing it, Verb-ない + ほうがいい advises against it. |
+| `n4-087` | ～たらいい | N4 | should (register) | たらいい and ばいい are close: both suggest something, softly. たほうがいい is stronger: 休んだほうがいい, you had better rest. |
+| `n4-088` | ～たら いかがですか | N4 | should (register) | It is the most polite way to suggest something. たらどうですか is less formal, and たらどう？ is for friends. |
+| `n4-089` | ～たら どうですか | N4 | should (register) | たらどうですか gives an idea. たほうがいい is stronger advice. For someone you look up to, say たらいかがですか. |
+| `n4-098` | ～といい | N4 | should (register) | といい is mostly a hope: 晴れるといい. たほうがいい is advice: 行ったほうがいい, you had better go. |
+| `n4-113` | ～ばいい | N4 | should (register) | ばいい gives the simple answer: do this, and it is fine. たほうがいい warns: do this, or it may go badly. |
+| `n4-055` | Verb なさい | N4 | polite-request (constraint) | なさい is an order from a parent or a teacher. To ask someone politely, use てください: 座ってください, please sit down. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -570,11 +570,11 @@ How to put one sentence inside another: 雨が降ると思う, I think it will r
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
 | `n4-101` | ～と思う | N4 |  | Casual form + と思う: 'I think that'. Volitional form + と思う (行こうと思う): 'I'm thinking of doing'. |
-| `n4-102` | ～という | N4 | quoting (constraint) | Quotes or reports something said, or defines it (～ということ, ～というのは). Position is the difference: X + という on its own reports or defines ('they say that X'), X + という + Noun names the noun that follows it (「ハリー・ポッター」という本, 'a book called Harry Potter'). |
-| `n4-099` | ～という (〜to iu) Noun | N4 | quoting (register) | 'A ~ called X' (田中という人). Casual speech: っていう. |
-| `n4-092` | ～っていう | N4 | quoting (register) | Casual という: 'called' or 'that says', in conversation (田中っていう人). |
-| `n4-100` | どういう Noun | N4 | what-kind (constraint) | 'What kind of, what sort': often asks for an explanation (どういう意味ですか). |
-| `n4-075` | ～かどうか | N4 | whether-or-not (constraint) | Embedded yes/no question, 'whether or not' (来るかどうか分からない). |
+| `n4-102` | ～という | N4 | quoting (constraint) | At the end of a sentence, it is 'they say'. Between two nouns, it gives a name: 花という店, a shop called Hana. Position is the difference: X + という on its own reports or defines ('they say that X'), X + という + Noun names the noun that follows it (「ハリー・ポッター」という本, 'a book called Harry Potter'). |
+| `n4-099` | ～という (〜to iu) Noun | N4 | quoting (register) | という and っていう mean the same. っていう is for talking with friends, and という is for writing and polite speech. |
+| `n4-092` | ～っていう | N4 | quoting (register) | っていう is the casual という. They mean the same: 花っていう店, 花という店, a shop called Hana. |
+| `n4-100` | どういう Noun | N4 | what-kind (constraint) | どんな asks what something is like: どんな人, what is the person like? どういう asks you to explain: どういう人, who is this person exactly? |
+| `n4-075` | ～かどうか | N4 | whether-or-not (constraint) | かどうか is for a yes-or-no question. ようか is for something you are still deciding: 行こうか迷う, I can't decide whether to go. |
 
 ### n4-c09 (N4) Intention and purpose
 
@@ -582,16 +582,16 @@ How to talk about your plans and what you do them for: 行くつもりだ, I int
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-027` | Verb つもり | N4 | intention (register) | The plain-form "intend to/plan to". |
-| `n4-058` | Verb ようと思う | N4 | intention (constraint) | "I think I will.../I plan to" - a slightly softer statement of intention than つもりだ. |
-| `n4-026` | Verb ために | N4 | purpose (constraint) | Neutral, common purpose marker - "for the sake of/in order to"; safe in most contexts. (Verb-attached form of n4-010's のために.) |
-| `n4-010` | のために | N4 | purpose (constraint) | Neutral, common purpose marker - "for the sake of/in order to"; safe in most contexts. |
-| `n4-059` | Verb ように | N4 | purpose (constraint) | Softer purpose marker, typically paired with potential-form or state verbs. (Near-duplicate of n3-112 - same word, taught at both N3 and N4.) |
-| `n4-060` | Verb ようにする | N4 | effort-change (constraint) | ようにする: make an effort, see to it (毎日運動するようにする). Deliberate. |
-| `n4-061` | Verb ようになる | N4 | effort-change (constraint) | ようになる: come to, become able (泳げるようになる). A change that happens. |
-| `n4-062` | Verb ように言う | N4 | reported-request (constraint) | ように言う: tell someone to do something (早く来るように言った). |
-| `n1-187` | ～つもりだ | N1 | intention (register) | The standard "intend to/plan to". |
-| `n1-188` | ～つもりで | N1 | intention (register) | The standard 'intend to', used in the middle of a sentence. |
+| `n4-027` | Verb つもり | N4 | intention (register) | つもり: you have decided. ようと思う: you are thinking of it, and it is softer to say to others. |
+| `n4-058` | Verb ようと思う | N4 | intention (constraint) | ようと思う is softer than つもり. ようと思っている says that you have had the idea for some time. |
+| `n4-026` | Verb ために | N4 | purpose (constraint) | ために goes with what you do: 話すために, in order to speak. ように goes with what you hope for: 話せるように, so that I can speak. |
+| `n4-010` | のために | N4 | purpose (constraint) | After a noun, say のために: 健康のために, for my health. After a verb, there is no の: やせるために, in order to lose weight. |
+| `n4-059` | Verb ように | N4 | purpose (constraint) | ように is for what you hope for: 読めるように, so that I can read it. ために is for what you do yourself: 読むために, in order to read. |
+| `n4-060` | Verb ようにする | N4 | effort-change (constraint) | ようにする is your effort: 早く起きるようにする. ようになる is the result: 早く起きるようになった, I now get up early. |
+| `n4-061` | Verb ようになる | N4 | effort-change (constraint) | ようになる is a change that happened. ようにする is an effort you make. |
+| `n4-062` | Verb ように言う | N4 | reported-request (constraint) | ように言う reports what was asked, in your own words. てくれと言う repeats it more directly: 待ってくれと言った. |
+| `n1-187` | ～つもりだ | N1 | intention (register) | つもりだ is a plan you have decided. ようと思う is softer: 行こうと思う, I think I will go. つもりでした is a plan you had in the past. |
+| `n1-188` | ～つもりで | N1 | intention (register) | つもりだ ends the sentence with your plan. つもりで stays in the middle, and what you do with that plan comes next. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -605,15 +605,15 @@ How to show how sure you are, and how you know: 雨が降るかもしれない, 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-077` | ～かもしれない | N4 | inference (register) | The everyday hedge for possibility - "maybe/might". |
-| `n4-091` | ～だろう <br>*(also ～でしょう)* | N4 | inference (register) | Casual conjecture - "probably", the plain-form counterpart of でしょう. |
-| `n4-119` | ～ようだ | N4 | inference (constraint) | Inference from one's own senses/observation - "it looks like/it seems (based on what I see)". |
-| `n4-117` | ～みたいだ | N4 | resemblance (register) | Casual, spoken "seems like/looks like" - the everyday default for resemblance. (Near-duplicate of n3-103 - same word, taught at both N3 and N4.) |
-| `n4-084` | ～そうだ | N4 | inference (constraint) | Verb without ます + そうだ: looks like, judged from what you see (おいしそう). |
-| `n4-074` | ～かしら | N4 | i-wonder (register) | Casual, traditionally feminine-coded "I wonder" - softer, more old-fashioned than かなあ. |
-| `n4-076` | ～かなあ | N4 | i-wonder (register) | Casual, unisex "I wonder" - a soft, musing tone. (Near-duplicate of n3-006 - same word, taught at both N3 and N4.) |
-| `n3-126` | ～んだって | N3 | inference (register) | Casual 'I heard that', for conversation. |
-| `n2-049` | ～かのようだ | N2 | resemblance (register) | Formal "as if/as though" - a deliberate, considered comparison; common in writing. |
+| `n4-077` | ～かもしれない | N4 | inference (register) | かもしれない: maybe, about half. だろう: probably. ようだ: it seems so, from what you see. |
+| `n4-091` | ～だろう <br>*(also ～でしょう)* | N4 | inference (register) | だろう is more sure than かもしれない. The polite form is でしょう: 晴れるでしょう, it will probably be sunny. |
+| `n4-119` | ～ようだ | N4 | inference (constraint) | ようだ is what you think from what you see or feel. らしい is mostly what you heard from others. みたいだ is a casual ようだ. |
+| `n4-117` | ～みたいだ | N4 | resemblance (register) | みたいだ is for talking. ようだ means the same, but is more formal, and takes の after a noun: 夢のようだ. |
+| `n4-084` | ～そうだ | N4 | inference (constraint) | おいしそうだ: it looks tasty. おいしいそうだ: I heard that it is tasty. One small い changes everything. |
+| `n4-074` | ～かしら | N4 | i-wonder (register) | かしら and かなあ mean the same. かなあ is for everyone, and かしら sounds like an older woman. |
+| `n4-076` | ～かなあ | N4 | i-wonder (register) | かなあ is for everyone, and かな is the shorter one. かしら means the same, but sounds like an older woman. |
+| `n3-126` | ～んだって | N3 | inference (register) | んだって is for friends. そうだ and ということだ also pass on what you heard, but suit polite speech and writing. |
+| `n2-049` | ～かのようだ | N2 | resemblance (register) | みたいだ is the everyday 'it is like'. かのようだ is for writing, and says 'as if' about something that is not true. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -627,10 +627,10 @@ How to explain yourself: 頭が痛いんです, the thing is, I have a headache.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-111` | ～のです <br>*(also ～んです)* | N4 | explanation (register) | "The fact is/the reason is" - explains or justifies with a bit more formality than んです. |
-| `n4-110` | ～ので | N4 | causality (register) | Softer and more objective-sounding than から; common in polite/formal spoken Japanese and written explanations. |
-| `n4-112` | ～のに | N4 | concession (constraint) | 'Even though', with disappointment or complaint (勉強したのに落ちた). |
-| `n4-081` | ～し、～し、～ | N4 | causality (constraint) | Lists multiple reasons casually-to-neutrally; implies "and there's more I could add". |
+| `n4-111` | ～のです <br>*(also ～んです)* | N4 | explanation (register) | のです gives the reason behind something. わけだ says that now it makes sense: だから寒いわけだ, so that's why it is cold. |
+| `n4-110` | ～ので | N4 | causality (register) | ので and から both mean 'because'. ので is softer and more polite. から is more direct: 暑いから開けて, it's hot, so open it. |
+| `n4-112` | ～のに | N4 | concession (constraint) | のに is about something that is true: 雨なのに行く, going even though it is raining. ても can be about 'if': 雨でも行く, I'll go even if it rains. |
+| `n4-081` | ～し、～し、～ | N4 | causality (constraint) | し gives one reason among several. から gives the reason: 安いから買う, I'll buy it because it is cheap. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -643,16 +643,16 @@ How to say when something happens: while, during, or by the time something else 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-023` | Verb た ときに | N4 | temporal-when (register) | とき after the past: use it when the first action was already done at that moment (日本に行ったとき, when I had arrived in Japan). |
-| `n4-068` | Verb るときに | N4 | temporal-when (register) | とき after the dictionary form: use it when the first action was not done yet at that moment (日本に行くとき, when I was about to go to Japan). |
-| `n4-011` | Noun の 間に | N4 | time-window (constraint) | Simple time-window marker - "during (a period)". |
-| `n4-036` | Verb ている間に | N4 | time-window (constraint) | "While (an ongoing action continues)" - pairs with an ongoing verb. |
-| `n4-115` | ～までに | N4 | before (register) | The standard way to mark a deadline - "by (a time)". |
-| `n4-019` | Noun + 中 | N4 | in-progress (constraint) | Attaches directly to a noun (e.g. 食事中 "during a meal") - "in the middle of/during". |
-| `n4-035` | Verb て いる ところ | N4 | in-progress (constraint) | "In the middle of doing X" - pairs with an ongoing action verb, more explicit than bare ところ. |
-| `n4-024` | Verb た ところ | N4 | in-progress (constraint) | た + ところ: have just done it (今帰ったところ). In the middle: ているところ. Both use the noun ところ, on opposite sides of the action: Verb-た + ところ is the moment just after it ('upon doing', 'right after'), Verb-dictionary + ところ is the moment just before or during it ('about to', 'in the middle of'). |
-| `n4-054` | Verb ながら | N4 | simultaneous (register) | The everyday "while doing X" for two simultaneous actions. |
-| `n2-075` | ～つつ | N2 | simultaneous (register) | ながら for writing. It can also mean 'even though'. |
+| `n4-023` | Verb た ときに | N4 | temporal-when (register) | 行ったとき: you are already there. 行くとき: you are not there yet, or are on your way. |
+| `n4-068` | Verb るときに | N4 | temporal-when (register) | 食べるとき、いただきますと言う: you say it before eating. 食べたとき、ごちそうさまと言う: you say it once you have eaten. |
+| `n4-011` | Noun の 間に | N4 | time-window (constraint) | After a noun, say の間に: 休みの間に. After a verb, use ている間に: 休んでいる間に, while I am resting. |
+| `n4-036` | Verb ている間に | N4 | time-window (constraint) | ている間に simply says 'while'. うちに adds 'before it is too late': 熱いうちに食べて, eat it while it is hot. |
+| `n4-115` | ～までに | N4 | before (register) | までに is a limit: it must be done by then. 前に only says what comes first: 寝る前に, before I sleep. |
+| `n4-019` | Noun + 中 | N4 | in-progress (constraint) | 中 goes after a noun: 食事中. ているところ goes after a verb: 食べているところ. Both say that it is happening now. |
+| `n4-035` | Verb て いる ところ | N4 | in-progress (constraint) | 食べるところ: about to eat. 食べているところ: eating now. 食べたところ: just finished eating. |
+| `n4-024` | Verb た ところ | N4 | in-progress (constraint) | たところ is a moment ago. たばかり can be longer ago, if it still feels new: 先月来たばかり, I came only last month. Both use the noun ところ, on opposite sides of the action: Verb-た + ところ is the moment just after it ('upon doing', 'right after'), Verb-dictionary + ところ is the moment just before or during it ('about to', 'in the middle of'). |
+| `n4-054` | Verb ながら | N4 | simultaneous (register) | ながら is for everyday talk. つつ means the same, but belongs to writing. |
+| `n2-075` | ～つつ | N2 | simultaneous (register) | ながら is what people say in conversation. つつ is for writing: 歩きながら話す, 歩きつつ話す, talk while walking. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -667,13 +667,13 @@ Endings added to a verb, to say how it goes: 食べ終わる, finish eating. 食
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-070` | Verb 出す | N4 | aspect-verbs (constraint) | Verb without ます + 出す: suddenly start (泣き出す). |
-| `n4-072` | Verb 終わる | N4 | aspect-verbs (constraint) | Verb without ます + 終わる: finish doing (読み終わる). |
-| `n4-073` | Verb + 続ける | N4 | aspect-verbs (constraint) | Verb without ます + 続ける: keep doing (歩き続ける). |
-| `n4-056` | Verb にくい | N4 | ease (constraint) | Verb without ます + にくい: hard to do (読みにくい). Easy to do: やすい. |
-| `n4-057` | Verb やすい | N4 | ease (constraint) | Verb without ます + やすい: easy to do (読みやすい). Hard to do: にくい. |
+| `n4-070` | Verb 出す | N4 | aspect-verbs (constraint) | 出す is sudden, and often a surprise: 泣き出した. 始める just means that you start: 食べ始める, start eating. 終わる is the end: 食べ終わる. |
+| `n4-072` | Verb 終わる | N4 | aspect-verbs (constraint) | 終わる says that you reach the end: 読み終わる, finish reading. 切る says that you do all of it, with effort: 読み切る, read it to the very end. |
+| `n4-073` | Verb + 続ける | N4 | aspect-verbs (constraint) | 続ける keeps going, 出す starts suddenly, and 終わる finishes: 走り続ける, 走り出す, 走り終わる. |
+| `n4-056` | Verb にくい | N4 | ease (constraint) | にくい is hard to do, and やすい is easy to do: 書きにくいペン, a pen that is hard to write with. 書きやすいペン, one that writes well. |
+| `n4-057` | Verb やすい | N4 | ease (constraint) | やすい is easy, and にくい is hard: 食べやすい, easy to eat. 食べにくい, hard to eat. This やすい is not 'cheap'. |
 | `n4-082` | ～すぎる | N4 |  |  |
-| `n4-071` | Verb 方 | N4 | manner (constraint) | Verb without ます + 方: how to, the way of (読み方, 作り方). |
+| `n4-071` | Verb 方 | N4 | manner (constraint) | 方 is the usual 'how to': 作り方, how to make it. よう is mostly seen in しようがない, there is nothing you can do. |
 
 ### n4-c15 (N4) Degrees and limits
 
@@ -681,10 +681,10 @@ How to say how much, and where it stops: これしかない, this is all there i
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-002` | A は B ほど～ありません <br>*(also A は B ほど～ない)* | N4 | comparison (constraint) | 'A is not as ~ as B': ほど goes with a verb or adjective in the negative (東京ほど大きくない). |
-| `n4-007` | Noun しか～ない | N4 | exclusivity (constraint) | Paired with a negative verb for emphasis - "nothing but/only", stronger than だけ. |
-| `n4-012` | Noun ばかり | N4 | exclusivity (constraint) | Often implies excess or repetition - "always doing X/nothing but X" - can sound like a complaint. (Near-duplicate of n3-087 - same word, taught at both N3 and N4.) |
-| `n4-114` | ～まで | N4 | emphasis-even (register) | Casual-to-neutral "even/to the point of" - overlaps with さえ in everyday speech. |
+| `n4-002` | A は B ほど～ありません <br>*(also A は B ほど～ない)* | N4 | comparison (constraint) | ほど needs a negative: 東京ほど大きくない, not as big as Tokyo. より does not: 東京より小さい, smaller than Tokyo. |
+| `n4-007` | Noun しか～ない | N4 | exclusivity (constraint) | しか～ない says that it is not enough: 一人しか来なかった, only one person came. だけ just gives the fact: 一人だけ来た. |
+| `n4-012` | Noun ばかり | N4 | exclusivity (constraint) | ばかり says that it is too much, or too often. だけ just says 'only': 肉だけ食べた, I only ate meat. |
+| `n4-114` | ～まで | N4 | emphasis-even (register) | As 'even', まで says that it went that far: 家まで売った, they even sold their house. さえ picks the most basic thing: 名前さえ知らない, don't even know the name. |
 | `n4-083` | ～ずつ | N4 |  |  |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
@@ -698,11 +698,11 @@ How to say that something changes, or that you decide something: 高くなる, b
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
 | `n4-005` | Become, or make: い-Adjective く する/なる | N4 | change-of-state (constraint) | する: you make it so (明るくする). なる: it became so (赤くなる). |
-| `n4-006` | な-adjective に する/なる | N4 | change-of-state (constraint) | する: you make it so (きれいにする). なる: it became so (元気になる). |
-| `n4-066` | Verb ることにする | N4 | decisions (constraint) | ことにする: YOU decide (行くことにした). Decided for you: ことになる. |
-| `n4-067` | Verb る ことになる | N4 | decisions (constraint) | ことになる: it was decided or arranged, not by you (転勤することになった). |
-| `n4-051` | Verb ない + ことにする | N4 | decisions (constraint) | 'Decide not to' (食べないことにした): your own decision. |
-| `n4-052` | Verb ない ことになる | N4 | decisions (constraint) | 'It has been decided that ~ not', by others or by circumstance. |
+| `n4-006` | な-adjective に する/なる | N4 | change-of-state (constraint) | する: someone does it. なる: it happens. 便利にする, make it handy. 便利になる, become handy. |
+| `n4-066` | Verb ることにする | N4 | decisions (constraint) | ことにする: I decided. ことになる: it was decided, by others or by the situation. |
+| `n4-067` | Verb る ことになる | N4 | decisions (constraint) | 転勤することになった: the company decided that I would move. 転勤することにした: I chose to. |
+| `n4-051` | Verb ない + ことにする | N4 | decisions (constraint) | ないことにする: I decided not to. ないことになる: it was decided that it won't happen, and not by me. |
+| `n4-052` | Verb ない ことになる | N4 | decisions (constraint) | ないことになった: it was decided for me. ないことにした: I decided myself. |
 
 ### n4-c17 (N4) Even if, as it is
 
@@ -710,15 +710,15 @@ How to say “even if” and “as it is”: 高くても買う, buy it even if 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n4-097` | ～ても/でも | N4 | concession (constraint) | 'Even if': something you imagine (雨が降っても行く). For something that is already true, use のに. |
-| `n4-116` | ～まま | N4 | left-as-is (constraint) | まま: in an unchanged state (靴のまま入る, ドアを開けたまま). |
-| `n4-085` | そんな (sonna) + Noun | N4 | what-kind (constraint) | 'That kind of' (そんな人): points back to something, not a question. |
-| `n4-086` | そんなに～ | N4 | negation-intensity (constraint) | 'Not that much': negates a degree someone expected (そんなに高くない). |
-| `n4-045` | Verb て ほしい | N4 | wanting (constraint) | てほしい: want SOMEONE ELSE to do it (早く来てほしい). |
-| `n4-121` | 文A。そのうえ 文B。 | N4 | addition (register) | Neutral "on top of that". (Same word as n3-001's その上, kana-written; taught at N4.) |
-| `n4-122` | 文A。それで 文B | N4 | sequence-then (register) | Casual "and then/so" - conversational, often prompts the listener for what happened next. (Near-duplicate of n2-011's それで, sentence-initial form.) |
-| `n4-123` | 文A。それに 文B | N4 | addition (register) | Everyday 'besides, on top of that', in speech; adds another reason or point. |
-| `n4-001` | A とか B とか | N4 | listing (register) | Casual, spoken "such as/or something". (Near-duplicate pattern of n2-094's とか, doubled for two examples.) |
+| `n4-097` | ～ても/でも | N4 | concession (constraint) | ても is for 'if': 雨でも行く, I'll go even if it rains. のに is for what is already true: 雨なのに行く, going even though it is raining. |
+| `n4-116` | ～まま | N4 | left-as-is (constraint) | まま simply says that nothing changed. っぱなし adds that it is careless: 電気をつけっぱなしだ, you left the light on again. |
+| `n4-085` | そんな (sonna) + Noun | N4 | what-kind (constraint) | そんな points back to something: そんな店, a shop like that. どんな asks: どんな店？, what kind of shop? |
+| `n4-086` | そんなに～ | N4 | negation-intensity (constraint) | そんなに answers what someone thinks: it is less than that. あまり only says 'not very': あまり高くない. |
+| `n4-045` | Verb て ほしい | N4 | wanting (constraint) | てほしい: I want someone else to do it. たい: I want to do it myself. 食べてほしい, I want you to eat. 食べたい, I want to eat. |
+| `n4-121` | 文A。そのうえ 文B。 | N4 | addition (register) | そのうえ is a little formal. それに is for everyday talk, and おまけに is casual, often for bad luck. |
+| `n4-122` | 文A。それで 文B | N4 | sequence-then (register) | それで gives a result: and so. それでは moves on to the next thing: well then. それから is just 'after that'. |
+| `n4-123` | 文A。それに 文B | N4 | addition (register) | それに is for everyday talk. そのうえ is a little more formal. しかも adds something surprising: 安くて、しかもおいしい. |
+| `n4-001` | A とか B とか | N4 | listing (register) | とか is for talking. や～など does the same job, and suits writing better: 犬や猫など. |
 
 ### n2-fam-before (N2) Before (Prior To)
 
@@ -726,8 +726,8 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-120` | ～に先立ち | N2 | before (register) | Formal, literary "prior to" - similar tone to に先駆けて, common in formal announcements. |
-| `n1-065` | Noun に先駆けて | N1 | before (register) | Formal, literary "ahead of/in advance of" - announcements, official events. |
+| `n2-120` | ～に先立ち | N2 | before (register) | 前に works for anything: 寝る前に, before going to bed. に先立ち is only for big or official events. |
+| `n1-065` | Noun に先駆けて | N1 | before (register) | に先駆けて means being the first. に先立ち is for what you do to get ready before a big event. 前に is the everyday 'before'. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -739,8 +739,8 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-067` | ～として | N3 | capacity (register) | The everyday "as/in the capacity of". |
-| `n2-167` | ～を～として | N2 | capacity (register) | The everyday "as/in the capacity of", with を explicitly marking the treated-as object. |
+| `n3-067` | ～として | N3 | capacity (register) | として alone says what someone or something is: 友達として言う, say it as a friend. を～として means 'taking this as that': 彼を例として, taking him as an example. |
+| `n2-167` | ～を～として | N2 | capacity (register) | With を, you treat one thing as another. として alone gives someone's role: 医者として働く, to work as a doctor. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -752,10 +752,10 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-020` | ～ことはない | N3 | no-need-to (register) | The everyday "there's no need to/no occasion to". |
-| `n1-165` | Verbる にはあたらない | N1 | no-need-to (register) | Formal, literary "there's no need to/it's not necessary to". |
-| `n1-172` | Verbる までもない | N1 | no-need-to (register) | Formal, literary "not necessary to the extent of". |
-| `n1-219` | ～には及ばない | N1 | no-need-to (register) | Formal, literary "no need to go that far". |
+| `n3-020` | ～ことはない | N3 | no-need-to (register) | ことはない says that it is not worth doing: 怒ることはない. なくてもいい just says that you may skip it: 来なくてもいい. |
+| `n1-165` | Verbる にはあたらない | N1 | no-need-to (register) | にはあたらない says a reaction is too strong. までもない says it is so clear or easy that you can skip it. ことはない is for talking to someone. |
+| `n1-172` | Verbる までもない | N1 | no-need-to (register) | なくてもいい only says 'you don't have to'. までもない gives the reason too: it is already clear, or too small a thing. |
+| `n1-219` | ～には及ばない | N1 | no-need-to (register) | には及ばない is polite and tells someone not to take the trouble. なくてもいい is the everyday way to say it. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -767,12 +767,12 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-106` | ～にあたり | N2 | occasion (register) | Formal "at the time of/in undertaking X" - formal announcements, ceremonies. |
-| `n2-131` | ～に際して | N2 | occasion (register) | Formal "on the occasion of/at the time of" - common in speeches, formal announcements. |
-| `n2-184` | ～折には | N2 | occasion (register) | Formal, literary, ceremonial "on the occasion of". (Near-duplicate of n1-240's 折に, with は added.) |
-| `n2-191` | ～際に | N2 | occasion (register) | Neutral, the everyday marker for an occasion or event - "on the occasion of/when". |
-| `n1-016` | Noun かたがた | N1 | occasion (register) | Formal, literary "while also doing/for the purpose of" - similar function to がてら, more formal tone. |
-| `n1-017` | Noun がてら | N1 | occasion (register) | Formal, literary "while...at the same time" - doing a second thing incidentally during the first. |
+| `n2-106` | ～にあたり | N2 | occasion (register) | にあたり is for a big step you prepare for. 際に is for any occasion, even getting off a train. |
+| `n2-131` | ～に際して | N2 | occasion (register) | に際して and にあたり are close, but にあたり is more for a new start. 際に is less formal than both. |
+| `n2-184` | ～折には | N2 | occasion (register) | 折には is warm and polite, for letters. 際に is for signs, rules and instructions. |
+| `n2-191` | ～際に | N2 | occasion (register) | 際に is a formal とき for any occasion. に際して and にあたり are more formal, for important events. |
+| `n1-016` | Noun かたがた | N1 | occasion (register) | かたがた is for polite visits and letters. がてら is for daily outings: 散歩がてら, while out for a walk. |
+| `n1-017` | Noun がてら | N1 | occasion (register) | がてら is for daily outings. かたがた is for polite visits and letters: お礼かたがた, also to say thank you. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -785,10 +785,10 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-029` | Noun を はじめ | N2 | starting-with (register) | The common, everyday "starting with/including". |
-| `n2-030` | Noun を はじめとして | N2 | starting-with (register) | The common, everyday "starting with/including". (Grammatical variant of n2-029's をはじめ.) |
-| `n2-031` | Noun を はじめとする Noun | N2 | starting-with (register) | The everyday 'starting with', placed before a noun. を はじめ is the same phrase before the rest of a sentence. |
-| `n1-105` | Noun を皮切りに / を皮切りにして | N1 | starting-with (register) | Formal, literary "starting with" - marks the first in an impressive/escalating series. |
+| `n2-029` | Noun を はじめ | N2 | starting-with (register) | をはじめ and をはじめとして mean the same. をはじめとする goes right before a noun. |
+| `n2-030` | Noun を はじめとして | N2 | starting-with (register) | It means the same as をはじめ, and is a little more formal. Before a noun, say をはじめとする. |
+| `n2-031` | Noun を はじめとする Noun | N2 | starting-with (register) | をはじめとする needs a noun right after it. をはじめ comes before the rest of the sentence. |
+| `n1-105` | Noun を皮切りに / を皮切りにして | N1 | starting-with (register) | を皮切りに is about time: this came first, then the others. をはじめ only names the main example: 社長をはじめ、全員が来た, the president and everyone else came. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -800,8 +800,8 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-004` | ～おかげで | N3 | causality (constraint) | Implies a positive/grateful outcome - "thanks to X" - unlike the other causality markers, this one always frames the cause favorably. |
-| `n3-127` | ～んだもん | N3 | causality (constraint) | Very casual, whiny/pouty justification; strongly associated with children or exaggerated pouting for effect. |
+| `n3-004` | ～おかげで | N3 | causality (constraint) | おかげで is for a good result: 薬のおかげで治った, I got better thanks to the medicine. せいで is for a bad one: 雨のせいで, because of the rain. |
+| `n3-127` | ～んだもん | N3 | causality (constraint) | んだもん is an excuse with feeling. から simply gives the reason: 眠いから寝る, I'm sleepy, so I'll sleep. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -813,10 +813,10 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-011` | ～くせに | N3 | concession (constraint) | Carries criticism/disdain - "even though X, (which makes Y worse/hypocritical)". Never neutral; always judgmental. |
-| `n3-060` | ～といっても | N3 | concession (register) | "Even though X is true, don't over-assume" - tempers/qualifies a preceding statement, not a plain contrast. |
-| `n3-063` | ～ところが | N3 | concession (constraint) | Introduces an unexpected/surprising outcome; storytelling tone, implies surprise rather than plain contrast. |
-| `n3-125` | ～わりには | N3 | concession (register) | "Despite X, less/more than expected" - a comparison against expectation, not a plain contrast. |
+| `n3-011` | ～くせに | N3 | concession (constraint) | のに shows surprise or disappointment. くせに blames the person: 下手なくせに, though you are bad at it. |
+| `n3-060` | ～といっても | N3 | concession (register) | といっても corrects what the other person may imagine. のに shows surprise that things went another way. |
+| `n3-063` | ～ところが | N3 | concession (constraint) | ところが brings a surprise. それなのに complains: 約束した。それなのに来なかった, they promised, and still didn't come. |
+| `n3-125` | ～わりには | N3 | concession (register) | わりには says that the result does not match: 年のわりには若い, young for their age. のに is stronger: things did not go as they should. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -828,8 +828,8 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-107` | もし～たなら | N3 | conditional (register) | The everyday 'if': もし tells the listener that an 'if' is coming. |
-| `n3-109` | もしも～なら | N3 | conditional (constraint) | Slightly more emphatic version of もし～たなら. |
+| `n3-107` | もし～たなら | N3 | conditional (register) | もし at the start tells the listener that an 'if' is coming. もしも sounds less likely still. |
+| `n3-109` | もしも～なら | N3 | conditional (constraint) | もしも is a stronger もし: it is for things you don't think will happen, such as winning a lot of money. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -841,10 +841,10 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-035` | ～たとえ～ても | N3 | even-if (register) | The standard "even if" - pairs たとえ with ても for emphasis. |
-| `n3-069` | どんなに～ても | N3 | even-if (constraint) | "No matter how much" - emphasizes degree, not just possibility. |
-| `n3-078` | ～にしても | N3 | even-if (register) | "Even granting/regardless of" - softer, more conversational than たとえ～ても. |
-| `n3-108` | もし～ても | N3 | even-if (register) | もし with ても: a plain 'even if'. |
+| `n3-035` | ～たとえ～ても | N3 | even-if (register) | たとえ makes ても stronger, and tells the listener early that an 'even if' is coming. どんなに is about how much: どんなに高くても, no matter how expensive. |
+| `n3-069` | どんなに～ても | N3 | even-if (constraint) | どんなに is about how much. たとえ is about something that may happen: たとえ雨でも, even if it rains. |
+| `n3-078` | ～にしても | N3 | even-if (register) | ても is the everyday 'even if'. にしても accepts the point first, then answers it: 高いにしても、必要だ, it may be expensive, but I need it. |
+| `n3-108` | もし～ても | N3 | even-if (register) | もし～ても is a plain 'even if'. たとえ～ても is stronger, for something that would be a real problem. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -856,8 +856,8 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-023` | ～しかない | N3 | exclusivity (constraint) | "No other option but" - emphasizes lack of alternatives, not just restriction. |
-| `n3-032` | ～だけしか | N3 | exclusivity (constraint) | Combines だけ+しか for extra emphasis on the restriction - "only, and nothing else". |
+| `n3-023` | ～しかない | N3 | exclusivity (constraint) | After a verb, it says that you have no other choice: 待つしかない. だけ only says 'just this': 待つだけ, just wait. |
+| `n3-032` | ～だけしか | N3 | exclusivity (constraint) | だけ says 'only'. しか～ない adds that it is too little. だけしか～ない is the strongest of the three. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -869,9 +869,9 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-055` | ～ということだ | N3 | inference (constraint) | 'I heard that': like らしい, but it sounds like a direct report. |
-| `n3-106` | もしかすると〜かもしれない | N3 | inference (constraint) | Slightly more deliberate/emphasized version of かもしれない, often introducing a surprising possibility. |
-| `n3-118` | ～らしい | N3 | inference (constraint) | 'I heard that': from what others say, not from what you see. |
+| `n3-055` | ～ということだ | N3 | inference (constraint) | ということだ passes on what you heard, just as it was said. らしい is less sure. んだって is for friends. |
+| `n3-106` | もしかすると〜かもしれない | N3 | inference (constraint) | もしかすると makes かもしれない weaker, like 'there is a small chance'. だろう is much more sure. |
+| `n3-118` | ～らしい | N3 | inference (constraint) | らしい comes from what you heard. ようだ and みたいだ come from what you see or feel yourself. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -883,8 +883,8 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-009` | ～かわりに | N3 | instead-of (constraint) | Neutral, flexible "instead of" - can follow a verb phrase ("instead of doing X, I did Y"). |
-| `n3-076` | ～にかわって | N3 | instead-of (register) | Formal "on behalf of/in place of" - noun-only, typically for substituting people/entities. |
+| `n3-009` | ～かわりに | N3 | instead-of (constraint) | かわりに works after a noun or a verb: 出かけるかわりに, instead of going out. にかわって goes after a person, who can't do it. |
+| `n3-076` | ～にかわって | N3 | instead-of (register) | にかわって is mostly for people, and is formal. かわりに is for people and things: 米のかわりにパン, bread instead of rice. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -896,8 +896,8 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-024` | すこしも〜ない | N3 | negation-intensity (constraint) | "Not even a little" - a slightly more deliberate way to deny completely. |
-| `n3-132` | 決して～ない | N3 | negation-intensity (constraint) | Emphatic "never/by no means" - stronger and more deliberate than ぜんぜん; common in writing and serious statements. |
+| `n3-024` | すこしも〜ない | N3 | negation-intensity (constraint) | すこしも and ぜんぜん both mean 'not at all'. すこしも sounds more careful, and is often seen in writing. |
+| `n3-132` | 決して～ない | N3 | negation-intensity (constraint) | 決して is a strong 'never', for promises and warnings. ぜんぜん is 'not at all', about how much. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -909,8 +909,8 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-016` | ～ことだ | N3 | should (constraint) | Neutral, direct advice - "you should.../it's important to...". |
-| `n3-089` | ～はずだ | N3 | should (constraint) | Expresses an expectation based on reasoning, not advice - "it should be the case that...". |
+| `n3-016` | ～ことだ | N3 | should (constraint) | ことだ is advice from someone who knows better, like a doctor or a teacher. たほうがいい suits everyone. |
+| `n3-089` | ～はずだ | N3 | should (constraint) | はずだ is what you expect to be true. べきだ is what is right to do: 謝るべきだ, you should apologize. English says 'should' for both. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -922,8 +922,8 @@ Several ways to say the same thing, from the most casual to the most formal. Lea
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-041` | ～ついでに | N3 | topic-shift (constraint) | "While I'm at it" - doing something extra alongside the main action, not purely a topic shift. |
-| `n3-065` | ところで | N3 | topic-shift (register) | The standard, most common "by the way" topic-change marker. |
+| `n3-041` | ～ついでに | N3 | topic-shift (constraint) | ついでに adds a second thing to do. ところで changes the subject of the talk. |
+| `n3-065` | ところで | N3 | topic-shift (register) | ところで moves to a new subject. そういえば means 'that reminds me', so the new subject comes from the old one. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -935,15 +935,15 @@ How to talk about a moment: while something is still true, the instant it change
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-002` | ～うちに | N3 | time-window (constraint) | "While (a temporary condition holds)" - implies acting before the window closes. (Near-duplicate of n2-040 - same word, taught at both N2 and N3.) |
-| `n3-005` | ～かけ | N3 | in-progress (constraint) | Verb without ます + かけ: half done, left unfinished (読みかけの本). |
-| `n3-034` | ～たて | N3 | in-progress (constraint) | Verb without ます + たて: freshly done, just made (焼きたてのパン). |
-| `n3-037` | ～たとたん | N3 | as-soon-as (constraint) | Neutral, emphasizes the immediacy/suddenness of what follows. (Near-duplicate of n2-072 - same word, taught at both N2 and N3.) |
-| `n3-038` | ～たびに | N3 | whenever (register) | The everyday "every time/whenever". |
-| `n3-064` | ～ところだった | N3 | almost (constraint) | "Was just about to (but didn't)" - a near-miss, describes something that almost happened. |
-| `n3-131` | ～最中に | N3 | in-progress (constraint) | ている + 最中に: right in the middle of, usually when interrupted. |
-| `n3-008` | ～から～にかけて | N3 | time-range (constraint) | "From X to Y (roughly, over a span)". (Near-duplicate of n2-055 - same construction, taught at both N2 and N3.) |
-| `n3-010` | ～きり | N3 | sequence-after (constraint) | "Only/since then" - a one-time event with a lasting effect, similar to たきり but broader (also means "only"). |
+| `n3-002` | ～うちに | N3 | time-window (constraint) | うちに says 'before it is too late'. 間に only says 'during': 夏休みの間に. |
+| `n3-005` | ～かけ | N3 | in-progress (constraint) | かけ says that it was started and left. ているところ says that you are doing it right now. |
+| `n3-034` | ～たて | N3 | in-progress (constraint) | たて says that something is fresh: 作りたて. たところ says that you have just done it: 今作ったところ. |
+| `n3-037` | ～たとたん | N3 | as-soon-as (constraint) | たとたん is a surprise. 次第 is a plan: 着き次第、電話します, I'll call as soon as I arrive. |
+| `n3-038` | ～たびに | N3 | whenever (register) | たびに is 'every time' it happens. につけ is stiffer, and is about a feeling that comes back: 見るにつけ, each time I see it. |
+| `n3-064` | ～ところだった | N3 | almost (constraint) | ところだった is something that nearly happened. ほとんど is about how much: ほとんど終わった, almost finished. |
+| `n3-131` | ～最中に | N3 | in-progress (constraint) | 最中に is for a bad moment, when something interrupts. ている間に just means 'while'. |
+| `n3-008` | ～から～にかけて | N3 | time-range (constraint) | から～まで is exact: 九時から五時まで. から～にかけて is loose: 春から夏にかけて, some time from spring to summer. |
+| `n3-010` | ～きり | N3 | sequence-after (constraint) | たきり says that nothing followed. てから says what you did next: 食べてから出かけた. |
 
 ### n3-t-attempt-and-completion (N3) Trying, finishing, and leaving things as they are
 
@@ -951,13 +951,13 @@ How to say that you try to do something, finish it, or leave it as it is.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-003` | ～うとした | N3 | trying (constraint) | Volitional form + とした: tried to, often without succeeding (出ようとしたが). |
-| `n3-110` | ～ようとしない | N3 | trying (constraint) | Volitional form + としない: won't even try, refuses (謝ろうとしない). |
+| `n3-003` | ～うとした | N3 | trying (constraint) | うとした: I tried, but could not. てみた: I did it, to see how it is. 食べようとした, tried to eat. 食べてみた, tasted it. |
+| `n3-110` | ～ようとしない | N3 | trying (constraint) | It is about someone else, who refuses. For yourself, say たくない: 飲みたくない, I don't want to take it. |
 | `n3-040` | Casual form of てしまった: ～ちゃった | N3 |  |  |
-| `n3-128` | ～上げる | N3 | aspect-verbs (constraint) | Verb without ます + 上げる: finish off completely (書き上げる). |
-| `n3-129` | ～切れない | N3 | aspect-verbs (constraint) | Verb without ます + 切れない: can't do it all (食べ切れない). |
-| `n3-044` | ～っぱなし | N3 | left-as-is (constraint) | Verb without ます + っぱなし: left that way, carelessly not undone (開けっぱなし). |
-| `n3-043` | ～っぱい | N3 | totality (constraint) | いっぱい: full of (荷物でいっぱい). |
+| `n3-128` | ～上げる | N3 | aspect-verbs (constraint) | 上げる: you made something, and it is ready: 編み上げる, finish knitting. 終わる just says that it is over: 読み終わる. |
+| `n3-129` | ～切れない | N3 | aspect-verbs (constraint) | 切る is doing all of it: 食べ切った, ate everything. 切れない is not being able to: 数え切れない, too many to count. |
+| `n3-044` | ～っぱなし | N3 | left-as-is (constraint) | まま only says that nothing changed: 窓を開けたまま寝る. っぱなし adds that someone should have done something. |
+| `n3-043` | ～っぱい | N3 | totality (constraint) | いっぱい is neutral. だらけ is for things you don't want: 間違いだらけ, full of mistakes. まみれ is for something that covers you: 泥まみれ, covered in mud. |
 
 ### n3-t-without-and-denial (N3) Without doing, and degrees of denial
 
@@ -965,11 +965,11 @@ How to say that you do one thing without another, and how to say “rarely”, �
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-007` | ～ないで | N3 | without-x (constraint) | ないで: without doing (朝ご飯を食べないで出かけた). Not a reason: なくて. |
+| `n3-007` | ～ないで | N3 | without-x (constraint) | ないで is the everyday 'without'. ことなく is for writing: 休むことなく働く, work without a rest. |
 | `n3-025` | Without doing: ～ずに | N3 |  |  |
-| `n3-104` | ～めったに～ない | N3 | frequency (constraint) | めったに～ない: rarely, hardly ever (めったに外食しない). |
-| `n3-070` | ～ないことはない | N3 | not-impossible (constraint) | "It's not impossible". (Near-duplicate of n2-102 - same construction, taught at both N2 and N3.) |
-| `n3-130` | 必ずしも～とは限らない | N3 | not-necessarily (constraint) | "Not always/not necessarily true" - with 必ずしも added up front for emphasis. |
+| `n3-104` | ～めったに～ない | N3 | frequency (constraint) | めったに～ない is almost never. ときどき is sometimes: ときどき怒る, they get angry sometimes. |
+| `n3-070` | ～ないことはない | N3 | not-impossible (constraint) | ないことはない and なくはない mean nearly the same: a weak 'yes'. なくはない is shorter, and common when people talk. |
+| `n3-130` | 必ずしも～とは限らない | N3 | not-necessarily (constraint) | 必ずしも makes とは限らない stronger. わけではない corrects one idea: 嫌いなわけではない, it's not that I dislike it. |
 
 ### n3-t-rules-and-resolutions (N3) Rules, habits and resolutions
 
@@ -977,13 +977,13 @@ How to talk about your habits, the rules you set yourself, and what others have 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-017` | ～ことにしている | N3 | decisions (constraint) | ことにしている: a rule you set yourself and keep (毎朝走ることにしている). |
-| `n3-018` | ～ことになっている | N3 | decisions (constraint) | ことになっている: a rule or arrangement set by others (～ことになっている). |
-| `n3-115` | ～ようにしましょう | N3 | effort-change (constraint) | 'Let's make a point of ~': suggests keeping a habit (忘れないようにしましょう). |
-| `n3-116` | ～ようになった | N3 | effort-change (constraint) | ようになった: the change is complete now (読めるようになった). |
-| `n3-113` | ～ように | N3 | purpose (constraint) | ように: so that (a result you can't directly control), or 'like'. |
-| `n3-095` | ～べきだ | N3 | should (constraint) | べきだ: should, ought to; a firm duty or moral judgment (謝るべきだ). |
-| `n3-124` | ～わけにはいかない | N3 | obligation-cannot (constraint) | "Cannot/must not do X". (Near-duplicate of n2-165 - same construction, taught at both N2 and N3.) |
+| `n3-017` | ～ことにしている | N3 | decisions (constraint) | ことにしている is my own rule. ことになっている is a rule made by others: a school, a company, a law. |
+| `n3-018` | ～ことになっている | N3 | decisions (constraint) | ことになっている: others set it. ことにしている: I set it for myself. |
+| `n3-115` | ～ようにしましょう | N3 | effort-change (constraint) | ようにしましょう asks others to make an effort. ようにする is the effort you make yourself. |
+| `n3-116` | ～ようになった | N3 | effort-change (constraint) | ようになった: the change is done. ようになる: it will happen, or happens in general. ようにする: you make an effort. |
+| `n3-113` | ～ように | N3 | purpose (constraint) | ように goes with what you hope for: 合格できるように, so that I can pass. ために goes with what you do: 合格するために, in order to pass. |
+| `n3-095` | ～べきだ | N3 | should (constraint) | べきだ is about what is right. たほうがいい is about what is good for you. はずだ is about what you expect to be true. |
+| `n3-124` | ～わけにはいかない | N3 | obligation-cannot (constraint) | わけにはいかない: my duty stops me. てばかりはいられない: I can't go on like this, as in 泣いてばかりはいられない. |
 
 ### n3-t-conclusions-and-restating (N3) Drawing a conclusion, and restating it
 
@@ -991,12 +991,12 @@ How to say what must be true from what you just heard, and how to say the same t
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-121` | ～わけがない | N3 | unlikely-impossible (constraint) | "There's no way/it's impossible". (Near-duplicate of n2-162 - same construction, taught at both N2 and N3.) |
-| `n3-122` | ～わけだ | N3 | explanation (constraint) | "It means/no wonder". (Near-duplicate of n2-163's わけだ - same word, taught at both N2 and N3.) |
-| `n3-123` | ～わけではない | N3 | not-implying (constraint) | "It doesn't mean that/it's not the case that". (Near-duplicate of n2-164 - same construction, taught at both N2 and N3.) |
-| `n3-045` | ～つまり | N3 | restatement (register) | The standard "in other words" - summarizes or restates a point. |
-| `n3-058` | ～というのは | N3 | quoting (constraint) | というのは: 'what X means is', a definition or explanation. |
-| `n3-056` | ～というと | N3 | speaking-of (constraint) | "Speaking of/when it comes to" - introduces a related example or characteristic. |
+| `n3-121` | ～わけがない | N3 | unlikely-impossible (constraint) | わけがない is a strong 'impossible', from your own logic. っこない says the same, but only among friends: できっこない. |
+| `n3-122` | ～わけだ | N3 | explanation (constraint) | わけだ: now I see why. のです: I tell you why. |
+| `n3-123` | ～わけではない | N3 | not-implying (constraint) | わけではない says 'not exactly', and leaves room. わけがない says 'impossible'. One word changes a lot. |
+| `n3-045` | ～つまり | N3 | restatement (register) | つまり says it again in other words. 要するに gives the main point. すなわち is for books and formal writing. |
+| `n3-058` | ～というのは | N3 | quoting (constraint) | という gives a name: 花という店. というのは explains one: 花というのは店の名前だ, Hana is the name of a shop. |
+| `n3-056` | ～というと | N3 | speaking-of (constraint) | というと is what comes to mind. ときたら complains about someone or something you know well: うちの犬ときたら. |
 
 ### n3-t-emphasis-and-degree (N3) Emphasis and degree
 
@@ -1004,13 +1004,13 @@ How to say that this one thing is what matters, and how far something goes.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-014` | ～こそ | N3 | koso (constraint) | こそ: this very one, and no other (今日こそ). |
-| `n3-022` | ～さえ | N3 | emphasis-even (register) | The common, everyday emphasis marker "even". |
+| `n3-014` | ～こそ | N3 | koso (constraint) | こそ alone goes after a noun. からこそ is 'just because of that': 好きだからこそ, it is because I love it that. |
+| `n3-022` | ～さえ | N3 | emphasis-even (register) | さえ is a little more formal than も and まで: 水さえ飲めない, can't even drink water. すら means the same, and is for writing. |
 | `n3-021` | ～さ | N3 |  |  |
-| `n3-096` | ～ほど～ | N3 | approximation (constraint) | "To the extent of/as much as" - a comparative degree marker, a distinct construction from くらい/ぐらい but the same approximate-degree idea. |
-| `n3-091` | ～ば～ほど | N3 | proportional-change (constraint) | ば～ほど: the more X, the more Y (練習すればするほど). |
-| `n3-013` | ～くらい～は～ない | N3 | at-least (constraint) | "At least this much, surely" - sets a low bar that should be achievable. |
-| `n3-068` | ～どんなに～ことか | N3 | extremity (constraint) | どんなに～ことか: how very (どんなに嬉しかったことか). |
+| `n3-096` | ～ほど～ | N3 | approximation (constraint) | ほど and くらい can both say 'so much that': 泣くほど, 泣くくらい. After a number, ほど is more polite. With a negative, only ほど works. |
+| `n3-091` | ～ば～ほど | N3 | proportional-change (constraint) | ば～ほど needs the same word twice. につれて joins two different changes: 年を取るにつれて, as you get older. |
+| `n3-013` | ～くらい～は～ない | N3 | at-least (constraint) | くらいは sets the bar very low: this much, at least. It often sounds like a complaint: 電話くらいはしてよ, you could at least call. |
+| `n3-068` | ～どんなに～ことか | N3 | extremity (constraint) | どんなに～ことか says that you can't measure the feeling. てしょうがない is the everyday 'so much that I can't stand it'. |
 
 ### n3-t-cause-and-result (N3) Cause and result
 
@@ -1018,10 +1018,10 @@ How to say what caused something and what came of it, and how to blame a cause: 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-026` | ～せいで | N3 | causality (constraint) | せいで: because of, blaming the cause for a bad result. Good result: おかげで. |
-| `n3-028` | ～そのために | N3 | therefore (constraint) | そのために: for that purpose, or because of that (sentence-initial). |
-| `n3-029` | ～その結果 | N3 | therefore (constraint) | その結果: as a result of that (sentence-initial). |
-| `n3-081` | ～によって | N3 | through (register) | によって: by means of, due to, depending on. Written: により. |
+| `n3-026` | ～せいで | N3 | causality (constraint) | せいで is for a bad result: 薬のせいで眠い. おかげで is for a good one: 薬のおかげで治った. から is neutral. |
+| `n3-028` | ～そのために | N3 | therefore (constraint) | そのために looks at the goal or the cause. その結果 looks at what came out of it, in the end. |
+| `n3-029` | ～その結果 | N3 | therefore (constraint) | その結果 is what came out in the end. そこで is what you decided to do about it: 困った。そこで先生に聞いた. |
+| `n3-081` | ～によって | N3 | through (register) | によって is for how, who and what it depends on. により means the same in writing. を通じて goes through someone or something: 友達を通じて, through a friend. |
 
 ### n3-t-supposing-and-regret (N3) Supposing, hoping, regretting
 
@@ -1029,12 +1029,12 @@ How to imagine a situation, to wish that things had gone differently, and to say
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-066` | ～としたら | N3 | assuming (register) | The everyday 'if we suppose that'. |
-| `n3-090` | ～ば～のに | N3 | wish (constraint) | Regretful - "if only X, (but reality is otherwise)". |
-| `n3-093` | ～ばよかった | N3 | wish (constraint) | ばよかった: 'I should have', regret about the past (行けばよかった). |
-| `n3-053` | ～といいなあ | N3 | wish (constraint) | といいなあ: 'I hope', a hope for something you can't control (晴れるといいなあ). |
-| `n3-097` | ～ますように | N3 | wish (constraint) | ますように: a prayer or wish (合格しますように). |
-| `n3-050` | ～てはじめて | N3 | sequence-after (constraint) | てはじめて: only after doing X did you realize or could (失ってはじめて). |
+| `n3-066` | ～としたら | N3 | assuming (register) | としたら asks you to imagine it: 引っ越すとしたら、どこがいい？, if you were to move, where would you go? たら is the everyday 'if'. |
+| `n3-090` | ～ば～のに | N3 | wish (constraint) | ば～のに says what would happen if things were different. ばよかった is regret about what you did not do yourself. |
+| `n3-093` | ～ばよかった | N3 | wish (constraint) | ばよかった looks back at what I did wrong: 聞けばよかった, I should have asked. ばいい looks ahead: 聞けばいい, just ask. |
+| `n3-053` | ～といいなあ | N3 | wish (constraint) | といいなあ is a hope that can still come true. ばよかった is regret, when it is too late. ますように is a prayer. |
+| `n3-097` | ～ますように | N3 | wish (constraint) | ますように is a prayer, for a card, a shrine or yourself. といいなあ is a hope you say in conversation. |
+| `n3-050` | ～てはじめて | N3 | sequence-after (constraint) | てはじめて says that you did not know before that. てから only says what comes next in time. |
 
 ### n3-t-standpoint-and-reference (N3) About, according to, compared with
 
@@ -1042,16 +1042,16 @@ How to say what you are talking about, whose point of view it is, and what you c
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-075` | ～において | N3 | formal-location (register) | において: in, at (a place, time or field), in formal writing. Everyday: で. |
-| `n3-079` | ～について | N3 | regarding (register) | The everyday, standard "about/regarding". |
-| `n3-080` | ～にとって | N3 | perspective (register) | The everyday "for (someone)/from (someone)'s perspective". |
-| `n3-082` | ～によれば | N3 | based-on (register) | The everyday way to cite a source - "according to...". |
-| `n3-083` | ～に対して | N3 | contrast-toward (register) | The everyday "toward/regarding" - also used for contrast between two things. (Near-duplicate of n2-123 - same word, taught at both N2 and N3.) |
-| `n3-084` | ～に比べて | N3 | comparison (constraint) | に比べて: compared with (去年に比べて寒い). |
-| `n3-085` | ～に関して | N3 | regarding (register) | に関して: regarding, a little more formal than について. |
-| `n3-077` | ～にしては | N3 | considering (constraint) | "For/considering" - used when something is unusual or unexpected given X. |
-| `n3-059` | ～というより | N3 | comparison (constraint) | というより: rather than A, it is more B (寒いというより痛い). |
-| `n3-061` | ～とおり | N3 | according-to (constraint) | とおり(に): exactly as said or shown (言ったとおりにする). |
+| `n3-075` | ～において | N3 | formal-location (register) | において and にて are both a formal で. にて is for notices: 会議室にて, in the meeting room. において is for reports and essays. |
+| `n3-079` | ～について | N3 | regarding (register) | について is the everyday 'about'. に関して means the same, but is more formal, for reports and news. |
+| `n3-080` | ～にとって | N3 | perspective (register) | にとって is how someone sees it. に対して is toward someone: 私に対して怒っている, angry at me. |
+| `n3-082` | ～によれば | N3 | based-on (register) | によれば tells where you heard something. に基づいて says what something is built on: 事実に基づいて, based on facts. |
+| `n3-083` | ～に対して | N3 | contrast-toward (register) | に対して is what you aim at: 親に対して怒る, be angry at your parents. について is what you talk about: 親について話す. |
+| `n3-084` | ～に比べて | N3 | comparison (constraint) | に比べて and より both compare. より is more common in conversation: 去年より寒い. に比べて suits reports. |
+| `n3-085` | ～に関して | N3 | regarding (register) | に関して is the formal について. With friends, について or のこと is enough: 旅行のこと, about the trip. |
+| `n3-077` | ～にしては | N3 | considering (constraint) | にしては is about what someone or something is: 学生にしては. わりには also works with adjectives: 若いわりには. |
+| `n3-059` | ～というより | N3 | comparison (constraint) | というより finds a better word for one thing. より compares two things: 犬は猫より大きい. |
+| `n3-061` | ～とおり | N3 | according-to (constraint) | とおり is exactly the same. にしたがって is following an order or a rule. に沿って is keeping close to a plan. |
 
 ### n3-t-appearance-and-state (N3) How things look, and how they stay
 
@@ -1059,9 +1059,9 @@ How to say that someone pretends, that something looks like something else, and 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-094` | ～ふりをする | N3 | pretending (constraint) | ふりをする: pretend (知らないふりをする). |
-| `n3-101` | まるで～よう | N3 | resemblance (constraint) | Emphatic "just like/exactly as if" - まるで adds emphasis to an already-strong resemblance. |
-| `n3-119` | ～られた | N3 | voice (constraint) | られた: passive past, 'was done' (騙された). |
+| `n3-094` | ～ふりをする | N3 | pretending (constraint) | ふりをする is acting, to make others believe it. ぶる is looking down on someone who shows off: 大人ぶる, act like a grown-up. |
+| `n3-101` | まるで～よう | N3 | resemblance (constraint) | まるで makes ようだ stronger, and shows that you compare. Without まるで, ようだ can also be a guess: 病気のようだ, they seem ill. |
+| `n3-119` | ～られた | N3 | voice (constraint) | It is the past of the passive form: 褒められる, 褒められた. The person who does it takes に. |
 
 ### n3-t-spoken-shortcuts (N3) Everyday spoken shortcuts
 
@@ -1069,14 +1069,14 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n3-042` | ～っけ？ | N3 | i-wonder (constraint) | っけ: trying to remember something you once knew (何時だっけ？). |
-| `n3-047` | ～てくれと | N3 | reported-request (constraint) | てくれと言う: quotes a direct request, 'told me to' (来てくれと言われた). |
-| `n3-048` | ～てごらん | N3 | trying (constraint) | てごらん: 'try it and see', said to a child or someone junior. |
+| `n3-042` | ～っけ？ | N3 | i-wonder (constraint) | っけ: I knew it once. かな: I don't know, and I wonder. |
+| `n3-047` | ～てくれと | N3 | reported-request (constraint) | てくれと repeats the request almost word for word. ように言う gives only what was asked: 来るように言われた. |
+| `n3-048` | ～てごらん | N3 | trying (constraint) | てごらん is what you say to someone younger. てみて works between friends, and てみてください is polite. |
 | `n3-062` | Casual form of ておく: ～とく | N3 |  |  |
-| `n3-031` | ～？それとも～？ | N3 | or-choice (constraint) | "Or (alternatively)" - used between two full question options. |
-| `n3-046` | ～つもりでした | N3 | intention (constraint) | Past-tense "was planning to/meant to (but didn't necessarily follow through)". |
-| `n3-019` | ～ことは…が | N3 | concession (constraint) | X ことは X が: it is X, admittedly, but (高いことは高いが). |
-| `n3-092` | ～はもちろん～も | N3 | not-only-but-also (register) | The everyday "not only... but of course also". |
+| `n3-031` | ～？それとも～？ | N3 | or-choice (constraint) | それとも joins two questions. か joins two words in one sentence: 肉か魚を食べる, eat meat or fish. |
+| `n3-046` | ～つもりでした | N3 | intention (constraint) | つもりでした is a plan that failed. つもりです is a plan you still have. |
+| `n3-019` | ～ことは…が | N3 | concession (constraint) | ことは～が admits the first point, then brings the real one. のに shows surprise, and けど is a plain 'but'. |
+| `n3-092` | ～はもちろん～も | N3 | not-only-but-also (register) | はもちろん is for everyday use. はもとより means the same, but is for writing and speeches. |
 
 ### n2-fam-as-long-as (N2) N2: As Long As (To That Extent)
 
@@ -1084,8 +1084,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-178` | ～以上 | N2 | as-long-as (constraint) | "Given that/since (this is the case), as long as it stands". |
-| `n2-190` | ～限り | N2 | as-long-as (constraint) | Neutral, common "as long as/to the extent that". |
+| `n2-178` | ～以上 | N2 | as-long-as (constraint) | 以上 says 'since it is so'. 限り says 'for as long as it lasts': 生きている限り, as long as I live. |
+| `n2-190` | ～限り | N2 | as-long-as (constraint) | 限り sets a limit: it is true only while that lasts. 以上 gives a reason: since it is so, you must act. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1097,9 +1097,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-046` | ～か～ないかのうちに | N2 | as-soon-as (constraint) | Neutral "just as/almost before" - emphasizes the two actions nearly overlapping. |
-| `n2-067` | ～たかと思ったら | N2 | as-soon-as (constraint) | Neutral, often carries surprise - "just when I thought..., then...". |
-| `n2-186` | ～次第 | N2 | as-soon-as (constraint) | 'As soon as', after a verb without ます (着き次第). After a noun, it means 'depending on'. |
+| `n2-046` | ～か～ないかのうちに | N2 | as-soon-as (constraint) | Here the two things nearly overlap. With たとたん, the first one is over: 立ったとたん, the moment I stood up. |
+| `n2-067` | ～たかと思ったら | N2 | as-soon-as (constraint) | It adds surprise at a quick change. 次第 is for a plan: 着き次第、電話する, I will call as soon as I arrive. |
+| `n2-186` | ～次第 | N2 | as-soon-as (constraint) | 次第 is about what you will do next. たとたん is about what suddenly happened: 出たとたん、転んだ, I fell the moment I went out. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1111,10 +1111,10 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-065` | ～ずにはいられない | N2 | cant-help-but (constraint) | "Cannot resist doing/an irresistible urge" - the everyday version of the overwhelming-feeling idea. |
-| `n2-079` | ～ていられない | N2 | cant-help-but (constraint) | "Can't afford to keep doing X" - describes being unable to continue calmly given the situation. |
-| `n2-084` | ～でたまらない | N2 | cant-help-but (constraint) | "Unbearably.../can't stand it" - an intense physical or emotional sensation. |
-| `n2-085` | ～でならない | N2 | cant-help-but (constraint) | "Can't help but feel.../overwhelmingly" - specifically for an uncontrollable emotion, not an action. |
+| `n2-065` | ～ずにはいられない | N2 | cant-help-but (constraint) | It is about something you do. でならない is about a feeling that will not stop: 心配でならない, I am so worried. |
+| `n2-079` | ～ていられない | N2 | cant-help-but (constraint) | ていられない: you cannot go on doing it. ずにはいられない is the opposite, you cannot stop yourself from doing it. |
+| `n2-084` | ～でたまらない | N2 | cant-help-but (constraint) | たまらない works for the body and for feelings: 痛くてたまらない. ならない is more formal, and mostly for feelings. |
+| `n2-085` | ～でならない | N2 | cant-help-but (constraint) | ならない is quieter and more formal than たまらない, and is mostly for worry, regret or sadness. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1126,9 +1126,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-019` | A。だって B。 | N2 | causality (constraint) | Defensive/childish "because"; typically used to justify oneself, can sound whiny. |
-| `n2-139` | ～ばかりに | N2 | causality (constraint) | "Simply because of X, (an unfortunate result followed)" - always frames the cause as leading to a bad outcome. |
-| `n2-153` | ～ものだから | N2 | causality (constraint) | Explains/excuses a reason, often for something slightly unexpected; conversational but not blunt. |
+| `n2-019` | A。だって B。 | N2 | causality (constraint) | だって gives an excuse and starts a sentence. から simply gives a reason: 寒いから、行かない. |
+| `n2-139` | ～ばかりに | N2 | causality (constraint) | ばかりに always leads to something bad. から works for any reason, good or bad. |
+| `n2-153` | ～ものだから | N2 | causality (constraint) | ものだから sounds like a soft excuse. から is direct, and an order can follow: 寒いから、窓を閉めて, it's cold, so close the window. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1141,9 +1141,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-013` | A。それなのに B。 | N2 | concession (constraint) | Similar surprise/frustration nuance to ところが but stronger - often implies the speaker is annoyed or let down. |
-| `n2-117` | ～にもかかわらず | N2 | concession (register) | Formal, neutral-toned "despite/in spite of"; safe in writing and polite speech, no built-in criticism. |
-| `n2-121` | ～に反して | N2 | concession (constraint) | Formal "contrary to (what was expected)" - the outcome defies the setup. |
+| `n2-013` | A。それなのに B。 | N2 | concession (constraint) | それなのに starts a new sentence, and you sound let down. にもかかわらず is formal and calm. |
+| `n2-117` | ～にもかかわらず | N2 | concession (register) | にもかかわらず is formal and blames no one. くせに blames the person: 知っているくせに, even though you know. |
+| `n2-121` | ～に反して | N2 | concession (constraint) | に反して only follows a noun such as 予想 or 期待. For a whole fact, use にもかかわらず: 勉強したにもかかわらず, even though I studied. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1155,9 +1155,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-007` | A。すると B。 | N2 | conditional (register) | Neutral, everyday "then/if" - describes what naturally follows from an action. |
-| `n2-056` | ～からには | N2 | conditional (constraint) | "Now that/since (you've committed to X)" - implies a resulting obligation or determination. |
-| `n2-177` | ～上は | N2 | conditional (constraint) | "Now that.../since (this is decided)" - similar to からには, implies a resulting commitment. |
+| `n2-007` | A。すると B。 | N2 | conditional (register) | すると starts a new sentence and tells what happened next. とすると means 'if that is so'. |
+| `n2-056` | ～からには | N2 | conditional (constraint) | からには is fine in conversation. 上は means the same, but it is for speeches and writing. |
+| `n2-177` | ～上は | N2 | conditional (constraint) | 上は sounds serious and formal. からには says the same and is far more common. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1169,10 +1169,10 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-012` | A。それでも B。 | N2 | contradiction (constraint) | Stronger than a plain 'but': 'even so'. Use it when the second part goes against what the first makes you expect. |
-| `n2-017` | A。ただB。 | N2 | contradiction (constraint) | Adds a minor reservation or exception to what was just said - "that said..."; softer than a full contrast. |
-| `n2-018` | A。ただしB。 | N2 | contradiction (constraint) | Formal - introduces a condition or exception to a rule just stated; common in contracts, regulations, instructions. |
-| `n2-024` | A。もっとも B。 | N2 | contradiction (constraint) | 'Though, to be fair': it softens what you just said, without taking it back. |
+| `n2-012` | A。それでも B。 | N2 | contradiction (constraint) | でも is a simple 'but'. それでも is stronger: that is true, and still it changes nothing. |
+| `n2-017` | A。ただB。 | N2 | contradiction (constraint) | ただ adds one small problem. ただし adds a rule: 使ってもいい。ただし、一時間だけ, you may use it, but only for an hour. |
+| `n2-018` | A。ただしB。 | N2 | contradiction (constraint) | ただし adds a condition to a rule. でも and けど are the everyday 'but'. |
+| `n2-024` | A。もっとも B。 | N2 | contradiction (constraint) | もっとも makes your own words less strong. だが goes against them. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1185,9 +1185,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-125` | ～に応じて | N2 | depending-on (constraint) | "Depending on/in accordance with" - adjusts based on a varying factor. |
-| `n2-187` | ～次第で | N2 | depending-on (constraint) | "Depending on X" - the outcome varies based on this factor. |
-| `n2-188` | ～次第です | N2 | depending-on (register) | Polite/formal "it depends on..." - often used in concluding formal statements. |
+| `n2-125` | ～に応じて | N2 | depending-on (constraint) | に応じて changes something so that it fits. 次第で says that one thing decides the result: 天気次第で中止, cancelled depending on the weather. |
+| `n2-187` | ～次第で | N2 | depending-on (constraint) | 次第で goes in the middle of a sentence. 次第です ends it: 値段次第です, it depends on the price. |
+| `n2-188` | ～次第です | N2 | depending-on (register) | 次第です ends the sentence. 次第で comes in the middle: 天気次第で決める, I will decide depending on the weather. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1199,8 +1199,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-089` | ～てまで <br>*(also Verb てまでも)* | N2 | emphasis-even (constraint) | Emphasizes going to an extreme extent - "even going so far as to...". |
-| `n2-147` | ～まで～て | N2 | emphasis-even (constraint) | Verb-て + まで variant - "(does something) until X happens". |
+| `n2-089` | ～てまで <br>*(also Verb てまでも)* | N2 | emphasis-even (constraint) | てまで follows a verb and shows how far someone goes. さえ follows a noun: 水さえない, there is not even water. |
+| `n2-147` | ～まで～て | N2 | emphasis-even (constraint) | Here まで comes before the verb, 'until'. In てまで, it comes after: 休んでまで, even taking time off. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1212,10 +1212,10 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-116` | ～にほかならない | N2 | exclusivity (constraint) | Emphatic literary "nothing other than" - asserts something is exactly and only this. |
-| `n2-128` | ～に過ぎない | N2 | exclusivity (constraint) | Dismissive "merely/nothing more than" - downplays significance; common in writing and analysis. |
-| `n2-130` | ～に限り | N2 | exclusivity (register) | Administrative "limited to" - common in official rules, offers, terms. |
-| `n2-138` | ～ばかりだ | N2 | exclusivity (constraint) | "Nothing but getting worse/only continuing to..." - describes a one-directional negative trend. |
+| `n2-116` | ～にほかならない | N2 | exclusivity (constraint) | にほかならない says 'it is exactly this'. に過ぎない makes it small: 'it is only this'. |
+| `n2-128` | ～に過ぎない | N2 | exclusivity (constraint) | だけ simply says 'only'. に過ぎない adds that it is not important. |
+| `n2-130` | ～に限り | N2 | exclusivity (register) | に限り is for official offers and rules. だけ is the everyday word: 今日だけ, only today. |
+| `n2-138` | ～ばかりだ | N2 | exclusivity (constraint) | ばかりだ complains that it does not stop. に過ぎない says that something is small: 噂に過ぎない, it is only a rumor. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1227,8 +1227,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-064` | ～ざるを得ない | N2 | inevitable (constraint) | "Have no choice but to/cannot avoid doing" - the more common, less literary version of ざるを得ない. |
-| `n2-161` | ～よりほかない | N2 | inevitable (constraint) | "Have no other choice but X" - names the one remaining option explicitly. |
+| `n2-064` | ～ざるを得ない | N2 | inevitable (constraint) | ざるを得ない says that you do it against your wishes. よりほかない says that no other way is left. |
+| `n2-161` | ～よりほかない | N2 | inevitable (constraint) | よりほかない names the only way left. ざるを得ない says more that you do it against your wishes. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1240,8 +1240,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-133` | ～のみならず～も | N2 | not-only-but-also (register) | "Not only... but also" - formal, written tone. |
-| `n2-137` | ～ばかりか〜も | N2 | not-only-but-also (constraint) | "Not only... but even" - emphasizes the second, often surprising, fact. |
+| `n2-133` | ～のみならず～も | N2 | not-only-but-also (register) | のみならず is for writing. ばかりか makes the second part a surprise: 'and even'. |
+| `n2-137` | ～ばかりか〜も | N2 | not-only-but-also (constraint) | ばかりか adds surprise to the second part. はもちろん says that the first part is obvious. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1253,10 +1253,10 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-057` | ～から見ると | N2 | perspective (constraint) | Neutral "from the standpoint of/looking at it from...". |
-| `n2-058` | ～から言うと | N2 | perspective (constraint) | Neutral "speaking from.../judging by...". |
-| `n2-111` | ～にしたら | N2 | perspective (constraint) | Neutral "if you ask.../from (someone)'s perspective" - often used for a third party's viewpoint. |
-| `n2-135` | 〜の上では | N2 | perspective (register) | Formal "on the basis of/in terms of" - typically for a formal/technical criterion (e.g. "legally speaking"). |
+| `n2-057` | ～から見ると | N2 | perspective (constraint) | から見ると can follow a person: 親から見ると. から言うと follows a topic, like 経験から言うと, from experience. |
+| `n2-058` | ～から言うと | N2 | perspective (constraint) | から言うと does not follow a person directly. から見ると can: 母から見ると, in my mother's eyes. |
+| `n2-111` | ～にしたら | N2 | perspective (constraint) | にしたら guesses someone's feelings. にとって says what matters to them: 私にとって大切だ, it is important to me. |
+| `n2-135` | 〜の上では | N2 | perspective (register) | の上では often hints that real life is different. から見ると just looks from one side. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1268,8 +1268,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-114` | ～につれて | N2 | proportional-change (constraint) | "As X changes, so does Y" - describes two related changes happening together. |
-| `n2-115` | ～にともなって | N2 | proportional-change (register) | "Along with/as a result of" - similar proportional-change sense to につれて, slightly more formal. |
+| `n2-114` | ～につれて | N2 | proportional-change (constraint) | につれて is for slow changes only. にともなって also works for one event: 引っ越しにともなって, with the move. |
+| `n2-115` | ～にともなって | N2 | proportional-change (register) | にともなって also works for one event, such as a move. につれて is only for slow changes. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1281,9 +1281,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-026` | Noun につき | N2 | regarding (register) | Official "regarding/per" - notices, announcements, official documents. |
-| `n2-033` | Noun を めぐる Noun | N2 | regarding (constraint) | "Revolving around/concerning" - typically a debate, dispute, or complex topic. |
-| `n2-129` | ～に関わって | N2 | regarding (constraint) | "In connection with/concerning". |
+| `n2-026` | Noun につき | N2 | regarding (register) | につき gives a reason or a price per item. について means 'about': 日本について話す, talk about Japan. |
+| `n2-033` | Noun を めぐる Noun | N2 | regarding (constraint) | をめぐる needs a noun after it. をめぐって goes before a verb: 土地をめぐって争う, to fight over land. |
+| `n2-129` | ～に関わって | N2 | regarding (constraint) | に関わって says that there is a link, or that someone takes part. に関して simply means 'about'. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1295,8 +1295,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-001` | A あるいは B | N2 | regardless-a-or-b (register) | The everyday 'or'. |
-| `n2-112` | ～にしろ～にしろ | N2 | regardless-a-or-b (register) | Neutral "either way/in any case" - the everyday version of the whether-A-or-B pattern, less literary than the N1 forms. |
+| `n2-001` | A あるいは B | N2 | regardless-a-or-b (register) | あるいは offers a choice. にしろ～にしろ says that the choice changes nothing. |
+| `n2-112` | ～にしろ～にしろ | N2 | regardless-a-or-b (register) | にせよ～にせよ means the same and is more formal. あるいは is a simple 'or', to offer a choice. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1308,8 +1308,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-108` | ～にかかわらず | N2 | regardless-of (register) | Neutral "regardless of/irrespective of" - the everyday version, less formal than the N1 forms. |
-| `n2-169` | ～を問わず | N2 | regardless-of (register) | Formal "regardless of/irrespective of" - common in official contexts (e.g. job postings: "regardless of experience"). |
+| `n2-108` | ～にかかわらず | N2 | regardless-of (register) | を問わず is close, and mostly for rules and job ads. にかかわらず also works with 'whether or not'. |
+| `n2-169` | ～を問わず | N2 | regardless-of (register) | を問わず follows only a noun, mostly in rules and ads. にかかわらず can also follow 'whether or not'. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1321,8 +1321,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-047` | ～かねない | N2 | risk-of (constraint) | "Might result in (a negative outcome)" - a warning about a possible bad consequence. |
-| `n2-183` | ～恐れがある | N2 | risk-of (register) | Formal "there is a risk/concern that..." - written, cautionary tone. |
+| `n2-047` | ～かねない | N2 | risk-of (constraint) | かねない is your own worry, often about what a person may do. 恐れがある is calm and official, as in the news. |
+| `n2-183` | ～恐れがある | N2 | risk-of (register) | 恐れがある is for news and warnings. かねない sounds more personal: 彼は忘れかねない, he might well forget. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1334,11 +1334,11 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-038` | ～あげく | N2 | sequence-after (constraint) | Often a negative outcome - "after all that, (unfortunately)...". |
-| `n2-068` | ～たきり | N2 | sequence-after (constraint) | "Since then, X hasn't happened again" - marks a one-time event with no follow-up. |
-| `n2-175` | ～上で | N2 | sequence-after (constraint) | "After doing X, on that basis" - the next step builds on the first. |
-| `n2-179` | ～以来 | N2 | sequence-after (constraint) | Formal, written "ever since" - marks a lasting change since a point in time. |
-| `n2-185` | ～末 | N2 | sequence-after (constraint) | Formal, written "after (a long process), finally" - emphasizes the effort/duration before the outcome. |
+| `n2-038` | ～あげく | N2 | sequence-after (constraint) | あげく ends badly. 末 can end well or badly: 努力の末、合格した, after much effort, I passed. |
+| `n2-068` | ～たきり | N2 | sequence-after (constraint) | たきり says that the next thing never came. て以来 just says 'since then': 会って以来, since we met. |
+| `n2-175` | ～上で | N2 | sequence-after (constraint) | てから only gives the order. 上で says that the first step prepares the second. |
+| `n2-179` | ～以来 | N2 | sequence-after (constraint) | 以来 needs something that is still true today. てから can be for one action: 食べてから出かけた, I ate, then went out. |
+| `n2-185` | ～末 | N2 | sequence-after (constraint) | 末 fits good and bad endings. あげく is only for bad ones. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1350,8 +1350,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-005` | A。したがって B。 | N2 | therefore (register) | Formal, literary "therefore/consequently" - written, academic, or formal speech. |
-| `n2-009` | A。そこで B。 | N2 | therefore (constraint) | "So, at that point" - narrative, marks the next logical step in a story. |
+| `n2-005` | A。したがって B。 | N2 | therefore (register) | したがって gives a logical result. そこで tells what someone did about a problem. |
+| `n2-009` | A。そこで B。 | N2 | therefore (constraint) | そこで leads to an action. その結果 leads to a result: その結果、成功した, as a result, it worked. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1363,9 +1363,9 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-118` | ～により | N2 | through (register) | Formal "by means of/due to" - method or cause, common in formal/written contexts. |
-| `n2-119` | ～にわたって | N2 | through (constraint) | Formal "over/across (a range)" - typically time or scope. |
-| `n2-171` | ～を通じて | N2 | through (constraint) | Formal "through/throughout" - a channel or period something happens via/across. |
+| `n2-118` | ～により | N2 | through (register) | により is によって for news and writing. を通じて is 'through' a person or a channel. |
+| `n2-119` | ～にわたって | N2 | through (constraint) | にわたって says how long or how wide. を通じて says 'all through': 一年を通じて, all year round. |
+| `n2-171` | ～を通じて | N2 | through (constraint) | を通じて needs a link between two sides. によって gives the cause or the means: 風によって, by the wind. |
 
 ### n2-fam-topic-shift (N2) N2: Topic Shift (By The Way)
 
@@ -1373,10 +1373,10 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-003` | A。さて B。 | N2 | topic-shift (constraint) | "Well then/now" - a deliberate shift to a new topic or phase. |
-| `n2-008` | A。そういえば B。 | N2 | topic-shift (register) | Casual "speaking of which" - triggered by something reminding the speaker of a related topic. |
-| `n2-015` | A それはそうと B。 | N2 | topic-shift (constraint) | "By the way" as a deliberate topic change. |
-| `n2-020` | A。ちなみに B。 | N2 | topic-shift (register) | Formal-leaning "incidentally" - adds a related side note, common in writing too. |
+| `n2-003` | A。さて B。 | N2 | topic-shift (constraint) | さて moves on to the next step. ところで jumps to a different subject. |
+| `n2-008` | A。そういえば B。 | N2 | topic-shift (register) | With そういえば, you just remembered something. With ところで, you choose to change the subject. |
+| `n2-015` | A それはそうと B。 | N2 | topic-shift (constraint) | それはそうと leaves the subject. ちなみに stays on it and adds a small fact. |
+| `n2-020` | A。ちなみに B。 | N2 | topic-shift (register) | ちなみに stays on the subject. ところで changes it. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1388,10 +1388,10 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-066` | ～そうにない | N2 | unlikely-impossible (constraint) | "Doesn't seem likely to happen". (Near-duplicate of n1-122 - same construction, taught at both N1 and N2.) |
-| `n2-074` | ～っこない | N2 | unlikely-impossible (register) | Casual, spoken "no way/impossible" - blunt, conversational. |
-| `n2-150` | ～ものか | N2 | unlikely-impossible (constraint) | Rhetorical "no way/definitely not" - a strong denial phrased as a question. |
-| `n2-160` | ～ようがない | N2 | unlikely-impossible (constraint) | "There's no way to do X". (Near-duplicate of n1-150 - same construction, taught at both N1 and N2.) |
+| `n2-066` | ～そうにない | N2 | unlikely-impossible (constraint) | そうにない is a guess from what you see. わけがない is sure: 'there is no way that'. |
+| `n2-074` | ～っこない | N2 | unlikely-impossible (register) | わけがない means almost the same and is less casual. っこない is for friends: できっこないよ, no way you can do it. |
+| `n2-150` | ～ものか | N2 | unlikely-impossible (constraint) | っこない is a guess: 勝てっこない, no way we can win. ものか shows strong feeling: 負けるものか, I will not lose. |
+| `n2-160` | ～ようがない | N2 | unlikely-impossible (constraint) | わけがない says that something can't be true: 来るわけがない, there is no way they will come. ようがない says that you have no way to do it. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1403,8 +1403,8 @@ Short forms and set phrases you will hear between friends: checking something yo
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-063` | ～さえ～ば | N2 | wish (constraint) | "If only X, then Y would follow" - a conditional wish, not necessarily regretful. |
-| `n2-155` | ～ものなら | N2 | wish (constraint) | A wishful, often unlikely conditional - "if only it were possible to...". |
+| `n2-063` | ～さえ～ば | N2 | wish (constraint) | ものなら is a dream that may never come true: 飛べるものなら, if only I could fly. さえ～ば names the one thing that is enough. |
+| `n2-155` | ～ものなら | N2 | wish (constraint) | さえ～ば names the one thing you need: お金さえあれば, if only I had money. ものなら says that you doubt it can happen at all. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1416,14 +1416,14 @@ Words that say the same thing more exactly, or say what it means for the rest.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-006` | A すなわち B。 | N2 | restatement (register) | Very formal, literary "namely/that is" - legal, academic, or formal writing. |
+| `n2-006` | A すなわち B。 | N2 | restatement (register) | つまり means the same and is fine in conversation. すなわち is for writing and speeches. |
 | `n2-010` | A。それがB。 | N2 |  |  |
-| `n2-014` | A。それなら B。 | N2 | conditional (constraint) | それなら: in that case, then (sentence-initial). |
-| `n2-021` | A。ということは B。 | N2 | restatement (constraint) | ということは: which means that (sentence-initial). |
-| `n2-025` | A。要するに B。 | N2 | restatement (constraint) | 要するに: in short, to sum up (sentence-initial). |
-| `n2-091` | ～というものだ | N2 | explanation (constraint) | というものだ: that is just what X is, a general truth. |
-| `n2-134` | ～のももっともだ | N2 | natural (constraint) | のももっともだ: it's understandable that (怒るのももっともだ). |
-| `n2-090` | ～て当然だ | N2 | natural (constraint) | て当然だ: it is only natural that (怒って当然だ). |
+| `n2-014` | A。それなら B。 | N2 | conditional (constraint) | すると tells what happened next: ドアを押した。すると、開いた, I pushed the door, and it opened. それなら starts a decision or advice. |
+| `n2-021` | A。ということは B。 | N2 | restatement (constraint) | つまり can also say the same thing again in other words. ということは is for something new that you work out from a fact. |
+| `n2-025` | A。要するに B。 | N2 | restatement (constraint) | つまり explains with other words. 要するに cuts a long story down to its main point. |
+| `n2-091` | ～というものだ | N2 | explanation (constraint) | わけだ says 'so that is why', from a reason. というものだ says what everyone should agree is true. |
+| `n2-134` | ～のももっともだ | N2 | natural (constraint) | のももっともだ says that you understand why. て当然だ is stronger: anything else would be strange. |
+| `n2-090` | ～て当然だ | N2 | natural (constraint) | のももっともだ is kinder: 怒るのももっともだ, I understand why you are angry. て当然だ says that it could not be any other way. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1435,15 +1435,15 @@ The を- and に-marked phrases that name what something was built from, organis
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-034` | Noun を もとに | N2 | based-on (variant) | をもとに: based on, using as a source (実話をもとに). Same as をもとにして. |
-| `n2-035` | Noun を もとにして | N2 | based-on (variant) | をもとにして: based on, using as a source. Same as をもとに. |
-| `n2-122` | ～に基づいて | N2 | based-on (register) | Formal "based on/according to" - policy, rules, or established facts, common in writing. |
-| `n2-127` | ～に沿って | N2 | according-to (constraint) | に沿って: along, or in line with (川に沿って, 方針に沿って). |
-| `n2-124` | ～に応えて | N2 | depending-on (constraint) | に応えて: in response to, meeting a request (期待に応えて). Not に応じて. |
+| `n2-034` | Noun を もとに | N2 | based-on (variant) | をもとにして is the same. に基づいて is stiffer and is for rules and facts that you follow: 法律に基づいて, based on the law. |
+| `n2-035` | Noun を もとにして | N2 | based-on (variant) | をもとに is the same, only a little shorter. に基づいて is for rules and facts that you follow: 規則に基づいて, based on the rules. |
+| `n2-122` | ～に基づいて | N2 | based-on (register) | をもとに is for material you turn into something new, like a film from a book. に基づいて stays close to a rule or a fact. |
+| `n2-127` | ～に沿って | N2 | according-to (constraint) | とおり means exactly as told: 言われたとおりにする, do just as you were told. に沿って only says that you stay in line with it. |
+| `n2-124` | ～に応えて | N2 | depending-on (constraint) | に応じて means 'depending on': 年齢に応じて変わる, it changes with age. に応えて gives people what they hoped for. |
 | `n2-168` | ～を中心に | N2 |  |  |
 | `n2-136` | ～の下で | N2 |  |  |
 | `n2-172` | ～を頼りに | N2 |  |  |
-| `n2-032` | Noun を めぐって | N2 | regarding (constraint) | をめぐって: around an issue that people dispute (問題をめぐって議論する). |
+| `n2-032` | Noun を めぐって | N2 | regarding (constraint) | について is 'about' for any topic. をめぐって is only for a topic that divides people, with several sides. |
 
 ### n2-t-worth-and-effort (N2) Worth the effort, or in vain
 
@@ -1451,11 +1451,11 @@ Whether the effort paid off: がい for something worth doing, かいがあっ�
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-041` | ～がい | N2 | worth (constraint) | Verb without ます + がい: worth doing (やりがい, 生きがい). |
-| `n2-042` | ～かいがあって | N2 | worth (constraint) | かいがあって: the effort paid off (練習したかいがあって). |
-| `n2-043` | ～かいもなく | N2 | worth (constraint) | かいもなく: the effort was in vain. |
+| `n2-041` | ～がい | N2 | worth (constraint) | がい is about the action itself: it is worth doing. かいがあって says that you did it, and it paid off. |
+| `n2-042` | ～かいがあって | N2 | worth (constraint) | かいもなく is the opposite: 待ったかいもなく, I waited for nothing. がい only says that something is worth doing. |
+| `n2-043` | ～かいもなく | N2 | worth (constraint) | かいがあって is the opposite: the effort paid off. After かいもなく, a bad result always follows. |
 | `n2-170` | ～を込めて | N2 |  |  |
-| `n2-180` | ～切る | N2 | aspect-verbs (constraint) | Verb without ます + 切る: do completely, all the way (使い切る). |
+| `n2-180` | ～切る | N2 | aspect-verbs (constraint) | 終わる only says that you finished. ぬく says that it was hard, but you did not give up. 切る says that nothing is left. |
 
 ### n2-t-partway-and-tendency (N2) Halfway, gradually, prone to
 
@@ -1463,14 +1463,14 @@ How to say that something is half done, that it is slowly changing, or that it t
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-076` | ～つつある | N2 | in-progress (constraint) | Verb without ます + つつある: a change in progress, gradually happening (written). |
-| `n2-045` | ～がち | N2 | tendency (constraint) | Verb without ます / Noun + がち: tends to, usually something bad (忘れがち). |
-| `n2-073` | ～だらけ | N2 | totality (constraint) | だらけ: covered in something unwelcome (間違いだらけ). |
-| `n2-078` | ～っぽい | N2 | tendency (constraint) | っぽい: -ish, looks like, or prone to (子供っぽい, 忘れっぽい). |
-| `n2-189` | ～気味 | N2 | tendency (constraint) | 気味: a slight touch of (風邪気味). |
-| `n2-095` | ～ところ | N2 | in-progress (constraint) | "Right at this point/just about to" - flexible, can mark just-before, during, or just-after a moment. |
-| `n2-174` | ～一方だ | N2 | direction-of-change (constraint) | 一方だ: keeps going one way, usually worse (悪くなる一方だ). |
-| `n2-173` | ～一方 | N2 | contrast-toward (constraint) | 一方(で): while X, on the other side Y; two sides of a situation. |
+| `n2-076` | ～つつある | N2 | in-progress (constraint) | ているところ is for an action right now: 食べているところ, in the middle of eating. つつある is for a slow change, mostly in writing. |
+| `n2-045` | ～がち | N2 | tendency (constraint) | 気味 is a little, right now: 風邪気味, a slight cold. がち is something that happens again and again: 病気がち, often sick. |
+| `n2-073` | ～だらけ | N2 | totality (constraint) | まみれ is mostly for something wet or dusty on you: 汗まみれ, covered in sweat. だらけ also works for things like mistakes: 間違いだらけ. |
+| `n2-078` | ～っぽい | N2 | tendency (constraint) | がち counts how often: 忘れがち, often forgets. っぽい says what someone or something is like: 忘れっぽい人, a forgetful person. |
+| `n2-189` | ～気味 | N2 | tendency (constraint) | がち is about how often: 病気がち, often sick. 気味 is a little, right now: 風邪気味, a slight cold. |
+| `n2-095` | ～ところ | N2 | in-progress (constraint) | 最中に is only for the middle of something, often when it gets interrupted. ところ can also be just before or just after. |
+| `n2-174` | ～一方だ | N2 | direction-of-change (constraint) | ていく only says that a change goes on: 増えていく, it will keep growing. 一方だ adds that it does not stop, often with worry. |
+| `n2-173` | ～一方 | N2 | contrast-toward (constraint) | 反面 is for two sides of the same thing, often one good and one bad. 一方 can also compare two different people or things. |
 
 ### n2-t-cannot-and-refusal (N2) Can't, won't, and polite refusal
 
@@ -1478,13 +1478,13 @@ How to say that something is half done, that it is slowly changing, or that it t
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-048` | ～かねる | N2 | unlikely-impossible (constraint) | Verb without ます + かねる: politely, 'I can't' (お答えしかねます). |
-| `n2-080` | ～てかなわない | N2 | cant-help-but (constraint) | てかなわない: unbearably, a complaint (暑くてかなわない). |
-| `n2-086` | ～でばかりはいられない | N2 | obligation-cannot (constraint) | てばかりはいられない: can't just keep doing (泣いてばかりはいられない). |
-| `n2-083` | ～でしょうがない | N2 | extremity (register) | Casual, spoken "unbearably/can't help but" - the everyday way to express an intense feeling. |
-| `n2-097` | ～どころではない | N2 | not-only-limited (constraint) | どころではない: no time or place for that (勉強どころではない). |
-| `n2-146` | ～まい | N2 | inference (constraint) | Formal, literary negative conjecture - "probably not/I won't" - the negative counterpart to だろう. |
-| `n2-144` | ～は抜きにして | N2 | one-thing-but-another (constraint) | は抜きにして: leaving X out of it (冗談は抜きにして). |
+| `n2-048` | ～かねる | N2 | unlikely-impossible (constraint) | ようがない says that no way exists. かねる says that you are not in a position to do it, and it sounds polite. |
+| `n2-080` | ～てかなわない | N2 | cant-help-but (constraint) | でたまらない can be a good feeling too: 嬉しくてたまらない, so happy. てかなわない is only for complaints. |
+| `n2-086` | ～てばかりはいられない | N2 | obligation-cannot (constraint) | わけにはいかない says that it would not be right: 休むわけにはいかない, I can't take a day off. てばかりはいられない says that you can't go on like this. |
+| `n2-083` | ～でしょうがない | N2 | extremity (register) | 極まりない is stiff and is for writing: 失礼極まりない, extremely rude. でしょうがない is what you say about your own feelings. |
+| `n2-097` | ～どころではない | N2 | not-only-limited (constraint) | どころか means 'far from it': 休むどころか、もっと働いた, far from resting, I worked more. どころではない means 'no time for that'. |
+| `n2-146` | ～まい | N2 | inference (constraint) | ないだろう is the everyday guess: 来ないだろう, probably won't come. 来るまい says the same in stiff, written words. |
+| `n2-144` | ～は抜きにして | N2 | one-thing-but-another (constraint) | はともかく only puts a thing in second place. は抜きにして takes it out of the talk completely. |
 
 ### n2-t-dilemma-and-indecision (N2) Torn between two options
 
@@ -1492,12 +1492,12 @@ Weighing one course against another, and the forms for a wish that something cou
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-050` | ～か～まいか | N2 | whether-or-not (constraint) | "Whether to do X or not" - the everyday version of the indecision pattern. |
-| `n2-092` | どうにか～ないものか | N2 | wish (constraint) | どうにか～ないものか: isn't there some way to (どうにかならないものか). |
-| `n2-159` | ～やら～やら | N2 | listing (constraint) | やら～やら: this and that, with a sense of chaos (宿題やら掃除やら). |
-| `n2-140` | ～ば～というものでもない | N2 | not-necessarily (constraint) | ば～というものでもない: doing X does not automatically mean Y. |
-| `n2-101` | ～とは限らない | N2 | not-necessarily (constraint) | "Not always/not necessarily true" - the everyday hedge against a generalization. |
-| `n2-103` | ～ないこともない | N2 | not-impossible (constraint) | "It's not impossible, but..." - emphasizes reluctance more than n2-102. |
+| `n2-050` | ～か～まいか | N2 | whether-or-not (constraint) | かどうか is the everyday way: 行くかどうか迷う, I can't decide whether to go. か～まいか is mostly for writing. |
+| `n2-092` | どうにか～ないものか | N2 | wish (constraint) | といいなあ is a light wish: 晴れるといいなあ, I hope it is sunny. どうにか～ないものか looks for a way out of a problem. |
+| `n2-159` | ～やら～やら | N2 | listing (constraint) | など makes a plain list: 肉や魚など, meat, fish and so on. やら～やら makes it sound like too much at once. |
+| `n2-140` | ～ば～というものでもない | N2 | not-necessarily (constraint) | とは限らない just says 'not always'. ば～というものでもない says that one thing does not bring the result by itself. |
+| `n2-101` | ～とは限らない | N2 | not-necessarily (constraint) | 必ずしも～とは限らない is the same, a little stronger and more formal. からといって names the reason that is not enough. |
+| `n2-103` | ～ないこともない | N2 | not-impossible (constraint) | なくはない and ないことはない mean almost the same. ないこともない sounds a little softer and less sure. |
 
 ### n2-t-precisely-because (N2) Precisely because, and just because
 
@@ -1505,13 +1505,13 @@ Weighing one course against another, and the forms for a wish that something cou
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-051` | ～からこそ | N2 | koso (constraint) | からこそ: precisely because (好きだからこそ). |
-| `n2-052` | 〜からして | N2 | considering (constraint) | からして: judging from even X alone (名前からして怪しい). |
-| `n2-053` | ～からすると | N2 | considering (constraint) | "From this perspective/judging from". |
-| `n2-054` | ～からといって | N2 | not-necessarily (constraint) | からといって～わけではない: just because X, it does not follow that Y. |
-| `n2-082` | ～てこそ | N2 | koso (constraint) | てこそ: only by doing X (やってこそ分かる). |
-| `n2-081` | ～てからでないと | N2 | without-x (constraint) | てからでないと: not until you have first done X (宿題をしてからでないと). |
-| `n2-028` | Noun の ことだから | N2 | befitting (constraint) | Noun のことだから: knowing what X is like, I expect (彼のことだから). |
+| `n2-051` | ～からこそ | N2 | koso (constraint) | てこそ means 'only when you do it': 会ってこそ分かる, you only know when you meet. からこそ gives the reason for something. |
+| `n2-052` | 〜からして | N2 | considering (constraint) | からすると judges from what you know: 経験からすると, from my experience. からして points to one sign and says that it is already enough. |
+| `n2-053` | ～からすると | N2 | considering (constraint) | にしては says that something is not what you expect: 子供にしては背が高い, tall for a child. からすると only says what you judge from. |
+| `n2-054` | ～からといって | N2 | not-necessarily (constraint) | とは限らない says 'not always' at the end. からといって comes before it and names the reason that is not enough. |
+| `n2-082` | ～てこそ | N2 | koso (constraint) | からこそ gives the reason: 好きだからこそ, exactly because I like it. てこそ says that the rest comes only when you do this. |
+| `n2-081` | ～てからでないと | N2 | without-x (constraint) | ないことには says that nothing works without the first thing. てからでないと is about order: first this, then that. |
+| `n2-028` | Noun の ことだから | N2 | befitting (constraint) | だけあって praises a result you can see: プロだけあって上手だ, good, as a pro should be. のことだから guesses what someone will do. |
 
 ### n2-t-as-expected (N2) As you would expect of it
 
@@ -1519,12 +1519,12 @@ Weighing one course against another, and the forms for a wish that something cou
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-069` | ～だけあって | N2 | befitting (constraint) | だけあって: as you would expect from (プロだけあって上手). |
+| `n2-069` | ～だけあって | N2 | befitting (constraint) | のことだから is a guess about a person. だけあって is for something that you have already seen and find good. |
 | `n2-070` | ～だけましだ | N2 |  |  |
-| `n2-109` | ～にかけては | N2 | speaking-of (constraint) | にかけては: when it comes to X (a skill), nobody beats them. |
-| `n2-142` | ～はまだしも | N2 | one-thing-but-another (constraint) | はまだしも: X would be one thing, but Y is too much. |
-| `n2-158` | ～も同然だ | N2 | resemblance (constraint) | も同然だ: as good as, practically (家族も同然だ). |
-| `n2-126` | ～に決まっている | N2 | inference (constraint) | に決まっている: it is bound to be, certainly (負けるに決まっている). |
+| `n2-109` | ～にかけては | N2 | speaking-of (constraint) | というと only brings up a topic. ときたら is usually a complaint: うちの犬ときたら, that dog of ours. にかけては praises a skill. |
+| `n2-142` | ～はまだしも | N2 | one-thing-but-another (constraint) | はともかく only puts the first thing aside. はまだしも says that the first is just about all right, and the second is not. |
+| `n2-158` | ～も同然だ | N2 | resemblance (constraint) | みたいだ says that something looks or feels like something else. も同然だ says that there is almost no difference. |
+| `n2-126` | ～に決まっている | N2 | inference (constraint) | だろう is a soft guess: 来るだろう, they will probably come. に決まっている leaves no doubt: 来るに決まっている, they are sure to come. |
 
 ### n2-t-far-from-it (N2) Far from it, let alone that
 
@@ -1532,13 +1532,13 @@ Weighing one course against another, and the forms for a wish that something cou
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-096` | ～どころか | N2 | not-only-limited (constraint) | Stronger contrast - "far from it, actually..." - often flips the expected direction entirely. |
-| `n2-141` | ～はともかく～は | N2 | one-thing-but-another (constraint) | はともかく: X aside, Y is what matters (見た目はともかく). |
-| `n2-143` | ～はもとより | N2 | not-only-but-also (constraint) | はもとより: X goes without saying, and Y too (英語はもとより). |
-| `n2-157` | ～も～ば～も～ | N2 | not-only-but-also (constraint) | も～ば～も: both X and Y (勉強もできればスポーツもできる). |
-| `n2-176` | ～上に | N2 | addition (constraint) | Neutral "in addition to" - pairs two related facts/qualities. |
-| `n2-087` | ～ではないか | N2 | rhetorical (constraint) | ではないか: isn't it (obviously)?, asserting an opinion. |
-| `n2-181` | ～反面 | N2 | contrast-toward (constraint) | 反面: one quality has a flip side in the same thing (便利な反面). |
+| `n2-096` | ～どころか | N2 | not-only-limited (constraint) | どころではない means 'no time for that': 遊ぶどころではない, this is no time to play. After どころか comes a stronger fact. |
+| `n2-141` | ～はともかく～は | N2 | one-thing-but-another (constraint) | はまだしも says that the first thing is just about all right, and the second is too much. はともかく only puts the first aside. |
+| `n2-143` | ～はもとより | N2 | not-only-but-also (constraint) | はもちろん means the same and is what people say every day. はもとより is more formal, for writing. |
+| `n2-157` | ～も～ば～も～ | N2 | not-only-but-also (constraint) | はもちろん～も puts one thing first, as the clear one. も～ば～も gives both things the same weight. |
+| `n2-176` | ～上に | N2 | addition (constraint) | その上 starts a new sentence: 安い。その上、おいしい, it is cheap. Also, it is good. 上に joins the two facts in one sentence. |
+| `n2-087` | ～ではないか | N2 | rhetorical (constraint) | でなくてなんだろう is for books and strong feelings: 愛でなくてなんだろう, what is it, if not love? ではないか is for any opinion. |
+| `n2-181` | ～反面 | N2 | contrast-toward (constraint) | 一方 can also compare two different people. 反面 is always about two sides of one person or thing. |
 
 ### n2-t-alongside-and-following (N2) Along with, in step with
 
@@ -1546,11 +1546,11 @@ Two things moving together, one following the other, and the markers for what pr
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-100` | ～と～ともに | N2 | together-with (constraint) | "Together with" - two things happening in parallel. |
-| `n2-110` | ～にしたがって | N2 | according-to (constraint) | "As/with/in accordance with (a rule or guideline)". |
-| `n2-113` | ～につけ～につけ | N2 | whenever (constraint) | "Whether...or, in either case" - pairs two contrasting occasions. |
-| `n2-166` | ～をきっかけに | N2 | turning-point (constraint) | をきっかけに: triggered by X, something started (結婚をきっかけに). |
-| `n2-099` | ～としても | N2 | even-if (constraint) | としても: even supposing it were so (雨が降るとしても行く). |
+| `n2-100` | ～とともに | N2 | together-with (constraint) | と is the everyday 'with': 友達と行く, go with a friend. とともに is formal, and it also works for changes: 年とともに, with age. |
+| `n2-110` | ～にしたがって | N2 | according-to (constraint) | とおり means exactly as told. に沿って means in line with a plan. にしたがって means that you obey, or that one change follows another. |
+| `n2-113` | ～につけ～につけ | N2 | whenever (constraint) | たびに is the everyday 'every time': 会うたびに, every time we meet. につけ～につけ names two cases and is for writing. |
+| `n2-166` | ～をきっかけに | N2 | turning-point (constraint) | をきっかけに can be any small event that started something. を機にして is more formal, for a chance you decide to take. |
+| `n2-099` | ～としても | N2 | even-if (constraint) | どんなに～ても says 'no matter how much': どんなに走っても, no matter how much I run. としても asks you to imagine one case. |
 
 ### n2-t-emotion-and-reaction (N2) Reacting, feeling, finding it unbearable
 
@@ -1559,12 +1559,12 @@ Two things moving together, one following the other, and the markers for what pr
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
 | `n2-061` | ～ことに | N2 |  |  |
-| `n2-039` | ～あまり | N2 | causality (constraint) | あまり: so much that it went too far (心配のあまり眠れない). |
+| `n2-039` | ～あまり | N2 | causality (constraint) | から can give any reason. あまり says that a feeling or an action went too far, and that this caused the result. |
 | `n2-151` | ～ものがある | N2 |  |  |
-| `n2-149` | ～もかまわず | N2 | regardless-of (constraint) | もかまわず: not caring about X (人目もかまわず). |
-| `n2-152` | ～ものだ | N2 | should (constraint) | Moralizing "that's just how things are/should be" - general truths or social norms. |
-| `n2-154` | ～ものではない | N2 | prohibition (constraint) | A social/moral prohibition - "that's not the sort of thing one does" - rather than a hard rule. |
-| `n2-148` | ～ままに | N2 | left-as-is (constraint) | ままに: just as something dictates (言われるままに), following it. |
+| `n2-149` | ～もかまわず | N2 | regardless-of (constraint) | を問わず means 'it does not matter which': 年齢を問わず, at any age. もかまわず is about a person who does not care. |
+| `n2-152` | ～ものだ | N2 | should (constraint) | ことだ is advice for one person now: 早く寝ることだ, you should go to bed early. ものだ is about everyone, always. |
+| `n2-154` | ～ものではない | N2 | prohibition (constraint) | てはいけない is for any rule: 入ってはいけない, you must not go in. ものではない teaches how people should behave. |
+| `n2-148` | ～ままに | N2 | left-as-is (constraint) | まま says that a state stays the same: 立ったまま話す, talk while still standing. ままに says that you follow something. |
 
 ### n2-t-conditions-and-prerequisites (N2) Not without, not unless
 
@@ -1572,9 +1572,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n2-036` | Verb ことなく | N2 | without-x (constraint) | ことなく: without ever doing; written tone (休むことなく働いた). |
-| `n2-037` | Verb ないことには Verb ない | N2 | without-x (constraint) | ないことには～ない: unless X happens, Y cannot (行ってみないことには分からない). |
-| `n2-027` | Noun にて | N2 | formal-location (register) | Formal, literary "at/in/by" - ceremonies, formal writing, old-fashioned tone. |
+| `n2-036` | Verb ことなく | N2 | without-x (constraint) | ないで is the everyday 'without doing'. ことなく is for writing, and it sounds more serious. |
+| `n2-037` | Verb ないことには Verb ない | N2 | without-x (constraint) | てからでないと is about order: first this, then that. ないことには～ない says that without this, nothing will work. |
+| `n2-027` | Noun にて | N2 | formal-location (register) | において means the same for a place or an event, and is common in the news. にて also works for tools: 電話にて, by phone. |
 | `n2-182` | ～向け | N2 |  |  |
 
 ### n1-fam-as-soon-as (N1) N1: As Soon As (The Moment That)
@@ -1583,10 +1583,10 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-125` | Verb たが最後 | N1 | as-soon-as (constraint) | Very formal, literary - "once X happens, there's no going back"; emphasizes irreversibility, not just timing. |
-| `n1-129` | Verb たら最後 | N1 | as-soon-as (register) | Formal, literary "once X happens, there's no going back (usually badly)" - near-synonym of n1-125's たが最後. |
-| `n1-163` | Verbる なり | N1 | as-soon-as (register) | Formal, literary "the moment X, immediately Y" - written narrative style. |
-| `n1-174` | Verbる や否や | N1 | as-soon-as (register) | Formal, literary "no sooner than" - written narrative style. |
+| `n1-125` | Verb たが最後 | N1 | as-soon-as (constraint) | たら最後 means the same and is easier to use when you talk. たとたん only says that two things happened at the same moment. |
+| `n1-129` | Verb たら最後 | N1 | as-soon-as (register) | たが最後 means the same, but you find it more in writing. 次第 has no danger in it: 着き次第、電話します, I will call as soon as I arrive. |
+| `n1-163` | Verbる なり | N1 | as-soon-as (register) | With なり, one person usually does both things. With や否や, they can be two different people. In conversation, use たとたん. |
+| `n1-174` | Verbる や否や | N1 | as-soon-as (register) | や否や is for writing. たとたん is the one to use when you talk. なり is close, but the same person usually does both things. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1598,9 +1598,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-066` | Noun に即した Noun | N1 | based-on (register) | Formal, literary "in accordance with/based on" - policy, rules, or established facts. |
-| `n1-067` | Noun に即して Verb | N1 | based-on (register) | Formal, literary "in accordance with/based on". (Verb-attached form of n1-066's に即した.) |
-| `n1-101` | Noun を前提として | N1 | based-on (register) | Formal "on the assumption/premise of" - written, argumentative, or planning contexts. |
+| `n1-066` | Noun に即した Noun | N1 | based-on (register) | に即した comes before a noun. に即して comes before an action: 事実に即して話す, speak in line with the facts. |
+| `n1-067` | Noun に即して Verb | N1 | based-on (register) | に即して stays close to the facts or rules. に基づいて says what something is built on: データに基づいて決める, decide based on data. |
+| `n1-101` | Noun を前提として | N1 | based-on (register) | を前提として takes something as true, even if it is not sure yet. に基づいて uses facts that you already have. を前提にして means the same. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1612,8 +1612,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-121` | Verb ずにはすまない | N1 | cant-help-but (constraint) | Formal, literary "cannot get away without doing X/is unavoidable". |
-| `n1-137` | Verb てやまない | N1 | cant-help-but (constraint) | Formal, literary "never cease to..." - a strong, unceasing emotion, used with a narrow set of verbs (hope, love, wish). |
+| `n1-121` | Verb ずにはすまない | N1 | cant-help-but (constraint) | ずにはすまない is a duty. ずにはいられない is a feeling you can't stop: 笑わずにはいられない, I can't help laughing. |
+| `n1-137` | Verb てやまない | N1 | cant-help-but (constraint) | てやまない is a deep feeling that lasts for years. でたまらない is a strong feeling right now: 不安でたまらない, I am so worried. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1625,9 +1625,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-180` | ～がゆえに | N1 | causality (constraint) | Formal, literary/academic; emphasizes logical cause-and-effect. Rare in speech. |
-| `n1-181` | ～がゆえの Noun | N1 | causality (constraint) | Formal, literary; noun-modifying form of がゆえに. |
-| `n1-184` | ～こととて | N1 | causality (constraint) | Formal, literary; specifically apologizes for or excuses an outcome as unavoidable given the circumstances - politely deflects blame, distinct from がゆえに's more neutral logical framing. |
+| `n1-180` | ～がゆえに | N1 | causality (constraint) | から is the everyday 'because'. がゆえに is only for serious writing, and makes the reason sound heavy. |
+| `n1-181` | ～がゆえの Noun | N1 | causality (constraint) | がゆえの comes before a noun. がゆえに comes before the rest of the sentence. から is the everyday way to give a reason. |
+| `n1-184` | ～こととて | N1 | causality (constraint) | から gives any reason. こととて gives a reason so that people will excuse you. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1639,10 +1639,10 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-058` | Noun にして | N1 | concession (register) | Literary "even for/even at (a point that would normally be enough)"; rare outside writing. |
-| `n1-192` | ～といえども | N1 | concession (constraint) | Very formal, literary "even though/even if" - classical tone. |
-| `n1-206` | ～とはいえ | N1 | concession (register) | Formal "even though/that said" - softens a preceding statement with a caveat. |
-| `n1-215` | ～ながらも | N1 | concession (register) | Literary "even though/despite", pairs a state with a contrasting action taken anyway; more literary than にもかかわらず. |
+| `n1-058` | Noun にして | N1 | concession (register) | にして is found in books, and is surprised at someone very good. くせに is for everyday talk, and blames the person. |
+| `n1-192` | ～といえども | N1 | concession (constraint) | でも is for talking. といっても makes a thing sound smaller: 料理ができるといっても、卵だけだ, I can cook, but only eggs. |
+| `n1-206` | ～とはいえ | N1 | concession (register) | とはいえ accepts a fact, then adds a 'but'. わりには compares with what you expected: 値段のわりにはおいしい, tasty for the price. |
+| `n1-215` | ～ながらも | N1 | concession (register) | ながらも shows two sides of one person or thing. にもかかわらず can join different things: 雨にもかかわらず、人が来た, people came in spite of the rain. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1654,9 +1654,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-046` | Noun ともなれば | N1 | conditional (register) | Formal, literary "once it reaches the point of/when it comes to". |
-| `n1-191` | ～とあれば | N1 | conditional (register) | Formal, literary "if it comes to/should the case arise". |
-| `n1-200` | ～とすると | N1 | conditional (register) | Formal, literary "assuming that/if we suppose" - speculative tone. |
+| `n1-046` | Noun ともなれば | N1 | conditional (register) | ともなれば is about reaching a special level or time. とすると is for thinking: 本当だとすると, if we suppose it is true. |
+| `n1-191` | ～とあれば | N1 | conditional (register) | とあれば is for a special reason that makes you act. もし～たなら is an ordinary 'if'. からには means 'now that': やるからには勝つ, now that I'm in, I'll win. |
+| `n1-200` | ～とすると | N1 | conditional (register) | とすると works out a result step by step. なら can be followed by advice: 行くなら急いで, if you are going, hurry. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1668,10 +1668,10 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-030` | Noun たりとも～ない | N1 | emphasis-even (constraint) | Formal, literary "not even a single..." - absolute negation, emphatic. |
-| `n1-032` | Noun ですら | N1 | emphasis-even (register) | Formal emphasis "even" - written/formal tone, used for a striking example. |
-| `n1-060` | Noun にすら | N1 | emphasis-even (register) | Formal emphasis "even" - a variant of ですら for a different grammatical slot. |
-| `n1-063` | Noun にもまして | N1 | emphasis-even (register) | Formal, literary "even more than X" - comparative emphasis. |
+| `n1-030` | Noun たりとも～ない | N1 | emphasis-even (constraint) | たりとも needs 'one' of something and a 'not'. ですら picks a surprising example: 子どもですら知っている, even a child knows it. |
+| `n1-032` | Noun ですら | N1 | emphasis-even (register) | さえ means the same and is more common. ですら sounds stronger. にすら is for verbs that need に: 友達にすら言わない, I don't tell even my friends. |
+| `n1-060` | Noun にすら | N1 | emphasis-even (register) | にすら keeps the に that the verb needs. ですら has no に in it: 先生ですら知らない, even the teacher doesn't know. |
+| `n1-063` | Noun にもまして | N1 | emphasis-even (register) | にもまして compares two things. さえ and ですら do not compare. They pick one surprising example. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1683,8 +1683,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-140` | Verb ないまでも | N1 | even-if (register) | Formal, for writing: 'even if not fully X, at least...'. |
-| `n1-199` | ～としたところで | N1 | even-if (register) | Formal, literary - "even granting X, the outcome wouldn't change". |
+| `n1-140` | Verb ないまでも | N1 | even-if (register) | ないまでも goes down to a smaller goal. としても means 'even if it is so', and any result can follow. |
+| `n1-199` | ～としたところで | N1 | even-if (register) | としても can be followed by any result. としたところで always leads to 'it changes nothing'. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1696,8 +1696,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-193` | ～といったらありはしない <br>*(also ～といったらありゃしない)* | N1 | extremity (register) | Very formal, literary exclamation - "extremely, beyond words"; dramatic, rare in casual speech. |
-| `n1-241` | ～極まりない | N1 | extremity (register) | Formal, literary "utterly/extremely" - often for a negative extreme state. |
+| `n1-193` | ～といったらありはしない <br>*(also ～といったらありゃしない)* | N1 | extremity (register) | といったらない means the same and is more common. ありはしない is stronger, and is more often a complaint. |
+| `n1-241` | ～極まりない | N1 | extremity (register) | 極まる means the same: 失礼極まる. の極み follows a noun and can be good or bad: ぜいたくの極み, the height of luxury. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1709,8 +1709,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-097` | Noun をもって | N1 | formal-location (register) | Formal, literary "by means of/as of" - official announcements, deadlines. |
-| `n1-110` | Noun を限りに | N1 | formal-location (register) | Formal, literary "as of (this point), marking an end" - announcements of a conclusion/cutoff. |
+| `n1-097` | Noun をもって | N1 | formal-location (register) | With a date, をもって is an official notice. を限りに is only for an end, often one you choose: 今日を限りにやめる, today is the last time. |
+| `n1-110` | Noun を限りに | N1 | formal-location (register) | を限りに always marks an end. をもって can mark an end or a start, and sounds like an official notice. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1722,10 +1722,10 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-107` | Noun を禁じ得ない | N1 | inevitable (constraint) | Formal, literary "cannot help feeling..." - specifically for an emotional reaction one cannot suppress. |
-| `n1-117` | Verb ざるを得ない | N1 | inevitable (constraint) | Formal, literary "have no choice but to/cannot avoid doing" - circumstances leave no alternative. |
-| `n1-120` | Verb ずにはおかない | N1 | inevitable (constraint) | Formal, literary "will inevitably.../is bound to" - emphasizes an unavoidable natural consequence. |
-| `n1-139` | Verb ないではすまない | N1 | inevitable (constraint) | Formal, literary "cannot end without doing/is a moral obligation" - a social/moral necessity, not just circumstance. |
+| `n1-107` | Noun を禁じ得ない | N1 | inevitable (constraint) | を禁じ得ない follows a feeling. ざるを得ない follows a verb, for something you are forced to do: 行かざるを得ない, I have to go. |
+| `n1-117` | Verb ざるを得ない | N1 | inevitable (constraint) | ざるを得ない means the situation forces you. ないではすまない is a duty to other people. よりほかない means 'there is no other way'. |
+| `n1-120` | Verb ずにはおかない | N1 | inevitable (constraint) | ずにはおかない says it will happen for sure. ざるを得ない says 'I don't want to, but I must'. |
+| `n1-139` | Verb ないではすまない | N1 | inevitable (constraint) | ないではすまない is a duty to other people. ざるを得ない is when the situation forces you, even with no duty. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1737,8 +1737,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-205` | ～とのことだ | N1 | inference (register) | Formal, for writing: 'I was told that'. |
-| `n1-207` | ～とみえて | N1 | inference (register) | Formal, literary observational inference - "it appears that (judging from what I see)". |
+| `n1-205` | ～とのことだ | N1 | inference (register) | とのことだ passes on a message. らしい can be a rumor or a guess. んだって is for friends. |
+| `n1-207` | ～とみえて | N1 | inference (register) | ようだ gives only your guess. とみえて gives your guess, then what you saw. らしい can also come from what people say. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1750,9 +1750,9 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-061` | Noun にとどまらず～も | N1 | not-only-but-also (register) | Formal, literary "not stopping at X, also Y". |
-| `n1-093` | Noun もさることながら Noun も | N1 | not-only-but-also (register) | Formal, literary "not only... but especially" - emphasizes the second item as more notable. |
-| `n1-164` | Verbる にとどまらず～も | N1 | not-only-but-also (register) | Formal, literary "not stopping at X, also Y". (Verb-attached form of n1-061.) |
+| `n1-061` | Noun にとどまらず～も | N1 | not-only-but-also (register) | にとどまらず goes past a limit. はもちろん starts with what is clear to all: 大人はもちろん、子どもも来た, adults came of course, and children too. |
+| `n1-093` | Noun もさることながら Noun も | N1 | not-only-but-also (register) | もさることながら puts the weight on the second thing. はもちろん says that the first one is clear to everyone. |
+| `n1-164` | Verbる にとどまらず～も | N1 | not-only-but-also (register) | It is the same にとどまらず, here after a verb. ばかりか is close, but often adds a surprise: 休んだばかりか、連絡もない, absent, and not even a call. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1764,8 +1764,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-069` | Noun に限ったことではない | N1 | not-only-limited (register) | Formal, literary "not only limited to...". |
-| `n1-070` | Noun に限ったことでもない | N1 | not-only-limited (register) | Formal, literary "not only limited to...". (でも variant of n1-069's ではない.) |
+| `n1-069` | Noun に限ったことではない | N1 | not-only-limited (register) | に限ったことでもない is the softer form. どころではない is different, 'this is no time for': 旅行どころではない, this is no time for a trip. |
+| `n1-070` | Noun に限ったことでもない | N1 | not-only-limited (register) | に限ったことではない is firm: 'it is not only this'. でもない is softer, like 'it is not really only this'. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1777,8 +1777,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-170` | Verbる べく | N1 | purpose (register) | Formal, literary "in order to"; written language, formal speeches. |
-| `n1-237` | ～んがために | N1 | purpose (constraint) | Very formal, emphatic literary "for the sake of/in order to"; found in formal writing, rare in speech. |
+| `n1-170` | Verbる べく | N1 | purpose (register) | ために works for any goal, also when you talk. べく is for serious goals in writing. んがために is even stronger, and older. |
+| `n1-237` | ～んがために | N1 | purpose (constraint) | ために is the everyday 'in order to'. べく is for formal writing. んがために is the strongest: you want it at any price. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1790,16 +1790,16 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-002` | A うと B うと | N1 | regardless-a-or-b (variant) | Formal, literary - one of several near-interchangeable "whether A or B" constructions; stylistic choice more than a formality ladder. |
-| `n1-004` | A かれ B かれ | N1 | regardless-a-or-b (variant) | Formal, literary - one of several near-interchangeable "whether A or B" constructions; stylistic choice more than a formality ladder. |
-| `n1-006` | A であれ B であれ | N1 | regardless-a-or-b (variant) | Formal, literary - one of several near-interchangeable "whether A or B" constructions; stylistic choice more than a formality ladder. |
-| `n1-008` | A とも B とも | N1 | regardless-a-or-b (variant) | Formal, literary - one of several near-interchangeable "whether A or B" constructions; stylistic choice more than a formality ladder. |
-| `n1-009` | A にしろ B にしろ | N1 | regardless-a-or-b (variant) | Formal, literary - one of several near-interchangeable "whether A or B" constructions; stylistic choice more than a formality ladder. |
-| `n1-010` | A にせよ B にせよ | N1 | regardless-a-or-b (variant) | Formal, literary - one of several near-interchangeable "whether A or B" constructions; stylistic choice more than a formality ladder. |
-| `n1-011` | A につけ B につけ | N1 | regardless-a-or-b (variant) | Formal, literary - one of several near-interchangeable "whether A or B" constructions; stylistic choice more than a formality ladder. |
-| `n1-036` | Noun といい Noun といい | N1 | regardless-a-or-b (variant) | Formal, literary - one of several near-interchangeable "whether A or B" constructions; stylistic choice more than a formality ladder. |
-| `n1-041` | Noun といわず Noun といわず | N1 | regardless-a-or-b (variant) | Formal, literary - one of several near-interchangeable "whether A or B" constructions; stylistic choice more than a formality ladder. |
-| `n1-053` | Noun なり Noun なり | N1 | regardless-a-or-b (register) | Formal, literary "either A or B, for example" - lists representative alternatives of the same kind. |
+| `n1-002` | A うと B うと | N1 | regardless-a-or-b (variant) | うと～うと is mostly for verbs and adjectives. であれ～であれ is mostly for nouns: 犬であれ猫であれ, a dog or a cat. |
+| `n1-004` | A かれ B かれ | N1 | regardless-a-or-b (variant) | かれ～かれ is only for set phrases. To make your own 'whether A or B', use にしろ～にしろ: 雨にしろ雪にしろ, rain or snow. |
+| `n1-006` | A であれ B であれ | N1 | regardless-a-or-b (variant) | であれ～であれ is for nouns. にしろ～にしろ works with verbs too: 行くにしろ行かないにしろ, whether you go or not. |
+| `n1-008` | A とも B とも | N1 | regardless-a-or-b (variant) | とも～とも says you can't tell which one it is. にしろ～にしろ says that it makes no difference. |
+| `n1-009` | A にしろ B にしろ | N1 | regardless-a-or-b (variant) | にせよ～にせよ means the same, and is more for writing. うと～うと is stronger: 'I don't care which'. |
+| `n1-010` | A にせよ B にせよ | N1 | regardless-a-or-b (variant) | にしろ～にしろ means the same, and is easier to use when you talk. であれ～であれ is mostly for nouns. |
+| `n1-011` | A につけ B につけ | N1 | regardless-a-or-b (variant) | につけ～につけ is about what you feel each time. にしろ～にしろ is for any two choices: 行くにしろ帰るにしろ, whether you go or go home. |
+| `n1-036` | Noun といい Noun といい | N1 | regardless-a-or-b (variant) | といい～といい gives two points for an opinion. にしろ～にしろ says that either choice is the same. |
+| `n1-041` | Noun といわず Noun といわず | N1 | regardless-a-or-b (variant) | といわず～といわず means 'everywhere' or 'always'. といい～といい gives two points for an opinion: 色といい形といい. |
+| `n1-053` | Noun なり Noun なり | N1 | regardless-a-or-b (register) | なり～なり offers choices. であれ～であれ says that the choice makes no difference. |
 
 ### n1-fam-regardless-of (N1) N1: Regardless Of (No Matter)
 
@@ -1807,12 +1807,12 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-064` | Noun によらず | N1 | regardless-of (variant) | Formal, literary "regardless of/irrespective of". |
-| `n1-077` | Noun のいかんにかかわらず | N1 | regardless-of (register) | Formal, for writing: 'regardless of'. It uses のいかん after a noun. |
-| `n1-079` | Noun のいかんによらず | N1 | regardless-of (variant) | Formal, literary "regardless of/irrespective of". |
-| `n1-091` | Noun + はどうであれ | N1 | regardless-of (register) | Formal, literary "regardless of/no matter how". |
-| `n1-186` | ～だろうとなかろうと | N1 | regardless-of (register) | Formal, literary "regardless of whether it is or isn't". |
-| `n1-210` | どんなに～うが | N1 | regardless-of (constraint) | Formal, literary "no matter how much..." - emphasizes degree specifically. |
+| `n1-064` | Noun によらず | N1 | regardless-of (variant) | を問わず is close, and common in ads: 経験を問わず, with or without experience. のいかんによらず is stiffer, for official rules. |
+| `n1-077` | Noun のいかんにかかわらず | N1 | regardless-of (register) | にかかわらず alone is less stiff: 天候にかかわらず. のいかんによらず means the same as this one. |
+| `n1-079` | Noun のいかんによらず | N1 | regardless-of (variant) | のいかんにかかわらず means the same. はどうであれ is easier to use when you talk: 理由はどうであれ, whatever the reason. |
+| `n1-091` | Noun + はどうであれ | N1 | regardless-of (register) | はどうであれ gives your opinion. のいかんによらず sounds like an official rule. を問わず is for who or what is accepted: 年齢を問わず, any age. |
+| `n1-186` | ～だろうとなかろうと | N1 | regardless-of (register) | だろうとなかろうと has only two sides: it is, or it is not. はどうであれ means 'whatever it is', with many possible answers. |
+| `n1-210` | どんなに～うが | N1 | regardless-of (constraint) | どんなに～うが is about how much. はどうであれ is about what kind: 理由はどうであれ, whatever the reason. |
 
 ### n1-fam-totality (N1) N1: Totality (Entirely / Full Of / Covered In)
 
@@ -1820,8 +1820,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-028` | Noun ずくめ | N1 | totality (register) | Formal, literary "entirely covered in/nothing but X" - describes a state entirely characterized by one quality (e.g. dressed all in black). |
-| `n1-071` | Noun に限る | N1 | totality (register) | Formal, literary "nothing beats X/best to do X" - a recommendation, not a plain restriction. |
+| `n1-028` | Noun ずくめ | N1 | totality (register) | ずくめ means all of one kind, often a color or good things. だらけ is too much of something bad: 間違いだらけ, full of mistakes. |
+| `n1-071` | Noun に限る | N1 | totality (register) | に限る gives your opinion on the best choice. ずくめ says there is only one kind of thing: 黒ずくめ, all in black. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1833,8 +1833,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-148` | Verb ようか Verbるまいか | N1 | whether-or-not (constraint) | "Should I do X or not" - expresses indecision about a single action. |
-| `n1-149` | Verb ようが Verb るまいが | N1 | whether-or-not (constraint) | Formal, literary "whether one does X or not, (the outcome is unchanged)" - stronger, more declarative than ようか～まいか. |
+| `n1-148` | Verb ようか Verbるまいか | N1 | whether-or-not (constraint) | ようか～まいか is when you can't decide. ようが～まいが says that it doesn't matter. かどうか is the everyday way: 行くかどうか. |
+| `n1-149` | Verb ようが Verb るまいが | N1 | whether-or-not (constraint) | ようが～まいが says 'it makes no difference'. ようか～まいか says 'I can't decide'. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1846,8 +1846,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-198` | ～とされる | N1 | widely-believed (register) | Formal "is considered/is said to be" - reports a general, often official, view. |
-| `n1-208` | ～とみられる | N1 | widely-believed (register) | Formal "is regarded as/is seen as" - similar formal reporting tone to とされる. |
+| `n1-198` | ～とされる | N1 | widely-believed (register) | とされる is a view that people already share. とみられる is a guess in the news, from what is known so far: 増えるとみられる, it will probably increase. |
+| `n1-208` | ～とみられる | N1 | widely-believed (register) | とみられる is a guess about something not sure yet. とされる is a view that is already accepted: 体にいいとされる, said to be good for you. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1859,8 +1859,8 @@ The double-negative conditions: what cannot happen until something else does, an
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-048` | Noun なくして～はない | N1 | without-x (register) | Formal, literary "without X, there can be no Y" - abstract/conceptual necessity. |
-| `n1-049` | Noun なしでは～ない | N1 | without-x (constraint) | "Cannot do without X" - practical necessity. |
+| `n1-048` | Noun なくして～はない | N1 | without-x (register) | なくして～はない is for big ideas, in speeches. なしでは～ない is for real, daily needs: 眼鏡なしでは見えない, I can't see without my glasses. |
+| `n1-049` | Noun なしでは～ない | N1 | without-x (constraint) | なしでは～ない is for real needs. ないで follows a verb: 食べないで行く, go without eating. なくして～はない is for big ideas in speeches. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1872,11 +1872,11 @@ The paired literary patterns for listing alternatives, and for admitting you can
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-001` | A うが B うが | N1 | regardless-a-or-b (variant) | A うが B うが: no matter whether A or B. Same as うと～うと. |
-| `n1-005` | A だの B だの | N1 | listing (constraint) | だの～だの: complaining list of examples (高いだの遠いだの). |
-| `n1-007` | A というか B というか | N1 | listing (constraint) | というか～というか: whether you call it A or B. |
-| `n1-012` | A のやら B のやら | N1 | i-wonder (constraint) | A のやら B のやら: can't tell whether A or B (嬉しいのやら悲しいのやら). |
-| `n1-177` | いつまで～のやら | N1 | i-wonder (constraint) | いつまで～のやら: who knows how long it will go on. |
+| `n1-001` | A うが B うが | N1 | regardless-a-or-b (variant) | うが～うが and うと～うと mean the same. であれ～であれ sounds calmer, and is mostly for nouns. |
+| `n1-005` | A だの B だの | N1 | listing (constraint) | とか～とか is a normal list. だの～だの sounds annoyed. やら～やら says there is a lot, all mixed together. |
+| `n1-007` | A というか B というか | N1 | listing (constraint) | というか～というか tries two words for one thing. とか～とか lists different things: 肉とか魚とか, meat, fish and so on. |
+| `n1-012` | A のやら B のやら | N1 | i-wonder (constraint) | のやら～のやら has two possible answers. かなあ wonders about one thing: 来るかなあ, I wonder if they will come. |
+| `n1-177` | いつまで～のやら | N1 | i-wonder (constraint) | いつまで～のやら is a tired sigh. かなあ simply wonders: いつ終わるかなあ, I wonder when it will end. |
 
 ### n1-t-parallel-and-combined (N1) Two things at once, two things alike
 
@@ -1884,13 +1884,13 @@ Doing one thing alongside another, roles held together, and the matched pairs th
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-003` | A かたわら B | N1 | simultaneous (constraint) | かたわら: alongside a main occupation, also doing (仕事のかたわら). |
-| `n1-013` | Noun1 が Noun1 なら、 Noun2 も Noun2 だ | N1 | parallel (constraint) | Noun が Noun なら: when X is like that, of course Y is too (親が親なら). |
-| `n1-014` | Noun1 も Noun1 なら、Noun2 も Noun2 だ | N1 | parallel (constraint) | Noun も Noun なら: both X and Y are to blame (親も親なら子も子だ). |
-| `n1-035` | Noun と Noun を兼ねて | N1 | also (constraint) | と～を兼ねて: doing two things at once (観光と仕事を兼ねて). |
-| `n1-047` | Noun と相まって | N1 | proportional-change (register) | Formal, literary "in combination with" - typically for multiple factors compounding together. |
-| `n1-094` | Noun も兼ねて | N1 | also (register) | Formal, literary "doubling as/also serving as" - describes one action serving two purposes. |
-| `n1-095` | Noun も相まって | N1 | proportional-change (constraint) | も相まって: combined with X, producing a stronger effect. |
+| `n1-003` | A かたわら B | N1 | simultaneous (constraint) | かたわら is about months or years of your life. ながら is two actions at the same moment: 歩きながら話す, talk while walking. |
+| `n1-013` | Noun1 が Noun1 なら、 Noun2 も Noun2 だ | N1 | parallel (constraint) | With が, the first one is bad, so of course the second is too. With も, you blame both in the same way. |
+| `n1-014` | Noun1 も Noun1 なら、Noun2 も Noun2 だ | N1 | parallel (constraint) | With も, both are to blame in the same way. With が, the first one explains why the second is bad too: 親が親なら、子も子だ. |
+| `n1-035` | Noun と Noun を兼ねて | N1 | also (constraint) | ～と～を兼ねて names both aims. も兼ねて names only the extra one: 運動も兼ねて歩く, I walk, also for the exercise. |
+| `n1-047` | Noun と相まって | N1 | proportional-change (register) | と相まって joins two things into one effect. も相まって adds one more cause. につれて is for two things that change together over time. |
+| `n1-094` | Noun も兼ねて | N1 | also (register) | も兼ねて names only the extra aim. ～と～を兼ねて names both: 仕事と観光を兼ねて, for work and sightseeing. |
+| `n1-095` | Noun も相まって | N1 | proportional-change (constraint) | も相まって adds one more cause to others. と相まって joins two things into one effect: 音楽と相まって, together with the music. |
 | `n1-055` | Noun に Noun を重ねて | N1 |  |  |
 | `n1-130` | Verb つ Verb つ | N1 |  |  |
 
@@ -1900,10 +1900,10 @@ Doing one thing alongside another, roles held together, and the matched pairs th
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-015` | Noun + あっての + Noun | N1 | without-x (constraint) | Noun あっての Noun: B only exists thanks to A (お客様あっての店). |
-| `n1-052` | Noun + ならでは | N1 | befitting (constraint) | ならでは: only possible for X (京都ならではの景色). |
-| `n1-096` | Noun を おいて他に Verb ない | N1 | exclusivity (constraint) | をおいて他に～ない: no one but X (彼をおいて他にいない). |
-| `n1-226` | ～のは Noun ぐらいのものだ | N1 | exclusivity (constraint) | のは Noun ぐらいのものだ: only X would (そんなことするのは彼ぐらいのものだ). |
+| `n1-015` | Noun + あっての + Noun | N1 | without-x (constraint) | あっての thanks the thing that makes it possible. なくして～はない says it from the other side: 客なくして店はない, no customers, no shop. |
+| `n1-052` | Noun + ならでは | N1 | befitting (constraint) | ならでは praises something you find only there. だけあって says it is as good as you expect: プロだけあって上手だ, good, as you expect from a pro. |
+| `n1-096` | Noun を おいて他に Verb ない | N1 | exclusivity (constraint) | しか～ない only gives a limit: 百円しかない, I only have 100 yen. をおいて他に says it is the one right choice. |
+| `n1-226` | ～のは Noun ぐらいのものだ | N1 | exclusivity (constraint) | しか～ない is a plain limit. ぐらいのものだ is your feeling that you can't think of any other. |
 | `n1-235` | ～もなんでもない | N1 |  |  |
 | `n1-234` | ～までだ | N1 |  |  |
 
@@ -1913,14 +1913,14 @@ How to say that a number is large (からある) or small (というところだ
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-018` | Noun からある | N1 | approximation (constraint) | からある: as much as, no less than, with a large amount (10キロからある). |
-| `n1-038` | Noun というところだ | N1 | approximation (constraint) | というところだ: at most about, a modest estimate (7割というところだ). |
-| `n1-040` | Noun といったところだ | N1 | approximation (register) | Formal, literary "at most, roughly..." - a modest, understating assessment. |
-| `n1-022` | Noun + ぐるみ | N1 | totality (constraint) | ぐるみ: the whole group together (家族ぐるみ). |
-| `n1-111` | Noun 並み | N1 | resemblance (constraint) | Noun 並み: on a par with, as much as (プロ並み). |
-| `n1-092` | Noun まみれ | N1 | totality (constraint) | まみれ: smeared all over with (泥まみれ). |
-| `n1-182` | ～から Noun に 至る まで | N1 | time-range (register) | Formal, literary "ranging all the way from X to Y" - emphasizes the full extent. |
-| `n1-043` | Noun とは比べものにならない | N1 | comparison (constraint) | とは比べものにならない: can't even be compared (比べものにならないほど上手). |
+| `n1-018` | Noun からある | N1 | approximation (constraint) | からある says 'that much, or even more'. くらい just means 'about'. といったところだ means 'about that, and not more'. |
+| `n1-038` | Noun というところだ | N1 | approximation (constraint) | といったところだ means the same. からある is the opposite: it says that the number is impressive. |
+| `n1-040` | Noun といったところだ | N1 | approximation (register) | というところだ means the same. くらい just means 'about', and does not make the number sound small. |
+| `n1-022` | Noun + ぐるみ | N1 | totality (constraint) | ぐるみ is for groups of people. ずくめ is for things: 黒ずくめ, all in black. |
+| `n1-111` | Noun 並み | N1 | resemblance (constraint) | 並み compares the level or the amount. みたいだ compares how something looks or feels: 子どもみたいだ, like a child. |
+| `n1-092` | Noun まみれ | N1 | totality (constraint) | まみれ sticks to you. だらけ means there are too many: 傷だらけ, full of cuts. ずくめ is all of one kind: 黒ずくめ, all in black. |
+| `n1-182` | ～から Noun に 至る まで | N1 | time-range (register) | から～まで is a simple start and end. に至るまで says that nothing in between is left out. |
+| `n1-043` | Noun とは比べものにならない | N1 | comparison (constraint) | より only says 'more than'. とは比べものにならない says that the gap is huge. |
 | `n1-232` | ～ぶり | N1 |  |  |
 
 ### n1-t-standpoint-literary (N1) From whose standpoint, on what grounds
@@ -1929,16 +1929,16 @@ The literary からの/から言わせれば forms for whose view a statement is
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-019` | Noun からする | N1 | considering (constraint) | からする: judging by (その口調からすると). |
+| `n1-019` | Noun からする | N1 | considering (constraint) | からする makes a guess from a clue. にしては says it is not what you expect: 子どもにしては上手だ, good for a child. |
 | `n1-020` | Noun からの | N1 |  |  |
-| `n1-021` | Noun から言わせれば | N1 | according-to (variant) | から言わせれば: if you ask X, in X's view. Same as に言わせれば. |
-| `n1-068` | Noun に言わせれば | N1 | according-to (variant) | に言わせれば: if you ask X, in X's view. Same as から言わせれば. |
-| `n1-102` | Noun を前提にして | N1 | based-on (constraint) | を前提にして: taking X as a given (結婚を前提に). |
-| `n1-109` | Noun を踏まえて | N1 | based-on (constraint) | を踏まえて: taking X into account (結果を踏まえて). |
-| `n1-112` | Noun + 前提で | N1 | based-on (constraint) | 前提で: on the premise that (返す前提で借りる). |
-| `n1-209` | ～とみると | N1 | considering (register) | Formal, literary "viewed as/considering". |
-| `n1-236` | ～ものとして | N1 | assuming (register) | Formal, literary "under the assumption that" - written, formal planning/argument contexts. |
-| `n1-173` | Verbる ものとする | N1 | assuming (constraint) | ものとする: shall be treated as, in rules and contracts. |
+| `n1-021` | Noun から言わせれば | N1 | according-to (variant) | It means the same as に言わせれば. とおり is different: it says that someone is right. 母の言うとおりだ, it is just as my mother says. |
+| `n1-068` | Noun に言わせれば | N1 | according-to (variant) | It means the same as から言わせれば. にしたがって is for rules and orders that you follow. |
+| `n1-102` | Noun を前提にして | N1 | based-on (constraint) | に基づいて builds on facts you have. を前提にして builds on something you treat as settled, even if it has not happened yet. |
+| `n1-109` | Noun を踏まえて | N1 | based-on (constraint) | に基づいて follows the facts closely. を踏まえて keeps them in mind, then takes the next step. を前提にして is for something you only treat as settled. |
+| `n1-112` | Noun + 前提で | N1 | based-on (constraint) | を前提にして comes after a noun: 結婚を前提にして. 前提で can come right after a whole sentence: 全員が来る前提で, counting on everyone to come. |
+| `n1-209` | ～とみると | N1 | considering (register) | からすると names what you judge from: 声からすると, from the voice. とみると gives what you decided: 本物だとみると, judging that it is real. |
+| `n1-236` | ～ものとして | N1 | assuming (register) | としたら asks 'what if': 来るとしたら, if they come. ものとして means that you already act as if it were true. |
+| `n1-173` | Verbる ものとする | N1 | assuming (constraint) | ものとして treats something as true for now. ものとする ends the sentence and makes it a rule. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -1950,11 +1950,11 @@ The literary からの/から言わせれば forms for whose view a statement is
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-023` | Noun こそあれ | N1 | koso (constraint) | こそあれ: there may be X, but not Y (差こそあれ). |
-| `n1-024` | Noun こそ～が | N1 | koso (constraint) | こそ～が: X, yes, but (値段こそ高いが). |
-| `n1-025` | Noun こそすれ | N1 | koso (constraint) | Noun こそすれ～ない: certainly X, never Y (感謝こそすれ). |
-| `n1-115` | Verb こそすれ | N1 | koso (constraint) | Verb こそすれ～ない: may do X, but never Y. |
-| `n1-059` | Noun にして初めて | N1 | sequence-after (constraint) | Noun にしてはじめて: only someone like X could (彼にしてはじめて). |
+| `n1-023` | Noun こそあれ | N1 | koso (constraint) | こそあれ says that something is there, but is not the main point. こそすれ goes with an action: 感謝こそすれ, I am thankful, if anything. |
+| `n1-024` | Noun こそ～が | N1 | koso (constraint) | こそ alone only puts weight on a word: 今年こそ, this year for sure. こそ～が admits one point, then gives the other side. |
+| `n1-025` | Noun こそすれ | N1 | koso (constraint) | A noun comes right before it: 感謝こそすれ. A verb loses its ます first: 喜びこそすれ. こそあれ is different: it says 'there is'. |
+| `n1-115` | Verb こそすれ | N1 | koso (constraint) | A verb loses its ます first: 増えこそすれ, it may grow. A noun comes right before it: 感謝こそすれ, I am thankful, if anything. |
+| `n1-059` | Noun にして初めて | N1 | sequence-after (constraint) | てから only says what comes first. にして初めて says that it took this person, or this age, for it to happen. |
 
 ### n1-t-likeness-and-pretence (N1) As if, seeming like, putting it on
 
@@ -1962,14 +1962,14 @@ How to say that something is like something else, and that someone acts as if th
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-026` | Noun ごとき / Noun ごとく | N1 | resemblance (constraint) | のごとき / のごとく: like, as if (written) (夢のごとく). |
-| `n1-080` | Noun のごとき Noun | N1 | resemblance (register) | Very formal, literary "like/as if" - echoes classical Japanese; rare outside formal writing. |
-| `n1-229` | ～びる | N1 | resemblance (constraint) | びる: take on the look of (大人びる, 古びる). |
-| `n1-233` | ～ぶる | N1 | pretending (constraint) | ぶる: act as if you were, put on airs (学者ぶる). |
+| `n1-026` | Noun ごとき / Noun ごとく | N1 | resemblance (constraint) | It is an old way to say ように and ような. みたいだ is for conversation: 夢みたいだ, it is like a dream. |
+| `n1-080` | Noun のごとき Noun | N1 | resemblance (register) | のごとき goes before a noun: 山のごとき波, waves like mountains. With an action, it is のごとく: 風のごとく走る, run like the wind. |
+| `n1-229` | ～びる | N1 | resemblance (constraint) | みたいだ works with almost any word. びる works with very few, and says that someone or something has that air about it. |
+| `n1-233` | ～ぶる | N1 | pretending (constraint) | ふりをする is any kind of pretending: 寝ているふりをする, pretend to be asleep. ぶる is putting on airs, to seem better than you are. |
 | `n1-136` | Verb てみせる | N1 |  |  |
-| `n1-211` | ～と言わんばかりに | N1 | pretending (constraint) | と言わんばかりに: as if to say (行けと言わんばかりに). |
-| `n1-212` | ～と言わんばかりの Noun | N1 | pretending (constraint) | と言わんばかりの Noun: a look or tone as if to say. |
-| `n1-238` | ～んばかりに | N1 | pretending (constraint) | んばかりに: as if about to (泣き出さんばかりに). |
+| `n1-211` | ～と言わんばかりに | N1 | pretending (constraint) | と言わんばかりに is about words that nobody says out loud. んばかりに is 'about to do': 泣かんばかりに, almost crying. |
+| `n1-212` | ～と言わんばかりの Noun | N1 | pretending (constraint) | と言わんばかりの goes before a noun, like 顔, a face. と言わんばかりに goes with an action, like 見る, to look. |
+| `n1-238` | ～んばかりに | N1 | pretending (constraint) | んばかりに is 'as if about to do': 倒れんばかりに, as if about to fall. と言わんばかりに is 'as if to say'. |
 
 ### n1-t-its-not-as-if (N1) It's not as if, it won't do
 
@@ -1978,10 +1978,10 @@ How to say that something is like something else, and that someone acts as if th
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
 | `n1-034` | Noun ではあるまいし <br>*(also Noun じゃあるまいし)* | N1 |  |  |
-| `n1-029` | Noun だけではすまない | N1 | inevitable (constraint) | Noun だけではすまない: X alone is not enough to settle it. |
-| `n1-189` | ～ではすまない | N1 | inevitable (constraint) | ではすまない: X alone won't settle it (謝るだけではすまない). |
-| `n1-033` | Noun でなくてなんだろう | N1 | rhetorical (constraint) | でなくてなんだろう: if this isn't X, what is? |
-| `n1-146` | Verb やしない | N1 | unlikely-impossible (constraint) | やしない: absolutely won't (分かりやしない). |
+| `n1-029` | Noun だけではすまない | N1 | inevitable (constraint) | だけ makes it 'this alone'. ではすまない without だけ says that you can't call it just that: 冗談ではすまない, you can't just call it a joke. |
+| `n1-189` | ～ではすまない | N1 | inevitable (constraint) | だけではすまない says that one thing alone is not enough. ないではすまない is different: 謝らないではすまない, you can't avoid saying sorry. |
+| `n1-033` | Noun でなくてなんだろう | N1 | rhetorical (constraint) | ではないか says 'isn't it?' and is common in speeches. でなくてなんだろう is stronger and full of feeling. |
+| `n1-146` | Verb やしない | N1 | unlikely-impossible (constraint) | っこない says that there is no chance: できっこない, no way you can. やしない says that it just does not happen, and it often sounds annoyed. |
 
 ### n1-t-status-and-conduct (N1) Befitting the position, or not
 
@@ -1989,14 +1989,14 @@ How to say that something is like something else, and that someone acts as if th
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-031` | Noun たる Noun | N1 | befitting (constraint) | Noun たる者: someone who is a (教師たる者). |
-| `n1-044` | Noun + ともあろう + Noun | N1 | befitting (constraint) | ともあろう: someone of X's standing, criticized (社長ともあろう人が). |
-| `n1-057` | Noun にあるまじき Noun | N1 | befitting (constraint) | にあるまじき: unbecoming of (教師にあるまじき行為). |
-| `n1-042` | Noun + ときたら | N1 | speaking-of (register) | Formal, literary, often exasperated - "when it comes to X (with strong feelings)". |
-| `n1-045` | Noun ともなると | N1 | conditional (constraint) | ともなると: once X reaches that level (大学生ともなると). |
-| `n1-056` | Noun にあっては | N1 | formal-location (constraint) | にあっては: in the special circumstances of (この時代にあっては). |
-| `n1-051` | Noun ならいざ知らず | N1 | one-thing-but-another (constraint) | Formal, literary "X is one thing, but Y is another (less certain) matter". |
-| `n1-062` | Noun にひきかえ Noun は | N1 | contrast-toward (register) | Formal, literary "in contrast to" - a deliberate, pointed contrast; written tone. |
+| `n1-031` | Noun たる Noun | N1 | befitting (constraint) | たる says what the role asks of you. ともあろう criticizes someone who failed in it: 教師ともあろう者が, a teacher, of all people. |
+| `n1-044` | Noun + ともあろう + Noun | N1 | befitting (constraint) | たる states the duty: 教師たる者, one who is a teacher. ともあろう is for the shock when that person does something wrong. |
+| `n1-057` | Noun にあるまじき Noun | N1 | befitting (constraint) | ともあろう points at the person: 医者ともあろう人が. にあるまじき points at the act: 医者にあるまじき行為, an act no doctor should do. |
+| `n1-042` | Noun + ときたら | N1 | speaking-of (register) | というと brings up what a word makes you think of. ときたら brings up something you have strong feelings about, usually a complaint. |
+| `n1-045` | Noun ともなると | N1 | conditional (constraint) | となると only says 'if that is so'. ともなると adds that it is a high or special point. ともなれば means the same as ともなると. |
+| `n1-056` | Noun にあっては | N1 | formal-location (constraint) | において is for any place or time in formal writing. にあっては adds that this time or place is special. |
+| `n1-051` | Noun ならいざ知らず | N1 | one-thing-but-another (constraint) | ならいざ知らず says that the first case may be fine, but the second is not. はさておき only puts a topic aside for now. |
+| `n1-062` | Noun にひきかえ Noun は | N1 | contrast-toward (register) | に対して compares calmly, as in a report. にひきかえ shows your feeling: one is much better, or much worse. |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
 
@@ -2008,11 +2008,11 @@ The moment a situation changed: を境に for the pivot, を皮切りに for the
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-103` | Noun を境にして | N1 | turning-point (constraint) | を境に(して): with X as the dividing line (その日を境に). |
-| `n1-104` | Noun を機にして | N1 | turning-point (constraint) | を機に(して): taking X as the chance to (退職を機に). |
-| `n1-108` | Noun を経て | N1 | through (constraint) | Formal, literary "via/through (a process or stage)" - describes a path or progression. |
-| `n1-131` | Verb てからというもの | N1 | sequence-after (constraint) | てからというもの: ever since X, things have been different. |
-| `n1-190` | ～とあって | N1 | causality (constraint) | とあって: because of this special situation (休日とあって混んでいる). |
+| `n1-103` | Noun を境にして | N1 | turning-point (constraint) | を機にして is a chance you take to do something new. を境にして only marks where things changed, even if nobody chose it. |
+| `n1-104` | Noun を機にして | N1 | turning-point (constraint) | をきっかけに is anything that started it, even by chance. を機にして is a good moment that you choose to use. |
+| `n1-108` | Noun を経て | N1 | through (constraint) | を通じて is the means: ニュースを通じて知る, learn it through the news. を経て is a stage you pass before the result. |
+| `n1-131` | Verb てからというもの | N1 | sequence-after (constraint) | てから only says what comes first: 食べてから寝る, eat, then sleep. てからというもの says that a big change came, and that it lasted. |
+| `n1-190` | ～とあって | N1 | causality (constraint) | から works for any reason. とあって is for a special day or event, seen from outside, as a reporter would tell it. |
 | `n1-196` | ～ときている | N1 |  |  |
 
 **Lessons unlocked here** (every point they compare is known by the end of this chapter):
@@ -2025,13 +2025,13 @@ How to say that you had no choice (を余儀なくされる), that things ended 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-100` | Noun を余儀なくされる | N1 | voice (constraint) | を余儀なくされる: be forced by circumstances to (中止を余儀なくされた). |
-| `n1-175` | Verbる 始末だ | N1 | sequence-after (constraint) | 始末だ: ended up in this sorry state (最後には泣き出す始末だ). |
-| `n1-084` | Noun の極み | N1 | extremity (constraint) | Noun の極み: the height of (贅沢の極み). |
-| `n1-085` | Noun の 至り | N1 | extremity (constraint) | Noun の至り: the utmost, in set phrases (光栄の至り). |
-| `n1-245` | ～限りだ | N1 | extremity (constraint) | 限りだ: I feel so very (嬉しい限りだ), the speaker's own feeling. |
-| `n1-242` | ～極まる | N1 | extremity (constraint) | 極まる: extremely, usually negative (失礼極まる). |
-| `n1-195` | ～といったらない | N1 | extremity (constraint) | といったらない: indescribably (寒いといったらない). |
+| `n1-100` | Noun を余儀なくされる | N1 | voice (constraint) | させられる is when a person makes you do it: 母に食べさせられた, my mother made me eat it. を余儀なくされる is when events leave no choice. |
+| `n1-175` | Verbる 始末だ | N1 | sequence-after (constraint) | あげく also tells of a bad end, but it goes in the middle of a sentence. 始末だ goes at the end. |
+| `n1-084` | Noun の極み | N1 | extremity (constraint) | の極み works with many nouns, good or bad. の至り is for a few polite phrases, like 光栄の至り, a great honor. |
+| `n1-085` | Noun の 至り | N1 | extremity (constraint) | の極み goes with more nouns, good or bad. の至り stays in set phrases. 限りだ is your own feeling: 嬉しい限りだ, I am so glad. |
+| `n1-245` | ～限りだ | N1 | extremity (constraint) | の極み describes a thing or a state. 限りだ is what you feel yourself: 心細い限りだ, I feel so alone and unsure. |
+| `n1-242` | ～極まる | N1 | extremity (constraint) | It means the same as 極まりない, which is more common. The ない there does not mean 'not': 失礼極まる and 失礼極まりない are both 'very rude'. |
+| `n1-195` | ～といったらない | N1 | extremity (constraint) | でしょうがない is about your own feeling. といったらない can be about anything. といったらありはしない is mostly for bad things. |
 
 ### n1-t-despite-and-regardless (N1) Unfazed by it, aside from it
 
@@ -2039,10 +2039,10 @@ How to say that you had no choice (を余儀なくされる), that things ended 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-098` | Noun をものともせずに | N1 | regardless-of (constraint) | をものともせずに: undaunted by X (嵐をものともせずに). |
-| `n1-099` | Noun をよそに | N1 | regardless-of (constraint) | をよそに: ignoring others' worry or concern about X. |
-| `n1-090` | Noun はさておき | N1 | one-thing-but-another (constraint) | はさておき: setting X aside for now (それはさておき). |
-| `n1-087` | Noun はおろか～すら | N1 | not-to-mention (register) | Formal, literary "not to mention X, even Y" - emphasizes Y as more extreme than the already-notable X. |
+| `n1-098` | Noun をものともせずに | N1 | regardless-of (constraint) | にかかわらず says that something makes no difference: 天気にかかわらず, in any weather. をものともせずに praises someone's courage. |
+| `n1-099` | Noun をよそに | N1 | regardless-of (constraint) | をものともせずに is praise for being brave. をよそに often hints that the person should have listened. |
+| `n1-090` | Noun はさておき | N1 | one-thing-but-another (constraint) | はともかく is very close. はさておき often moves on to the real topic. は抜きにして leaves something out completely. |
+| `n1-087` | Noun はおろか～すら | N1 | not-to-mention (register) | Use it in writing or in a formal talk. With friends, どころか does the same job. |
 | `n1-073` | Noun + ぬいて | N1 |  |  |
 | `n1-072` | Noun ぬいた Noun | N1 |  |  |
 | `n1-197` | ～ところを | N1 |  |  |
@@ -2053,12 +2053,12 @@ The きりがない patterns for something that cannot be exhausted, and ては/
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-128` | Verb たら きりがない | N1 | endless (variant) | たらきりがない: once you start, there is no end. Same as ば / と きりがない. |
-| `n1-144` | Verb ば きりがない | N1 | endless (variant) | ばきりがない: once you start, there is no end. Same as たら / と きりがない. |
-| `n1-160` | Verbる ときりがない | N1 | endless (variant) | ときりがない: once you start, there is no end. Same as たら / ば きりがない. |
+| `n1-128` | Verb たら きりがない | N1 | endless (variant) | It means the same as ばきりがない and ときりがない. たら sounds the most like conversation. |
+| `n1-144` | Verb ば きりがない | N1 | endless (variant) | It means the same as たらきりがない and ときりがない. ば suits writing a little better. |
+| `n1-160` | Verbる ときりがない | N1 | endless (variant) | It means the same as たらきりがない and ばきりがない. Only the form of the verb changes: 言うと, 言ったら, 言えば. |
 | `n1-133` | Verb ては | N1 |  |  |
-| `n1-124` | Verb そばから | N1 | as-soon-as (constraint) | そばから: no sooner done than undone, again and again (覚えるそばから忘れる). |
-| `n1-156` | Verbる が早いか | N1 | as-soon-as (constraint) | が早いか: the instant X, Y (言うが早いか). |
+| `n1-124` | Verb そばから | N1 | as-soon-as (constraint) | たとたん is for one sudden event: 座ったとたん, the moment I sat down. そばから is for something that happens every time. |
+| `n1-156` | Verbる が早いか | N1 | as-soon-as (constraint) | や否や and なり mean almost the same, also in writing. たとたん is the everyday one. 次第 is for plans: 着き次第, as soon as I arrive. |
 | `n1-127` | Verb たら Verb たで | N1 |  |  |
 
 ### n1-t-without-and-unintended (N1) Without doing, without meaning to
@@ -2067,18 +2067,18 @@ The literary 'without' forms, ずじまい for a chance missed, and ともなく
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-119` | Verb ずとも | N1 | without-x (constraint) | ずとも: even without doing, it is fine (言わずとも分かる). |
-| `n1-145` | Verb もしないで | N1 | without-x (constraint) | もしないで: without even doing, often a complaint (調べもしないで). |
-| `n1-158` | Verbる こと なし に | N1 | without-x (constraint) | ことなしに: without doing, and it cannot happen otherwise (formal). |
-| `n1-161` | Verbる ともなく Verb | N1 | without-meaning-to (variant) | ともなく: without really meaning to (見るともなく見る). Same as ともなしに. |
-| `n1-162` | Verbる ともなしに Verb | N1 | without-meaning-to (variant) | ともなしに: without really meaning to. Same as ともなく. |
+| `n1-119` | Verb ずとも | N1 | without-x (constraint) | ないで only says 'without': 食べないで寝る, go to bed without eating. ずとも says that it is fine even without it. |
+| `n1-145` | Verb もしないで | N1 | without-x (constraint) | ないで is a plain 'without': 食べないで寝る, go to bed without eating. もしないで adds 'not even', so it sounds like blame. |
+| `n1-158` | Verbる こと なし に | N1 | without-x (constraint) | ことなく just says that it does not happen: 休むことなく歩く, walk without resting. ことなしに often says that you need the first thing to get the second. |
+| `n1-161` | Verbる ともなく Verb | N1 | without-meaning-to (variant) | It means the same as ともなしに. You can say 見るともなく見る or 見るともなしに見る, look without really looking. |
+| `n1-162` | Verbる ともなしに Verb | N1 | without-meaning-to (variant) | It means the same as ともなく, and both are for writing. In conversation, say なんとなく, for no real reason. |
 | `n1-118` | Verb ずじまい | N1 |  |  |
 | `n1-185` | ～ずにすんだ | N1 |  |  |
 | `n1-143` | Verb の ない Noun | N1 |  |  |
-| `n1-155` | Verbる がままに | N1 | left-as-is (constraint) | がままに: letting things be as they are, not resisting (あるがままに). |
-| `n1-213` | ～ながらに | N1 | left-as-is (constraint) | ながらに: while remaining so, since (生まれながらに, 涙ながらに). |
-| `n1-214` | ～ながらの Noun | N1 | simultaneous (constraint) | ながらの Noun: a noun done while doing something (見ながらの食事). |
-| `n1-159` | Verbる ことのないように | N1 | purpose (constraint) | ことのないように: so that X never happens (忘れることのないように). |
+| `n1-155` | Verbる がままに | N1 | left-as-is (constraint) | まま is for any state you leave as it is: 開けたまま, left open. がままに says that you don't fight it: 言われるがままに, just as told. |
+| `n1-213` | ～ながらに | N1 | left-as-is (constraint) | まま works with many words: 立ったまま, still standing. ながらに stays in set phrases like 涙ながらに, in tears. |
+| `n1-214` | ～ながらの Noun | N1 | simultaneous (constraint) | ながら links two actions: 歩きながら話す, talk while walking. ながらの goes before a noun: 歩きながらの会話, a talk while walking. |
+| `n1-159` | Verbる ことのないように | N1 | purpose (constraint) | ように is for any aim. ことのないように is only for keeping something bad from happening, and it sounds formal. |
 
 ### n1-t-not-impossible (N1) Not impossible, not unheard of
 
@@ -2086,15 +2086,15 @@ The hedged double negatives that concede a possibility without endorsing it, and
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-141` | Verb ないものだろうか | N1 | wish (constraint) | ないものだろうか: a hopeful 'couldn't it somehow' (formal). |
-| `n1-142` | Verb ないものでもない | N1 | not-impossible (constraint) | ないものでもない: it is not out of the question. |
-| `n1-216` | ～なくはない | N1 | not-impossible (constraint) | "It's not that it's impossible" - a hedged, soft admission. |
-| `n1-152` | Verb ようにも | N1 | unlikely-impossible (constraint) | ようにも～ない: can't even if you want to (行こうにも行けない). After the volitional form, you try and can't (走ろうにも走れない). After the dictionary form, something you need is missing (受けるにもお金が足りない). The attachment differs: Verb-volitional + にも is 'even if I try to V, I can't' (走ろうにも走れない), Verb-dictionary + にも is 'even to V, the means are lacking' (受けるにもお金が足りない). |
-| `n1-171` | Verbる べくもない | N1 | unlikely-impossible (constraint) | べくもない: there is no way to (知るべくもない). |
-| `n1-168` | Verbる べからざる Noun | N1 | prohibition (constraint) | Archaic, literary; found in formal notices, mottos, or written rules - rare in modern speech. |
-| `n1-169` | Verbる べからず | N1 | prohibition (constraint) | べからず: must not, on signs and rules (入るべからず). |
-| `n1-147` | Verb よう | N1 | manner (constraint) | Verb without ます + よう: the way of doing (話しよう). |
-| `n1-157` | Verbる くらいなら | N1 | comparison (constraint) | くらいなら: rather than do X, I'd sooner (謝るくらいなら死ぬ). |
+| `n1-141` | Verb ないものだろうか | N1 | wish (constraint) | ますように is a wish, like a prayer. ばよかった is regret. ないものだろうか hopes that a way can still be found. |
+| `n1-142` | Verb ないものでもない | N1 | not-impossible (constraint) | なくはない and ないこともない are the everyday ways to say it. ないものでもない means much the same, but sounds old and stiff. |
+| `n1-216` | ～なくはない | N1 | not-impossible (constraint) | It means almost the same as ないこともない and ないことはない. ないものでもない sounds older and stiffer. |
+| `n1-152` | Verb ようにも | N1 | unlikely-impossible (constraint) | ようがない says there is no way at all: 直しようがない, there is no way to fix it. ようにも says that you want to, but something stops you. The attachment differs: Verb-volitional + にも is 'even if I try to V, I can't' (走ろうにも走れない), Verb-dictionary + にも is 'even to V, the means are lacking' (受けるにもお金が足りない). |
+| `n1-171` | Verbる べくもない | N1 | unlikely-impossible (constraint) | ようがない is everyday: 直しようがない, there is no way to fix it. べくもない is for writing, and goes with few verbs. |
+| `n1-168` | Verbる べからざる Noun | N1 | prohibition (constraint) | べからず ends a sentence, as on a sign: 入るべからず, do not enter. べからざる goes before a noun: 許すべからざる罪. |
+| `n1-169` | Verbる べからず | N1 | prohibition (constraint) | てはいけない is what you say to people. べからず is for signs and rules. Before a noun, it becomes べからざる. |
+| `n1-147` | Verb ように | N1 | manner (constraint) | 方 is how you do something: 食べ方, how to eat. ように is what you aim for, or 'as': 言ったように, as I said. |
+| `n1-157` | Verbる くらいなら | N1 | comparison (constraint) | より compares calmly: 肉より魚が好き, I like fish more than meat. くらいなら says that you really don't want the first choice. |
 | `n1-218` | ～なら～なりに | N1 |  |  |
 
 ### n1-t-worth-and-endurance (N1) Worth it, or unbearable
@@ -2103,14 +2103,14 @@ The hedged double negatives that concede a possibility without endorsing it, and
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-220` | ～に堪えない | N1 | worth (constraint) | に堪えない: unbearable to, or too much to (見るに堪えない). |
-| `n1-221` | ～に堪える | N1 | worth (constraint) | に堪える: worth, able to stand (鑑賞に堪える). |
-| `n1-222` | ～に耐える | N1 | worth (constraint) | に耐える: withstand pressure or hardship (寒さに耐える). Different kanji from 堪える. |
-| `n1-244` | ～足る Noun | N1 | worth (constraint) | に足る: worthy of (信頼に足る). |
+| `n1-220` | ～に堪えない | N1 | worth (constraint) | に堪える is the opposite: good enough to see or hear. に耐える, with another kanji, is to stand pain or pressure. |
+| `n1-221` | ～に堪える | N1 | worth (constraint) | に堪えない is the opposite: too bad to see or hear. に耐える is to stay strong under pain, weight or cold. |
+| `n1-222` | ～に耐える | N1 | worth (constraint) | It sounds the same as に堪える, but the kanji is different. に耐える is for pain and pressure. に堪える is 'good enough to see or read'. |
+| `n1-244` | ～足る Noun | N1 | worth (constraint) | がい is for what feels good to do: やりがい, the joy of doing it. に足る is cool and formal: it is good enough for that. |
 | `n1-243` | ～足りない | N1 |  |  |
-| `n1-224` | ～に越したことはない | N1 | should (constraint) | に越したことはない: it is best to, nothing beats (早いに越したことはない). |
-| `n1-225` | ～に難くない | N1 | ease (constraint) | に難くない: not hard to (想像に難くない). |
-| `n1-176` | Verbる 嫌いがある | N1 | tendency (constraint) | 嫌いがある: has a bad tendency to (遅刻する嫌いがある). |
+| `n1-224` | ～に越したことはない | N1 | should (constraint) | ことだ gives advice: 早く寝ることだ, you should go to bed early. に越したことはない only says that it would be best, if you can. |
+| `n1-225` | ～に難くない | N1 | ease (constraint) | やすい works with most verbs: 読みやすい, easy to read. に難くない is only for imagining or understanding, in formal writing. |
+| `n1-176` | Verbる 嫌いがある | N1 | tendency (constraint) | がち is everyday: 遅れがち, often late. 嫌いがある is formal, and it judges a bad side of someone or something. |
 
 ### n1-t-reaching-the-point (N1) When it comes to that
 
@@ -2118,14 +2118,14 @@ The となると/となれば family for a situation reaching a threshold, and t
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-202` | ～となったら | N1 | conditional (constraint) | となったら: if it comes to that (行くとなったら). |
-| `n1-203` | ～となると | N1 | conditional (constraint) | となると: when it comes to that, then (結婚となると). |
-| `n1-204` | ～となれば | N1 | conditional (constraint) | となれば: once it is the case that (そうとなれば). |
-| `n1-201` | ～とすれば | N1 | conditional (constraint) | とすれば: if we suppose that (事実だとすれば). |
+| `n1-202` | ～となったら | N1 | conditional (constraint) | となったら is for a big step that gets real. となると and となれば mean much the same, and are a bit more formal. |
+| `n1-203` | ～となると | N1 | conditional (constraint) | となると often leads to a result you can't avoid. ともなると needs a high point: 社長ともなると, once you are company president. |
+| `n1-204` | ～となれば | N1 | conditional (constraint) | となると often brings a problem. となれば often brings a decision: that is so, then let's do this. となったら sounds the most casual. |
+| `n1-201` | ～とすれば | N1 | conditional (constraint) | とすれば only supposes something. となれば is for when it is decided, or nearly. とすると is very close to とすれば. |
 | `n1-223` | ～に至った | N1 |  |  |
-| `n1-179` | ～かと思いきや | N1 | concession (constraint) | かと思いきや: you would have thought X, but no (勝つかと思いきや負けた). |
-| `n1-113` | Verbる / Noun(である) + 限り(は) | N1 | as-long-as (constraint) | Formal, literary "as long as (this condition holds)". |
-| `n1-227` | ～ば～ものを | N1 | wish (register) | Formal, literary - expresses regret with a hint of reproach; "if only... (but you didn't)". |
+| `n1-179` | ～かと思いきや | N1 | concession (constraint) | ところが starts a new sentence with a surprise. かと思いきや joins what you expected and what really happened in one sentence. |
+| `n1-113` | Verbる / Noun(である) + 限り(は) | N1 | as-long-as (constraint) | 以上 is 'now that': 約束した以上, now that you promised. 限り is 'for as long as', so it can end one day. |
+| `n1-227` | ～ば～ものを | N1 | wish (register) | ば～のに is the everyday way to say it. ば～ものを sounds older, and blames someone a little more. ばよかった is regret about what you did. |
 
 ### n1-t-depends-on (N1) Depending on how it turns out
 
@@ -2133,9 +2133,9 @@ The のいかん set: one noun, three grammatical slots, all saying the outcome 
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-075` | Noun+のいかんだ | N1 | depending-on (constraint) | Noun のいかんだ: depends entirely on (結果のいかんだ). |
-| `n1-076` | Noun のいかんでは | N1 | depending-on (constraint) | Noun のいかんでは: depending on how X turns out. |
-| `n1-078` | Noun のいかんによっては | N1 | depending-on (constraint) | Noun のいかんによっては: depending on X, possibly. |
+| `n1-075` | Noun+のいかんだ | N1 | depending-on (constraint) | 次第です means the same and is far more common. のいかんだ sounds like an official paper. |
+| `n1-076` | Noun のいかんでは | N1 | depending-on (constraint) | のいかんでは picks one case that could happen. のいかんによっては means the same. のいかんで, without は, covers every case. |
+| `n1-078` | Noun のいかんによっては | N1 | depending-on (constraint) | It means the same as のいかんでは, and is just as formal. In everyday Japanese, によっては is enough: 日によっては, on some days. |
 
 ### n1-t-naming-and-going-through-with-it (N1) Naming a thing, and seeing it through
 
@@ -2143,9 +2143,9 @@ The という forms that name or generalise, ぬく for carrying something throu
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
-| `n1-039` | Noun + というもの | N1 | quoting (constraint) | Noun というもの: things of that kind in general (親というものは). |
-| `n1-054` | Noun なりとも | N1 | at-least (register) | Formal, literary "at least/even a little" - emphasizes a minimal but real amount. |
-| `n1-074` | ～ぬく | N1 | aspect-verbs (constraint) | Verb without ます + ぬく: see it through to the end despite difficulty (走りぬく). |
+| `n1-039` | Noun + というもの | N1 | quoting (constraint) | というのは often explains what a word means. というもの says what such things are like in general: 親というもの, parents in general. |
+| `n1-054` | Noun なりとも | N1 | at-least (register) | くらい is the everyday 'at least': 電話くらいしてよ, at least call me. なりとも is formal, and goes with small amounts. |
+| `n1-074` | ～ぬく | N1 | aspect-verbs (constraint) | 切る is 'finish all of it': 食べ切る, eat it all. ぬく says that it was hard, and that you did not give up. |
 | `n1-126` | Verb たことにしてください | N1 |  |  |
 | `n1-083` | Noun の手前 | N1 |  |  |
 
