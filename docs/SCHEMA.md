@@ -507,6 +507,27 @@ The size test is over the **whole** family, not just its register members: split
 
 **Every surviving point appears in exactly one chapter, and the build fails if not** - a point missing from the order would simply never be introduced, with nothing erroring at runtime.
 
+## `compiled/grammar/index/reference-cards.json`: the chapters' reference cards
+
+A chapter's points side by side, to show at its start and on its page. Built by `scripts/build-reference-cards.ts` from `data/curriculum/reference-cards.json`. A chapter with nothing to compare has no entry.
+
+```ts
+type GrammarReferenceCards = Record<string, { sections: GrammarCardSection[] }>; // chapter id -> its card
+
+type GrammarCardSection =
+  // words in several forms: rows[i].forms[j] is words[i] in the form points[j] teaches
+  | { type: 'forms'; points: string[]; rows: { word: string; reading: string; forms: { written: string; reading: string }[] }[] }
+  // a godan verb, and which sound of its last kana each form uses, in the order か き く け こ
+  | { type: 'sounds'; word: string; reading: string; rows: { sound: string; forms: { point: string; written: string; reading: string }[] }[] }
+  // when to use each point, with a sentence. Highlight every place `target` occurs in `jp`.
+  | { type: 'choose'; rows: { point: string; jp: string; target: string; words: GrammarExampleWord[] }[] }
+  | { type: 'dialogue'; lines: { speaker: string; jp: string; words: GrammarExampleWord[] }[] };
+```
+
+Its words are the chapter's text (`compiled/text/<lang>/grammar/index/reference-cards.json`), named by place, counting from 1: `section1Title`, `section1Note` (optional), `section1Says2` (what the 2nd column says, "did"), `section1Use2` and `section1En2` (the 2nd row's use and translation, or a dialogue's 2nd line). The English view puts them back in place: `title`, `note`, `columns[].says`, `rows[].use`, `rows[].en`, `lines[].en`.
+
+Build checks: a card names only points its chapter or an earlier one teaches; a `choose` row's `target` is in its sentence; a table of interchangeable points says so in its note; and a chapter of 3 points or more has a card, or a reason under `without`.
+
 ## `compiled/grammar/index/jlpt.json`: grammar points by JLPT level
 
 ```ts

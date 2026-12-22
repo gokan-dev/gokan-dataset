@@ -5,7 +5,7 @@
 // each file's path to its type.
 import type { AudioIndex } from './audio.model';
 import type {
-    GrammarBrowseIndex, GrammarBrowseTexts, GrammarChapter, GrammarConjugation, GrammarContrastCase, GrammarContrastIndex, GrammarContrastLesson,
+    GrammarBrowseIndex, GrammarBrowseTexts, GrammarChapter, GrammarChapterCard, GrammarConjugation, GrammarContrastCase, GrammarContrastIndex, GrammarContrastLesson,
     GrammarExample, GrammarFamilyIndex, GrammarJlptIndex, GrammarPoint, GrammarSlot, GrammarTeachingOrder, GrammarVariantGroups,
 } from './grammar.model';
 import type { FrequencyIndex, JlptIndex, KanjiVocabIndex, KKLCIndex, KKLCKanjiIndex, SearchGlosses, SearchIndex } from './index.model';
@@ -31,6 +31,7 @@ export type CompiledGrammarContrasts = Record<string, Omit<GrammarContrastIndex[
     lessons: (Omit<GrammarContrastLesson, 'cases'> & { cases: Core<GrammarContrastCase>[] })[];
 }>;
 export type CompiledGrammarTeachingOrder = Omit<GrammarTeachingOrder, 'chapters'> & { chapters: Core<GrammarChapter>[] };
+export type CompiledGrammarReferenceCards = Record<string, Core<GrammarChapterCard>>;
 export type CompiledGrammarJlpt = GrammarJlptIndex;
 export type CompiledGrammarVariantGroups = GrammarVariantGroups;
 export type CompiledGrammarBrowse = GrammarBrowseIndex;

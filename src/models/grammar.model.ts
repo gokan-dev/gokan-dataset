@@ -318,6 +318,39 @@ export interface GrammarTeachingOrder {
     chapters: GrammarChapter[];
 }
 
+/** One conjugated form a card shows, with its reading in kana. */
+export interface GrammarCardForm {
+    written: string;
+    reading: string;
+}
+
+/**
+ * One table of a chapter's reference card. Its words are the chapter's text, by the section's
+ * place (cardField): the label `section1Title`, the prose `section1Note` when it has one, and
+ * per column or row `section1Says1` (forms), `section1Use1` and `section1En1` (choose),
+ * `section1En1` (dialogue).
+ *
+ * - `forms`: words (rows) in several forms (columns, one per conjugation point).
+ * - `sounds`: which sound of a godan verb's last kana each form uses, か to こ.
+ * - `choose`: when to use each point, with a sentence. `target` is the part of the sentence that is
+ *   the point: every place it occurs is highlighted (にしろ in 行くにしろ行かないにしろ).
+ * - `dialogue`: a short exchange.
+ */
+export type GrammarCardSection =
+    | { type: 'forms'; points: string[]; rows: { word: string; reading: string; forms: GrammarCardForm[] }[] }
+    | { type: 'sounds'; word: string; reading: string; rows: { sound: string; forms: (GrammarCardForm & { point: string })[] }[] }
+    | { type: 'choose'; rows: { point: string; jp: string; target: string; words: GrammarExampleWord[] }[] }
+    | { type: 'dialogue'; lines: { speaker: string; jp: string; words: GrammarExampleWord[] }[] };
+
+/** A chapter's reference card: its points side by side, for the chapter's start and its page. */
+export interface GrammarChapterCard {
+    sections: GrammarCardSection[];
+    text: TextByLanguage;
+}
+
+/** Chapter id -> its card, from compiled/grammar/index/reference-cards.json. A chapter with nothing to compare has none. */
+export type GrammarReferenceCards = Record<string, GrammarChapterCard>;
+
 /**
  * One CASE inside a lesson: a concrete situation, plus which point to reach for
  * in it and why the obvious alternative does not fit. Authored in

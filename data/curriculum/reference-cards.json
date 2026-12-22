@@ -1,0 +1,1088 @@
+{
+  "_doc": "The reference card of each chapter: its points side by side (docs/GRAMMAR_TEACHING_MODEL.md, D12). Written by hand, in plain words. Four kinds of section. 'forms': words in several forms, one column per conjugation point, with what the form says. 'sounds': a godan verb, and which sound of its last kana each form uses. 'choose': when to use each point, with a sentence and the part of it that is the point (target). 'dialogue': a short exchange. The forms are computed by the conjugator, so only dictionary forms are written here. Points that mean the same are never given a made-up difference: the section's note says that they mean the same. A chapter of 3 points or more has a card, or its reason under 'without'.",
+
+  "cards": {
+    "n5-c24": [
+      { "type": "forms", "title": "With friends", "note": "Nouns work the same way: 学生だ, 学生じゃない, 学生だった.", "words": ["静か", "元気"], "columns": [{ "point": "n5-911", "says": "is" }, { "point": "n5-913", "says": "is not" }, { "point": "n5-912", "says": "was" }, { "point": "n5-914", "says": "was not" }] },
+      { "type": "forms", "title": "Politely", "words": ["静か", "元気"], "columns": [{ "point": "n5-915", "says": "is" }, { "point": "n5-917", "says": "is not" }, { "point": "n5-916", "says": "was" }] },
+      { "type": "forms", "title": "When the sentence goes on", "words": ["静か", "元気"], "columns": [{ "point": "n5-918", "says": "is and" }, { "point": "n5-921", "says": "is not but" }] }
+    ],
+    "n5-c25": [
+      { "type": "forms", "title": "The four polite forms", "words": ["書く", "飲む", "食べる", "する", "来る"], "columns": [{ "point": "n5-901", "says": "do" }, { "point": "n5-903", "says": "don't do" }, { "point": "n5-902", "says": "did" }, { "point": "n5-904", "says": "didn't do" }] }
+    ],
+    "n5-c02": [
+      { "type": "choose", "title": "に or で?", "rows": [
+        { "point": "n5-032", "use": "Where something is, or where you go", "jp": "図書館に本がある。", "en": "There are books in the library.", "target": "に" },
+        { "point": "n5-030", "use": "Where you do something", "jp": "図書館で本を読む。", "en": "I read books in the library.", "target": "で" }
+      ] }
+    ],
+    "n5-c03": [
+      { "type": "choose", "title": "Go, come or go back?", "rows": [
+        { "point": "n5-037", "use": "Away from where you are now", "jp": "学校に行きます。", "en": "I am going to school.", "target": "に行きます" },
+        { "point": "n5-036", "use": "To where you are now", "jp": "友達がここに来ます。", "en": "A friend is coming here.", "target": "に来ます" },
+        { "point": "n5-033", "use": "Back home, or where you belong", "jp": "家に帰ります。", "en": "I am going home.", "target": "に帰ります" },
+        { "point": "n5-051", "use": "Back to where you were a moment ago", "jp": "席に戻ります。", "en": "I am going back to my seat.", "target": "に戻ります" }
+      ] }
+    ],
+    "n5-c04": [
+      { "type": "choose", "title": "Which question word?", "rows": [
+        { "point": "n5-090", "use": "A person", "jp": "あの人はだれですか。", "en": "Who is that person?", "target": "だれ" },
+        { "point": "n5-111", "use": "A person, asked politely", "jp": "どなたですか。", "en": "Who is it, please?", "target": "どなた" },
+        { "point": "n5-115", "use": "A thing", "jp": "なにを飲みますか。", "en": "What will you drink?", "target": "なに" },
+        { "point": "n5-119", "use": "A thing, before です and some other sounds", "jp": "何ですか。", "en": "What is it?", "target": "何" },
+        { "point": "n5-101", "use": "A place", "jp": "トイレはどこですか。", "en": "Where is the bathroom?", "target": "どこ" },
+        { "point": "n5-110", "use": "One of two", "jp": "コーヒーと紅茶、どちらがいいですか。", "en": "Coffee or tea, which would you like?", "target": "どちら" },
+        { "point": "n5-112", "use": "One of many, with a noun after it", "jp": "どの本ですか。", "en": "Which book is it?", "target": "どの" },
+        { "point": "n5-114", "use": "What kind, with a noun after it", "jp": "どんな人ですか。", "en": "What is this person like?", "target": "どんな" },
+        { "point": "n5-066", "use": "A number of things, or an age", "jp": "りんごをいくつ買いますか。", "en": "How many apples will you buy?", "target": "いくつ" }
+      ] }
+    ],
+    "n5-c05": [
+      { "type": "choose", "title": "How, what or why?", "rows": [
+        { "point": "n5-097", "use": "The way to do something", "jp": "どうやって開けますか。", "en": "How do I open it?", "target": "どうやって" },
+        { "point": "n5-120", "use": "The reason, asked to a friend", "jp": "なんで泣いているの？", "en": "Why are you crying?", "target": "なんで" },
+        { "point": "n5-095", "use": "What someone will do", "jp": "明日はどうしますか。", "en": "What will you do tomorrow?", "target": "どうしますか" },
+        { "point": "n5-096", "use": "What someone thinks of it", "jp": "日本はどうですか。", "en": "How do you like Japan?", "target": "どうですか" },
+        { "point": "n5-098", "use": "How to say something in another language", "jp": "'dog'は日本語でどう言いますか。", "en": "How do you say 'dog' in Japanese?", "target": "どう言いますか" },
+        { "point": "n5-122", "use": "The name of something in front of you", "jp": "これはなんと言いますか。", "en": "What is this called?", "target": "なんと言いますか" }
+      ] }
+    ],
+    "n5-c06": [
+      { "type": "choose", "title": "か for “some”, でも for “any”", "rows": [
+        { "point": "n5-091", "use": "Someone", "jp": "だれかいますか。", "en": "Is anyone there?", "target": "だれか" },
+        { "point": "n5-092", "use": "Anyone", "jp": "だれでもできる。", "en": "Anyone can do it.", "target": "だれでも" },
+        { "point": "n5-116", "use": "Something", "jp": "なにか食べたい。", "en": "I want to eat something.", "target": "なにか" },
+        { "point": "n5-121", "use": "Anything", "jp": "なんでも食べます。", "en": "I eat anything.", "target": "なんでも" },
+        { "point": "n5-102", "use": "Somewhere", "jp": "どこかで休みたい。", "en": "I want to rest somewhere.", "target": "どこか" },
+        { "point": "n5-103", "use": "Anywhere", "jp": "どこでも寝られる。", "en": "I can sleep anywhere.", "target": "どこでも" },
+        { "point": "n5-067", "use": "Some day", "jp": "いつか海の近くに住みたい。", "en": "I want to live near the sea someday.", "target": "いつか" },
+        { "point": "n5-068", "use": "Any time", "jp": "いつでも来てください。", "en": "Come any time.", "target": "いつでも" },
+        { "point": "n5-113", "use": "Any of these", "jp": "どれでも百円です。", "en": "Any of them is 100 yen.", "target": "どれでも" }
+      ] }
+    ],
+    "n5-c07": [
+      { "type": "choose", "title": "も and a negative: “no” at all", "rows": [
+        { "point": "n5-094", "use": "Nobody", "jp": "だれもいません。", "en": "Nobody is here.", "target": "だれも" },
+        { "point": "n5-118", "use": "Nothing", "jp": "なにもありません。", "en": "There is nothing.", "target": "なにも" },
+        { "point": "n5-105", "use": "Nowhere", "jp": "どこにもありません。", "en": "It isn't anywhere.", "target": "どこにも" }
+      ] }
+    ],
+    "n5-c08": [
+      { "type": "forms", "title": "い-adjectives", "note": "いい changes as if it were よい.", "words": ["高い", "早い", "いい"], "columns": [{ "point": "n5-016", "says": "is not (polite)" }, { "point": "n5-014", "says": "how you do it" }, { "point": "n5-017", "says": "is and" }] },
+      { "type": "forms", "title": "な-adjectives", "words": ["静か", "元気"], "columns": [{ "point": "n5-018", "says": "how you do it" }, { "point": "n5-918", "says": "is and" }] }
+    ],
+    "n5-c26": [
+      { "type": "forms", "title": "い-adjectives, with friends", "note": "いい changes as if it were よい.", "words": ["高い", "おいしい", "いい"], "columns": [{ "point": "n5-908", "says": "is not" }, { "point": "n5-909", "says": "was" }, { "point": "n5-910", "says": "was not" }, { "point": "n5-920", "says": "is not and" }] }
+    ],
+    "n5-c09": [
+      { "type": "choose", "title": "Do you change it, or does it change?", "rows": [
+        { "point": "n5-015", "use": "You change it (い-adjective)", "jp": "部屋を明るくします。", "en": "I'll make the room brighter.", "target": "くします" },
+        { "point": "n5-020", "use": "You change it (な-adjective)", "jp": "部屋をきれいにします。", "en": "I'll clean the room.", "target": "にします" },
+        { "point": "n5-021", "use": "It changes by itself (な-adjective)", "jp": "町が静かになります。", "en": "The town becomes quiet.", "target": "になります" },
+        { "point": "n5-035", "use": "Someone or something becomes this (noun)", "jp": "春になります。", "en": "It will be spring.", "target": "になります" },
+        { "point": "n5-034", "use": "You choose this one (noun)", "jp": "コーヒーにします。", "en": "I'll have coffee.", "target": "にします" }
+      ] }
+    ],
+    "n5-c10": [
+      { "type": "forms", "title": "The て-form of every kind of verb", "note": "The last sound of the verb decides. 行く is the only one that does not follow its group.", "words": ["買う", "待つ", "帰る", "飲む", "遊ぶ", "死ぬ", "書く", "泳ぐ", "話す", "食べる", "する", "来る", "行く"], "columns": [{ "point": "n5-046", "says": "て-form" }] }
+    ],
+    "n5-c27": [
+      { "type": "forms", "title": "The four casual forms", "words": ["書く", "飲む", "食べる", "する", "来る"], "columns": [{ "point": "n5-906", "says": "don't do" }, { "point": "n5-905", "says": "did" }, { "point": "n5-907", "says": "didn't do" }, { "point": "n5-919", "says": "didn't do and" }] },
+      { "type": "sounds", "title": "One verb, and the sound that changes", "note": "The last sound moves along か, き, く, け, こ. Every godan verb does this. 食べる and the other ichidan verbs only lose る.", "word": "書く", "points": ["n5-906", "n5-907", "n5-901", "n5-903"] }
+    ],
+    "n5-c11": [
+      { "type": "choose", "title": "Which one comes first?", "rows": [
+        { "point": "n5-061", "use": "Before you do something", "jp": "寝る前に本を読む。", "en": "I read before I go to sleep.", "target": "前に" },
+        { "point": "n5-039", "use": "Before an event, or in front of a place", "jp": "食事の前に手を洗う。", "en": "I wash my hands before the meal.", "target": "の前に" },
+        { "point": "n5-044", "use": "After you did something", "jp": "食べたあとで散歩する。", "en": "I take a walk after eating.", "target": "たあとで" },
+        { "point": "n5-038", "use": "After an event", "jp": "授業のあとで話そう。", "en": "Let's talk after class.", "target": "のあとで" },
+        { "point": "n5-048", "use": "Right after, because the first step matters", "jp": "手を洗ってから食べる。", "en": "I wash my hands, then eat.", "target": "てから" },
+        { "point": "n5-099", "use": "At the time of", "jp": "暇なとき、本を読む。", "en": "I read when I am free.", "target": "とき" }
+      ] }
+    ],
+    "n5-c12": [
+      { "type": "choose", "title": "ごろ or くらい?", "rows": [
+        { "point": "n5-028", "use": "About, for a point in time", "jp": "三時ごろ行きます。", "en": "I'll go around three.", "target": "ごろ" },
+        { "point": "n5-026", "use": "About, for how much or how long", "jp": "三時間くらいかかります。", "en": "It takes about three hours.", "target": "くらい" },
+        { "point": "n5-025", "use": "From one point to another", "jp": "三時から五時まで働く。", "en": "I work from three to five.", "target": "から五時まで" }
+      ] }
+    ],
+    "n5-c13": [
+      { "type": "choose", "title": "Want and can", "rows": [
+        { "point": "n5-045", "use": "You want to do something", "jp": "水を飲みたいです。", "en": "I want to drink some water.", "target": "たいです" },
+        { "point": "n5-024", "use": "You want to have something", "jp": "水がほしいです。", "en": "I want some water.", "target": "がほしいです" },
+        { "point": "n5-023", "use": "You can, for a skill or a subject", "jp": "日本語ができます。", "en": "I can speak Japanese.", "target": "ができます" },
+        { "point": "n5-059", "use": "You can, after a verb", "jp": "漢字を読むことができる。", "en": "I can read kanji.", "target": "ことができる" }
+      ] }
+    ],
+    "n5-c14": [
+      { "type": "choose", "title": "Two things, or the best of all?", "rows": [
+        { "point": "n5-012", "use": "The first one is more", "jp": "犬は猫より大きい。", "en": "Dogs are bigger than cats.", "target": "より" },
+        { "point": "n5-013", "use": "The second one is more", "jp": "肉より魚のほうが好き。", "en": "I like fish more than meat.", "target": "より魚のほうが" },
+        { "point": "n5-009", "use": "Asks which of the two", "jp": "犬と猫とどちらが好きですか。", "en": "Which do you like more, dogs or cats?", "target": "どちら" },
+        { "point": "n5-010", "use": "Asks which of the two, with friends", "jp": "海と山とどっちが好き？", "en": "Which do you like more, the sea or the mountains?", "target": "どっち" },
+        { "point": "n5-001", "use": "The most, out of three or more", "jp": "果物の中で、りんごが一番好きです。", "en": "Of all fruits, I like apples the most.", "target": "が一番" }
+      ] }
+    ],
+    "n5-c15": [
+      { "type": "choose", "title": "と, や or か?", "rows": [
+        { "point": "n5-031", "use": "A and B, and nothing else", "jp": "パンと卵を買った。", "en": "I bought bread and eggs.", "target": "と" },
+        { "point": "n5-042", "use": "A, B and other things too", "jp": "パンや卵などを買った。", "en": "I bought bread, eggs and so on.", "target": "や卵など" },
+        { "point": "n5-022", "use": "One or the other", "jp": "パンか卵を買う。", "en": "I'll buy bread or eggs.", "target": "か" },
+        { "point": "n5-089", "use": "A few of the things you do", "jp": "食べたり飲んだりします。", "en": "We eat, drink and so on.", "target": "たり飲んだりします" }
+      ] },
+      { "type": "choose", "title": "Also, or only?", "rows": [
+        { "point": "n5-041", "use": "This one too", "jp": "私も行きます。", "en": "I'm going too.", "target": "も" },
+        { "point": "n5-029", "use": "This one and no other", "jp": "私だけ行きます。", "en": "Only I am going.", "target": "だけ" }
+      ] }
+    ],
+    "n5-c16": [
+      { "type": "choose", "title": "Where does the reason go?", "rows": [
+        { "point": "n5-073", "use": "The reason, then から, then what happens", "jp": "寒いから、窓を閉めて。", "en": "It's cold, so close the window.", "target": "から" },
+        { "point": "n5-074", "use": "Only the reason, to answer 'why?'", "jp": "好きだからです。", "en": "It's because I like it.", "target": "からです" },
+        { "point": "n5-088", "use": "The reason is one sentence, だから starts the next", "jp": "雨だ。だから行かない。", "en": "It's raining. So I'm not going.", "target": "だから" },
+        { "point": "n3-072", "use": "What happens comes first, then the reason, in formal speech", "jp": "私は行かない。なぜなら、忙しいからだ。", "en": "I'm not going. The reason is that I'm busy.", "target": "なぜなら" },
+        { "point": "n2-060", "use": "A fact, then what comes from it", "jp": "富士山が見えることから、富士見町という。", "en": "It is called Fujimi because you can see Mt. Fuji.", "target": "ことから" }
+      ] }
+    ],
+    "n5-c17": [
+      { "type": "choose", "title": "“But” in the middle of a sentence", "rows": [
+        { "point": "n5-077", "use": "With friends", "jp": "高いけど、おいしい。", "en": "It is expensive, but tasty.", "target": "けど" },
+        { "point": "n3-033", "use": "With friends, after a noun or a な-adjective", "jp": "雨だけど、行く。", "en": "It's raining, but I'll go.", "target": "だけど" },
+        { "point": "n5-078", "use": "A little softer", "jp": "高いけれど、おいしい。", "en": "It is expensive, but tasty.", "target": "けれど" },
+        { "point": "n5-071", "use": "Polite", "jp": "高いですが、おいしいです。", "en": "It is expensive, but tasty.", "target": "が" },
+        { "point": "n2-156", "use": "Formal, when things did not go as hoped", "jp": "買ったものの、一度も着ていない。", "en": "I bought it, but I have never worn it.", "target": "ものの" }
+      ] },
+      { "type": "choose", "title": "“But” at the start of a new sentence", "rows": [
+        { "point": "n5-008", "use": "With friends, and in most talk", "jp": "行きたい。でも、時間がない。", "en": "I want to go. But I have no time.", "target": "でも" },
+        { "point": "n5-002", "use": "A little formal", "jp": "高い。けれども、買いたい。", "en": "It's expensive. But I want it.", "target": "けれども" },
+        { "point": "n5-003", "use": "Formal, in writing and speeches", "jp": "何度も調べた。しかし、分からなかった。", "en": "I looked it up many times. However, I could not find out.", "target": "しかし" },
+        { "point": "n2-016", "use": "Serious, in stories and the news", "jp": "約束した。だが、彼は来なかった。", "en": "He promised. But he did not come.", "target": "だが" }
+      ] }
+    ],
+    "n5-c18": [
+      { "type": "choose", "title": "“And” at the start of a sentence", "rows": [
+        { "point": "n5-083", "use": "One more thing, or the next thing", "jp": "店は安い。そして、おいしい。", "en": "The shop is cheap. And it's good.", "target": "そして" },
+        { "point": "n5-085", "use": "What you did after that", "jp": "買い物をした。それから、映画を見た。", "en": "I went shopping. After that, I saw a movie.", "target": "それから" },
+        { "point": "n3-001", "use": "One more reason, the same way as the first", "jp": "この店は高い。その上、まずい。", "en": "This shop is expensive. On top of that, the food is bad.", "target": "その上" },
+        { "point": "n2-002", "use": "One more thing, with friends, often bad luck", "jp": "今日は寒い。おまけに、雨も降ってきた。", "en": "It is cold today, and on top of that, it has started to rain.", "target": "おまけに" },
+        { "point": "n2-004", "use": "One more thing, stronger than the first", "jp": "このかばんは軽い。しかも、とても丈夫だ。", "en": "This bag is light, and what is more, it is very strong.", "target": "しかも" },
+        { "point": "n2-023", "use": "A note to finish with, in announcements", "jp": "会議は三時からです。なお、場所は二階です。", "en": "The meeting is at three. Please note that it is on the second floor.", "target": "なお" },
+        { "point": "n5-006", "use": "Moves on to what comes next", "jp": "それでは、始めましょう。", "en": "Well then, let's begin.", "target": "それでは" }
+      ] }
+    ],
+    "n5-c19": [
+      { "type": "choose", "title": "How do you invite someone?", "rows": [
+        { "point": "n5-054", "use": "You both agree already", "jp": "行きましょう。", "en": "Let's go.", "target": "ましょう" },
+        { "point": "n5-055", "use": "You offer, and wait for an answer", "jp": "行きましょうか。", "en": "Shall we go?", "target": "ましょうか" },
+        { "point": "n5-056", "use": "You ask, and they are free to say no", "jp": "行きませんか。", "en": "Would you like to go?", "target": "ませんか" },
+        { "point": "n5-065", "use": "You offer a thing, very politely", "jp": "お茶はいかがですか。", "en": "Would you like some tea?", "target": "いかがですか" }
+      ] }
+    ],
+    "n5-c20": [
+      { "type": "choose", "title": "Who gives, and who gets?", "rows": [
+        { "point": "n5-123", "use": "I give, or someone gives to another person", "jp": "私は妹に本をあげます。", "en": "I give my sister a book.", "target": "に本をあげます" },
+        { "point": "n5-076", "use": "Someone gives to me", "jp": "母が私に時計をくれます。", "en": "My mother gives me a watch.", "target": "くれます" },
+        { "point": "n5-124", "use": "I get it from a person", "jp": "父に時計をもらいます。", "en": "I get a watch from my father.", "target": "もらいます" },
+        { "point": "n5-075", "use": "I get it from a person, a company or a school", "jp": "会社からメールをもらいました。", "en": "I got an email from the company.", "target": "もらいました" }
+      ] }
+    ],
+    "n5-c21": [
+      { "type": "choose", "title": "From always to never", "rows": [
+        { "point": "n5-069", "use": "Every time", "jp": "いつも七時に起きる。", "en": "I always get up at seven.", "target": "いつも" },
+        { "point": "n5-087", "use": "Almost every time", "jp": "朝はたいていパンを食べる。", "en": "I usually eat bread in the morning.", "target": "たいてい" },
+        { "point": "n5-135", "use": "Many times", "jp": "この店によく行く。", "en": "I often go to this shop.", "target": "よく" },
+        { "point": "n5-100", "use": "Some of the time", "jp": "ときどき料理をする。", "en": "I cook sometimes.", "target": "ときどき" },
+        { "point": "n5-062", "use": "Not very, not much", "jp": "あまり高くない。", "en": "It is not very expensive.", "target": "あまり" },
+        { "point": "n5-082", "use": "Not at all, with friends", "jp": "ぜんぜんわからない。", "en": "I don't understand at all.", "target": "ぜんぜん" },
+        { "point": "n3-098", "use": "Not at all, a little more serious", "jp": "まったくわからない。", "en": "I don't understand at all.", "target": "まったく" }
+      ] },
+      { "type": "choose", "title": "How much?", "rows": [
+        { "point": "n5-134", "use": "More than now", "jp": "もっと食べたい。", "en": "I want to eat more.", "target": "もっと" },
+        { "point": "n5-127", "use": "Almost all", "jp": "ほとんど食べた。", "en": "I ate almost all of it.", "target": "ほとんど" },
+        { "point": "n5-086", "use": "About, more or less", "jp": "だいたい一時間かかる。", "en": "It takes about an hour.", "target": "だいたい" },
+        { "point": "n5-128", "use": "So-so", "jp": "味はまあまあです。", "en": "The taste is so-so.", "target": "まあまあ" }
+      ] }
+    ],
+    "n5-c22": [
+      { "type": "choose", "title": "Now, before or soon?", "rows": [
+        { "point": "n5-132", "use": "It has happened", "jp": "もう食べた。", "en": "I already ate.", "target": "もう" },
+        { "point": "n5-131", "use": "It has not happened, and it will", "jp": "まだ食べていません。", "en": "I haven't eaten yet.", "target": "まだ" },
+        { "point": "n5-129", "use": "It is still going on", "jp": "まだ食べている。", "en": "I'm still eating.", "target": "まだ" },
+        { "point": "n5-080", "use": "It happened a moment ago", "jp": "さっき食べたよ。", "en": "I ate a moment ago.", "target": "さっき" },
+        { "point": "n5-081", "use": "It must happen right away", "jp": "すぐに来てください。", "en": "Please come right away.", "target": "すぐに" },
+        { "point": "n5-133", "use": "It will happen soon", "jp": "もうすぐ冬です。", "en": "It will be winter soon.", "target": "もうすぐ" }
+      ] }
+    ],
+    "n5-c23": [
+      { "type": "choose", "title": "こちら or そちら?", "rows": [
+        { "point": "n5-079", "use": "Here, on my side", "jp": "こちらへどうぞ。", "en": "This way, please.", "target": "こちら" },
+        { "point": "n5-084", "use": "There, on your side", "jp": "そちらはどうですか。", "en": "How are things on your side?", "target": "そちら" }
+      ] }
+    ],
+    "n4-c01": [
+      { "type": "choose", "title": "Once in your life, or sometimes?", "rows": [
+        { "point": "n4-022", "use": "You have done it before, after the た-form", "jp": "納豆を食べたことがある。", "en": "I have eaten natto before.", "target": "たことがある" },
+        { "point": "n4-064", "use": "It happens sometimes, after the dictionary form", "jp": "納豆を食べることがある。", "en": "I sometimes eat natto.", "target": "ることがある" }
+      ] }
+    ],
+    "n4-c02": [
+      { "type": "forms", "title": "One verb, four forms", "note": "する gives できる, される, させる and させられる. 書かされる is short for 書かせられる, and you will hear it more often.", "words": ["書く", "飲む", "食べる", "来る"], "columns": [{ "point": "n4-906", "says": "can" }, { "point": "n4-063", "says": "someone does it to me" }, { "point": "n4-021", "says": "make or let" }, { "point": "n4-020", "says": "am made to", "short": true }] },
+      { "type": "sounds", "title": "Where each form starts", "note": "書か + れる, 書か + せる, 書け + る. Only the potential form uses け.", "word": "書く", "points": ["n4-063", "n4-021", "n4-906"] },
+      { "type": "choose", "title": "Who does the reading?", "rows": [
+        { "point": "n4-906", "use": "I can do it", "jp": "漢字が読める。", "en": "I can read kanji.", "target": "読める" },
+        { "point": "n4-063", "use": "Someone does it, and I am the one it happens to", "jp": "日記を読まれた。", "en": "Someone read my diary.", "target": "読まれた" },
+        { "point": "n4-021", "use": "I make or let someone do it", "jp": "子供に本を読ませる。", "en": "I have my child read a book.", "target": "読ませる" },
+        { "point": "n4-020", "use": "Someone makes me do it", "jp": "長い本を読まされた。", "en": "I was made to read a long book.", "target": "読まされた" },
+        { "point": "n4-080", "use": "I ask to be allowed to do it", "jp": "その手紙を読ませてください。", "en": "Please let me read that letter.", "target": "ませてください" }
+      ] }
+    ],
+    "n4-c18": [
+      { "type": "forms", "title": "Three short forms", "note": "The last two are strong, so be careful who you say them to.", "words": ["書く", "飲む", "食べる", "する", "来る"], "columns": [{ "point": "n4-901", "says": "let's" }, { "point": "n4-902", "says": "do it!" }, { "point": "n4-903", "says": "don't!" }] },
+      { "type": "sounds", "title": "The five sounds of 書く", "note": "Now you have seen all five: か, き, く, け and こ.", "word": "書く", "points": ["n5-906", "n5-901", "n4-903", "n4-902", "n4-901"] }
+    ],
+    "n4-c19": [
+      { "type": "forms", "title": "ば with verbs", "words": ["書く", "飲む", "食べる", "する", "来る"], "columns": [{ "point": "n4-904", "says": "if" }] },
+      { "type": "forms", "title": "ば with い-adjectives", "words": ["高い", "いい"], "columns": [{ "point": "n4-905", "says": "if" }] },
+      { "type": "choose", "title": "ば, たら or なら?", "rows": [
+        { "point": "n4-904", "use": "This is all it takes", "jp": "薬を飲めば、治る。", "en": "If you take the medicine, you'll get better.", "target": "ば" },
+        { "point": "n4-907", "use": "When this is done, the next thing", "jp": "薬を飲んだら、寝てください。", "en": "Once you've taken the medicine, please go to bed.", "target": "だら" },
+        { "point": "n4-908", "use": "You answer what someone just said", "jp": "京都に行くなら、秋がいいよ。", "en": "If you're going to Kyoto, autumn is best.", "target": "なら" }
+      ] }
+    ],
+    "n4-c03": [
+      { "type": "choose", "title": "What does the verb after て add?", "rows": [
+        { "point": "n4-037", "use": "You do it now, to be ready later", "jp": "窓を開けておく。", "en": "I'll open the window ahead of time.", "target": "ておく" },
+        { "point": "n4-029", "use": "Someone did it on purpose, and it still is so", "jp": "窓が開けてある。", "en": "Someone opened the window, and it is still open.", "target": "てある" },
+        { "point": "n4-044", "use": "It is done, and often you regret it", "jp": "窓を開けてしまった。", "en": "I opened the window, and I shouldn't have.", "target": "てしまった" },
+        { "point": "n4-046", "use": "You do it to see what it is like", "jp": "窓を開けてみる。", "en": "I'll try opening the window.", "target": "てみる" },
+        { "point": "n4-040", "use": "A change up to now", "jp": "暗くなってきた。", "en": "It is getting dark.", "target": "てきた" },
+        { "point": "n4-030", "use": "A change from now on", "jp": "これから寒くなっていく。", "en": "It will get colder from now on.", "target": "ていく" }
+      ] }
+    ],
+    "n4-c04": [
+      { "type": "choose", "title": "Who is above whom?", "rows": [
+        { "point": "n4-013", "use": "I give to a friend or to family", "jp": "友達にお菓子をあげる。", "en": "I give a friend some sweets.", "target": "をあげる" },
+        { "point": "n4-017", "use": "I give to someone I look up to", "jp": "お客様にお茶をさしあげる。", "en": "I serve tea to a guest.", "target": "をさしあげる" },
+        { "point": "n4-016", "use": "A friend gives to me", "jp": "兄が時計をくれた。", "en": "My brother gave me a watch.", "target": "をくれた" },
+        { "point": "n4-015", "use": "Someone I look up to gives to me", "jp": "先生が本をくださった。", "en": "My teacher gave me a book.", "target": "をくださった" },
+        { "point": "n4-018", "use": "I get it from a friend or from family", "jp": "母に花をもらった。", "en": "I got flowers from my mother.", "target": "をもらった" },
+        { "point": "n4-014", "use": "I get it from someone I look up to", "jp": "先生に本をいただきました。", "en": "I received a book from my teacher.", "target": "をいただきました" }
+      ] },
+      { "type": "dialogue", "title": "With a friend", "lines": [
+        { "speaker": "A", "jp": "そのかばん、いいね。", "en": "That's a nice bag." },
+        { "speaker": "B", "jp": "姉がくれたんだ。", "en": "My sister gave it to me." }
+      ] },
+      { "type": "dialogue", "title": "About a teacher", "lines": [
+        { "speaker": "A", "jp": "その本、いいですね。", "en": "That's a nice book." },
+        { "speaker": "B", "jp": "先生がくださったんです。", "en": "My teacher gave it to me." }
+      ] }
+    ],
+    "n4-c05": [
+      { "type": "choose", "title": "Who helps whom?", "rows": [
+        { "point": "n4-028", "use": "I do it for someone", "jp": "妹に本を読んであげる。", "en": "I read a book to my little sister.", "target": "であげる" },
+        { "point": "n4-043", "use": "I do it for someone I look up to", "jp": "お客様を案内してさしあげる。", "en": "I show a guest the way.", "target": "てさしあげる" },
+        { "point": "n4-042", "use": "Someone does it for me", "jp": "姉が本を読んでくれた。", "en": "My sister read me a book.", "target": "でくれた" },
+        { "point": "n4-039", "use": "Someone I look up to does it for me", "jp": "先生が教えてくださった。", "en": "My teacher kindly taught me.", "target": "てくださった" },
+        { "point": "n4-048", "use": "I ask, and someone does it for me", "jp": "姉に本を読んでもらった。", "en": "I had my sister read me a book.", "target": "でもらった" },
+        { "point": "n4-032", "use": "I ask, and someone I look up to does it for me", "jp": "先生に見ていただきました。", "en": "My teacher kindly looked at it for me.", "target": "ていただきました" }
+      ] },
+      { "type": "dialogue", "title": "With a friend", "lines": [
+        { "speaker": "A", "jp": "宿題、終わった？", "en": "Did you finish your homework?" },
+        { "speaker": "B", "jp": "うん、兄が手伝ってくれた。", "en": "Yes, my brother helped me." }
+      ] },
+      { "type": "dialogue", "title": "About a teacher", "lines": [
+        { "speaker": "A", "jp": "作文は終わりましたか。", "en": "Did you finish your essay?" },
+        { "speaker": "B", "jp": "はい、先生が見てくださいました。", "en": "Yes, my teacher looked at it for me." }
+      ] }
+    ],
+    "n4-c06": [
+      { "type": "choose", "title": "From polite to very polite", "rows": [
+        { "point": "n5-049", "use": "You tell someone what to do, in a nice way", "jp": "書いてください。", "en": "Please write it.", "target": "てください" },
+        { "point": "n4-041", "use": "You ask someone you know", "jp": "書いてくれませんか。", "en": "Could you write it for me?", "target": "てくれませんか" },
+        { "point": "n4-049", "use": "You ask, and sound less sure they will say yes", "jp": "書いてもらえませんか。", "en": "Could I ask you to write it?", "target": "てもらえませんか" },
+        { "point": "n4-038", "use": "You ask someone you look up to", "jp": "書いてくださいませんか。", "en": "Would you please write it?", "target": "てくださいませんか" },
+        { "point": "n4-033", "use": "You ask a big favor, or someone you don't know well", "jp": "書いていただけませんか。", "en": "Could you possibly write it for me?", "target": "ていただけませんか" }
+      ] },
+      { "type": "choose", "title": "Saying what you want someone to do", "rows": [
+        { "point": "n4-047", "use": "About a friend or family", "jp": "母に来てもらいたい。", "en": "I want my mother to come.", "target": "てもらいたい" },
+        { "point": "n4-031", "use": "To someone you look up to", "jp": "会議に出ていただきたいです。", "en": "I would like you to come to the meeting.", "target": "ていただきたい" }
+      ] },
+      { "type": "dialogue", "title": "With a friend", "lines": [
+        { "speaker": "A", "jp": "ごめん、ペン貸してくれない？", "en": "Sorry, can you lend me a pen?" },
+        { "speaker": "B", "jp": "いいよ。はい。", "en": "Sure. Here." }
+      ] },
+      { "type": "dialogue", "title": "With a teacher", "lines": [
+        { "speaker": "A", "jp": "すみません、作文を見ていただけませんか。", "en": "Excuse me, could you possibly look at my essay?" },
+        { "speaker": "B", "jp": "いいですよ。", "en": "Of course." }
+      ] }
+    ],
+    "n4-c07": [
+      { "type": "choose", "title": "You must", "rows": [
+        { "point": "n4-104", "use": "With friends", "jp": "もう行かなきゃいけない。", "en": "I have to go now.", "target": "なきゃいけない" },
+        { "point": "n4-103", "use": "In most talk", "jp": "もう行かないといけない。", "en": "I have to go now.", "target": "ないといけない" },
+        { "point": "n4-106", "use": "In talk and in writing", "jp": "もう行かなくてはいけない。", "en": "I have to go now.", "target": "なくてはいけない" },
+        { "point": "n4-108", "use": "Rules and duties", "jp": "税金を払わなければならない。", "en": "You must pay taxes.", "target": "なければならない" },
+        { "point": "n2-132", "use": "Old and serious, in books and speeches", "jp": "もう行かねばならない。", "en": "I must go now.", "target": "ねばならない" }
+      ] },
+      { "type": "choose", "title": "You must not", "rows": [
+        { "point": "n4-095", "use": "In most talk", "jp": "ここに入ってはいけない。", "en": "You must not come in here.", "target": "てはいけない" },
+        { "point": "n2-088", "use": "Strict rules", "jp": "約束を破ってはならない。", "en": "You must not break a promise.", "target": "てはならない" },
+        { "point": "n2-145", "use": "It is not the right thing to do", "jp": "人の手紙を読むべきではない。", "en": "You should not read other people's letters.", "target": "べきではない" }
+      ] },
+      { "type": "choose", "title": "You may, or you don't have to", "rows": [
+        { "point": "n4-096", "use": "It is OK to do it", "jp": "帰ってもいい。", "en": "You may go home.", "target": "てもいい" },
+        { "point": "n4-107", "use": "It is OK not to do it", "jp": "帰らなくてもいい。", "en": "You don't have to go home.", "target": "なくてもいい" },
+        { "point": "n1-239", "use": "It is fine, said formally", "jp": "帰っても差し支えない。", "en": "It is fine to go home.", "target": "差し支えない" }
+      ] }
+    ],
+    "n4-c08": [
+      { "type": "choose", "title": "From a soft idea to an order", "rows": [
+        { "point": "n4-088", "use": "Very polite", "jp": "少し休んだらいかがですか。", "en": "Why don't you rest a little?", "target": "だらいかがですか" },
+        { "point": "n4-089", "use": "You suggest it", "jp": "少し休んだらどうですか。", "en": "Why don't you rest a little?", "target": "だらどうですか" },
+        { "point": "n4-087", "use": "You suggest it to a friend", "jp": "少し休んだらいいよ。", "en": "You should rest a little.", "target": "だらいい" },
+        { "point": "n4-113", "use": "It is all they need to do", "jp": "少し休めばいい。", "en": "You just have to rest a little.", "target": "ばいい" },
+        { "point": "n4-025", "use": "It would be a mistake not to", "jp": "少し休んだほうがいい。", "en": "You had better rest a little.", "target": "だほうがいい" },
+        { "point": "n4-055", "use": "An order, from a parent or a teacher", "jp": "少し休みなさい。", "en": "Rest a little.", "target": "なさい" }
+      ] }
+    ],
+    "n4-c11": [
+      { "type": "choose", "title": "と, という or っていう?", "rows": [
+        { "point": "n4-101", "use": "What you think", "jp": "明日は雨だと思う。", "en": "I think it will rain tomorrow.", "target": "と思う" },
+        { "point": "n4-102", "use": "What people say", "jp": "明日は雨だという。", "en": "They say it will rain tomorrow.", "target": "という" },
+        { "point": "n4-099", "use": "The name of someone or something", "jp": "田中という人が来た。", "en": "A person called Tanaka came.", "target": "という" },
+        { "point": "n4-092", "use": "The name, with friends", "jp": "田中っていう人が来た。", "en": "A person called Tanaka came.", "target": "っていう" },
+        { "point": "n4-075", "use": "Whether it is so or not", "jp": "雨が降るかどうか分からない。", "en": "I don't know whether it will rain.", "target": "かどうか" }
+      ] }
+    ],
+    "n4-c09": [
+      { "type": "choose", "title": "How sure is the plan?", "rows": [
+        { "point": "n4-058", "use": "You are thinking about it", "jp": "車を買おうと思う。", "en": "I'm thinking of buying a car.", "target": "おうと思う" },
+        { "point": "n4-027", "use": "You have decided", "jp": "車を買うつもりです。", "en": "I plan to buy a car.", "target": "つもり" }
+      ] },
+      { "type": "choose", "title": "ために or ように?", "rows": [
+        { "point": "n4-026", "use": "A goal, after something you do yourself", "jp": "早く起きるために、早く寝る。", "en": "I go to bed early in order to get up early.", "target": "ために" },
+        { "point": "n4-059", "use": "A result you hope for, often with 'can' or 'not'", "jp": "早く起きられるように、早く寝る。", "en": "I go to bed early so that I can get up early.", "target": "ように" },
+        { "point": "n4-010", "use": "A person or thing you do it for", "jp": "家族のために料理を作る。", "en": "I cook for my family.", "target": "のために" }
+      ] },
+      { "type": "choose", "title": "ようにする or ようになる?", "rows": [
+        { "point": "n4-060", "use": "You make an effort", "jp": "毎日歩くようにする。", "en": "I try to walk every day.", "target": "ようにする" },
+        { "point": "n4-061", "use": "It changed with time", "jp": "毎日歩くようになった。", "en": "I have come to walk every day.", "target": "ようになった" },
+        { "point": "n4-062", "use": "You tell someone to do it", "jp": "毎日歩くように言う。", "en": "I tell them to walk every day.", "target": "ように言う" }
+      ] }
+    ],
+    "n4-c10": [
+      { "type": "choose", "title": "How do you know?", "rows": [
+        { "point": "n4-077", "use": "You don't know, it is possible", "jp": "雨が降るかもしれない。", "en": "It might rain.", "target": "かもしれない" },
+        { "point": "n4-091", "use": "You don't know, but you are fairly sure", "jp": "雨が降るだろう。", "en": "It will probably rain.", "target": "だろう" },
+        { "point": "n4-084", "use": "You look at it and guess", "jp": "雨が降りそうだ。", "en": "It looks like it is going to rain.", "target": "そうだ" },
+        { "point": "n4-119", "use": "You see signs of it", "jp": "雨が降ったようだ。", "en": "It seems that it rained.", "target": "ようだ" },
+        { "point": "n4-117", "use": "You see signs of it, with friends", "jp": "雨が降ったみたいだ。", "en": "It looks like it rained.", "target": "みたいだ" },
+        { "point": "n3-126", "use": "Someone told you, with friends", "jp": "雨が降るんだって。", "en": "I heard it's going to rain.", "target": "んだって" },
+        { "point": "n4-076", "use": "You ask yourself", "jp": "雨が降るかなあ。", "en": "I wonder if it will rain.", "target": "かなあ" }
+      ] }
+    ],
+    "n4-c12": [
+      { "type": "choose", "title": "ので, のに or のです?", "rows": [
+        { "point": "n4-110", "use": "This is the reason", "jp": "勉強したので、合格した。", "en": "I studied, so I passed.", "target": "ので" },
+        { "point": "n4-112", "use": "This should have been enough, but it was not", "jp": "勉強したのに、落ちた。", "en": "I studied, but I failed.", "target": "のに" },
+        { "point": "n4-081", "use": "This is one reason, and there are more", "jp": "勉強したし、よく寝たし、大丈夫だ。", "en": "I studied, I slept well, I'll be fine.", "target": "し、よく寝たし" },
+        { "point": "n4-111", "use": "You explain what is going on", "jp": "昨日、勉強したのです。", "en": "You see, I studied yesterday.", "target": "のです" }
+      ] }
+    ],
+    "n4-c13": [
+      { "type": "choose", "title": "While", "rows": [
+        { "point": "n4-054", "use": "One person does two things at once", "jp": "音楽を聞きながら歩く。", "en": "I walk while listening to music.", "target": "ながら" },
+        { "point": "n2-075", "use": "The same, in formal writing", "jp": "景色を楽しみつつ、ゆっくり歩いた。", "en": "I walked slowly while enjoying the view.", "target": "つつ" },
+        { "point": "n4-036", "use": "Something happens while another thing goes on", "jp": "寝ている間に雪が降った。", "en": "It snowed while I was asleep.", "target": "ている間に" },
+        { "point": "n4-011", "use": "The same, after a noun", "jp": "夏休みの間に本を読む。", "en": "I read books during the summer vacation.", "target": "の間に" }
+      ] },
+      { "type": "choose", "title": "Now, or a moment ago?", "rows": [
+        { "point": "n4-035", "use": "You are in the middle of it", "jp": "今、食べているところです。", "en": "I'm eating right now.", "target": "ているところ" },
+        { "point": "n4-024", "use": "You have just finished", "jp": "今、食べたところです。", "en": "I have just eaten.", "target": "たところ" },
+        { "point": "n4-019", "use": "You are in the middle of it, after a noun", "jp": "今、食事中です。", "en": "I'm in the middle of a meal.", "target": "中" }
+      ] },
+      { "type": "choose", "title": "Is the first thing done?", "rows": [
+        { "point": "n4-068", "use": "Not yet", "jp": "日本に行くときに、かばんを買った。", "en": "I bought a bag when I was about to go to Japan.", "target": "くときに" },
+        { "point": "n4-023", "use": "Yes", "jp": "日本に行ったときに、かばんを買った。", "en": "I bought a bag when I was in Japan.", "target": "たときに" }
+      ] }
+    ],
+    "n4-c14": [
+      { "type": "choose", "title": "One verb, many endings", "rows": [
+        { "point": "n4-070", "use": "It starts suddenly", "jp": "子供が本を読み出した。", "en": "The child suddenly started reading.", "target": "出した" },
+        { "point": "n4-073", "use": "It goes on and on", "jp": "本を読み続ける。", "en": "I keep reading the book.", "target": "続ける" },
+        { "point": "n4-072", "use": "It is finished", "jp": "本を読み終わった。", "en": "I finished reading the book.", "target": "終わった" },
+        { "point": "n4-057", "use": "It is easy to do", "jp": "この本は読みやすい。", "en": "This book is easy to read.", "target": "やすい" },
+        { "point": "n4-056", "use": "It is hard to do", "jp": "この字は読みにくい。", "en": "This writing is hard to read.", "target": "にくい" },
+        { "point": "n4-082", "use": "It is too much", "jp": "本を読みすぎた。", "en": "I read too much.", "target": "すぎた" },
+        { "point": "n4-071", "use": "The way to do it", "jp": "漢字の読み方。", "en": "How to read a kanji.", "target": "方" }
+      ] }
+    ],
+    "n4-c15": [
+      { "type": "choose", "title": "Only: だけ, しか or ばかり?", "rows": [
+        { "point": "n5-029", "use": "Only this, as a simple fact", "jp": "百円だけ持っている。", "en": "I have just 100 yen.", "target": "だけ" },
+        { "point": "n4-007", "use": "Only this, and it is not enough", "jp": "百円しかない。", "en": "I only have 100 yen.", "target": "しかない" },
+        { "point": "n4-012", "use": "Only this, again and again, and it is too much", "jp": "肉ばかり食べている。", "en": "They eat nothing but meat.", "target": "ばかり" }
+      ] }
+    ],
+    "n4-c16": [
+      { "type": "choose", "title": "する is your choice, なる is not", "rows": [
+        { "point": "n4-066", "use": "You decide to do it", "jp": "引っ越すことにした。", "en": "I decided to move.", "target": "ことにした" },
+        { "point": "n4-067", "use": "It was decided, by others or by events", "jp": "引っ越すことになった。", "en": "It turns out that I'm moving.", "target": "ことになった" },
+        { "point": "n4-051", "use": "You decide not to do it", "jp": "引っ越さないことにした。", "en": "I decided not to move.", "target": "ないことにした" },
+        { "point": "n4-052", "use": "It was decided that it won't happen", "jp": "引っ越さないことになった。", "en": "It turns out that I'm not moving.", "target": "ないことになった" }
+      ] }
+    ],
+    "n4-c17": [
+      { "type": "choose", "title": "Linking a second sentence", "rows": [
+        { "point": "n4-123", "use": "One more reason, in most talk", "jp": "今日は寒い。それに、雨も降っている。", "en": "It's cold today. Besides, it's raining.", "target": "それに" },
+        { "point": "n4-121", "use": "One more thing, a little formal", "jp": "頭が痛い。そのうえ、熱もある。", "en": "My head hurts. On top of that, I have a fever.", "target": "そのうえ" },
+        { "point": "n4-122", "use": "What happened because of it", "jp": "風邪を引いた。それで休んだ。", "en": "I caught a cold. So I took the day off.", "target": "それで" }
+      ] }
+    ],
+    "n3-fam-no-need-to": [
+      { "type": "choose", "title": "Why is there no need?", "rows": [
+        { "point": "n3-020", "use": "You tell someone not to worry or bother", "jp": "心配することはない。", "en": "There is no need to worry.", "target": "ことはない" },
+        { "point": "n1-172", "use": "It is clear or easy enough already", "jp": "調べるまでもない。", "en": "There is no need to look it up.", "target": "までもない" },
+        { "point": "n1-165", "use": "It is nothing special, in writing", "jp": "驚くにはあたらない。", "en": "It is nothing to be surprised about.", "target": "にはあたらない" },
+        { "point": "n1-219", "use": "You don't need to go that far", "jp": "わざわざ来るには及ばない。", "en": "You don't need to come all this way.", "target": "には及ばない" }
+      ] }
+    ],
+    "n2-fam-occasion": [
+      { "type": "choose", "title": "“When”, for special moments", "rows": [
+        { "point": "n2-191", "use": "Signs, forms and instructions", "jp": "入国の際に、パスポートを見せます。", "en": "You show your passport when you enter the country.", "target": "際に" },
+        { "point": "n2-184", "use": "Letters and very polite invitations", "jp": "東京にお越しの折には、ご連絡ください。", "en": "Please contact me when you come to Tokyo.", "target": "折には" },
+        { "point": "n2-106", "use": "The start of something important, in a speech", "jp": "開会にあたり、一言ご挨拶します。", "en": "As we open this event, let me say a few words.", "target": "にあたり" },
+        { "point": "n2-131", "use": "Before or at an event, in formal writing", "jp": "出発に際して、注意が三つあります。", "en": "Before we leave, there are three things to be careful about.", "target": "に際して" }
+      ] },
+      { "type": "choose", "title": "One trip, two uses", "rows": [
+        { "point": "n1-017", "use": "Something light, like a walk", "jp": "散歩がてらパンを買った。", "en": "I bought bread while out for a walk.", "target": "がてら" },
+        { "point": "n1-016", "use": "A polite visit, like saying thank you", "jp": "お礼かたがた伺います。", "en": "I will visit you, also to say thank you.", "target": "かたがた" }
+      ] }
+    ],
+    "n2-fam-starting-with": [
+      { "type": "choose", "title": "Starting with", "rows": [
+        { "point": "n2-029", "use": "The main one, then the whole group", "jp": "母をはじめ、家族みんなが来た。", "en": "My whole family came, starting with my mother.", "target": "をはじめ" },
+        { "point": "n2-030", "use": "The main example of many", "jp": "奈良をはじめとして、古い町が多い。", "en": "There are many old towns, starting with Nara.", "target": "をはじめとして" },
+        { "point": "n2-031", "use": "The same, with a noun after it", "jp": "東京をはじめとする大きな町。", "en": "Big cities such as Tokyo.", "target": "をはじめとする" },
+        { "point": "n1-105", "use": "The first of many events, one after another", "jp": "東京を皮切りに、全国を回る。", "en": "Starting with Tokyo, they will tour the whole country.", "target": "を皮切りに" }
+      ] }
+    ],
+    "n3-fam-concession": [
+      { "type": "choose", "title": "What is not as you expect?", "rows": [
+        { "point": "n3-011", "use": "You blame someone for it", "jp": "知っているくせに、教えてくれない。", "en": "You know, but you won't tell me.", "target": "くせに" },
+        { "point": "n3-063", "use": "The next thing was a surprise", "jp": "店に行った。ところが、休みだった。", "en": "I went to the shop. But it was closed.", "target": "ところが" },
+        { "point": "n3-060", "use": "You said it, but it is less than it sounds", "jp": "料理ができるといっても、卵だけだ。", "en": "I can cook, but only eggs.", "target": "といっても" },
+        { "point": "n3-125", "use": "It does not match the price, the age and so on", "jp": "値段のわりにはおいしい。", "en": "It is good for the price.", "target": "わりには" }
+      ] }
+    ],
+    "n3-fam-even-if": [
+      { "type": "choose", "title": "Even if", "rows": [
+        { "point": "n3-035", "use": "Said strongly, for the worst case", "jp": "たとえ失敗しても、後悔しない。", "en": "Even if I fail, I won't regret it.", "target": "たとえ失敗しても" },
+        { "point": "n3-108", "use": "You imagine it might happen", "jp": "もし失敗しても、後悔しない。", "en": "Even if I fail, I won't regret it.", "target": "もし失敗しても" },
+        { "point": "n3-069", "use": "However much you do it", "jp": "どんなに急いでも間に合わない。", "en": "No matter how much I hurry, I won't make it.", "target": "どんなに急いでも" },
+        { "point": "n3-078", "use": "You accept it, but something still holds", "jp": "忙しいにしても、電話はできる。", "en": "Even if you are busy, you can call.", "target": "にしても" }
+      ] }
+    ],
+    "n3-fam-inference": [
+      { "type": "choose", "title": "How do you know?", "rows": [
+        { "point": "n3-055", "use": "You pass on exactly what you heard", "jp": "彼は来月結婚するということだ。", "en": "I hear that he is getting married next month.", "target": "ということだ" },
+        { "point": "n3-118", "use": "You heard it, or many signs point to it", "jp": "彼は病気らしい。", "en": "I heard he is ill.", "target": "らしい" },
+        { "point": "n3-106", "use": "You are only guessing, and not very sure", "jp": "もしかすると間違いかもしれない。", "en": "It might just be a mistake.", "target": "もしかすると間違いかもしれない" }
+      ] }
+    ],
+    "n3-t-time-and-moment": [
+      { "type": "choose", "title": "While, before it changes", "rows": [
+        { "point": "n3-002", "use": "Do it before things change", "jp": "熱いうちに食べて。", "en": "Eat it while it is hot.", "target": "うちに" },
+        { "point": "n3-131", "use": "Something breaks in, right in the middle", "jp": "食事の最中に電話が鳴った。", "en": "The phone rang right in the middle of the meal.", "target": "最中に" }
+      ] },
+      { "type": "choose", "title": "How far along is it?", "rows": [
+        { "point": "n3-005", "use": "Started and not finished", "jp": "飲みかけのコーヒー。", "en": "A half-finished cup of coffee.", "target": "かけ" },
+        { "point": "n3-034", "use": "Finished a moment ago, still fresh", "jp": "焼きたてのパン。", "en": "Freshly baked bread.", "target": "たて" },
+        { "point": "n3-064", "use": "It almost happened", "jp": "もう少しで転ぶところだった。", "en": "I almost fell.", "target": "ところだった" },
+        { "point": "n3-037", "use": "It happened, and at once something else did", "jp": "座ったとたん、眠くなった。", "en": "The moment I sat down, I got sleepy.", "target": "たとたん" },
+        { "point": "n3-010", "use": "It happened, and nothing came after", "jp": "昨日寝たきり、起きてこない。", "en": "They went to bed yesterday and haven't got up since.", "target": "たきり" }
+      ] }
+    ],
+    "n3-t-attempt-and-completion": [
+      { "type": "choose", "title": "Did you do it?", "rows": [
+        { "point": "n3-110", "use": "No, and you won't even try", "jp": "薬を飲もうとしない。", "en": "They won't even try to take their medicine.", "target": "うとしない" },
+        { "point": "n3-003", "use": "You tried, but it often failed", "jp": "ドアを開けようとしたが、開かなかった。", "en": "I tried to open the door, but it didn't open.", "target": "うとした" },
+        { "point": "n3-129", "use": "You could not do all of it", "jp": "多すぎて食べ切れない。", "en": "There is too much, I can't eat it all.", "target": "切れない" },
+        { "point": "n3-128", "use": "You did all of it", "jp": "一日で書き上げた。", "en": "I finished writing it in one day.", "target": "上げた" },
+        { "point": "n3-040", "use": "You did it, and you regret it", "jp": "忘れちゃった。", "en": "I forgot, oh no.", "target": "ちゃった" },
+        { "point": "n3-044", "use": "You did it, and left it that way", "jp": "電気をつけっぱなしで寝た。", "en": "I slept with the light left on.", "target": "っぱなし" }
+      ] }
+    ],
+    "n3-t-without-and-denial": [
+      { "type": "choose", "title": "Without doing", "rows": [
+        { "point": "n3-007", "use": "In most talk", "jp": "朝ご飯を食べないで出かけた。", "en": "I went out without eating breakfast.", "target": "ないで" },
+        { "point": "n3-025", "use": "A little more formal", "jp": "朝ご飯を食べずに出かけた。", "en": "I went out without eating breakfast.", "target": "ずに" }
+      ] },
+      { "type": "choose", "title": "Not quite “no”", "rows": [
+        { "point": "n3-104", "use": "It happens, but rarely", "jp": "めったに怒らない。", "en": "They rarely get angry.", "target": "めったに怒らない" },
+        { "point": "n3-070", "use": "I can, but I don't really want to", "jp": "食べられないことはない。", "en": "It's not that I can't eat it.", "target": "ないことはない" },
+        { "point": "n3-130", "use": "It is often true, but not always", "jp": "高い店が必ずしもおいしいとは限らない。", "en": "An expensive place isn't always good.", "target": "必ずしもおいしいとは限らない" }
+      ] }
+    ],
+    "n3-t-rules-and-resolutions": [
+      { "type": "choose", "title": "Who made the rule?", "rows": [
+        { "point": "n3-017", "use": "I did, for myself", "jp": "夜は食べないことにしている。", "en": "I make it a rule not to eat at night.", "target": "ことにしている" },
+        { "point": "n3-018", "use": "Others did, or it is arranged", "jp": "ここでは食べないことになっている。", "en": "The rule here is that you don't eat.", "target": "ことになっている" },
+        { "point": "n3-095", "use": "It is simply right", "jp": "約束は守るべきだ。", "en": "You should keep a promise.", "target": "べきだ" },
+        { "point": "n3-124", "use": "I want to, but it would not be right", "jp": "今日は休むわけにはいかない。", "en": "I can't take today off.", "target": "わけにはいかない" }
+      ] }
+    ],
+    "n3-t-conclusions-and-restating": [
+      { "type": "choose", "title": "わけ: what does the reason tell you?", "rows": [
+        { "point": "n3-122", "use": "Now I see why", "jp": "雪か。寒いわけだ。", "en": "Snow. No wonder it's cold.", "target": "わけだ" },
+        { "point": "n3-121", "use": "It can't be true", "jp": "そんなに安いわけがない。", "en": "There's no way it is that cheap.", "target": "わけがない" },
+        { "point": "n3-123", "use": "Don't think that, it is only partly so", "jp": "嫌いなわけではない。", "en": "It's not that I dislike it.", "target": "わけではない" }
+      ] },
+      { "type": "choose", "title": "Saying it another way", "rows": [
+        { "point": "n3-045", "use": "The same thing in other words", "jp": "母の姉、つまり、おばです。", "en": "My mother's sister, in other words, my aunt.", "target": "つまり" },
+        { "point": "n3-058", "use": "What a word means", "jp": "「ググる」というのは、ネットで調べることだ。", "en": "'Guguru' means to look something up online.", "target": "というのは" },
+        { "point": "n3-056", "use": "What a word makes you think of", "jp": "夏というと、海だ。", "en": "When I think of summer, I think of the sea.", "target": "というと" }
+      ] }
+    ],
+    "n3-t-emphasis-and-degree": [
+      { "type": "choose", "title": "How much?", "rows": [
+        { "point": "n3-096", "use": "You compare it with something strong", "jp": "死ぬほど疲れた。", "en": "I'm so tired I could die.", "target": "ほど" },
+        { "point": "n3-091", "use": "The more you do, the more it changes", "jp": "考えれば考えるほど、わからない。", "en": "The more I think, the less I understand.", "target": "考えれば考えるほど" },
+        { "point": "n3-068", "use": "So much that you can't say how much", "jp": "どんなに嬉しかったことか。", "en": "I can't tell you how happy I was.", "target": "どんなに嬉しかったことか" }
+      ] },
+      { "type": "choose", "title": "Pointing at one thing", "rows": [
+        { "point": "n3-014", "use": "This one, and no other", "jp": "今年こそ合格する。", "en": "This year, I will pass for sure.", "target": "こそ" },
+        { "point": "n3-022", "use": "Even this, so of course the rest too", "jp": "名前さえ書けない。", "en": "They can't even write their name.", "target": "さえ" },
+        { "point": "n3-013", "use": "At the very least this", "jp": "挨拶くらいはしないと。", "en": "You should at least say hello.", "target": "くらいは" }
+      ] }
+    ],
+    "n3-t-cause-and-result": [
+      { "type": "choose", "title": "What does the cause bring?", "rows": [
+        { "point": "n3-026", "use": "Something bad, and you blame the cause", "jp": "雨のせいで、試合がなくなった。", "en": "The game was called off because of the rain.", "target": "せいで" },
+        { "point": "n3-004", "use": "Something good, and you are thankful", "jp": "先生のおかげで、合格した。", "en": "I passed thanks to my teacher.", "target": "おかげで" },
+        { "point": "n3-029", "use": "A result, told as a fact", "jp": "毎日走った。その結果、五キロやせた。", "en": "I ran every day. As a result, I lost five kilos.", "target": "その結果" },
+        { "point": "n3-081", "use": "A difference from one to the next", "jp": "国によって違う。", "en": "It is different depending on the country.", "target": "によって" }
+      ] }
+    ],
+    "n3-t-supposing-and-regret": [
+      { "type": "choose", "title": "What do you wish?", "rows": [
+        { "point": "n3-053", "use": "You hope it will happen", "jp": "早く春が来るといいなあ。", "en": "I hope spring comes soon.", "target": "といいなあ" },
+        { "point": "n3-097", "use": "You pray or wish for it, on a card or at a shrine", "jp": "合格しますように。", "en": "May I pass.", "target": "ますように" },
+        { "point": "n3-090", "use": "It is not so, and that is a pity", "jp": "もっと安ければ買うのに。", "en": "I'd buy it if only it were cheaper.", "target": "ければ買うのに" },
+        { "point": "n3-093", "use": "You did not do it, and you regret it", "jp": "もっと勉強すればよかった。", "en": "I wish I had studied more.", "target": "ばよかった" }
+      ] }
+    ],
+    "n3-t-standpoint-and-reference": [
+      { "type": "choose", "title": "About, for or toward?", "rows": [
+        { "point": "n3-079", "use": "What you talk or think about", "jp": "子供について話す。", "en": "I talk about children.", "target": "について" },
+        { "point": "n3-085", "use": "The same, more formal", "jp": "この件に関して質問がある。", "en": "I have a question about this matter.", "target": "に関して" },
+        { "point": "n3-083", "use": "Who you act or feel toward", "jp": "子供に対して優しく話す。", "en": "I speak kindly to children.", "target": "に対して" },
+        { "point": "n3-080", "use": "Whose view it is", "jp": "子供にとって、遊びは大切だ。", "en": "For children, play is important.", "target": "にとって" }
+      ] },
+      { "type": "choose", "title": "Compared with what?", "rows": [
+        { "point": "n3-084", "use": "Compared with another one", "jp": "去年に比べて寒い。", "en": "It is cold compared to last year.", "target": "に比べて" },
+        { "point": "n3-077", "use": "Not what you would expect from this one", "jp": "子供にしては力が強い。", "en": "They are strong for a child.", "target": "にしては" },
+        { "point": "n3-059", "use": "This word fits better than that one", "jp": "寒いというより痛い。", "en": "It's not so much cold as painful.", "target": "というより" }
+      ] }
+    ],
+    "n3-t-appearance-and-state": [
+      { "type": "choose", "title": "Is it real?", "rows": [
+        { "point": "n3-094", "use": "No, someone is acting", "jp": "寝ているふりをする。", "en": "They pretend to be asleep.", "target": "ふりをする" },
+        { "point": "n3-101", "use": "No, it only looks the same", "jp": "まるで夢のようだ。", "en": "It is just like a dream.", "target": "まるで夢のよう" }
+      ] }
+    ],
+    "n2-fam-as-soon-as": [
+      { "type": "choose", "title": "How fast does the next thing come?", "rows": [
+        { "point": "n2-186", "use": "You will do it right after, in polite talk", "jp": "着き次第、電話します。", "en": "I will call as soon as I arrive.", "target": "次第" },
+        { "point": "n2-046", "use": "Almost at the same time", "jp": "横になるかならないかのうちに、眠ってしまった。", "en": "I was asleep almost before I lay down.", "target": "ないかのうちに" },
+        { "point": "n2-067", "use": "At once, and it surprises you", "jp": "晴れたかと思ったら、また雨だ。", "en": "Just when it had cleared up, it is raining again.", "target": "たかと思ったら" }
+      ] }
+    ],
+    "n2-fam-cant-help-but": [
+      { "type": "choose", "title": "What can't you hold back?", "rows": [
+        { "point": "n2-065", "use": "An action", "jp": "彼の話を聞くと、笑わずにはいられない。", "en": "When I hear his stories, I cannot help laughing.", "target": "ずにはいられない" },
+        { "point": "n2-079", "use": "You can't stay as you are", "jp": "もう待っていられない。", "en": "I cannot wait any longer.", "target": "ていられない" },
+        { "point": "n2-084", "use": "A feeling or a state, too strong to bear", "jp": "暇でたまらない。", "en": "I am so bored that I cannot stand it.", "target": "でたまらない" },
+        { "point": "n2-085", "use": "A feeling that comes by itself", "jp": "心配でならない。", "en": "I cannot stop worrying.", "target": "でならない" }
+      ] }
+    ],
+    "n2-fam-causality": [
+      { "type": "choose", "title": "What kind of excuse?", "rows": [
+        { "point": "n2-019", "use": "You defend yourself, with friends", "jp": "行きたくない。だって、寒いもん。", "en": "I don't want to go. It's cold, that's why.", "target": "だって" },
+        { "point": "n2-153", "use": "You say sorry and explain", "jp": "道が混んでいたものだから、遅れました。", "en": "I am late because the roads were busy.", "target": "ものだから" },
+        { "point": "n2-139", "use": "One small cause, one bad result", "jp": "寝坊したばかりに、試験を受けられなかった。", "en": "Just because I overslept, I could not take the exam.", "target": "ばかりに" }
+      ] }
+    ],
+    "n2-fam-concession": [
+      { "type": "choose", "title": "In spite of what?", "rows": [
+        { "point": "n2-013", "use": "In spite of what was just said, and you are upset", "jp": "何度も言った。それなのに、彼は忘れた。", "en": "I told him many times. And yet he forgot.", "target": "それなのに" },
+        { "point": "n2-117", "use": "In spite of a fact, in formal Japanese", "jp": "日曜日にもかかわらず、会社に行った。", "en": "I went to the office in spite of it being Sunday.", "target": "にもかかわらず" },
+        { "point": "n2-121", "use": "Against a hope, a plan or a rule", "jp": "期待に反して、彼は負けた。", "en": "Against all hopes, he lost.", "target": "に反して" }
+      ] }
+    ],
+    "n2-fam-conditional": [
+      { "type": "choose", "title": "And then, or now that?", "rows": [
+        { "point": "n2-007", "use": "You did one thing, and discovered the next", "jp": "窓を開けた。すると、鳥が入ってきた。", "en": "I opened the window, and then a bird came in.", "target": "すると" },
+        { "point": "n2-056", "use": "It has begun, so you must go on", "jp": "始めたからには、最後までやる。", "en": "Now that I have started, I will go to the end.", "target": "からには" },
+        { "point": "n2-177", "use": "The same, more formal", "jp": "やると決めた上は、もう迷わない。", "en": "Now that I have decided to do it, I will not hesitate.", "target": "上は" }
+      ] }
+    ],
+    "n2-fam-contradiction": [
+      { "type": "choose", "title": "A small “but”", "rows": [
+        { "point": "n2-017", "use": "One small problem", "jp": "行きたい。ただ、お金がない。", "en": "I want to go. It's just that I have no money.", "target": "ただ" },
+        { "point": "n2-018", "use": "A rule or a condition you must follow", "jp": "入ってもいいです。ただし、静かにしてください。", "en": "You may come in, but please be quiet.", "target": "ただし" },
+        { "point": "n2-024", "use": "You take back a little of what you said", "jp": "旅行に行く。もっとも、二日だけだ。", "en": "I am going on a trip, though it is only for two days.", "target": "もっとも" },
+        { "point": "n2-012", "use": "It changes nothing, you still want to", "jp": "負けるかもしれない。それでも、やりたい。", "en": "I may lose. Even so, I want to do it.", "target": "それでも" }
+      ] }
+    ],
+    "n2-fam-depending-on": [
+      { "type": "choose", "title": "It depends", "rows": [
+        { "point": "n2-187", "use": "The result can be this or that", "jp": "値段次第で、買うかどうか決める。", "en": "I will decide whether to buy it depending on the price.", "target": "次第で" },
+        { "point": "n2-188", "use": "The same, at the end of the sentence", "jp": "成功は努力次第です。", "en": "Success depends on effort.", "target": "次第です" },
+        { "point": "n2-125", "use": "You change one thing to fit another", "jp": "人数に応じて、部屋を変える。", "en": "We change the room to fit the number of people.", "target": "に応じて" }
+      ] }
+    ],
+    "n2-fam-exclusivity": [
+      { "type": "choose", "title": "Only", "rows": [
+        { "point": "n2-130", "use": "A limit in a rule or an offer", "jp": "このチケットは一回に限り使えます。", "en": "This ticket can be used only once.", "target": "に限り" },
+        { "point": "n2-128", "use": "It is only this, so it is not much", "jp": "これは始まりに過ぎない。", "en": "This is only the beginning.", "target": "に過ぎない" },
+        { "point": "n2-116", "use": "It is exactly this, and nothing else", "jp": "これは愛にほかならない。", "en": "This is nothing other than love.", "target": "にほかならない" },
+        { "point": "n2-138", "use": "It only goes one way, and gets worse", "jp": "物価は上がるばかりだ。", "en": "Prices just keep going up.", "target": "ばかりだ" }
+      ] }
+    ],
+    "n2-fam-perspective": [
+      { "type": "choose", "title": "Whose side do you look from?", "rows": [
+        { "point": "n2-057", "use": "You look from where they stand", "jp": "子供から見ると、大人はとても大きい。", "en": "To a child, adults look very big.", "target": "から見ると" },
+        { "point": "n2-111", "use": "You imagine how they feel", "jp": "親にしたら、心配だろう。", "en": "For a parent, it must be a worry.", "target": "にしたら" },
+        { "point": "n2-058", "use": "You judge from what you know", "jp": "経験から言うと、朝の方がいい。", "en": "From experience, morning is better.", "target": "から言うと" },
+        { "point": "n2-135", "use": "You go by a map, a rule or a number", "jp": "地図の上では近い。", "en": "It is close on the map.", "target": "の上では" }
+      ] }
+    ],
+    "n2-fam-regarding": [
+      { "type": "choose", "title": "About what?", "rows": [
+        { "point": "n2-033", "use": "Something people fight over", "jp": "お金をめぐる争い。", "en": "A fight over money.", "target": "をめぐる" },
+        { "point": "n2-129", "use": "Something you have a part in", "jp": "この事故に関わって、三人が話を聞かれた。", "en": "Three people were questioned in connection with this accident.", "target": "に関わって" },
+        { "point": "n2-026", "use": "The reason, on a sign", "jp": "雨天につき、試合は中止です。", "en": "The match is canceled because of rain.", "target": "につき" }
+      ] }
+    ],
+    "n2-fam-sequence-after": [
+      { "type": "choose", "title": "After what?", "rows": [
+        { "point": "n2-175", "use": "After the step that has to come first", "jp": "家族と話した上で、決めます。", "en": "I will decide after talking with my family.", "target": "上で" },
+        { "point": "n2-179", "use": "After that day, and it is still so", "jp": "入社して以来、一度も休んでいない。", "en": "I have not missed a day since I joined the company.", "target": "以来" },
+        { "point": "n2-185", "use": "After a long effort, a result", "jp": "長い話し合いの末、別れることにした。", "en": "After a long talk, we decided to separate.", "target": "末" },
+        { "point": "n2-038", "use": "After a lot of trouble, a bad result", "jp": "さんざん待たされたあげく、断られた。", "en": "After they made me wait so long, they said no.", "target": "あげく" },
+        { "point": "n2-068", "use": "After that, nothing more", "jp": "彼は出かけたきり、帰ってこない。", "en": "He went out and has not come back.", "target": "たきり" }
+      ] }
+    ],
+    "n2-fam-through": [
+      { "type": "choose", "title": "Through what?", "rows": [
+        { "point": "n2-171", "use": "A person or a channel in between", "jp": "友達を通じて、彼女と知り合った。", "en": "I met her through a friend.", "target": "を通じて" },
+        { "point": "n2-118", "use": "A cause, in the news", "jp": "台風により、電車が止まった。", "en": "The trains stopped because of the typhoon.", "target": "により" },
+        { "point": "n2-119", "use": "A long time or a wide area", "jp": "会議は三日にわたって続いた。", "en": "The meeting went on for three days.", "target": "にわたって" }
+      ] }
+    ],
+    "n2-fam-topic-shift": [
+      { "type": "choose", "title": "How do you change the subject?", "rows": [
+        { "point": "n2-003", "use": "You start the next part", "jp": "さて、始めましょうか。", "en": "Now then, shall we begin?", "target": "さて" },
+        { "point": "n2-008", "use": "You just remembered something", "jp": "そういえば、今日は彼の誕生日だ。", "en": "Come to think of it, today is his birthday.", "target": "そういえば" },
+        { "point": "n2-015", "use": "You leave this subject for another", "jp": "それはそうと、宿題は終わったの。", "en": "By the way, did you finish your homework?", "target": "それはそうと" },
+        { "point": "n2-020", "use": "You add a small extra fact", "jp": "猫を飼っています。ちなみに、名前はタマです。", "en": "I have a cat. Its name is Tama, by the way.", "target": "ちなみに" }
+      ] }
+    ],
+    "n2-fam-unlikely-impossible": [
+      { "type": "choose", "title": "Why won't it happen?", "rows": [
+        { "point": "n2-066", "use": "It does not look like it will", "jp": "今日は仕事が終わりそうにない。", "en": "It does not look like I will finish work today.", "target": "そうにない" },
+        { "point": "n2-074", "use": "You are sure it won't, with friends", "jp": "そんな話、誰も信じっこない。", "en": "There is no way anyone will believe that story.", "target": "っこない" },
+        { "point": "n2-160", "use": "There is no way to do it", "jp": "名前を知らないから、調べようがない。", "en": "I don't know the name, so I can't look it up.", "target": "ようがない" },
+        { "point": "n2-150", "use": "You refuse, strongly", "jp": "あんな店、二度と行くものか。", "en": "I will never go to that place again.", "target": "ものか" }
+      ] }
+    ],
+    "n2-t-restating-and-implication": [
+      { "type": "choose", "title": "Summing up what was said", "rows": [
+        { "point": "n2-006", "use": "You give the exact meaning", "jp": "母の母、すなわち祖母。", "en": "My mother's mother, that is, my grandmother.", "target": "すなわち" },
+        { "point": "n2-025", "use": "You give only the main point", "jp": "要するに、お金が足りないんだ。", "en": "In short, we don't have enough money.", "target": "要するに" },
+        { "point": "n2-021", "use": "You work out what it means", "jp": "電気がついている。ということは、家にいるんだ。", "en": "The light is on. So that means they are home.", "target": "ということは" },
+        { "point": "n2-014", "use": "You decide what to do about it", "jp": "寒い？それなら、窓を閉めよう。", "en": "Are you cold? In that case, let's close the window.", "target": "それなら" }
+      ] },
+      { "type": "choose", "title": "Of course it is so", "rows": [
+        { "point": "n2-134", "use": "You understand how they feel", "jp": "親が心配するのももっともだ。", "en": "It is no wonder that the parents worry.", "target": "のももっともだ" },
+        { "point": "n2-090", "use": "It could not have gone another way", "jp": "そんなに食べたら太って当然だ。", "en": "Eat that much and of course you gain weight.", "target": "て当然だ" },
+        { "point": "n2-091", "use": "That is what this thing is", "jp": "助け合うのが友達というものだ。", "en": "Helping each other is what friends do.", "target": "というものだ" }
+      ] }
+    ],
+    "n2-t-based-on-and-centred-on": [
+      { "type": "choose", "title": "What do you start from?", "rows": [
+        { "point": "n2-034", "use": "Something you turn into something new", "jp": "昔話をもとに歌を作った。", "en": "I made a song based on an old tale.", "target": "をもとに" },
+        { "point": "n2-122", "use": "Rules, facts or data you follow", "jp": "規則に基づいて決める。", "en": "We decide based on the rules.", "target": "に基づいて" },
+        { "point": "n2-127", "use": "A line, a plan or a wish you stay close to", "jp": "海に沿って走る。", "en": "I run along the sea.", "target": "に沿って" },
+        { "point": "n2-124", "use": "What people asked or hoped for", "jp": "リクエストに応えて歌う。", "en": "They sing because people asked for it.", "target": "に応えて" },
+        { "point": "n2-172", "use": "The one thing that helps you", "jp": "月の光を頼りに歩いた。", "en": "We walked by the light of the moon.", "target": "を頼りに" }
+      ] }
+    ],
+    "n2-t-worth-and-effort": [
+      { "type": "choose", "title": "Did the effort pay off?", "rows": [
+        { "point": "n2-041", "use": "It is worth doing", "jp": "この料理は作りがいがある。", "en": "This dish is worth the work of making it.", "target": "がい" },
+        { "point": "n2-042", "use": "Yes, it paid off", "jp": "待ったかいがあって、会えた。", "en": "It was worth the wait, because I got to meet them.", "target": "かいがあって" },
+        { "point": "n2-043", "use": "No, it was for nothing", "jp": "急いだかいもなく、遅刻した。", "en": "I hurried, but I was late anyway.", "target": "かいもなく" }
+      ] }
+    ],
+    "n2-t-partway-and-tendency": [
+      { "type": "choose", "title": "A little too much", "rows": [
+        { "point": "n2-045", "use": "It happens often, and it is not good", "jp": "朝ご飯を抜きがちだ。", "en": "I tend to skip breakfast.", "target": "がち" },
+        { "point": "n2-189", "use": "You feel it a little right now", "jp": "今週は疲れ気味だ。", "en": "I am a little tired this week.", "target": "気味" },
+        { "point": "n2-078", "use": "It looks or feels like it", "jp": "安っぽい服。", "en": "Cheap-looking clothes.", "target": "っぽい" },
+        { "point": "n2-073", "use": "It is all over the place", "jp": "泥だらけの靴。", "en": "Shoes covered with mud.", "target": "だらけ" }
+      ] },
+      { "type": "choose", "title": "Changing little by little", "rows": [
+        { "point": "n2-076", "use": "The change has started", "jp": "雪が溶けつつある。", "en": "The snow is slowly melting.", "target": "つつある" },
+        { "point": "n2-174", "use": "It only goes one way, more and more", "jp": "物価は上がる一方だ。", "en": "Prices just keep going up.", "target": "一方だ" }
+      ] }
+    ],
+    "n2-t-cannot-and-refusal": [
+      { "type": "choose", "title": "How do you say no?", "rows": [
+        { "point": "n2-048", "use": "Politely, to a customer", "jp": "そのご質問にはお答えしかねます。", "en": "I am afraid I can't answer that question.", "target": "かねます" },
+        { "point": "n2-146", "use": "You promise yourself never to", "jp": "もう飲むまい。", "en": "I will not drink again.", "target": "まい" },
+        { "point": "n2-097", "use": "There is no time to even think of it", "jp": "忙しくて、旅行どころではない。", "en": "I am too busy to even think about a trip.", "target": "どころではない" },
+        { "point": "n2-086", "use": "You can't go on doing only this", "jp": "遊んでばかりはいられない。", "en": "I can't just play.", "target": "でばかりはいられない" }
+      ] },
+      { "type": "choose", "title": "You can't stand it", "rows": [
+        { "point": "n2-083", "use": "In casual talk", "jp": "眠くてしょうがない。", "en": "I am so sleepy.", "target": "てしょうがない" },
+        { "point": "n2-080", "use": "It bothers you, and you complain", "jp": "うるさくてかなわない。", "en": "It is so noisy that I can't stand it.", "target": "てかなわない" }
+      ] }
+    ],
+    "n2-t-dilemma-and-indecision": [
+      { "type": "choose", "title": "Not always, not impossible", "rows": [
+        { "point": "n2-101", "use": "It is often true, but not always", "jp": "有名な店がおいしいとは限らない。", "en": "A famous place is not always good.", "target": "とは限らない" },
+        { "point": "n2-140", "use": "One thing alone is not enough", "jp": "高ければいいというものでもない。", "en": "Expensive does not always mean good.", "target": "というものでもない" },
+        { "point": "n2-103", "use": "It is possible, but you are not keen", "jp": "行けないこともないが、少し遠い。", "en": "I could go, but it is a little far.", "target": "ないこともない" }
+      ] }
+    ],
+    "n2-t-precisely-because": [
+      { "type": "choose", "title": "What kind of reason?", "rows": [
+        { "point": "n2-051", "use": "This is the very reason", "jp": "好きだからこそ怒る。", "en": "I get angry exactly because I care.", "target": "からこそ" },
+        { "point": "n2-054", "use": "This is not a good enough reason", "jp": "高いからといって、いいとは限らない。", "en": "Just because it is expensive, it is not always good.", "target": "からといって" },
+        { "point": "n2-028", "use": "You know what the person is like", "jp": "母のことだから、もう起きているだろう。", "en": "Knowing my mother, she is surely up already.", "target": "のことだから" }
+      ] },
+      { "type": "choose", "title": "What do you judge from?", "rows": [
+        { "point": "n2-053", "use": "A clue, and you guess the rest", "jp": "話し方からすると、東京の人だろう。", "en": "Judging from how they talk, they are probably from Tokyo.", "target": "からすると" },
+        { "point": "n2-052", "use": "One small sign, and the rest must be the same", "jp": "あの店は名前からして高そうだ。", "en": "Even the name of that place sounds expensive.", "target": "からして" }
+      ] },
+      { "type": "choose", "title": "What has to come first?", "rows": [
+        { "point": "n2-082", "use": "Only this makes it possible", "jp": "自分でやってこそ、身につく。", "en": "You only learn it when you do it yourself.", "target": "てこそ" },
+        { "point": "n2-081", "use": "Without this, you can't", "jp": "手を洗ってからでないと、食べられない。", "en": "You can't eat until you wash your hands.", "target": "てからでないと" }
+      ] }
+    ],
+    "n2-t-as-expected": [
+      { "type": "choose", "title": "How good is it?", "rows": [
+        { "point": "n2-069", "use": "As good as you would expect", "jp": "プロだけあって、歌がうまい。", "en": "They sing well, as you would expect from a pro.", "target": "だけあって" },
+        { "point": "n2-109", "use": "The best at one skill", "jp": "計算にかけては、弟が一番だ。", "en": "When it comes to numbers, my little brother is the best.", "target": "にかけては" },
+        { "point": "n2-158", "use": "Almost the same as the real thing", "jp": "この車は新品も同然だ。", "en": "This car is as good as new.", "target": "も同然だ" },
+        { "point": "n2-070", "use": "Not good, but it could be worse", "jp": "雨が降らないだけましだ。", "en": "At least it is not raining.", "target": "だけましだ" }
+      ] }
+    ],
+    "n2-t-far-from-it": [
+      { "type": "choose", "title": "Not only this", "rows": [
+        { "point": "n2-176", "use": "One more thing, of the same kind", "jp": "この店は安い上に、おいしい。", "en": "This place is cheap, and on top of that, the food is good.", "target": "上に" },
+        { "point": "n2-143", "use": "This of course, and that too", "jp": "子供はもとより、大人も楽しめる。", "en": "Children, of course, but adults can enjoy it too.", "target": "はもとより" },
+        { "point": "n2-157", "use": "Both, or neither", "jp": "お金もなければ時間もない。", "en": "I have no money, and no time either.", "target": "もなければ時間も" },
+        { "point": "n2-096", "use": "Not this at all, but much further", "jp": "泳げるどころか、水が怖い。", "en": "Far from being able to swim, I am afraid of water.", "target": "どころか" }
+      ] },
+      { "type": "choose", "title": "Two sides", "rows": [
+        { "point": "n2-181", "use": "One thing, a good side and a bad side", "jp": "都会は楽しい反面、疲れる。", "en": "The city is fun, but it is also tiring.", "target": "反面" },
+        { "point": "n2-141", "use": "Never mind this, look at that", "jp": "味はともかく、量は多い。", "en": "Never mind the taste, there is a lot of it.", "target": "はともかく" }
+      ] }
+    ],
+    "n2-t-alongside-and-following": [
+      { "type": "choose", "title": "Together, or one after the other?", "rows": [
+        { "point": "n2-100", "use": "Two things at the same time", "jp": "家族とともに暮らす。", "en": "I live together with my family.", "target": "とともに" },
+        { "point": "n2-110", "use": "One follows the other", "jp": "矢印にしたがって進む。", "en": "Follow the arrows.", "target": "にしたがって" },
+        { "point": "n2-166", "use": "One started the other", "jp": "旅行をきっかけに、日本語を始めた。", "en": "A trip got me started on Japanese.", "target": "をきっかけに" }
+      ] }
+    ],
+    "n2-t-emotion-and-reaction": [
+      { "type": "choose", "title": "もの and こと", "rows": [
+        { "point": "n2-061", "use": "Your feeling comes first, then the fact", "jp": "残念なことに、中止になった。", "en": "Sadly, it was canceled.", "target": "ことに" },
+        { "point": "n2-151", "use": "Something about it moves you", "jp": "彼の歌には人を元気にするものがある。", "en": "There is something in his songs that cheers people up.", "target": "ものがある" },
+        { "point": "n2-152", "use": "This is how it is in life", "jp": "子供はよく泣くものだ。", "en": "Children cry a lot, that is how they are.", "target": "ものだ" },
+        { "point": "n2-154", "use": "People should not do this", "jp": "食べ物を無駄にするものではない。", "en": "You should not waste food.", "target": "ものではない" }
+      ] }
+    ],
+    "n1-fam-as-soon-as": [
+      { "type": "choose", "title": "The very moment", "rows": [
+        { "point": "n1-174", "use": "One thing, then at once the next, in writing", "jp": "ベルが鳴るや否や、生徒は外に出た。", "en": "The moment the bell rang, the students went outside.", "target": "や否や" },
+        { "point": "n1-163", "use": "The same person does the next thing at once", "jp": "彼は座るなり寝てしまった。", "en": "He fell asleep the moment he sat down.", "target": "なり" },
+        { "point": "n1-129", "use": "Once it starts, there is no stopping", "jp": "食べ始めたら最後、止まらない。", "en": "Once I start eating, I can't stop.", "target": "たら最後" },
+        { "point": "n1-125", "use": "Once it happens, there is no way back", "jp": "彼に話したが最後、みんなに知られる。", "en": "Once you tell him, everyone will know.", "target": "たが最後" }
+      ] }
+    ],
+    "n1-fam-based-on": [
+      { "type": "choose", "title": "In line with what?", "rows": [
+        { "point": "n1-067", "use": "You follow the facts or rules, before an action", "jp": "事実に即して書く。", "en": "I write in line with the facts.", "target": "に即して" },
+        { "point": "n1-066", "use": "The same, before a noun", "jp": "事実に即した話。", "en": "A story that is in line with the facts.", "target": "に即した" },
+        { "point": "n1-101", "use": "You take it as already decided", "jp": "結婚を前提として付き合う。", "en": "They are dating with marriage in mind.", "target": "を前提として" }
+      ] }
+    ],
+    "n1-fam-causality": [
+      { "type": "choose", "title": "“Because” in serious writing", "rows": [
+        { "point": "n1-180", "use": "Before what happened", "jp": "若いがゆえに失敗した。", "en": "They failed because they were young.", "target": "がゆえに" },
+        { "point": "n1-181", "use": "Before a noun", "jp": "若さがゆえの失敗。", "en": "A mistake that comes from being young.", "target": "がゆえの" },
+        { "point": "n1-184", "use": "You ask people to understand", "jp": "子どものこととて、お許しください。", "en": "They are only a child, so please forgive them.", "target": "こととて" }
+      ] }
+    ],
+    "n1-fam-concession": [
+      { "type": "choose", "title": "“Although” in serious writing", "rows": [
+        { "point": "n1-206", "use": "You accept a fact, and then limit it", "jp": "夏とはいえ、夜は寒い。", "en": "It is summer, but the nights are cold.", "target": "とはいえ" },
+        { "point": "n1-192", "use": "Even someone like this", "jp": "医者といえども、病気になる。", "en": "Even a doctor gets sick.", "target": "といえども" },
+        { "point": "n1-058", "use": "Even they could not, so nobody can", "jp": "彼にして解けない問題。", "en": "A problem that even he can't solve.", "target": "にして" },
+        { "point": "n1-215", "use": "Two sides of one person or thing", "jp": "狭いながらも楽しい家。", "en": "A small but happy home.", "target": "ながらも" }
+      ] }
+    ],
+    "n1-fam-conditional": [
+      { "type": "choose", "title": "If it is so", "rows": [
+        { "point": "n1-200", "use": "You suppose it, and work out the rest", "jp": "全員来るとすると、席が足りない。", "en": "If everyone comes, there are not enough seats.", "target": "とすると" },
+        { "point": "n1-191", "use": "For that reason, you will do anything", "jp": "子どものためとあれば、何でもする。", "en": "If it is for my child, I will do anything.", "target": "とあれば" },
+        { "point": "n1-046", "use": "At that level, things are different", "jp": "社長ともなれば、休みも少ない。", "en": "When you are a president, you don't get many days off.", "target": "ともなれば" }
+      ] }
+    ],
+    "n1-fam-emphasis-even": [
+      { "type": "choose", "title": "Even", "rows": [
+        { "point": "n1-032", "use": "A surprising example, in writing", "jp": "先生ですら知らない。", "en": "Even the teacher doesn't know.", "target": "ですら" },
+        { "point": "n1-060", "use": "The same, with に", "jp": "親にすら言えない。", "en": "I can't tell even my parents.", "target": "にすら" },
+        { "point": "n1-030", "use": "Not even the smallest amount", "jp": "一秒たりとも休まない。", "en": "They don't rest for even one second.", "target": "たりとも休まない" },
+        { "point": "n1-063", "use": "Even more than before", "jp": "去年にもまして暑い。", "en": "It is even hotter than last year.", "target": "にもまして" }
+      ] }
+    ],
+    "n1-fam-inevitable": [
+      { "type": "choose", "title": "Why can't you avoid it?", "rows": [
+        { "point": "n1-117", "use": "Events leave you no choice", "jp": "雨で中止せざるを得ない。", "en": "Because of the rain, we have no choice but to cancel.", "target": "ざるを得ない" },
+        { "point": "n1-139", "use": "It would not be right", "jp": "借りた物は返さないではすまない。", "en": "You have to give back what you borrowed.", "target": "ないではすまない" },
+        { "point": "n1-107", "use": "The feeling is too strong", "jp": "涙を禁じ得ない。", "en": "I can't hold back my tears.", "target": "を禁じ得ない" },
+        { "point": "n1-120", "use": "It always has that effect", "jp": "この歌は人を泣かせずにはおかない。", "en": "This song never fails to make people cry.", "target": "ずにはおかない" }
+      ] }
+    ],
+    "n1-fam-not-only-but-also": [
+      { "type": "choose", "title": "It does not stop there", "rows": [
+        { "point": "n1-061", "use": "It goes further, after a noun", "jp": "国内にとどまらず、海外でも人気だ。", "en": "It is popular not only here, but also abroad.", "target": "にとどまらず" },
+        { "point": "n1-164", "use": "It goes further, after a verb", "jp": "本を読むにとどまらず、自分でも書く。", "en": "They don't only read books, they also write them.", "target": "にとどまらず" },
+        { "point": "n1-093", "use": "The first is good, the second is better", "jp": "値段もさることながら、味もいい。", "en": "The price is good, and the taste is even better.", "target": "もさることながら" }
+      ] }
+    ],
+    "n1-fam-regardless-a-or-b": [
+      { "type": "choose", "title": "Whether A or B", "note": "Most of these mean the same. What changes is the words they go with.", "rows": [
+        { "point": "n1-002", "use": "Two actions, it makes no difference", "jp": "行こうと帰ろうと、君の自由だ。", "en": "Go or go home, it is up to you.", "target": "うと帰ろうと" },
+        { "point": "n1-009", "use": "Two cases, and the same thing to do", "jp": "行くにしろ行かないにしろ、電話して。", "en": "Call me, whether you go or not.", "target": "にしろ" },
+        { "point": "n1-010", "use": "The same, more serious", "jp": "賛成にせよ反対にせよ、理由が必要だ。", "en": "For or against, you need a reason.", "target": "にせよ" },
+        { "point": "n1-006", "use": "Two nouns, the same rule for both", "jp": "犬であれ猫であれ、ここでは飼えない。", "en": "Dog or cat, you can't keep one here.", "target": "であれ" },
+        { "point": "n1-008", "use": "You can't tell which it is", "jp": "男とも女とも分からない声。", "en": "A voice that could be a man's or a woman's.", "target": "とも" },
+        { "point": "n1-053", "use": "You may pick either one", "jp": "電話なりメールなりで知らせて。", "en": "Let me know by phone, by email or some other way.", "target": "なり" }
+      ] },
+      { "type": "choose", "title": "A and B, as examples", "note": "All three name two examples. The rest of the sentence decides which one fits.", "rows": [
+        { "point": "n1-036", "use": "Two points you praise or blame", "jp": "色といい形といい、最高だ。", "en": "The color, the shape, it is perfect.", "target": "といい" },
+        { "point": "n1-041", "use": "Here, there and everywhere", "jp": "手といわず足といわず、泥だらけだ。", "en": "Hands, feet, there is mud everywhere.", "target": "といわず" },
+        { "point": "n1-011", "use": "Every time, in both cases", "jp": "雨につけ風につけ、故郷を思う。", "en": "In rain or in wind, I think of home.", "target": "につけ" }
+      ] }
+    ],
+    "n1-fam-regardless-of": [
+      { "type": "choose", "title": "It changes nothing", "note": "They all mean 'no matter'. What changes is how formal they sound.", "rows": [
+        { "point": "n1-064", "use": "The short way to say it", "jp": "天気によらず毎日走る。", "en": "I run every day, whatever the weather.", "target": "によらず" },
+        { "point": "n1-077", "use": "Rules and contracts", "jp": "理由のいかんにかかわらず、返品できない。", "en": "Whatever the reason, you can't return it.", "target": "のいかんにかかわらず" },
+        { "point": "n1-079", "use": "The same, just as formal", "jp": "結果のいかんによらず連絡します。", "en": "We will contact you, whatever the result is.", "target": "のいかんによらず" },
+        { "point": "n1-091", "use": "You don't care how it is", "jp": "理由はどうであれ、嘘はだめだ。", "en": "Whatever the reason, lying is wrong.", "target": "はどうであれ" },
+        { "point": "n1-186", "use": "You don't care if it is true", "jp": "本当だろうとなかろうと、関係ない。", "en": "Whether it is true or not, it doesn't matter.", "target": "だろうとなかろうと" },
+        { "point": "n1-210", "use": "You don't care how much", "jp": "どんなに泣こうが、許さない。", "en": "No matter how much they cry, I won't forgive them.", "target": "どんなに泣こうが" }
+      ] }
+    ],
+    "n1-t-whether-and-alternatives": [
+      { "type": "choose", "title": "A, B, or you don't know?", "rows": [
+        { "point": "n1-001", "use": "A or B, it changes nothing", "jp": "泣こうが笑おうが、明日は試験だ。", "en": "Cry or laugh, the exam is tomorrow.", "target": "うが" },
+        { "point": "n1-007", "use": "You look for the right word", "jp": "明るいというかうるさいというか、元気な子だ。", "en": "Cheerful, or maybe noisy, a lively child.", "target": "というか" },
+        { "point": "n1-012", "use": "You can't tell which", "jp": "寝ているのやら起きているのやら、分からない。", "en": "I can't tell if they are asleep or awake.", "target": "のやら" },
+        { "point": "n1-005", "use": "You are tired of hearing both", "jp": "高いだの遠いだの、文句ばかりだ。", "en": "Too expensive, too far, they do nothing but complain.", "target": "だの" }
+      ] }
+    ],
+    "n1-t-parallel-and-combined": [
+      { "type": "choose", "title": "Two aims at once", "rows": [
+        { "point": "n1-035", "use": "Both aims are the main ones", "jp": "仕事と観光を兼ねて京都へ行く。", "en": "I'm going to Kyoto for both work and sightseeing.", "target": "を兼ねて" },
+        { "point": "n1-094", "use": "One aim is extra", "jp": "運動も兼ねて歩いて行く。", "en": "I will walk there, also to get some exercise.", "target": "も兼ねて" },
+        { "point": "n1-003", "use": "A main job, and something on the side", "jp": "教師をするかたわら、小説を書く。", "en": "They teach, and write novels on the side.", "target": "かたわら" }
+      ] },
+      { "type": "choose", "title": "Two things together", "rows": [
+        { "point": "n1-047", "use": "Together they are stronger", "jp": "音楽と相まって、涙が出た。", "en": "Together with the music, it made me cry.", "target": "と相まって" },
+        { "point": "n1-095", "use": "One more thing made it stronger", "jp": "連休も相まって、道が混んだ。", "en": "The long weekend added to it, and the roads were crowded.", "target": "も相まって" }
+      ] },
+      { "type": "choose", "title": "Both are to blame", "rows": [
+        { "point": "n1-013", "use": "Like parent, like child", "jp": "親が親なら、子も子だ。", "en": "The child is as bad as the parent.", "target": "が親なら、子も子だ" },
+        { "point": "n1-014", "use": "Two sides, equally bad", "jp": "夫も夫なら、妻も妻だ。", "en": "The husband is bad, and the wife is no better.", "target": "も夫なら、妻も妻だ" }
+      ] }
+    ],
+    "n1-t-only-and-unique": [
+      { "type": "choose", "title": "Only this one", "rows": [
+        { "point": "n1-015", "use": "Nothing would be possible without it", "jp": "命あっての仕事だ。", "en": "You can only work if you are alive and well.", "target": "あっての" },
+        { "point": "n1-052", "use": "Nobody else can give you this", "jp": "北海道ならではの味。", "en": "A taste you only find in Hokkaido.", "target": "ならでは" },
+        { "point": "n1-096", "use": "There is no other choice", "jp": "頼める人は彼をおいて他にいない。", "en": "There is no one but him I can ask.", "target": "をおいて他にいない" },
+        { "point": "n1-226", "use": "It is about the only one", "jp": "早く起きるのは父ぐらいのものだ。", "en": "My father is about the only one who gets up early.", "target": "ぐらいのものだ" }
+      ] }
+    ],
+    "n1-t-scale-and-extent": [
+      { "type": "choose", "title": "About how much?", "rows": [
+        { "point": "n1-018", "use": "It is a lot", "jp": "三十キロからある荷物。", "en": "A bag that weighs as much as thirty kilos.", "target": "からある" },
+        { "point": "n1-038", "use": "It is about that, at most", "jp": "完成まであと二日というところだ。", "en": "It will take about two more days to finish.", "target": "というところだ" },
+        { "point": "n1-040", "use": "It is about that level, not more", "jp": "私の料理はまあまあといったところだ。", "en": "My cooking is just so-so.", "target": "といったところだ" }
+      ] },
+      { "type": "choose", "title": "How far does it go?", "rows": [
+        { "point": "n1-182", "use": "From one end to the other", "jp": "服から靴に至るまで新しい。", "en": "From the clothes to the shoes, everything is new.", "target": "から靴に至るまで" },
+        { "point": "n1-022", "use": "The whole group together", "jp": "家族ぐるみの付き合い。", "en": "A friendship between two whole families.", "target": "ぐるみ" },
+        { "point": "n1-092", "use": "All over, and it is dirty", "jp": "汗まみれのシャツ。", "en": "A shirt covered in sweat.", "target": "まみれ" }
+      ] }
+    ],
+    "n1-t-standpoint-literary": [
+      { "type": "choose", "title": "Who says so?", "note": "から言わせれば and に言わせれば mean the same.", "rows": [
+        { "point": "n1-021", "use": "Someone gives their own opinion, with から", "jp": "私から言わせれば、高すぎる。", "en": "If you ask me, it is too expensive.", "target": "から言わせれば" },
+        { "point": "n1-068", "use": "Someone gives their own opinion, with に", "jp": "妻に言わせれば、私は働きすぎだ。", "en": "If you ask my wife, I work too much.", "target": "に言わせれば" },
+        { "point": "n1-019", "use": "You judge from a clue", "jp": "声からすると、若い人だ。", "en": "Judging from the voice, it is a young person.", "target": "からすると" }
+      ] },
+      { "type": "choose", "title": "What do you take as settled?", "rows": [
+        { "point": "n1-102", "use": "It is already decided, before an action", "jp": "結婚を前提にして付き合う。", "en": "They are dating with marriage in mind.", "target": "を前提にして" },
+        { "point": "n1-112", "use": "The same, said shorter", "jp": "返す前提で借りる。", "en": "I'll borrow it on the understanding that I give it back.", "target": "前提で" },
+        { "point": "n1-109", "use": "You look at the facts first", "jp": "意見を踏まえて直す。", "en": "I'll fix it with the comments in mind.", "target": "を踏まえて" },
+        { "point": "n1-236", "use": "You act as if it were so", "jp": "雨が降るものとして準備する。", "en": "We prepare as if it will rain.", "target": "ものとして" }
+      ] }
+    ],
+    "n1-t-emphatic-though": [
+      { "type": "choose", "title": "こそ: this, yes, but not that", "rows": [
+        { "point": "n1-024", "use": "It is true, but there is more to say", "jp": "見た目こそ悪いが、味はいい。", "en": "It looks bad, yes, but it tastes good.", "target": "こそ" },
+        { "point": "n1-023", "use": "There are some, but it is still good", "jp": "苦労こそあれ、毎日楽しい。", "en": "There are hard times, but every day is fun.", "target": "こそあれ" },
+        { "point": "n1-025", "use": "This, never the other, after a noun", "jp": "尊敬こそすれ、嫌ってはいない。", "en": "I respect them, I certainly don't dislike them.", "target": "こそすれ" },
+        { "point": "n1-115", "use": "This, never the other, after a verb", "jp": "喜びこそすれ、怒りはしない。", "en": "They would be glad, never angry.", "target": "こそすれ" }
+      ] }
+    ],
+    "n1-t-likeness-and-pretence": [
+      { "type": "choose", "title": "Like, or acting like?", "rows": [
+        { "point": "n1-026", "use": "It is like that, in old-style writing", "jp": "風のごとく走る。", "en": "They run like the wind.", "target": "ごとく" },
+        { "point": "n1-229", "use": "It looks or feels like that", "jp": "大人びた声。", "en": "A grown-up voice.", "target": "びた" },
+        { "point": "n1-233", "use": "Someone acts like that to be admired", "jp": "いい人ぶる。", "en": "They act like a nice person.", "target": "ぶる" }
+      ] },
+      { "type": "choose", "title": "As if to say", "rows": [
+        { "point": "n1-211", "use": "Before an action", "jp": "帰れと言わんばかりに時計を見た。", "en": "They looked at the clock as if to say 'go home'.", "target": "と言わんばかりに" },
+        { "point": "n1-212", "use": "Before a noun", "jp": "帰りたいと言わんばかりの顔。", "en": "A face that says 'I want to go home'.", "target": "と言わんばかりの" },
+        { "point": "n1-238", "use": "Someone is about to do it", "jp": "泣かんばかりに頼んだ。", "en": "They asked, almost in tears.", "target": "んばかりに" }
+      ] }
+    ],
+    "n1-t-its-not-as-if": [
+      { "type": "choose", "title": "It will not end there", "rows": [
+        { "point": "n1-029", "use": "This alone is not enough", "jp": "罰金だけではすまない。", "en": "It will not end with just a fine.", "target": "だけではすまない" },
+        { "point": "n1-189", "use": "You can't get away with this", "jp": "冗談ではすまない。", "en": "You can't just call it a joke.", "target": "ではすまない" }
+      ] }
+    ],
+    "n1-t-status-and-conduct": [
+      { "type": "choose", "title": "What do you expect of this person?", "rows": [
+        { "point": "n1-031", "use": "They have a duty to live up to", "jp": "王たる者。", "en": "One who is a king.", "target": "たる" },
+        { "point": "n1-044", "use": "They should know better", "jp": "医者ともあろう人がうそをつくなんて。", "en": "A doctor, of all people, telling a lie.", "target": "ともあろう" },
+        { "point": "n1-057", "use": "They must never do this", "jp": "親にあるまじき行為。", "en": "An act no parent should ever do.", "target": "にあるまじき" },
+        { "point": "n1-045", "use": "At that level, life is different", "jp": "社長ともなると忙しい。", "en": "Once you are company president, you are busy.", "target": "ともなると" }
+      ] },
+      { "type": "choose", "title": "Comparing two", "rows": [
+        { "point": "n1-062", "use": "They are not alike at all", "jp": "兄にひきかえ、弟は静かだ。", "en": "Unlike the older brother, the younger one is quiet.", "target": "にひきかえ" },
+        { "point": "n1-051", "use": "It is all right for one, not for the other", "jp": "子供ならいざ知らず、大人が泣くのは変だ。", "en": "A child, maybe, but it is odd for an adult to cry.", "target": "ならいざ知らず" }
+      ] }
+    ],
+    "n1-t-turning-points": [
+      { "type": "choose", "title": "What changed?", "rows": [
+        { "point": "n1-103", "use": "Everything, from that point on", "jp": "結婚を境にして、彼は変わった。", "en": "After getting married, he was a different person.", "target": "を境にして" },
+        { "point": "n1-104", "use": "You used the chance to start something", "jp": "入学を機にして、一人で住み始めた。", "en": "I started college, and took the chance to live alone.", "target": "を機にして" },
+        { "point": "n1-131", "use": "Your life, and it is still so", "jp": "猫が来てからというもの、毎日楽しい。", "en": "Ever since the cat came, every day is fun.", "target": "てからというもの" },
+        { "point": "n1-108", "use": "You went through something first", "jp": "三年の練習を経て、プロになった。", "en": "After three years of practice, they turned professional.", "target": "を経て" }
+      ] }
+    ],
+    "n1-t-forced-and-unavoidable": [
+      { "type": "choose", "title": "As far as it can go", "rows": [
+        { "point": "n1-245", "use": "What you feel", "jp": "寂しい限りだ。", "en": "I feel so lonely.", "target": "限りだ" },
+        { "point": "n1-084", "use": "The very top, mostly for feelings", "jp": "感激の極みです。", "en": "I could not be more moved.", "target": "の極み" },
+        { "point": "n1-085", "use": "Set phrases, very polite", "jp": "感激の至りです。", "en": "I am deeply moved.", "target": "の至り" },
+        { "point": "n1-242", "use": "Something bad", "jp": "危険極まる道。", "en": "An extremely dangerous road.", "target": "極まる" },
+        { "point": "n1-195", "use": "In talk, you can't say how much", "jp": "眠いといったらない。", "en": "I can't tell you how sleepy I am.", "target": "といったらない" }
+      ] }
+    ],
+    "n1-t-despite-and-regardless": [
+      { "type": "choose", "title": "What do you do with the problem?", "rows": [
+        { "point": "n1-098", "use": "You face it and go on", "jp": "雨をものともせずに走る。", "en": "They run on, not stopped by the rain.", "target": "をものともせずに" },
+        { "point": "n1-099", "use": "You act as if it were not there", "jp": "周りの心配をよそに、彼は旅に出た。", "en": "He went on a trip, paying no attention to everyone's worry.", "target": "をよそに" },
+        { "point": "n1-090", "use": "You leave it for later", "jp": "冗談はさておき、始めよう。", "en": "Joking aside, let's start.", "target": "はさておき" }
+      ] },
+      { "type": "choose", "title": "Taking something out", "rows": [
+        { "point": "n1-073", "use": "You skip it", "jp": "朝ごはんをぬいて学校へ行く。", "en": "I go to school without breakfast.", "target": "をぬいて" },
+        { "point": "n1-072", "use": "It has been taken out, before a noun", "jp": "種をぬいた梅。", "en": "A plum with the stone taken out.", "target": "をぬいた" }
+      ] }
+    ],
+    "n1-t-endless-and-repeated": [
+      { "type": "choose", "title": "There is no end", "note": "All three mean the same, so you can use any of them.", "rows": [
+        { "point": "n1-128", "use": "After たら", "jp": "文句を言ったらきりがない。", "en": "Once you start complaining, there is no end.", "target": "たらきりがない" },
+        { "point": "n1-144", "use": "After ば", "jp": "文句を言えばきりがない。", "en": "There is no end if you complain.", "target": "ばきりがない" },
+        { "point": "n1-160", "use": "After と", "jp": "文句を言うときりがない。", "en": "It goes on forever when you complain.", "target": "ときりがない" }
+      ] },
+      { "type": "choose", "title": "Again and again", "rows": [
+        { "point": "n1-133", "use": "You do one, then the other", "jp": "書いては消す。", "en": "I write, then erase, again and again.", "target": "ては" },
+        { "point": "n1-124", "use": "It is undone as soon as you do it", "jp": "拭くそばから汚れる。", "en": "I wipe it, and it gets dirty again.", "target": "そばから" }
+      ] }
+    ],
+    "n1-t-without-and-unintended": [
+      { "type": "choose", "title": "Without doing", "rows": [
+        { "point": "n1-119", "use": "There is no need to", "jp": "聞かずとも分かる。", "en": "I know without asking.", "target": "ずとも" },
+        { "point": "n1-145", "use": "You should have, and it is annoying", "jp": "見もしないで決めるな。", "en": "Don't decide without even looking.", "target": "もしないで" },
+        { "point": "n1-158", "use": "Nothing works without it", "jp": "練習することなしに上手にはなれない。", "en": "You can't get good without practice.", "target": "ことなしに" }
+      ] },
+      { "type": "choose", "title": "In the end, you didn't", "rows": [
+        { "point": "n1-118", "use": "And you regret it", "jp": "言えずじまいだった。", "en": "In the end, I never could say it.", "target": "ずじまい" },
+        { "point": "n1-185", "use": "And you are glad", "jp": "歩かずにすんだ。", "en": "Luckily, I didn't have to walk.", "target": "ずにすんだ" }
+      ] }
+    ],
+    "n1-t-not-impossible": [
+      { "type": "choose", "title": "Is it possible?", "rows": [
+        { "point": "n1-216", "use": "Yes, more or less", "jp": "食べられなくはない。", "en": "I can eat it, more or less.", "target": "なくはない" },
+        { "point": "n1-142", "use": "Maybe, if they ask", "jp": "頼まれれば、行かないものでもない。", "en": "If they ask me, I might go.", "target": "ないものでもない" },
+        { "point": "n1-141", "use": "You wish there were a way", "jp": "もっと安くならないものだろうか。", "en": "Couldn't it somehow be cheaper?", "target": "ないものだろうか" },
+        { "point": "n1-152", "use": "You try, but you can't", "jp": "起きようにも起きられない。", "en": "Even if I try to get up, I can't.", "target": "ようにも" },
+        { "point": "n1-171", "use": "No, not at all, in formal writing", "jp": "成功は望むべくもない。", "en": "There is no hope of success.", "target": "べくもない" }
+      ] },
+      { "type": "choose", "title": "You must not", "rows": [
+        { "point": "n1-169", "use": "At the end, on a sign", "jp": "触るべからず。", "en": "Do not touch.", "target": "べからず" },
+        { "point": "n1-168", "use": "Before a noun", "jp": "許すべからざる罪。", "en": "A crime that must not be forgiven.", "target": "べからざる" }
+      ] }
+    ],
+    "n1-t-worth-and-endurance": [
+      { "type": "choose", "title": "Can you bear it?", "rows": [
+        { "point": "n1-222", "use": "You stand something hard", "jp": "痛みに耐える。", "en": "I stand the pain.", "target": "に耐える" },
+        { "point": "n1-221", "use": "It is good enough for this", "jp": "読むに堪える本。", "en": "A book that is good enough to read.", "target": "に堪える" },
+        { "point": "n1-220", "use": "It is too bad for this", "jp": "聞くに堪えない言葉。", "en": "Words too awful to listen to.", "target": "に堪えない" },
+        { "point": "n1-244", "use": "It is worth this, before a noun", "jp": "尊敬に足る人。", "en": "A person worth looking up to.", "target": "に足る" }
+      ] }
+    ],
+    "n1-t-reaching-the-point": [
+      { "type": "choose", "title": "If it comes to that", "rows": [
+        { "point": "n1-201", "use": "You suppose it, to think it through", "jp": "行くとすれば、来週だ。", "en": "If I go, it will be next week.", "target": "とすれば" },
+        { "point": "n1-203", "use": "It looks that way, and here is the trouble", "jp": "彼が来ないとなると、困る。", "en": "If he is not coming, that is a problem.", "target": "となると" },
+        { "point": "n1-204", "use": "Once it is so, the rest is clear", "jp": "優勝となれば、町中が喜ぶ。", "en": "If they win it all, the whole town will be happy.", "target": "となれば" },
+        { "point": "n1-202", "use": "It is really going to happen", "jp": "買うとなったら、いいものがほしい。", "en": "If I am really going to buy one, I want a good one.", "target": "となったら" }
+      ] },
+      { "type": "choose", "title": "It did not go as you thought", "rows": [
+        { "point": "n1-179", "use": "You were sure, and it was the opposite", "jp": "簡単かと思いきや、難しかった。", "en": "I thought it would be easy, but it was hard.", "target": "かと思いきや" },
+        { "point": "n1-227", "use": "You could have, and you didn't", "jp": "言えば手伝ったものを。", "en": "If you had told me, I would have helped.", "target": "ば手伝ったものを" }
+      ] }
+    ],
+    "n1-t-depends-on": [
+      { "type": "choose", "title": "It depends on this", "rows": [
+        { "point": "n1-075", "use": "At the end of the sentence", "jp": "成功は努力のいかんだ。", "en": "Success all depends on effort.", "target": "のいかんだ" },
+        { "point": "n1-076", "use": "Some results are possible", "jp": "点数のいかんでは、落ちることもある。", "en": "Depending on the score, you may even fail.", "target": "のいかんでは" },
+        { "point": "n1-078", "use": "In some cases, this may happen", "jp": "病状のいかんによっては、入院もある。", "en": "Depending on how ill they are, they may go to the hospital.", "target": "のいかんによっては" }
+      ] }
+    ]
+  },
+
+  "without": {
+    "n5-c01": "は, の and は～が each do their own job, so there is nothing to choose between.",
+    "n3-t-spoken-shortcuts": "Each one is a different thing you say in casual talk, and none can stand in for another.",
+    "n2-t-conditions-and-prerequisites": "Each one says something different (without doing, unless, at, made for), so none can stand in for another.",
+    "n1-t-naming-and-going-through-with-it": "The five points have nothing in common, so there is nothing to compare."
+  }
+}
