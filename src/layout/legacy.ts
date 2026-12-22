@@ -72,6 +72,8 @@ export type LegacyGrammarPoint = Omit<GrammarPointCore, 'examples' | 'family' | 
     name?: string;
     steps?: LegacyGrammarStep[];
     stepNote?: string;
+    /** A construction's formation in plain words, what a lesson shows. `formation` is the template the build parses. */
+    plainFormation?: string;
     shortExplanation: string;
     longExplanation: string;
     formation: string;
@@ -112,6 +114,7 @@ export function legacyGrammarPoint(core: GrammarPointCore, en: TextFile | undefi
     const derives = labelIn(text, 'derives');
     const name = steps ? labelIn(text, 'name') : undefined;
     const stepNote = proseOf(text, 'en', 'stepNote');
+    const plainFormation = proseOf(text, 'en', 'plainFormation');
     return {
         ...rest,
         title: titleIn({ title: core.title, text }, 'en', slots) ?? core.title,
@@ -124,6 +127,7 @@ export function legacyGrammarPoint(core: GrammarPointCore, en: TextFile | undefi
         ...(name !== undefined ? { name } : {}),
         ...(steps ? { steps: steps.map((s, i) => ({ ...s, rule: proseOf(text, 'en', stepField(i)) ?? '' })) } : {}),
         ...(stepNote !== undefined ? { stepNote } : {}),
+        ...(plainFormation !== undefined ? { plainFormation } : {}),
         ...(family ? { family: { ...family, name: labelIn(text, 'family') ?? '' } } : {}),
         examples: legacyGrammarExamples(core.id, examples, en),
     };

@@ -126,6 +126,7 @@ export interface GrammarBuiltOn {
  * would not give it back); prose `shortExplanation`, `longExplanation`,
  * `formation` and `usageNote`, and for a conjugation point `step1`, `step2`...
  * (the rule of each of its `steps`) and `stepNote` (the question a learner asks next).
+ * A construction has `plainFormation`: its formation in plain words, for a learner to read.
  */
 export interface GrammarPoint {
     /** Stable id assigned at build time from this vendored snapshot (e.g. "n5-001") - the upstream dataset has no ids of its own. */

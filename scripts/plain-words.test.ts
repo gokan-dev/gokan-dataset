@@ -4,18 +4,19 @@ import { describe, it, expect } from 'vitest';
 import { AUTHORED_POINTS_PATH, LESSONS_PATH, LEVEL_FILES, OVERRIDES_PATH, RAW_DIR, readAuthoredJson } from './build-grammar';
 import { GENERATED_CHAPTERS } from './build-curriculum';
 import type { AuthoredLesson } from '../src/utils/lessonSteps';
+import { plainFormation } from '../src/utils/plainFormation';
 import { hardWordsIn } from '../src/utils/plainWords';
 
 /**
  * A lesson is written in plain words (docs/GRAMMAR_TEACHING_MODEL.md, D7). Checked over the raw
  * sources, so it runs without a build: every text Gokan wrote for a learner at any level, and the
  * explanations of every N5-N3 point as the build resolves them (an override over the upstream
- * text). Not checked: a construction's formation, which the miner and the pattern matcher read
- * ("Verb-volitional + とした"), and the upstream explanations of N2 and N1, still to be rewritten.
+ * text), and every construction's formation at any level, in its plain version. Not checked: the
+ * upstream explanations of N2 and N1, still to be rewritten.
  */
 
 type Text = [where: string, text: string | undefined];
-interface Explained { short_explanation: string; long_explanation: string }
+interface Explained { short_explanation: string; long_explanation: string; formation: string }
 
 const raw = <T>(name: string): Record<string, T> => {
     const entries = Object.entries(readAuthoredJson<Record<string, T>>(path.join(RAW_DIR, name)));
@@ -42,7 +43,7 @@ function lessonTexts(): Text[] {
 
 /** Every other text Gokan wrote for a learner, and the N5-N3 explanations. */
 function otherTexts(): Text[] {
-    const overrides = raw<{ shortExplanation?: string; longExplanation?: string }>('overrides.json');
+    const overrides = raw<{ formation?: string; shortExplanation?: string; longExplanation?: string }>('overrides.json');
     const duplicates = raw<unknown>('duplicates.json');
     const lessons = new Set(authored<AuthoredLesson>(LESSONS_PATH).map(([id]) => id));
     const explanations = ['5', '4', '3'].flatMap(level => {
@@ -53,6 +54,10 @@ function otherTexts(): Text[] {
             return [[`${id} meaning`, overrides[id]?.shortExplanation ?? entry.short_explanation], [`${id} more`, overrides[id]?.longExplanation ?? entry.long_explanation]];
         });
     });
+    const formations = Object.entries(LEVEL_FILES).flatMap(([level, file]) => (JSON.parse(fs.readFileSync(path.join(RAW_DIR, file), 'utf-8')) as Explained[]).flatMap((entry, i): Text[] => {
+        const id = `n${level}-${String(i + 1).padStart(3, '0')}`;
+        return id in duplicates || lessons.has(id) ? [] : [[`${id} formation`, plainFormation(overrides[id]?.formation ?? entry.formation)]];
+    }));
     const notes = Object.entries(raw<{ usageNote?: string; family?: { name: string } }>('formality.json'))
         .filter(([id]) => !(id in duplicates))
         .flatMap(([id, e]): Text[] => [[`${id} usage note`, e.usageNote], [`${id} family`, e.family?.name]]);
@@ -60,7 +65,7 @@ function otherTexts(): Text[] {
         .flatMap(([family, f]) => (f.lessons ?? []).flatMap(l => l.cases.flatMap((c): Text[] => [[`${family}/${l.id} situation`, c.situation], [`${family}/${l.id} guidance`, c.guidance]])));
     const themes = (JSON.parse(fs.readFileSync('data/curriculum/themes.json', 'utf-8')) as { themes: { id: string; title: string; summary: string }[] }).themes
         .flatMap((t): Text[] => [[`${t.id} title`, t.title], [`${t.id} summary`, t.summary]]);
-    return [...explanations, ...notes, ...cases, ...themes];
+    return [...explanations, ...formations, ...notes, ...cases, ...themes];
 }
 
 const problems = (texts: Text[], check: (text: string) => string[]): string[] =>

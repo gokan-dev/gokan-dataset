@@ -104,7 +104,7 @@ The page a learner reads before the first question on a point. The order was set
 1. **The chapter, on its first point only.** At the very top, above a line: its title, then its `summary`, one or two sentences with an example for each thing the chapter teaches. Never in the middle of the lesson.
 2. **The name of the form** (`name`, "Potential form") as the title, and the pattern (Verb える／られる) smaller, under it. A point with no name has its pattern as the title.
 3. **The meaning** (`shortExplanation`): one short sentence on what it lets you say. It never shows a form the lesson has not explained yet, unless the example is translated right there.
-4. **How to form it** (`steps`): one step per kind of word, each with its rule and its words, the changed ending underlined (書く → 書ける). Then `stepNote`, the question a learner asks next ("Why not 書けられる?"). A construction shows what it starts from (`builtOn`) and its `formation`.
+4. **How to form it** (`steps`): one step per kind of word, each with its rule and its words, the changed ending underlined (書く → 書ける). Then `stepNote`, the question a learner asks next ("Why not 書けられる?"). A construction shows what it starts from (`builtOn`) and its `plainFormation`.
 5. **In a sentence**: two or three short examples, the point highlighted. This is the part that shows how the form is used, so no lesson goes without it.
 6. **Grammar points with the same meaning**, a section of its own under a line, with its own heading and no box: the points in `family.sameMeaning`, the current one in dark bold text and the others in grey. When they differ in how formal they sound, each says so. When none means the same, the section is "How it differs from similar points", with the `usageNote`.
 
@@ -232,7 +232,7 @@ Those get an **interchangeable note**, not a lesson, and authoring a lesson that
 - **`axis` is heuristic-seeded and only partly hand-reviewed.** It was seeded from the wording of each point's usage note, which over-assigns `register` to anything whose note happens to mention only formality. The absorb rule is capped at 3 JLPT levels of distance as a guardrail, and points held back by that cap are printed at build time as hand-correction candidates.
 - **Lessons cover the worst confusions, not every family.** Since the family-coverage pass nearly every confusable point has a family and a usage note (which is what the quiz card shows), but only 68 of the 123 families have an authored lesson. A family with no lesson still gets its related points and differentiator on the detail page.
 - **The upstream N2 and N1 explanations are not in plain words yet.** The check covers the text Gokan wrote at every level and all of N5-N3. The rest is the imported text, to be rewritten level by level, then added to the check.
-- **A construction's `formation` is still a template** ("Verb-ますstem + にくい"), because the pattern matcher and the sentence miner read it. Its explanation says the same in plain words ("take the ます-form and change ます to にくい").
+- **The N2 and N1 formations have not been read against their examples**, as the N5-N3 ones were (D9). The same mistakes are likely there.
 - **The 75 unfamilied points are unfamilied on purpose**: 38 conjugation drills, and one-off constructions (を, ずつ, すぎる, …) with no sibling to confuse them with. A new upstream point with a real sibling should get a family in the same change that adds it.
 
 ## Decisions
@@ -301,6 +301,12 @@ The conjugation lessons moved to one file, `lessons.json`, with their steps as d
 - **ことだ (`n3-016`) follows the dictionary form or the ない-form.** Upstream said the ます-stem, and none of its examples does that.
 - **ことができる (`n5-059`) is marked formal**, as the potential's own note says. Both were neutral.
 
+### D9. The formation a learner reads is written in plain words, and 38 were corrected (2026-12-22)
+
+A construction's `formation` is parsed by the pattern matcher and the sentence miner, in the many spellings upstream used for one form (Verb-ますstem, Verb-stem, Verb-masu-stem). `src/utils/plainFormation.ts` writes it once more for a learner, with one spelling for each form (Verb (without ます)), as the prose field `plainFormation`. The template itself is left alone.
+
+Reading all of the N5-N3 ones for that showed that many taught something nobody says: 静かだかもしれない, 降りでしょう, したたらいい. 38 are corrected in `overrides.json`, each with its reason, and five example sentences that made the same mistakes are removed (彼女は医者だらしい).
+
 ## Where each thing is authored
 
 | File | Hand-written? | What it holds |
@@ -319,6 +325,7 @@ The conjugation lessons moved to one file, `lessons.json`, with their steps as d
 | `src/utils/buildingBlocks.ts` | code | Checks the building blocks: ids, the teaching order, the examples' hosts |
 | `src/utils/conjugator.ts` | code | The conjugation engine: dictionary form + class -> any form |
 | `src/utils/lessonSteps.ts` | code | Computes what each word of a step becomes, and writes the formation from the steps |
+| `src/utils/plainFormation.ts` | code | A construction's formation in plain words, for a lesson to show |
 | `src/utils/plainWords.ts` | code | The words a lesson never uses, and what to write instead |
 | `src/utils/formationCheck.ts` | code | Checks every inflection formation's worked examples against the conjugator |
 | `compiled/grammar/index/teaching-order.json` | generated | The chapters and the flat order |

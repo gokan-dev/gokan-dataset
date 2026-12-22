@@ -272,6 +272,7 @@ interface GrammarPoint {
     rule: string;          // in words. Prose `step1`, `step2`... in the text files
     pairs: { from: string; fromReading: string; to: string; toReading: string }[]; // 書く -> 書ける, computed by the conjugator
   }[];
+  plainFormation?: string; // a construction's formation in plain words, what a lesson shows. `formation` is the template the build parses
   stepNote?: string;       // the question a learner asks next ("Why not 書けられる?")
   builtOn?: {               // what the point is made of: see "builtOn" below. Every inflection point has one
     base?: 'dictionary' | { point: string; takes: 'form' | 'stem' }[]; // the form the point attaches to

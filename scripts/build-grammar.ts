@@ -18,6 +18,7 @@ import { toMorphToken } from '../src/utils/formationMiner';
 import { demandsHostForm, hostHead } from '../src/utils/hostWord';
 import { buildingBlockProblems, builtOnOf, type BuildingBlockEntry } from '../src/utils/buildingBlocks';
 import { kuromojiClassifier } from '../src/utils/formationCheck';
+import { plainFormation } from '../src/utils/plainFormation';
 import { compileSteps, formationText, type AuthoredLesson, type AuthoredLessonExample } from '../src/utils/lessonSteps';
 import { correctedTokenizer, SentenceTokenizer } from '../src/utils/tokenizer';
 import { occurrenceReading } from '../src/utils/sentenceReading';
@@ -1563,6 +1564,8 @@ async function main() {
                 ['shortExplanation', sanitizeGlyphs(lesson?.lesson.meaning ?? override?.shortExplanation ?? entry.short_explanation), lesson || override?.shortExplanation ? gokanFrom : contentFrom],
                 ['longExplanation', sanitizeGlyphs(lesson?.lesson.more ?? override?.longExplanation ?? entry.long_explanation), lesson || override?.longExplanation ? gokanFrom : contentFrom],
                 ['formation', sanitizeGlyphs(entryFormation), lesson || override?.formation ? gokanFrom : contentFrom],
+                // What a lesson shows under "How to form it". `formation` stays as the miner parses it.
+                ['plainFormation', lesson ? undefined : sanitizeGlyphs(plainFormation(entryFormation)), gokanFrom],
                 ['usageNote', usageNote, gokanFrom],
                 ...(lesson?.prose ?? []),
             ], derives ? [grammarLabel('grammar', id, SOURCE_LANG, 'derives', derives, gokanFrom)] : [], lesson?.lesson.name);
