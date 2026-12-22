@@ -6,7 +6,7 @@
 - **741 points** introduced, across **148 chapters**.
 - **25 more points** are realization variants, never introduced on their own (they rotate inside their canonical's card).
 - **99 lessons** containing **144 cases**, across 71 families.
-- Chapter size: min 2, median 4, max 12.
+- Chapter size: min 2, median 5, max 12.
 
 ## Contents by level
 
@@ -193,11 +193,10 @@ The most load-bearing verb form in the language: joining clauses, ongoing action
 | `n5-046` | Verb て～ | N5 |  |  |
 | `n5-047` | Verb て います <br>*(also Verb て いる)* | N5 | resulting-state (constraint) | ている: an action in progress, or the state left by a change (結婚している). |
 | `n5-049` | Verb て ください | N5 | polite-request (register) | The standard 'please do' (見てください). Softer: てくださいませんか. Who acts is the difference: Verb-て + ください asks someone else to act (帰ってください, 'please go home'), Verb-causative + て + ください asks permission to act yourself (帰らせてください, 'please let me go home'). |
-| `n5-050` | Verb ないで ください | N5 | polite-request (constraint) | 'Please don't': the negative request (見ないでください). |
 
 ### n5-c27 (N5) Plain verb forms: past and negative
 
-The casual past た (same euphony as the て-form just learned), the plain negative ない, and the plain past-negative なかった.
+The casual past た (same euphony as the て-form just learned), the plain negative ない, the plain past-negative なかった, and ないでください, built on ない.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -205,6 +204,7 @@ The casual past た (same euphony as the て-form just learned), the plain negat
 | `n5-906` | Plain negative: Verb ない | N5 |  |  |
 | `n5-907` | Plain past negative: Verb なかった | N5 |  |  |
 | `n5-919` | Negative て-form: Verb なくて | N5 |  |  |
+| `n5-050` | Verb ないで ください | N5 | polite-request (constraint) | 'Please don't': the negative request (見ないでください). |
 
 ### n5-c11 (N5) Before, after, when
 
@@ -561,6 +561,19 @@ Obligation five ways - and the five differ only by register. Plus permission and
 
 - **たらいい / たらいかがですか** (family `should`, 1 case): ～たらいい / ～たら いかがですか / ～といい / ～ばいい
 
+### n4-c11 (N4) Quoting and embedding
+
+と思う, という, っていう, かどうか - putting a whole clause inside a sentence.
+
+| Point | Form | Level | Family | Note |
+| --- | --- | --- | --- | --- |
+| `n4-101` | ～と思う | N4 |  | Plain form + と思う: 'I think that'. Volitional + と思う (行こうと思う): 'I'm thinking of doing'. |
+| `n4-102` | ～という | N4 | quoting (constraint) | Quotes or reports something said, or defines it (～ということ, ～というのは). Position is the difference: X + という on its own reports or defines ('they say that X'), X + という + Noun names the noun that follows it (「ハリー・ポッター」という本, 'a book called Harry Potter'). |
+| `n4-099` | ～という (〜to iu) Noun | N4 | quoting (register) | 'A ~ called X' (田中という人). Casual speech: っていう. |
+| `n4-092` | ～っていう | N4 | quoting (register) | Casual という: 'called' or 'that says', in conversation (田中っていう人). |
+| `n4-100` | どういう Noun | N4 | what-kind (constraint) | 'What kind of, what sort': often asks for an explanation (どういう意味ですか). |
+| `n4-075` | ～かどうか | N4 | whether-or-not (constraint) | Embedded yes/no question, 'whether or not' (来るかどうか分からない). |
+
 ### n4-c09 (N4) Intention and purpose
 
 つもり, ようと思う, ために, ように, and the ようにする/ようになる pair.
@@ -605,19 +618,6 @@ Obligation five ways - and the five differ only by register. Plus permission and
 - **かもしれない / だろう / ようだ** (family `inference`, 3 cases): ～かもしれない / ～だろう / ～ようだ / ～んだって
 - **みたいだ / かのようだ** (family `resemblance`, 1 case): ～みたいだ / ～かのようだ
 - **かしら / かなあ** (family `i-wonder`, 1 case): ～かしら / ～かなあ
-
-### n4-c11 (N4) Quoting and embedding
-
-と思う, という, っていう, かどうか - putting a whole clause inside a sentence.
-
-| Point | Form | Level | Family | Note |
-| --- | --- | --- | --- | --- |
-| `n4-101` | ～と思う | N4 |  | Plain form + と思う: 'I think that'. Volitional + と思う (行こうと思う): 'I'm thinking of doing'. |
-| `n4-102` | ～という | N4 | quoting (constraint) | Quotes or reports something said, or defines it (～ということ, ～というのは). Position is the difference: X + という on its own reports or defines ('they say that X'), X + という + Noun names the noun that follows it (「ハリー・ポッター」という本, 'a book called Harry Potter'). |
-| `n4-099` | ～という (〜to iu) Noun | N4 | quoting (register) | 'A ~ called X' (田中という人). Casual speech: っていう. |
-| `n4-092` | ～っていう | N4 | quoting (register) | Casual という: 'called' or 'that says', in conversation (田中っていう人). |
-| `n4-100` | どういう Noun | N4 | what-kind (constraint) | 'What kind of, what sort': often asks for an explanation (どういう意味ですか). |
-| `n4-075` | ～かどうか | N4 | whether-or-not (constraint) | Embedded yes/no question, 'whether or not' (来るかどうか分からない). |
 
 ### n4-c12 (N4) Explaining
 
@@ -697,10 +697,10 @@ Obligation five ways - and the five differ only by register. Plus permission and
 | --- | --- | --- | --- | --- |
 | `n4-005` | い-Adjective く する/なる | N4 | change-of-state (constraint) | する: you make it so (明るくする). なる: it became so (赤くなる). |
 | `n4-006` | な-adjective に する/なる | N4 | change-of-state (constraint) | する: you make it so (きれいにする). なる: it became so (元気になる). |
-| `n4-051` | Verb ない + ことにする | N4 | decisions (constraint) | 'Decide not to' (食べないことにした): your own decision. |
-| `n4-052` | Verb ない ことになる | N4 | decisions (constraint) | 'It has been decided that ~ not', by others or by circumstance. |
 | `n4-066` | Verb ることにする | N4 | decisions (constraint) | ことにする: YOU decide (行くことにした). Decided for you: ことになる. |
 | `n4-067` | Verb る ことになる | N4 | decisions (constraint) | ことになる: it was decided or arranged, not by you (転勤することになった). |
+| `n4-051` | Verb ない + ことにする | N4 | decisions (constraint) | 'Decide not to' (食べないことにした): your own decision. |
+| `n4-052` | Verb ない ことになる | N4 | decisions (constraint) | 'It has been decided that ~ not', by others or by circumstance. |
 
 ### n4-c17 (N4) Even if, as it is
 

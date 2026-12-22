@@ -125,6 +125,49 @@
     "variantRelation": {
       "type": "string"
     },
+    "builtOn": {
+      "type": "object",
+      "properties": {
+        "base": {
+          "anyOf": [
+            {
+              "type": "string",
+              "const": "dictionary"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "point": {
+                    "type": "string"
+                  },
+                  "takes": {
+                    "type": "string",
+                    "enum": [
+                      "form",
+                      "stem"
+                    ]
+                  }
+                },
+                "required": [
+                  "point",
+                  "takes"
+                ],
+                "additionalProperties": false
+              }
+            }
+          ]
+        },
+        "parts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
     "formalityLevel": {
       "type": "string",
       "enum": [

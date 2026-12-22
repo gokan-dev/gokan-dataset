@@ -4,6 +4,7 @@ import type { GrammarChapter, GrammarContrastIndex, GrammarPoint, GrammarTeachin
 import type { LanguageTag, TextByLanguage } from '../src/models/text.model';
 import { grammarLabel, grammarProse } from '../src/text/grammarText';
 import { addRenderings, labelsOf } from '../src/text/renderings';
+import { orderProblems } from '../src/utils/buildingBlocks';
 
 /**
  * Compiles the authored curriculum spine (data/curriculum/chapters.json) into
@@ -539,6 +540,18 @@ function main() {
     const order = chapters.flatMap(c => c.points);
     if (order.length !== points.size) {
         throw new Error(`Teaching order has ${order.length} entries for ${points.size} points - duplicated somewhere.`);
+    }
+
+    // A point is never introduced before the forms and points it is built on
+    // (data/raw/grammar/building-blocks.json): 〜ないでください before the ない-form
+    // would ask for a form the learner has not met.
+    const builtOn = Object.fromEntries([...allPoints.values()].flatMap(p => (p.builtOn ? [[p.id, p.builtOn]] : [])));
+    const outOfOrder = orderProblems(builtOn, order);
+    if (outOfOrder.length > 0) {
+        throw new Error(
+            `${outOfOrder.length} point(s) are introduced before what they are built on. ` +
+            `Move one of them in ${SPINE_PATH} or ${THEMES_PATH}:\n  ${outOfOrder.join('\n  ')}`
+        );
     }
 
     const teachingOrder: GrammarTeachingOrder = { order, chapters };

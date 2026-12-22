@@ -266,6 +266,10 @@ interface GrammarPoint {
     relatedPoints: string[]; // ids of the OTHER points in this family (derived at build time from every entry sharing this family.id, not hand-maintained)
     axis?: 'register' | 'constraint' | 'variant'; // WHAT this member adds over its siblings - see below
   };
+  builtOn?: {               // what the point is made of: see "builtOn" below. Every inflection point has one
+    base?: 'dictionary' | { point: string; takes: 'form' | 'stem' }[]; // the form the point attaches to
+    parts?: string[];       // the points it is made of, beyond its base
+  };
 }
 
 interface GrammarExample {
@@ -301,6 +305,17 @@ A formation such as `Verb-て form + から` teaches two things: the marker and 
 - **`reading`** is the kana of those tokens as kuromoji reads them. Most hosts link to no vocab entry, so there is no other reading, and the answer is typed in kana.
 
 The last build marks 591 curated examples, on 154 construction points and 13 inflection points.
+
+### `builtOn`: the forms and points a point is made of
+
+Authored in `data/raw/grammar/building-blocks.json` (`{ [pointId]: { base?, parts?, note? } }`; `note` is for the reviewer and is not compiled), checked by `src/utils/buildingBlocks.ts`. So a page can say "you need the て-form first" and link it, and the teaching order can be held to it.
+
+- **`base`** is the form the point attaches to. `"dictionary"` marks a conjugation point made straight from the dictionary form (the て-form, the ない-form); only an `inflection` point may say it. Otherwise each entry names the point that teaches the form, and whether the point takes that form whole (`form`: 食べて + いる) or its stem (`stem`: 食べ + ながら from ます, 書か + ずに from ない, 書かせ + られる from the causative). Several entries mean any of them (ても after 食べて, 高くて, 書かなくて).
+- **`parts`** are the points it is made of beyond its base: てしまう for ちゃう, ば and いい for ばいい.
+
+Build checks: every `inflection` point has an entry; every id names a compiled point, never a variant (the canonical is the one taught) nor itself; and the teaching order (`build-curriculum.ts`) never introduces a point before anything it names. A test (`scripts/building-blocks.test.ts`) also holds the bases to the examples: where an example's host word is a verb or an い-adjective, the text from the host on must start with one of its bases (or a base of a verb derived from it: 行われている is the て-form of the passive of 行う).
+
+The last build: 143 entries, all 40 inflection points (19 from the dictionary form) and 103 constructions.
 
 ### `GrammarExample.ruledOut`: siblings the sentence excludes by connection
 
@@ -379,9 +394,12 @@ type GrammarConjugations = Record<string, {   // grammar point id
     targetReading: string;    // のんで  - accepted as an alternative answer
     alternatives?: string[];  // other correct answers, e.g. 書かされる for the causative-passive
     wordClass: 'godan' | 'ichidan' | 'irregular' | 'i-adjective' | 'na-adjective';
+    looksIchidan?: true;      // a godan verb ending in いる/える (帰る): see "trap verbs" below
   }[];
 }>;
 ```
+
+**Trap verbs.** 帰る, 入る, 走る, 知る and 切る are godan verbs that end in いる or える and so look ichidan: the conjugations learners get wrong most (帰ない for 帰らない). Every drill that asks godan verbs is given two of them, rotating over the drills, at fixed places among its first items. A drill may hold a third, which frequency put there anyway (知る often is). Each is marked `looksIchidan` so an app can say why the answer is what it is. The build fails if a given one does not make it in.
 
 **No authored Japanese.** Lemmas come from the frequency-ordered vocab index; targets are computed by `src/utils/conjugator.ts`, which is tested per form × class.
 
@@ -397,7 +415,7 @@ Four things it cannot do, handled explicitly:
 - **`する` comes back as 五段・ラ行**, colliding with 擦る (a real godan ラ行 verb also read する). Irregulars come from a hardcoded table. `する` is also *injected* into the inventory, since the vocab index carries it as 為る at position ~18,200.
 - **な-adjectives are 名詞 with `conjugated_type: '*'`**: detected from `pos_detail_1 === '形容動詞語幹'`.
 - **Passive and potential exclude ichidan verbs.** 食べられる is *both*, so an ichidan item cannot say which form was asked. Godan keeps them distinct (書かれる vs 書ける).
-- **Morphology cannot judge plausibility.** 見えたい is derivable and is not Japanese, because 見える is already stative. Stative verbs are excluded from the forms needing a volitional agent (たい, causative, causative-passive, potential). 分かる is also excluded from the potential, where 分かれる collides with 分かれる/別れる.
+- **Morphology cannot judge plausibility.** 見えたい is derivable and is not Japanese, because 見える is already stative. Stative verbs are excluded from the forms needing a volitional agent (たい, causative, causative-passive, potential). 分かる is also excluded from the potential, where 分かれる collides with 分かれる/別れる, and so are 知る (知れる means "to become known": a learner says 分かる) and 入る (はいれる is written like 入れる, いれる, "to put in").
 
 Build guards: every inflection point must have a form mapping and at least 6 items, and a target identical to its lemma fails the build.
 

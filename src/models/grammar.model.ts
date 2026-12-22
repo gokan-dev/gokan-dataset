@@ -77,6 +77,27 @@ export interface GrammarExample {
 }
 
 /**
+ * A point whose form another attaches to, taken whole (`form`: 待って + から) or as its stem
+ * (`stem`: 書か + ずに, the ない-form without ない).
+ */
+export interface GrammarBase {
+    point: string;
+    takes: 'form' | 'stem';
+}
+
+/** What a grammar point is built on (GrammarPoint.builtOn). */
+export interface GrammarBuiltOn {
+    /**
+     * The forms it attaches to, one per kind of word it takes (〜ても: the て-form of a verb and
+     * of an い-adjective), or "dictionary" for a conjugation point that starts from the
+     * dictionary form. Absent when it attaches to no taught form.
+     */
+    base?: 'dictionary' | GrammarBase[];
+    /** The other points it is made of, besides its bases (〜てもらえませんか: 〜てもらう and the potential). */
+    parts?: string[];
+}
+
+/**
  * A single grammar point (e.g. "{a} が いちばん～"). Sourced from the
  * hanabira.org-japanese-content dataset (data/raw/grammar/*.json, CC BY 4.0,
  * attribution required - see the credit link on the gokan-srs About page).
@@ -149,6 +170,13 @@ export interface GrammarPoint {
     variantOf?: string;
     /** The operation relating this point to its canonical: politeness, particle, contraction, or a combination. */
     variantRelation?: string;
+    /**
+     * What this point is built on: the forms it attaches to and the points it is made of
+     * (data/raw/grammar/building-blocks.json, gokan-dev/gokan-srs#360). Every conjugation point
+     * has it. A construction has it only when it attaches to a taught form or is made of other
+     * points. Never introduced before what it names (the teaching-order build fails otherwise).
+     */
+    builtOn?: GrammarBuiltOn;
     examples: GrammarExample[];
     /**
      * Register/formality of this point, for points that have one (most don't -
@@ -429,6 +457,11 @@ export interface GrammarDrillItem {
     /** Equally correct alternatives, e.g. 書かされる for the causative-passive. */
     alternatives?: string[];
     wordClass: 'godan' | 'ichidan' | 'irregular' | 'i-adjective' | 'na-adjective';
+    /**
+     * A godan verb that ends in いる or える and so looks ichidan (帰る gives 帰らない, never
+     * 帰ない): the verbs learners get wrong most. Every drill that asks godan verbs carries two.
+     */
+    looksIchidan?: true;
 }
 
 /**
