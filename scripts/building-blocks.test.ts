@@ -23,6 +23,7 @@ const built = fs.existsSync(ORDER_PATH) && fs.existsSync(POINTS_DIR);
  */
 const KNOWN_HOST_EXCEPTIONS: Record<string, string> = {
     '雨が降り始めたとたん、みんなが傘をさした。': 'the host is the compound 降り始める, recorded as 降る',
+    '彼が無事に帰ってきますように。': 'the host is the compound 帰ってくる, recorded as 帰る',
 };
 
 describe.skipIf(!built)('building blocks, as built', () => {
