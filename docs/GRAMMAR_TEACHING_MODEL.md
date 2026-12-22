@@ -120,7 +120,7 @@ A lesson explains something new, so it never explains it with another new thing.
 - **Short sentences, one idea each.** Start with what the learner can already say, then what is new.
 - **The names of the forms stay** (て-form, potential form, passive form), because textbooks and teachers use them. The lesson gives the name, then the meaning. Godan and ichidan stay for the same reason, always with example verbs beside them.
 
-The words to avoid, and what to write instead, are listed in `src/utils/plainWords.ts`. `scripts/plain-words.test.ts` refuses them in every text Gokan wrote for a learner, and in every N5-N3 explanation (D7).
+The words to avoid, and what to write instead, are listed in `src/utils/plainWords.ts`. `scripts/plain-words.test.ts` refuses them in every text a learner reads, at every level, and checks that every construction has a meaning Gokan wrote, short and with a Japanese example in it (D7, D10).
 
 ## Chapter
 
@@ -131,7 +131,7 @@ They exist because the upstream data is alphabetical, which is actively hostile:
 Chapters come from three places:
 
 1. **Hand-written, N5 and N4** (`data/curriculum/chapters.json`, 46 chapters). At these levels points genuinely depend on each other: 「Verb た ことがある」 is unteachable before the た-form. So the sequence is authored by hand.
-2. **Generated from families, N3 to N1** (60 chapters). Above N3 points are largely independent idioms with no dependency chain, so the useful thing to do is group each family together and let the lessons do the teaching.
+2. **Generated from families, N3 to N1** (60 chapters). Above N3 points are largely independent idioms with no dependency chain, so the useful thing to do is group each family together and let the lessons do the teaching. The build decides which of these chapters exist. Their titles and introductions are written by hand in `data/curriculum/family-chapters.json` (D11).
 3. **Hand-written themes, N3 to N1** (`data/curriculum/themes.json`, 42 chapters) for the points a theme lists, family or not (see "A theme keeps the points it lists" below). These replaced an alphabetical dump that put 42% of the whole dataset into 18 buckets of 20 named "Further N2 patterns (3 of 5)". One bucket held にほかならない, ということ, "whenever", "before" and "based-on" side by side, related only by having adjacent ids. A theme does not claim to sequence its points against each other; it only guarantees the chapter has a subject.
 
 **A chapter's level is its position, not a claim about its contents.** `n5-c17` is an N5 chapter that contains だが (N2) and ものの (N2), because those are register variants of でも, and a register variant adds no new structure. Gating them behind two more JLPT levels would only mean the ladder is never seen whole.
@@ -231,9 +231,8 @@ Those get an **interchangeable note**, not a lesson, and authoring a lesson that
 - **Confusion sets that cross families cannot be expressed.** A lesson lives inside one family. If a learner mixes up それでは (sequence-then) with しかし (contradiction), no lesson can pair them, because they are in different families. This is a real limitation of the model, not an authoring backlog.
 - **`axis` is heuristic-seeded and only partly hand-reviewed.** It was seeded from the wording of each point's usage note, which over-assigns `register` to anything whose note happens to mention only formality. The absorb rule is capped at 3 JLPT levels of distance as a guardrail, and points held back by that cap are printed at build time as hand-correction candidates.
 - **Lessons cover the worst confusions, not every family.** Since the family-coverage pass nearly every confusable point has a family and a usage note (which is what the quiz card shows), but only 68 of the 123 families have an authored lesson. A family with no lesson still gets its related points and differentiator on the detail page.
-- **269 N5-N3 constructions keep their upstream meaning line** ("Express a reason or a cause for something"). It uses none of the refused words, but it is not a lesson: no example, and a list of translations. To be rewritten chapter by chapter, like the conjugation lessons and the patterns of D9.
-- **The upstream N2 and N1 explanations are not in plain words yet.** The check covers the text Gokan wrote at every level and all of N5-N3. The rest is the imported text, to be rewritten level by level, then added to the check.
-- **The N2 and N1 formations have not been read against their examples**, as the N5-N3 ones were (D9). The same mistakes are likely there.
+- **N2 and N1 lessons say what a point starts from only in their text.** `building-blocks.json` (D6) covers the N5-N3 points.
+- **The upstream sentences that stayed were only read for mistakes.** Many are correct but plain or a little stiff. A point's sentences can be replaced as a whole in `overrides.json` (`examples`), as D10 did for the worst ones.
 - **The 75 unfamilied points are unfamilied on purpose**: 38 conjugation drills, and one-off constructions (を, ずつ, すぎる, …) with no sibling to confuse them with. A new upstream point with a real sibling should get a family in the same change that adds it.
 
 ## Decisions
@@ -308,12 +307,31 @@ A construction's `formation` is parsed by the pattern matcher and the sentence m
 
 Reading all of the N5-N3 ones for that showed that many taught something nobody says: 静かだかもしれない, 降りでしょう, したたらいい. 38 are corrected in `overrides.json`, each with its reason, and five example sentences that made the same mistakes are removed (彼女は医者だらしい).
 
+### D10. Every construction's lesson was rewritten, at every level (2026-12-22)
+
+D7 made the conjugation lessons plain. The constructions still opened with an imported line ("Express a reason or a cause for something"). All of them now have a meaning, an explanation and, where they have near-synonyms, a "how it differs" note written by Gokan in `overrides.json` and `formality.json`:
+
+- **The meaning** says what it means in a few English words, then shows one short sentence with its translation. At most 150 characters.
+- **The explanation** says how to attach it, where a learner will meet it (with friends, at work, in novels), and the mistake to avoid, each with an example. For the rarest N1 points it says plainly that reading them is enough.
+- **The note** puts the point beside the one it is most confused with, with an example of each.
+
+Reading every pattern against its sentences, as D9 did for N5-N3, found the same kind of mistakes in N2 and N1: 見た以来, 行くざるを得ない, 学生の以上. 109 formations were corrected, about 100 sentences that are not correct Japanese were removed, and 62 points whose imported sentences were mostly wrong got new ones (219 sentences by Gokan). Each entry's `note` says why.
+
+- **A corrected formation also moves the quiz's blank**, because the matcher reads it. Every changed point was located before and after. Where plain wording made the blank worse, the wording follows the matcher: `Verb ～うが` and not `Verb-volitional form + が` (which took the が of バスが), `どこ + Particle` and not each particle spelled out (which blanked どこに, not どこ).
+
+### D11. Every chapter opens with words written for it (2026-12-22)
+
+A family chapter's title and introduction were made by the build: "N2: Conditional (If / Assuming That)", then "3 ways to say this at N2. You will meet others at other levels". A learner meets them at the top of a lesson, and they say nothing about what is coming. The 60 family chapters now have their own title and introduction, with an example or two taken from their lessons, and the 31 N2 and N1 themes were rewritten the same way.
+
+The level left the titles, because each chapter now has its own ("Instead of", "It depends"). The build stops when a family chapter has no words, or when words have no chapter, so a new upstream point that makes a new chapter needs its introduction in the same change.
+
 ## Where each thing is authored
 
 | File | Hand-written? | What it holds |
 | --- | --- | --- |
 | `data/curriculum/chapters.json` | yes | The N5/N4 chapter spine |
 | `data/curriculum/themes.json` | yes | N3-N1 thematic chapters; a theme keeps every point it lists |
+| `data/curriculum/family-chapters.json` | yes | The title and introduction of each family chapter (D11) |
 | `data/raw/grammar/formality.json` | yes | Family, axis, register and usage note per point |
 | `data/raw/grammar/contrasts.json` | yes | Lessons and cases |
 | `data/raw/grammar/variants.json` | yes | Which points are realizations of another |
