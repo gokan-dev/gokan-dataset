@@ -343,7 +343,7 @@ gokan-srs#361 asked for a card "for every chapter that inflects or contrasts". 1
 - **From 3 points on, a chapter has a card or a written reason not to.** With 2 points, each lesson's "how it differs" already puts the two side by side, so a card would repeat it. One chapter of 2 points has one all the same, because learners mix its two up so often (たことがある and ことがある). 4 larger chapters have none: their points have nothing in common.
 - **A card compares what a learner mixes up, not every point of the chapter.** A theme gathers points around a subject, so its card often has two or three small tables and leaves out a point that resembles none.
 - **No made-up differences.** The first draft said that ともなく is for the eyes and ともなしに for the ears. They mean the same. A table that puts points of axis `variant` side by side must now say in its note that they do not differ, or the build stops. For the points of one group in `same-meaning.json`, only how formal they are, or what they attach to, may differ: no check can tell, so a reviewer reads those rows.
-- **Most sentences are the lessons' own** (the example in each point's meaning). About 170 are new, written so that the lines of a table can be compared.
+- **Most sentences are the lessons' own** (the example in each point's meaning). About 100 are new, written so that the lines of a table can be compared.
 - **The causative-passive is shown in its short form** (書かされる), the one people say, as Genki II lesson 23 does (待たされる). The note gives the long one.
 
 ## Where each thing is authored
