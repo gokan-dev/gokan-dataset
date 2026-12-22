@@ -131,7 +131,7 @@ They exist because the upstream data is alphabetical, which is actively hostile:
 Chapters come from three places:
 
 1. **Hand-written, N5 and N4** (`data/curriculum/chapters.json`, 46 chapters). At these levels points genuinely depend on each other: 「Verb た ことがある」 is unteachable before the た-form. So the sequence is authored by hand.
-2. **Generated from families, N3 to N1** (60 chapters). Above N3 points are largely independent idioms with no dependency chain, so the useful thing to do is group each family together and let the lessons do the teaching.
+2. **Generated from families, N3 to N1** (60 chapters). Above N3 points are largely independent idioms with no dependency chain, so the useful thing to do is group each family together and let the lessons do the teaching. The build decides which of these chapters exist. Their titles and introductions are written by hand in `data/curriculum/family-chapters.json` (D11).
 3. **Hand-written themes, N3 to N1** (`data/curriculum/themes.json`, 42 chapters) for the points a theme lists, family or not (see "A theme keeps the points it lists" below). These replaced an alphabetical dump that put 42% of the whole dataset into 18 buckets of 20 named "Further N2 patterns (3 of 5)". One bucket held にほかならない, ということ, "whenever", "before" and "based-on" side by side, related only by having adjacent ids. A theme does not claim to sequence its points against each other; it only guarantees the chapter has a subject.
 
 **A chapter's level is its position, not a claim about its contents.** `n5-c17` is an N5 chapter that contains だが (N2) and ものの (N2), because those are register variants of でも, and a register variant adds no new structure. Gating them behind two more JLPT levels would only mean the ladder is never seen whole.
@@ -319,12 +319,19 @@ Reading every pattern against its sentences, as D9 did for N5-N3, found the same
 
 - **A corrected formation also moves the quiz's blank**, because the matcher reads it. Every changed point was located before and after. Where plain wording made the blank worse, the wording follows the matcher: `Verb ～うが` and not `Verb-volitional form + が` (which took the が of バスが), `どこ + Particle` and not each particle spelled out (which blanked どこに, not どこ).
 
+### D11. Every chapter opens with words written for it (2026-12-22)
+
+A family chapter's title and introduction were made by the build: "N2: Conditional (If / Assuming That)", then "3 ways to say this at N2. You will meet others at other levels". A learner meets them at the top of a lesson, and they say nothing about what is coming. The 60 family chapters now have their own title and introduction, with an example or two taken from their lessons, and the 31 N2 and N1 themes were rewritten the same way.
+
+The level left the titles, because each chapter now has its own ("Instead of", "It depends"). The build stops when a family chapter has no words, or when words have no chapter, so a new upstream point that makes a new chapter needs its introduction in the same change.
+
 ## Where each thing is authored
 
 | File | Hand-written? | What it holds |
 | --- | --- | --- |
 | `data/curriculum/chapters.json` | yes | The N5/N4 chapter spine |
 | `data/curriculum/themes.json` | yes | N3-N1 thematic chapters; a theme keeps every point it lists |
+| `data/curriculum/family-chapters.json` | yes | The title and introduction of each family chapter (D11) |
 | `data/raw/grammar/formality.json` | yes | Family, axis, register and usage note per point |
 | `data/raw/grammar/contrasts.json` | yes | Lessons and cases |
 | `data/raw/grammar/variants.json` | yes | Which points are realizations of another |

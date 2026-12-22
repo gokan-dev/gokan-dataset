@@ -4,6 +4,7 @@ import path from 'path';
 import type { GrammarChapter, GrammarContrastIndex, GrammarPoint, GrammarTeachingOrder } from '../src/models/grammar.model';
 import type { TextByLanguage } from '../src/models/text.model';
 import { labelsOf, proseOf, valueText } from '../src/text/renderings';
+import { familyChapterWords } from './build-curriculum';
 
 /** The English the app reads: a chapter's title, a point's labels and prose. */
 const chapterTitle = (chapter: GrammarChapter): string | undefined => labelsOf(chapter.text, 'en', { field: 'title' })[0];
@@ -168,7 +169,7 @@ describe.skipIf(!built)('compiled teaching order', () => {
         // than one level, where every member shares one family, is an absorbed
         // ladder - so it may not contain a constraint member, and may not be
         // larger than the ladder cap. Anything bigger or mixed is level-gated
-        // instead, which shows up as a level-prefixed title.
+        // instead: one chapter per level.
         const offenders: string[] = [];
         for (const chapter of order.chapters) {
             const members = chapter.points.map(id => points.get(id)!);
@@ -183,7 +184,7 @@ describe.skipIf(!built)('compiled teaching order', () => {
         expect(offenders).toEqual([]);
     });
 
-    it('names the level in the title of a family taught as level-gated waves', () => {
+    it('gives every chapter its own title, a family taught one level at a time included', () => {
         // Three chapters all titled "Concession (Even Though / Although /
         // Despite)" are indistinguishable in a chapter list.
         const byTitle = new Map<string, string[]>();
@@ -193,6 +194,23 @@ describe.skipIf(!built)('compiled teaching order', () => {
         }
         const collisions = [...byTitle].filter(([, ids]) => ids.length > 1).map(([title, ids]) => `${title}: ${ids.join(', ')}`);
         expect(collisions).toEqual([]);
+    });
+});
+
+describe('the hand-written words of the family chapters', () => {
+    const words = { title: 'Instead of', summary: 'かわりに is one thing instead of another.' };
+
+    it('gives a chapter the words written for it', () => {
+        const family = familyChapterWords({ 'n3-fam-instead-of': words });
+        const text = family.textOf('n3-fam-instead-of');
+        expect(labelsOf(text, 'en', { field: 'title' })).toEqual([words.title]);
+        expect(family.problems()).toEqual([]);
+    });
+
+    it('names a chapter nobody wrote, and words whose chapter is gone', () => {
+        const family = familyChapterWords({ 'n3-fam-old': words });
+        family.textOf('n3-fam-new');
+        expect(family.problems()).toEqual(['"n3-fam-new" has no title and introduction', '"n3-fam-old" is not a chapter any more']);
     });
 });
 

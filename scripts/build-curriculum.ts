@@ -3,7 +3,7 @@ import path from 'path';
 import type { GrammarChapter, GrammarContrastIndex, GrammarPoint, GrammarTeachingOrder } from '../src/models/grammar.model';
 import type { LanguageTag, TextByLanguage } from '../src/models/text.model';
 import { grammarLabel, grammarProse } from '../src/text/grammarText';
-import { addRenderings, labelsOf } from '../src/text/renderings';
+import { addRenderings } from '../src/text/renderings';
 import { orderProblems } from '../src/utils/buildingBlocks';
 
 /**
@@ -31,6 +31,8 @@ import { orderProblems } from '../src/utils/buildingBlocks';
  *    most of the available benefit and hand-sequencing buys little. The themes
  *    are the coarser second half of that: they do not sequence the points
  *    against each other, they only guarantee a chapter has a subject.
+ *    A family chapter's title and introduction are written by hand too
+ *    (data/curriculum/family-chapters.json).
  *
  * Themes replaced an alphabetical `FILL_CHAPTER_SIZE` dump that put 42% of the
  * dataset into 18 buckets of 20 named "Further N2 patterns (3 of 5)" - a bucket
@@ -55,6 +57,7 @@ const POINTS_DIR = './build/assembled/grammar/points';
 const OUTPUT_PATH = './build/assembled/grammar/index/teaching-order.json';
 const SPINE_PATH = './data/curriculum/chapters.json';
 const THEMES_PATH = './data/curriculum/themes.json';
+const FAMILY_CHAPTERS_PATH = './data/curriculum/family-chapters.json';
 const CONTRASTS_PATH = './build/assembled/grammar/index/contrasts.json';
 
 /** Unthemed points, grouped into fallback chapters of at most this many. */
@@ -148,34 +151,16 @@ interface ChapterWords {
 }
 
 /**
- * The words of the chapters this build makes rather than reads: each language writes its own,
- * from the family's name in that language. A language without templates gets no text for them.
+ * The words of the fallback chapters, which nobody wrote: each language has its own. A language
+ * without templates gets no text for them.
  */
 interface GeneratedChapterTemplates {
-    /** An absorbed register ladder, the whole family in one chapter. */
-    ladder(family: string): ChapterWords;
-    /** One level of a family taught one level at a time. */
-    levelGated(level: string, family: string, members: number): ChapterWords;
-    /** A family's members at one level, the family taught there whole. */
-    family(level: string, family: string, members: number): ChapterWords;
     /** A fallback bucket of points no theme covers. */
     further(level: string, part: number, total: number): ChapterWords;
 }
 
 export const GENERATED_CHAPTERS: Record<LanguageTag, GeneratedChapterTemplates> = {
     en: {
-        ladder: family => ({
-            title: family,
-            summary: `Several ways to say the same thing, from the most casual to the most formal. Learn the first one well. For each of the others, you only need to know how formal it sounds.`,
-        }),
-        levelGated: (level, family, members) => ({
-            title: `${level}: ${family}`,
-            summary: `${members === 1 ? 'One way' : `${members} ways`} to say this at ${level}. You will meet others at other levels, and you can see them all together on the family page.`,
-        }),
-        family: (level, family, members) => ({
-            title: family,
-            summary: `${members === 1 ? 'One way' : `${members} ways`} to say this at ${level}. They look alike, so read how each one differs before you practise.`,
-        }),
         further: (level, part, total) => ({
             title: `Further ${level} patterns (${part} of ${total})`,
             summary: `More ${level} patterns, each with its own meaning. You can learn them in any order.`,
@@ -193,14 +178,33 @@ function chapterText(id: string, words: [LanguageTag, ChapterWords][]): TextByLa
     return text;
 }
 
-/** A generated chapter's text in every language that has templates and, where it needs one, the family's name. */
-function generatedText(id: string, family: GrammarPoint | undefined, words: (templates: GeneratedChapterTemplates, family: string) => ChapterWords): TextByLanguage {
-    const byLang: [LanguageTag, ChapterWords][] = [];
-    for (const [lang, templates] of Object.entries(GENERATED_CHAPTERS).sort(([a], [b]) => (a < b ? -1 : 1))) {
-        const name = family ? labelsOf(family.text, lang, { field: 'family' })[0] : '';
-        if (name !== undefined) byLang.push([lang, words(templates, name)]);
-    }
-    return chapterText(id, byLang);
+/** A fallback chapter's text in every language that has templates. */
+function generatedText(id: string, words: (templates: GeneratedChapterTemplates) => ChapterWords): TextByLanguage {
+    return chapterText(id, Object.entries(GENERATED_CHAPTERS)
+        .sort(([a], [b]) => (a < b ? -1 : 1))
+        .map(([lang, templates]): [LanguageTag, ChapterWords] => [lang, words(templates)]));
+}
+
+/**
+ * The hand-written words of the family chapters, by chapter id. The build decides which of those
+ * chapters exist, so the two can drift apart: `problems` names every chapter without words and
+ * every words without a chapter.
+ */
+export function familyChapterWords(written: Record<string, ChapterWords>) {
+    const used = new Set<string>();
+    const missing: string[] = [];
+    return {
+        textOf(id: string): TextByLanguage {
+            used.add(id);
+            if (written[id]) return chapterText(id, [[AUTHORED_LANG, written[id]]]);
+            missing.push(id);
+            return {};
+        },
+        problems: (): string[] => [
+            ...missing.map(id => `"${id}" has no title and introduction`),
+            ...Object.keys(written).filter(id => !used.has(id)).map(id => `"${id}" is not a chapter any more`),
+        ],
+    };
 }
 
 function loadPoints(): Map<string, GrammarPoint> {
@@ -291,6 +295,7 @@ function main() {
     const themes: { themes: AuthoredTheme[] } = fs.existsSync(THEMES_PATH)
         ? JSON.parse(fs.readFileSync(THEMES_PATH, 'utf-8'))
         : { themes: [] };
+    const familyWords = familyChapterWords((JSON.parse(fs.readFileSync(FAMILY_CHAPTERS_PATH, 'utf-8')) as { chapters: Record<string, ChapterWords> }).chapters);
     // Point id -> the level of the authored theme that lists it (see Tier 2b).
     const themedAtLevel = new Map<string, number>();
     for (const theme of themes.themes) for (const id of theme.points) themedAtLevel.set(id, theme.jlptLevel);
@@ -417,7 +422,7 @@ function main() {
             id,
             jlptLevel: placeAt,
             points: ordered.map(m => m.id),
-            text: generatedText(id, ordered[0], (t, family) => t.ladder(family)),
+            text: familyWords.textOf(id),
         });
         absorbedLadders.push(`${familyId} (${ordered.length} members, N${[...levels].sort((a, b) => b - a).map(l => l).join('/N')} -> ${id})`);
     }
@@ -454,17 +459,11 @@ function main() {
             if (members.length < MIN_FAMILY_CHAPTER) continue;
             const id = `${LEVEL_NAMES[level].toLowerCase()}-fam-${familyId}`;
             for (const member of members) claim(member.id, id);
-            // A level-gated family gets its level in the title, because the same
-            // family name would otherwise head two or three chapters with no way
-            // to tell them apart in a chapter list.
-            const split = levelGatedLadders.has(familyId);
             chapters.push({
                 id,
                 jlptLevel: level,
                 points: members.map(m => m.id),
-                text: generatedText(id, members[0], (t, family) => split
-                    ? t.levelGated(LEVEL_NAMES[level], family, members.length)
-                    : t.family(LEVEL_NAMES[level], family, members.length)),
+                text: familyWords.textOf(id),
             });
         }
 
@@ -507,9 +506,14 @@ function main() {
                 id,
                 jlptLevel: level,
                 points: lesson.map(p => p.id),
-                text: generatedText(id, undefined, t => t.further(LEVEL_NAMES[level], part, total)),
+                text: generatedText(id, t => t.further(LEVEL_NAMES[level], part, total)),
             });
         }
+    }
+
+    const unwritten = familyWords.problems();
+    if (unwritten.length > 0) {
+        throw new Error(`${FAMILY_CHAPTERS_PATH} does not match the family chapters:\n  ${unwritten.join('\n  ')}`);
     }
 
     // --- Coverage: every surviving point in exactly one chapter --------------

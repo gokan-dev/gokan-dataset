@@ -24,6 +24,10 @@ const raw = <T>(name: string): Record<string, T> => {
 const authored = <T>(file: string): [string, T][] =>
     Object.entries(readAuthoredJson<Record<string, T>>(file)).filter(([id]) => !id.startsWith('_'));
 
+/** The hand-written chapters of the near-synonym families. */
+const familyChapters = (): [string, { title: string; summary: string }][] =>
+    Object.entries((JSON.parse(fs.readFileSync('data/curriculum/family-chapters.json', 'utf-8')) as { chapters: Record<string, { title: string; summary: string }> }).chapters);
+
 /** The texts of the lessons and chapters, held to the writing rules of a finished lesson. */
 function lessonTexts(): Text[] {
     const lessons = authored<AuthoredLesson>(LESSONS_PATH).flatMap(([id, l]): Text[] => [
@@ -36,8 +40,9 @@ function lessonTexts(): Text[] {
         return list.flatMap((c): Text[] => [[`${c.id} title`, c.title], [`${c.id} summary`, c.summary]]);
     };
     const templates = GENERATED_CHAPTERS.en;
-    const generated = [templates.ladder('Family'), templates.levelGated('N3', 'Family', 3), templates.family('N3', 'Family', 3), templates.further('N3', 1, 2)];
-    return [...lessons, ...points, ...curriculum('chapters.json', 'chapters'), ...curriculum('themes.json', 'themes').filter(([where]) => where.startsWith('n3')), ...generated.map((g, i): Text => [`generated chapter ${i}`, g.summary])];
+    const generated = [templates.further('N3', 1, 2)];
+    const families = familyChapters().flatMap(([id, c]): Text[] => [[`${id} title`, c.title], [`${id} summary`, c.summary]]);
+    return [...lessons, ...points, ...curriculum('chapters.json', 'chapters'), ...curriculum('themes.json', 'themes'), ...families, ...generated.map((g, i): Text => [`generated chapter ${i}`, g.summary])];
 }
 
 interface Correction { adopt?: string; formation?: string; shortExplanation?: string; longExplanation?: string; examples?: { jp: string; en: string }[] }
@@ -72,9 +77,7 @@ function otherTexts(): Text[] {
         .flatMap(([id, e]): Text[] => [[`${id} usage note`, e.usageNote], [`${id} family`, e.family?.name]]);
     const cases = Object.entries(raw<{ lessons?: { id: string; cases: { situation: string; guidance: string }[] }[] }>('contrasts.json'))
         .flatMap(([family, f]) => (f.lessons ?? []).flatMap(l => l.cases.flatMap((c): Text[] => [[`${family}/${l.id} situation`, c.situation], [`${family}/${l.id} guidance`, c.guidance]])));
-    const themes = (JSON.parse(fs.readFileSync('data/curriculum/themes.json', 'utf-8')) as { themes: { id: string; title: string; summary: string }[] }).themes
-        .flatMap((t): Text[] => [[`${t.id} title`, t.title], [`${t.id} summary`, t.summary]]);
-    return [...formations, ...notes, ...cases, ...themes];
+    return [...formations, ...notes, ...cases];
 }
 
 const problems = (texts: Text[], check: (text: string) => string[]): string[] =>
@@ -99,6 +102,15 @@ describe('plain words', () => {
     it('every construction is explained by Gokan, with a Japanese example in its meaning', () => {
         const bare = constructions().filter(({ override }) => !override.adopt && !/[ぁ-んァ-ヶ一-龯]{2}/.test(override.shortExplanation ?? '')).map(({ id }) => id);
         expect(bare).toEqual([]);
+    });
+
+    it('every chapter has its own title, and an introduction with a Japanese example', () => {
+        const themes = (JSON.parse(fs.readFileSync('data/curriculum/themes.json', 'utf-8')) as { themes: { id: string; title: string; summary: string }[] }).themes;
+        const chapters = [...familyChapters(), ...themes.map((t): [string, { title: string; summary: string }] => [t.id, t])];
+        const titles = chapters.map(([, c]) => c.title);
+        expect(titles.filter((t, i) => titles.indexOf(t) !== i)).toEqual([]);
+        expect(chapters.filter(([id, c]) => !id.startsWith('n3-t-') && !/[ぁ-んァ-ヶ一-龯]{3}/.test(c.summary)).map(([id]) => id)).toEqual([]);
+        expect(chapters.filter(([, c]) => c.summary.length > 260 || c.title.length > 60).map(([id, c]) => `${id} ${c.title.length} ${c.summary.length}`)).toEqual([]);
     });
 
     it('reads the overrides the build reads', () => {
