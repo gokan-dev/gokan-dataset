@@ -85,6 +85,24 @@ export interface GrammarBase {
     takes: 'form' | 'stem';
 }
 
+/** One word a step shows, from its dictionary form to the form taught, each with its reading in kana. */
+export interface GrammarStepPair {
+    from: string;
+    fromReading: string;
+    to: string;
+    toReading: string;
+}
+
+/**
+ * One step of how a conjugation point's form is made, for one kind of word. Its rule in words is
+ * the point's prose `step1`, `step2`..., in the order of `steps`. Several steps may share a kind
+ * (the て-form of godan verbs has one per ending).
+ */
+export interface GrammarStep {
+    kind: 'godan' | 'ichidan' | 'irregular' | 'i-adjective' | 'na-adjective';
+    pairs: GrammarStepPair[];
+}
+
 /** What a grammar point is built on (GrammarPoint.builtOn). */
 export interface GrammarBuiltOn {
     /**
@@ -106,7 +124,9 @@ export interface GrammarBuiltOn {
  * `derives`, `family` (the family's name, the family's own rendering), and
  * `title` / `romaji` (the source's spelling, only where rendering the core
  * would not give it back); prose `shortExplanation`, `longExplanation`,
- * `formation` and `usageNote`.
+ * `formation` and `usageNote`, and for a conjugation point `step1`, `step2`...
+ * (the rule of each of its `steps`) and `stepNote` (the question a learner asks next).
+ * A construction has `plainFormation`: its formation in plain words, for a learner to read.
  */
 export interface GrammarPoint {
     /** Stable id assigned at build time from this vendored snapshot (e.g. "n5-001") - the upstream dataset has no ids of its own. */
@@ -177,6 +197,11 @@ export interface GrammarPoint {
      * points. Never introduced before what it names (the teaching-order build fails otherwise).
      */
     builtOn?: GrammarBuiltOn;
+    /**
+     * How the form is made, one step per kind of word (data/raw/grammar/lessons.json), its results
+     * computed by the conjugator. Every conjugation point has it, and no other point.
+     */
+    steps?: GrammarStep[];
     examples: GrammarExample[];
     /**
      * Register/formality of this point, for points that have one (most don't -
@@ -213,6 +238,12 @@ export interface GrammarPoint {
         id: string;
         /** Ids of the OTHER points in this family (excludes this point's own id). */
         relatedPoints: string[];
+        /**
+         * The related points that mean the same as this one, so differ only in how formal they
+         * sound or not at all: the ones a lesson lists under "Grammar points with the same meaning".
+         * てください and ないでください are related and do not mean the same. Absent when there is none.
+         */
+        sameMeaning?: string[];
         /**
          * What this member adds over its siblings - the thing that decides
          * whether they may be taught adjacently. 70 of 84 families span more

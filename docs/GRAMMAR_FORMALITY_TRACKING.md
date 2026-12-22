@@ -25,7 +25,7 @@ Each family is authored once via `family: { id, name }` on its member points in 
 |---|---|
 | **Contradiction (But / However)** (`contradiction`) | n5-008, n5-077, n3-033, n5-078, n4-079, n5-071, n5-072, n2-016, n2-012, n2-017, n2-024, n5-003, n2-018, n2-156, n5-002 |
 | **Causality (Because / Since / Due to)** (`causality`) | n5-073, n4-078, n5-088, n4-124, n2-019, n3-127, n5-074, n4-081, n2-060, n2-153, n4-110, n3-049, n3-072, n1-180, n1-184, n1-181, n3-004, n2-139 |
-| **Concession (Even Though / Although / Despite)** (`concession`) | n4-097, n3-052, n3-060, n3-063, n2-013, n3-011, n3-125, n2-117, n1-215, n1-058, n1-206, n1-192, n2-121 |
+| **Even Though (Although / Despite)** (`concession`) | n4-097, n3-052, n3-060, n3-063, n2-013, n3-011, n3-125, n2-117, n1-215, n1-058, n1-206, n1-192, n2-121 |
 | **Obligation (Must / Have to)** (`obligation`) | n4-104, n4-105, n4-103, n4-106, n4-108, n2-132 |
 | **Prohibition (Must Not / Should Not)** (`prohibition`) | n4-095, n2-154, n2-088, n2-145, n1-168 |
 | **Resemblance (Like / As If)** (`resemblance`) | n3-103, n4-117, n3-101, n2-049, n1-080 |
@@ -39,7 +39,7 @@ Each family is authored once via `family: { id, name }` on its member points in 
 | **Addition (Besides / Moreover)** (`addition`) | n2-002, n2-176, n3-001, n4-121, n2-004, n2-023 |
 | **Topic Shift (By The Way)** (`topic-shift`) | n2-008, n3-041, n3-065, n2-015, n2-020, n2-003 |
 | **Starting With (Including)** (`starting-with`) | n2-029, n2-030, n2-031, n1-105, n1-106 |
-| **Even If (Hypothetical Concession)** (`even-if`) | n3-035, n3-069, n3-078, n3-108, n1-199, n1-140 |
+| **Even If (No Matter What)** (`even-if`) | n3-035, n3-069, n3-078, n3-108, n1-199, n1-140 |
 | **Restatement (That Is To Say)** (`restatement`) | n3-054, n3-045, n2-022, n2-006 |
 | **Inference (It Seems / Probably)** (`inference`) | n4-091, n4-119, n3-118, n4-094, n3-055, n3-126, n4-077, n3-106, n1-205, n1-207, n2-146 |
 | **Regardless (Whether A Or B)** (`regardless-a-or-b`) | n1-002, n1-004, n1-006, n1-008, n2-001, n1-053, n1-009, n1-010, n1-011, n1-036, n1-041, n2-112 |
@@ -55,7 +55,7 @@ Each family is authored once via `family: { id, name }` on its member points in 
 | **Not Only But Also (Emphatic Addition)** (`not-only-but-also`) | n3-092, n2-137, n1-093, n2-133, n1-061, n1-164 |
 | **Occasion (While Doing / On The Occasion Of)** (`occasion`) | n2-191, n1-017, n1-114, n1-240, n2-184, n2-131, n2-106, n1-016 |
 | **Extremity (Extremely / Utterly)** (`extremity`) | n2-083, n1-241, n1-193 |
-| **Receiving (Benefactive Register)** (`receiving`) | n5-124, n4-018, n4-014, n5-075 |
+| **Receiving (From Someone)** (`receiving`) | n5-124, n4-018, n4-014, n5-075 |
 | **I Wonder (Musing Uncertainty)** (`i-wonder`) | n3-006, n4-076, n4-074 |
 | **Perspective (From The Standpoint Of)** (`perspective`) | n2-057, n2-058, n2-111, n3-080, n2-135 |
 | **Not Only Limited To (Far From)** (`not-only-limited`) | n2-096, n1-069, n1-070 |
@@ -81,7 +81,7 @@ Each family is authored once via `family: { id, name }` on its member points in 
 | **Therefore (Formal Cause-Result)** (`therefore`) | n2-009, n2-005 |
 | **Explanation (The Reason Is)** (`explanation`) | n4-120, n4-111, n2-163, n3-122 |
 | **Through (Via / Over A Range)** (`through`) | n2-171, n2-119, n1-108, n2-118 |
-| **Formal Location (At / In, Official Register)** (`formal-location`) | n2-027, n2-107, n1-097, n1-110 |
+| **At / In (Formal)** (`formal-location`) | n2-027, n2-107, n1-097, n1-110 |
 | **Almost (Nearly)** (`almost`) | n3-064, n5-127, n5-133 |
 | **Time Range (From ... To)** (`time-range`) | n5-025, n2-055, n3-008, n1-182 |
 | **Totality (Entirely / Nothing Beats)** (`totality`) | n1-028, n1-071 |
@@ -96,8 +96,8 @@ Each family is authored once via `family: { id, name }` on its member points in 
 | **Widely Believed (Is Considered)** (`widely-believed`) | n1-198, n1-208 |
 | **Intention (Plan To)** (`intention`) | n1-187, n1-188, n4-027, n3-046, n4-058, n3-111 |
 | **One Thing, But Another** (`one-thing-but-another`) | n1-051, n1-086 |
-| **Giving (Benefactive Register)** (`giving`) | n4-013, n5-123, n4-016, n5-076, n4-015, n4-017 |
-| **Benefactive Action (Doing X As A Favor)** (`benefactive-action`) | n4-028, n4-042, n4-048, n4-032, n4-039, n4-043 |
+| **Giving (To Someone)** (`giving`) | n4-013, n5-123, n4-016, n5-076, n4-015, n4-017 |
+| **Doing Something For Someone** (`benefactive-action`) | n4-028, n4-042, n4-048, n4-032, n4-039, n4-043 |
 | **Polite Request (Could You Please)** (`polite-request`) | n4-033, n4-038, n4-041, n4-049, n4-031, n4-047 |
 | **Depending On (Varies With)** (`depending-on`) | n2-125, n2-187, n2-188 |
 | **Not Necessarily (An Exception Exists)** (`not-necessarily`) | n2-101, n3-130 |
@@ -191,7 +191,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n1-055 | N1 | Noun に Noun を重ねて (A ni B wo kasanete) | — |  |  |
 | n1-056 | N1 | Noun にあっては (Noun ni atte ha) | — |  |  |
 | n1-057 | N1 | Noun にあるまじき Noun (Noun ni aru majiki Noun) | — |  |  |
-| n1-058 | N1 | Noun にして (Noun ni shite) | ✅ done | Concession (Even Though / Although / Despite) | even though, in spite of |
+| n1-058 | N1 | Noun にして (Noun ni shite) | ✅ done | Even Though (Although / Despite) | even though, in spite of |
 | n1-059 | N1 | Noun にして初めて (Noun nishite hajimete) | — |  |  |
 | n1-060 | N1 | Noun にすら (〜ni sura) | ✅ done | Emphasis (Even) | even |
 | n1-061 | N1 | Noun にとどまらず～も (~ ni todomarazu ~ mo) | ✅ done | Not Only But Also (Emphatic Addition) |  |
@@ -230,7 +230,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n1-094 | N1 | Noun も兼ねて (~mo kanete) | ✅ done | Also (In Addition, Too) | also |
 | n1-095 | N1 | Noun も相まって (~mo aimatte) | — |  |  |
 | n1-096 | N1 | Noun を おいて他に Verb ない (〜wo oite hoka ni〜nai) | — |  |  |
-| n1-097 | N1 | Noun をもって (~wo motte) | ✅ done | Formal Location (At / In, Official Register) | with, at |
+| n1-097 | N1 | Noun をもって (~wo motte) | ✅ done | At / In (Formal) | with, at |
 | n1-098 | N1 | Noun をものともせずに (Noun wo mono tomo sezu ni) | — |  |  |
 | n1-099 | N1 | Noun をよそに (~wo yoso ni) | — |  |  |
 | n1-100 | N1 | Noun を余儀なくされる (Noun wo yogi naku sareru) | — |  |  |
@@ -243,7 +243,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n1-107 | N1 | Noun を禁じ得ない (〜wo kinjienai) | ✅ done | Inevitable (Cannot Help But) |  |
 | n1-108 | N1 | Noun を経て (〜wo hete) | ✅ done | Through (Via / Over A Range) | through |
 | n1-109 | N1 | Noun を踏まえて (〜wo fumaete) | — |  |  |
-| n1-110 | N1 | Noun を限りに (Noun wo kagiri ni) | ✅ done | Formal Location (At / In, Official Register) | with |
+| n1-110 | N1 | Noun を限りに (Noun wo kagiri ni) | ✅ done | At / In (Formal) | with |
 | n1-111 | N1 | Noun 並み (~nami) | ⬜ needs-triage |  | like, as |
 | n1-112 | N1 | Noun + 前提で (Noun + zentei de) | — |  |  |
 | n1-113 | N1 | Verbる / Noun(である) + 限り(は) (kagiri (wa)) | ✅ done | As Long As (To That Extent) | as long as |
@@ -273,7 +273,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n1-137 | N1 | Verb てやまない (Verb te yamanai) | ✅ done | Can't Help But (Overwhelming Feeling) | can |
 | n1-138 | N1 | Verb ないではおかない (~ nai de wa okanai) | ✅ done | Inevitable (Cannot Help But) |  |
 | n1-139 | N1 | Verb ないではすまない (Verb nai dewa sumanai) | ✅ done | Inevitable (Cannot Help But) |  |
-| n1-140 | N1 | Verb ないまでも (Verb nai made mo) | ✅ done | Even If (Hypothetical Concession) |  |
+| n1-140 | N1 | Verb ないまでも (Verb nai made mo) | ✅ done | Even If (No Matter What) |  |
 | n1-141 | N1 | Verb ないものだろうか (Verb nai mono darou ka) | — |  |  |
 | n1-142 | N1 | Verb ないものでもない (Verb nai mono demo nai) | — |  |  |
 | n1-143 | N1 | Verb の ない Noun (~ no nai ~) | — |  |  |
@@ -325,21 +325,21 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n1-189 | N1 | ～ではすまない (〜dewa sumanai) | — |  |  |
 | n1-190 | N1 | ～とあって (〜to atte) | — |  |  |
 | n1-191 | N1 | ～とあれば (〜to areba) | ✅ done | Conditional (If / Assuming That) | when, since, if |
-| n1-192 | N1 | ～といえども (〜to iedomo) | ✅ done | Concession (Even Though / Although / Despite) |  |
+| n1-192 | N1 | ～といえども (〜to iedomo) | ✅ done | Even Though (Although / Despite) |  |
 | n1-193 | N1 | ～といったらありはしない (〜to ittara ari wa shinai) | ✅ done | Extremity (Extremely / Utterly) | extremely |
 | n1-194 | N1 | ～といったらありゃしない (〜to ittara arya shinai) | — |  |  |
 | n1-195 | N1 | ～といったらない (〜to ittara nai) | — |  |  |
 | n1-196 | N1 | ～ときている (〜to kite iru) | — |  |  |
 | n1-197 | N1 | ～ところを (〜tokoro wo) | — |  |  |
 | n1-198 | N1 | ～とされる (〜to sareru) | ✅ done | Widely Believed (Is Considered) |  |
-| n1-199 | N1 | ～としたところで (〜to shita tokoro de) | ✅ done | Even If (Hypothetical Concession) | even if |
+| n1-199 | N1 | ～としたところで (〜to shita tokoro de) | ✅ done | Even If (No Matter What) | even if |
 | n1-200 | N1 | ～とすると (〜to suru to) | ✅ done | Conditional (If / Assuming That) | when, if |
 | n1-201 | N1 | ～とすれば (～to sureba) | — |  |  |
 | n1-202 | N1 | ～となったら (〜to nattara) | — |  |  |
 | n1-203 | N1 | ～となると (〜to naru to) | — |  |  |
 | n1-204 | N1 | ～となれば (〜to nareba) | — |  |  |
 | n1-205 | N1 | ～とのことだ (〜to no koto da) | ✅ done | Inference (It Seems / Probably) | i |
-| n1-206 | N1 | ～とはいえ (～to wa ie) | ✅ done | Concession (Even Though / Although / Despite) |  |
+| n1-206 | N1 | ～とはいえ (～to wa ie) | ✅ done | Even Though (Although / Despite) |  |
 | n1-207 | N1 | ～とみえて (〜to miete) | ✅ done | Inference (It Seems / Probably) |  |
 | n1-208 | N1 | ～とみられる (～to mirareru) | ✅ done | Widely Believed (Is Considered) |  |
 | n1-209 | N1 | ～とみると (〜to miru to) | ✅ done | Considering (Judging From) | considering |
@@ -348,7 +348,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n1-212 | N1 | ～と言わんばかりの Noun (～to iwan bakari no Noun) | — |  |  |
 | n1-213 | N1 | ～ながらに (～nagara ni) | — |  |  |
 | n1-214 | N1 | ～ながらの Noun (〜nagara no Noun) | — |  |  |
-| n1-215 | N1 | ～ながらも (〜nagara mo) | ✅ done | Concession (Even Though / Although / Despite) | even though, despite |
+| n1-215 | N1 | ～ながらも (〜nagara mo) | ✅ done | Even Though (Although / Despite) | even though, despite |
 | n1-216 | N1 | ～なくはない (〜naku wa nai) | ✅ done | Not Impossible (Double-Negative Hedge) |  |
 | n1-217 | N1 | ～なくもない (〜naku mo nai) | ✅ done | Not Impossible (Double-Negative Hedge) |  |
 | n1-218 | N1 | ～なら～なりに | — |  |  |
@@ -391,7 +391,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n2-010 | N2 | A。それがB。(~sorega) | ⬜ needs-triage |  | that |
 | n2-011 | N2 | A。それで B。 (~sore de) | ✅ done | Sequence (And Then) | so, and then |
 | n2-012 | N2 | A。それでも B。(~sore demo) | ✅ done | Contradiction (But / However) | but |
-| n2-013 | N2 | A。それなのに B。(~sorenanoni) | ✅ done | Concession (Even Though / Although / Despite) | even though, despite |
+| n2-013 | N2 | A。それなのに B。(~sorenanoni) | ✅ done | Even Though (Although / Despite) | even though, despite |
 | n2-014 | N2 | A。それなら B。(A. Sore nara B.) | — |  |  |
 | n2-015 | N2 | A それはそうと B。 (A Sore wa sou to B) | ✅ done | Topic Shift (By The Way) | by the way |
 | n2-016 | N2 | A。だが B。(~daga) | ✅ done | Contradiction (But / However) | but, however |
@@ -405,7 +405,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n2-024 | N2 | A。もっとも B。(Motto mo ~) | ✅ done | Contradiction (But / However) | but, however, although |
 | n2-025 | N2 | A。要するに B。(A. Yousuru ni B.) | — |  |  |
 | n2-026 | N2 | Noun につき (〜ni tsuki) | ✅ done | Regarding (Concerning) | due to, regarding |
-| n2-027 | N2 | Noun にて (Noun nite) | ✅ done | Formal Location (At / In, Official Register) | with, at, in, by |
+| n2-027 | N2 | Noun にて (Noun nite) | ✅ done | At / In (Formal) | with, at, in, by |
 | n2-028 | N2 | Noun の ことだから (Noun no koto dakara) | — |  |  |
 | n2-029 | N2 | Noun を はじめ (Noun wo hajime) | ✅ done | Starting With (Including) | not only... but also, starting with, including |
 | n2-030 | N2 | Noun を はじめとして (Noun wo hajime to shite) | ✅ done | Starting With (Including) | starting with, beginning with, including |
@@ -485,7 +485,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n2-104 | N2 | ～ないではいられない (〜nai de wa irarenai) | ✅ done | Can't Help But (Overwhelming Feeling) |  |
 | n2-105 | N2 | ～ながら (〜nagara) | — |  |  |
 | n2-106 | N2 | ～にあたり (〜ni atari) | ✅ done | Occasion (While Doing / On The Occasion Of) | at the time of, in, upon |
-| n2-107 | N2 | ～において (〜ni oite) | ✅ done | Formal Location (At / In, Official Register) | at, regarding, in |
+| n2-107 | N2 | ～において (〜ni oite) | ✅ done | At / In (Formal) | at, regarding, in |
 | n2-108 | N2 | ～にかかわらず (〜ni kakawarazu) | ✅ done | Regardless Of (No Matter) |  |
 | n2-109 | N2 | ～にかけては (〜ni kakete wa) | — |  |  |
 | n2-110 | N2 | ～にしたがって (〜ni shitagatte) | ✅ done | According To (As Instructed) | with, as |
@@ -495,11 +495,11 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n2-114 | N2 | ～につれて (〜ni tsurete) | ✅ done | Proportional Change (As X, So Y) | while, along with, as |
 | n2-115 | N2 | ～にともなって (〜ni tomonatte) | ✅ done | Proportional Change (As X, So Y) | along with, as a result of |
 | n2-116 | N2 | ～にほかならない (〜ni hoka naranai) | ✅ done | Exclusivity (Only / Nothing But) | nothing but |
-| n2-117 | N2 | ～にもかかわらず (〜ni mo kakawarazu) | ✅ done | Concession (Even Though / Although / Despite) | even though, in spite of, despite |
+| n2-117 | N2 | ～にもかかわらず (〜ni mo kakawarazu) | ✅ done | Even Though (Although / Despite) | even though, in spite of, despite |
 | n2-118 | N2 | ～により (〜ni yori) | ✅ done | Through (Via / Over A Range) | through, due to, by |
 | n2-119 | N2 | ～にわたって (〜ni watatte) | ✅ done | Through (Via / Over A Range) | over |
 | n2-120 | N2 | ～に先立ち (〜ni sakidachi) | ✅ done | Before (Prior To) | before |
-| n2-121 | N2 | ～に反して (〜ni hanshite) | ✅ done | Concession (Even Though / Although / Despite) |  |
+| n2-121 | N2 | ～に反して (〜ni hanshite) | ✅ done | Even Though (Although / Despite) |  |
 | n2-122 | N2 | ～に基づいて (〜ni motozuite) | ✅ done | Based On (In Accordance With) |  |
 | n2-123 | N2 | ～に対して (〜ni taishite) | ✅ done | Contrast (Toward / In Contrast To) | in contrast to, toward |
 | n2-124 | N2 | ～に応えて (〜ni kotaete) | — |  |  |
@@ -580,7 +580,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n3-008 | N3 | ～から～にかけて (〜kara 〜ni kakete) | ✅ done | Time Range (From ... To) | from...to |
 | n3-009 | N3 | ～かわりに (〜kawari ni) | ✅ done | Instead Of (In Place Of) |  |
 | n3-010 | N3 | ～きり (〜kiri) | ✅ done | Sequence (After / As A Result) | since, after, only |
-| n3-011 | N3 | ～くせに (〜kuse ni) | ✅ done | Concession (Even Though / Although / Despite) | even though, in spite of, despite |
+| n3-011 | N3 | ～くせに (〜kuse ni) | ✅ done | Even Though (Although / Despite) | even though, in spite of, despite |
 | n3-012 | N3 | ～くらい (〜kurai) | ✅ done | Approximation (About / Approximately) | about, approximately |
 | n3-013 | N3 | ～くらい～は～ない (〜kurai 〜wa 〜nai) | ✅ done | At Least (A Minimal Amount) | at least |
 | n3-014 | N3 | ～こそ (〜koso) | — |  |  |
@@ -604,7 +604,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n3-032 | N3 | ～だけしか (～dake shika) | ✅ done | Exclusivity (Only / Nothing But) | nothing but, only |
 | n3-033 | N3 | だけど (dakedo) | ✅ done | Contradiction (But / However) | even though, but, however |
 | n3-034 | N3 | ～たて (～tate) | ⬜ needs-triage |  | just |
-| n3-035 | N3 | ～たとえ～ても (〜tatoe〜temo) | ✅ done | Even If (Hypothetical Concession) | even if |
+| n3-035 | N3 | ～たとえ～ても (〜tatoe〜temo) | ✅ done | Even If (No Matter What) | even if |
 | n3-036 | N3 | ～たところ (〜ta tokoro) | ✅ done | Sequence (After / As A Result) | after, upon |
 | n3-037 | N3 | ～たとたん (〜ta totan) | ✅ done | As Soon As (The Moment That) | as soon as, the moment |
 | n3-038 | N3 | ～たびに (〜tabi ni) | ✅ done | Whenever (Every Time) | whenever |
@@ -621,7 +621,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n3-049 | N3 | ですから～ (desu kara) | ✅ done | Causality (Because / Since / Due to) | because, since, so |
 | n3-050 | N3 | ～てはじめて (〜te hajimete) | — |  |  |
 | n3-051 | N3 | ～てほしい (〜te hoshii) | — |  |  |
-| n3-052 | N3 | ～ても (〜temo) | ✅ done | Concession (Even Though / Although / Despite) | even though, even if, although |
+| n3-052 | N3 | ～ても (〜temo) | ✅ done | Even Though (Although / Despite) | even though, even if, although |
 | n3-053 | N3 | ～といいなあ (〜to ii naa) | — |  |  |
 | n3-054 | N3 | ～という (〜to iu) | ✅ done | Restatement (That Is To Say) | like, that is to say |
 | n3-055 | N3 | ～ということだ (〜to iu koto da) | ✅ done | Inference (It Seems / Probably) | i heard |
@@ -629,16 +629,16 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n3-057 | N3 | ～というの～ (〜to iu no〜) | — |  |  |
 | n3-058 | N3 | ～というのは (〜to iu no wa) | — |  |  |
 | n3-059 | N3 | ～というより (〜to iu yori) | — |  |  |
-| n3-060 | N3 | ～といっても (〜to ittemo) | ✅ done | Concession (Even Though / Although / Despite) | even though, but, although |
+| n3-060 | N3 | ～といっても (〜to ittemo) | ✅ done | Even Though (Although / Despite) | even though, but, although |
 | n3-061 | N3 | ～とおり (〜toori) | — |  |  |
 | n3-062 | N3 | ～とく (〜toku) | — |  |  |
-| n3-063 | N3 | ～ところが (〜tokoro ga) | ✅ done | Concession (Even Though / Although / Despite) | even though, but, however |
+| n3-063 | N3 | ～ところが (〜tokoro ga) | ✅ done | Even Though (Although / Despite) | even though, but, however |
 | n3-064 | N3 | ～ところだった (〜tokoro datta) | ✅ done | Almost (Nearly) | almost |
 | n3-065 | N3 | ところで (tokorode) | ✅ done | Topic Shift (By The Way) | speaking of, by the way |
 | n3-066 | N3 | ～としたら (〜to shitara) | ✅ done | Assuming (Under That Premise) | if, assuming, suppose |
 | n3-067 | N3 | ～として (〜to shite) | ✅ done | Capacity (As / In The Role Of) | as |
 | n3-068 | N3 | ～どんなに～ことか (〜donna ni〜koto ka) | — |  |  |
-| n3-069 | N3 | どんなに～ても (donna ni ~ temo) | ✅ done | Even If (Hypothetical Concession) | even if |
+| n3-069 | N3 | どんなに～ても (donna ni ~ temo) | ✅ done | Even If (No Matter What) | even if |
 | n3-070 | N3 | ～ないことはない (〜nai koto wa nai) | ✅ done | Not Impossible (Double-Negative Hedge) |  |
 | n3-071 | N3 | ～ないと (〜nai to) | ✅ done |  | must |
 | n3-072 | N3 | ～なぜなら (〜nazenara) | ✅ done | Causality (Because / Since / Due to) | because, the reason is |
@@ -647,7 +647,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n3-075 | N3 | ～において (〜ni oite) | — |  |  |
 | n3-076 | N3 | ～にかわって (〜ni kawatte) | ✅ done | Instead Of (In Place Of) |  |
 | n3-077 | N3 | ～にしては (〜ni shite wa) | ✅ done | Considering (Judging From) | considering, for |
-| n3-078 | N3 | ～にしても (〜ni shitemo) | ✅ done | Even If (Hypothetical Concession) | regardless of, even if |
+| n3-078 | N3 | ～にしても (〜ni shitemo) | ✅ done | Even If (No Matter What) | regardless of, even if |
 | n3-079 | N3 | ～について (〜ni tsuite) | ✅ done | Regarding (Concerning) | regarding, concerning, about |
 | n3-080 | N3 | ～にとって (〜ni totte) | ✅ done | Perspective (From The Standpoint Of) | from the perspective of, to, for |
 | n3-081 | N3 | ～によって (〜ni yotte) | — |  |  |
@@ -677,7 +677,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n3-105 | N3 | ～めったにない (〜metta ni nai) | — |  |  |
 | n3-106 | N3 | もしかすると〜かもしれない (moshikasuru to 〜kamoshirenai) | ✅ done | Inference (It Seems / Probably) | maybe |
 | n3-107 | N3 | もし～たなら (moshi ~ tanara) | ✅ done | Conditional (If / Assuming That) | if |
-| n3-108 | N3 | もし～ても (moshi ~ temo) | ✅ done | Even If (Hypothetical Concession) | even if |
+| n3-108 | N3 | もし～ても (moshi ~ temo) | ✅ done | Even If (No Matter What) | even if |
 | n3-109 | N3 | もしも～なら (moshimo ~ nara) | ✅ done | Conditional (If / Assuming That) | if, suppose |
 | n3-110 | N3 | ～ようとしない (〜you to shinai) | — |  |  |
 | n3-111 | N3 | ～ようと思う (〜you to omou) | ✅ done | Intention (Plan To) |  |
@@ -694,7 +694,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n3-122 | N3 | ～わけだ (〜wake da) | ✅ done | Explanation (The Reason Is) | that |
 | n3-123 | N3 | ～わけではない (〜wake dewa nai) | ✅ done | Not Implying (It Doesn't Mean That) |  |
 | n3-124 | N3 | ～わけにはいかない (〜wake ni wa ikanai) | ✅ done | Cannot (Due To Obligation) |  |
-| n3-125 | N3 | ～わりには (〜wari ni wa) | ✅ done | Concession (Even Though / Although / Despite) | even though, considering, despite |
+| n3-125 | N3 | ～わりには (〜wari ni wa) | ✅ done | Even Though (Although / Despite) | even though, considering, despite |
 | n3-126 | N3 | ～んだって (〜n datte) | ✅ done | Inference (It Seems / Probably) | i heard |
 | n3-127 | N3 | ～んだもん (〜nda mon) | ✅ done | Causality (Because / Since / Due to) | because, that |
 | n3-128 | N3 | ～上げる (〜ageru) | — |  |  |
@@ -714,12 +714,12 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n4-010 | N4 | のために (no tame ni) | ✅ done | Purpose (In Order To / So That) | in order to, for the sake of, for |
 | n4-011 | N4 | Noun の 間に (〜no aida ni) | ✅ done | Time Window (During / While It Lasts) | while, during |
 | n4-012 | N4 | Noun ばかり (〜bakari) | ✅ done | Exclusivity (Only / Nothing But) | nothing but, just, only, always |
-| n4-013 | N4 | Noun を あげる (Noun wo ageru) | ✅ done | Giving (Benefactive Register) |  |
-| n4-014 | N4 | Nounをいただく (Noun wo itadaku) | ✅ done | Receiving (Benefactive Register) | to receive, to get |
-| n4-015 | N4 | Nounをくださる | ✅ done | Giving (Benefactive Register) |  |
-| n4-016 | N4 | Noun を くれる (Noun wo kureru) | ✅ done | Giving (Benefactive Register) |  |
-| n4-017 | N4 | Noun を さしあげる (Noun wo sashiageru) | ✅ done | Giving (Benefactive Register) |  |
-| n4-018 | N4 | Noun もらう (Noun wo morau) | ✅ done | Receiving (Benefactive Register) | to receive, to get |
+| n4-013 | N4 | Noun を あげる (Noun wo ageru) | ✅ done | Giving (To Someone) |  |
+| n4-014 | N4 | Nounをいただく (Noun wo itadaku) | ✅ done | Receiving (From Someone) | to receive, to get |
+| n4-015 | N4 | Nounをくださる | ✅ done | Giving (To Someone) |  |
+| n4-016 | N4 | Noun を くれる (Noun wo kureru) | ✅ done | Giving (To Someone) |  |
+| n4-017 | N4 | Noun を さしあげる (Noun wo sashiageru) | ✅ done | Giving (To Someone) |  |
+| n4-018 | N4 | Noun もらう (Noun wo morau) | ✅ done | Receiving (From Someone) | to receive, to get |
 | n4-019 | N4 | Noun + 中 (Noun + ちゅう) | ✅ done | In Progress (In The Middle Of) | in the middle of, during |
 | n4-020 | N4 | Verb させられる (Verb-saserareru) | — |  |  |
 | n4-021 | N4 | Verb させる (Verb-saseru) | — |  |  |
@@ -729,27 +729,27 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n4-025 | N4 | Verb たほうがいい (〜ta hou ga ii) | — |  |  |
 | n4-026 | N4 | Verb ために (tame ni) | ✅ done | Purpose (In Order To / So That) | in order to, because of, for the sake of |
 | n4-027 | N4 | Verb つもり (〜tsumori) | ✅ done | Intention (Plan To) | i |
-| n4-028 | N4 | Verb てあげる (Verb te ageru) | ✅ done | Benefactive Action (Doing X As A Favor) |  |
+| n4-028 | N4 | Verb てあげる (Verb te ageru) | ✅ done | Doing Something For Someone |  |
 | n4-029 | N4 | Verb て ある (Verb-te aru) | — |  |  |
 | n4-030 | N4 | Verb て いく (Verb-te iku) | — |  |  |
 | n4-031 | N4 | Verb ていただきたい (te itadakitai) | ✅ done | Polite Request (Could You Please) |  |
-| n4-032 | N4 | Verb ていただく (〜te itadaku) | ✅ done | Benefactive Action (Doing X As A Favor) |  |
+| n4-032 | N4 | Verb ていただく (〜te itadaku) | ✅ done | Doing Something For Someone |  |
 | n4-033 | N4 | Verb て いただけませんか (Verb te itadakemasen ka) | ✅ done | Polite Request (Could You Please) |  |
 | n4-034 | N4 | Verb て いる (Verb-te iru) | — |  |  |
 | n4-035 | N4 | Verb て いる ところ (Verb te iru tokoro) | ✅ done | In Progress (In The Middle Of) | in the middle of |
 | n4-036 | N4 | Verb ている間に (te iru aida ni) | ✅ done | Time Window (During / While It Lasts) | while |
 | n4-037 | N4 | Verb ておく (〜te oku) | — |  |  |
 | n4-038 | N4 | Verb て くださいませんか (Verb-te kudasaimasen ka) | ✅ done | Polite Request (Could You Please) |  |
-| n4-039 | N4 | Verb て くださる (Verb-te kudasaru) | ✅ done | Benefactive Action (Doing X As A Favor) |  |
+| n4-039 | N4 | Verb て くださる (Verb-te kudasaru) | ✅ done | Doing Something For Someone |  |
 | n4-040 | N4 | Verb て くる (Verb te kuru) | — |  |  |
 | n4-041 | N4 | Verb てくれませんか (〜te kuremasen ka) | ✅ done | Polite Request (Could You Please) |  |
-| n4-042 | N4 | Verb て くれる (Verb-te kureru) | ✅ done | Benefactive Action (Doing X As A Favor) |  |
-| n4-043 | N4 | Verb て + さしあげる (Verb TE sashiageru) | ✅ done | Benefactive Action (Doing X As A Favor) |  |
+| n4-042 | N4 | Verb て くれる (Verb-te kureru) | ✅ done | Doing Something For Someone |  |
+| n4-043 | N4 | Verb て + さしあげる (Verb TE sashiageru) | ✅ done | Doing Something For Someone |  |
 | n4-044 | N4 | Verb てしまう (〜te shimau) | — |  |  |
 | n4-045 | N4 | Verb て ほしい (Verb-te hoshii) | — |  |  |
 | n4-046 | N4 | Verb てみる (〜te miru) | — |  |  |
 | n4-047 | N4 | Verb てもらいたい (～te moraitai) | ✅ done | Polite Request (Could You Please) |  |
-| n4-048 | N4 | Verb て もらう (Verb-te morau) | ✅ done | Benefactive Action (Doing X As A Favor) |  |
+| n4-048 | N4 | Verb て もらう (Verb-te morau) | ✅ done | Doing Something For Someone |  |
 | n4-049 | N4 | Verb てもらえませんか (～te moraemasen ka) | ✅ done | Polite Request (Could You Please) |  |
 | n4-050 | N4 | Verb ない ことがある (Verb-nai koto ga aru) | — |  |  |
 | n4-051 | N4 | Verb ない + ことにする (Verb nai koto ni suru) | — |  |  |
@@ -798,7 +798,7 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n4-094 | N4 | ～でしょう (〜deshou) | ✅ done | Inference (It Seems / Probably) | it seems |
 | n4-095 | N4 | ～てはいけない (〜te wa ikenai) | ✅ done | Prohibition (Must Not / Should Not) | must not |
 | n4-096 | N4 | ～てもいい (〜temo ii) | — |  |  |
-| n4-097 | N4 | ～ても/でも (〜te mo/demo) | ✅ done | Concession (Even Though / Although / Despite) | even though, even if |
+| n4-097 | N4 | ～ても/でも (〜te mo/demo) | ✅ done | Even Though (Although / Despite) | even though, even if |
 | n4-098 | N4 | ～といい (〜to ii) | ✅ done | Should (Advice / Expectation) | it would be good if |
 | n4-099 | N4 | ～という (〜to iu) Noun | — |  |  |
 | n4-100 | N4 | どういう Noun (dou iu Noun) | — |  |  |
@@ -900,8 +900,8 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n5-072 | N5 | ～が、～ (〜ga, 〜) | ✅ done | Contradiction (But / However) | but, however |
 | n5-073 | N5 | ～から、～ (〜kara、～) | ✅ done | Causality (Because / Since / Due to) | because, since, so |
 | n5-074 | N5 | ～からです (〜kara desu) | ✅ done | Causality (Because / Since / Due to) | because, due to, since |
-| n5-075 | N5 | ～から もらいます (〜kara moraimasu) | ✅ done | Receiving (Benefactive Register) |  |
-| n5-076 | N5 | ～が 私に くれます (〜ga watashi ni kuremasu) | ✅ done | Giving (Benefactive Register) |  |
+| n5-075 | N5 | ～から もらいます (〜kara moraimasu) | ✅ done | Receiving (From Someone) |  |
+| n5-076 | N5 | ～が 私に くれます (〜ga watashi ni kuremasu) | ✅ done | Giving (To Someone) |  |
 | n5-077 | N5 | ～けど、～ (〜kedo、～) | ✅ done | Contradiction (But / However) | but, however, although |
 | n5-078 | N5 | ～けれど、～ (〜keredo、～) | ✅ done | Contradiction (But / However) | even though, but, however |
 | n5-079 | N5 | こちら～ (kochira～) | — |  |  |
@@ -948,8 +948,8 @@ Found while triaging: several of the measured gloss clusters are **incidental En
 | n5-120 | N5 | なんで～ (nande～) | — |  |  |
 | n5-121 | N5 | なんでも～ (nandemo～) | — |  |  |
 | n5-122 | N5 | ～なんと 言いますか。 (〜nan to iimasu ka.) | — |  |  |
-| n5-123 | N5 | ～に あげます (〜 ni agemasu) | ✅ done | Giving (Benefactive Register) |  |
-| n5-124 | N5 | ～に もらいます (〜ni moraimasu) | ✅ done | Receiving (Benefactive Register) | to receive, to get |
+| n5-123 | N5 | ～に あげます (〜 ni agemasu) | ✅ done | Giving (To Someone) |  |
+| n5-124 | N5 | ～に もらいます (〜ni moraimasu) | ✅ done | Receiving (From Someone) | to receive, to get |
 | n5-125 | N5 | ～の (〜no) | — |  |  |
 | n5-126 | N5 | ～はたいへんです (〜wa taihen desu) | — |  |  |
 | n5-127 | N5 | ほとんど〜 (hotondo〜) | ✅ done | Almost (Nearly) | almost |

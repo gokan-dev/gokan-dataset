@@ -266,6 +266,14 @@ interface GrammarPoint {
     relatedPoints: string[]; // ids of the OTHER points in this family (derived at build time from every entry sharing this family.id, not hand-maintained)
     axis?: 'register' | 'constraint' | 'variant'; // WHAT this member adds over its siblings - see below
   };
+  name?: string;           // what a conjugation point's form is called ("Potential form"). A label; the title carries it too
+  steps?: {                // how a conjugation point's form is made, one step per kind of word. Every inflection point has it, no other point
+    kind: 'godan' | 'ichidan' | 'irregular' | 'i-adjective' | 'na-adjective';
+    rule: string;          // in words. Prose `step1`, `step2`... in the text files
+    pairs: { from: string; fromReading: string; to: string; toReading: string }[]; // 書く -> 書ける, computed by the conjugator
+  }[];
+  plainFormation?: string; // a construction's formation in plain words, what a lesson shows. `formation` is the template the build parses
+  stepNote?: string;       // the question a learner asks next ("Why not 書けられる?")
   builtOn?: {               // what the point is made of: see "builtOn" below. Every inflection point has one
     base?: 'dictionary' | { point: string; takes: 'form' | 'stem' }[]; // the form the point attaches to
     parts?: string[];       // the points it is made of, beyond its base
@@ -493,7 +501,7 @@ A tier-1 chapter may declare `absorbRegisterFamilies`, which folds in the `axis:
 In tier 2 the same question is settled automatically, per family, by the **absorb-vs-level-gate rule**. A family spread across N3-N1 is taught either as one chapter holding the whole ladder, or as one chapter per level:
 
 - **Absorbed** when it is a *pure register ladder* (no `constraint` member) of **at most 6** members. The chapter is placed at its easiest member's level, easiest register first. This is the only way the ladder is ever visible whole.
-- **Level-gated** otherwise, and the chapter titles carry the level (`"N2: Concession (Even Though / Although / Despite)"`) so three chapters do not share one name. Cross-level relationships then live on the family page rather than in a chapter.
+- **Level-gated** otherwise, and the chapter titles carry the level (`"N2: Even Though (Although / Despite)"`) so three chapters do not share one name. Cross-level relationships then live on the family page rather than in a chapter.
 
 The size test is over the **whole** family, not just its register members: splitting a mixed family into an absorbed register half and a level-gated constraint half fragments it worse than either rule alone. Absorbing concession would mean 11 forms at once, which is why the cap exists. 12 ladders are absorbed and 35 families level-gated as of the last build.
 

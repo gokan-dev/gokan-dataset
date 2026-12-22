@@ -15,6 +15,9 @@ export interface GrammarTextSource {
 /** Gokan's own hand-written text is reviewed (decision D4); imported text is not yet. */
 const statusOf = (source: SourceId): TextStatus => (source === 'gokan' ? 'reviewed' : 'imported');
 
+/** The field a step's rule is written under in its point's text: step1, step2... */
+export const stepField = (index: number): string => `step${index + 1}`;
+
 export function grammarLabel(kind: EntityKind, id: string, lang: LanguageTag, field: string | undefined, value: string, from: GrammarTextSource): Label {
     return rendering<Label>(kind, id, lang, {
         role: 'label',
