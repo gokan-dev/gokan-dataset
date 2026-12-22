@@ -205,6 +205,15 @@
       "gokan:files": 1
     },
     {
+      "name": "grammar-index-reference-cards",
+      "path": "grammar/index/reference-cards.json",
+      "gokan:pathPattern": "grammar/index/reference-cards.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/CompiledGrammarReferenceCards.schema.json",
+      "gokan:files": 1
+    },
+    {
       "name": "grammar-index-teaching-order",
       "path": "grammar/index/teaching-order.json",
       "gokan:pathPattern": "grammar/index/teaching-order.json",
@@ -433,6 +442,18 @@
       "name": "text-lang-grammar-index-families",
       "path": "text/example/grammar/index/families.json",
       "gokan:pathPattern": "text/{lang}/grammar/index/families.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/CompiledTextFile.schema.json",
+      "gokan:files": 1,
+      "gokan:languages": [
+        "en"
+      ]
+    },
+    {
+      "name": "text-lang-grammar-index-reference-cards",
+      "path": "text/example/grammar/index/reference-cards.json",
+      "gokan:pathPattern": "text/{lang}/grammar/index/reference-cards.json",
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/CompiledTextFile.schema.json",
