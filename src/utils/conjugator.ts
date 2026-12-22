@@ -373,6 +373,8 @@ export function conjugate(
         case 'potential': return add(row.e + 'る');
         case 'causative-passive': {
             const full = add(row.a + 'せられる');
+            // A す-ending verb has no contraction: it would give 話さされる, two さ in a row.
+            if (wordClass.row === 'sa') return full;
             const contracted = add(row.a + 'される');
             // Both are standard; the contracted form is more common in speech.
             return { ...full, alternatives: [{ written: contracted.written, reading: contracted.reading }] };

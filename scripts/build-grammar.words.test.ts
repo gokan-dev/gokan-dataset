@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeAll } from 'vitest';
 import kuromoji from 'kuromoji';
 import { SentenceTokenizer } from '../src/utils/tokenizer';
-import { buildExampleWords, buildVocabLookup, inflectedWordIn, keptHost, markerInflector } from './build-grammar';
+import { buildExampleWords, buildVocabLookup, formationToLocate, inflectedWordIn, keptHost, markerInflector } from './build-grammar';
 import type { SearchIndex } from '../src/models/index.model';
 
 /**
@@ -365,5 +365,20 @@ describe('the host word a pattern attaches to (gokan-dev/gokan-dataset#59)', () 
         const kept = keptHost(located, { kind: 'construction', formation: 'Verb-て form + から' });
         expect(kept).toBeDefined();
         expect(kept!.wordIndices[kept!.wordIndices.length - 1]).toBe(located.patternWordIndices[0] - 1);
+    });
+
+    it('locates an inflection point against its upstream formation, not the one written for a learner', () => {
+        // n3-025's corrected formation names ない ("ずに replaces ない") and worked examples, each a
+        // literal the matcher would take for the pattern: in this sentence, the ない of 良くない.
+        const upstream = 'Verb-ない form (Remove ない) + ずに';
+        const corrected = 'Verb ない-form without ない, + ずに. Godan verbs take the あ-row (書く -> 書かず, so 書かずに). Ichidan verbs drop る (食べる -> 食べず). ずに replaces ない, so 書かないずに is wrong.';
+        const jp = '食べずに寝るのは良くないです。';
+        const lookup = buildVocabLookup(searchIndex, new Set(searchIndex.map(e => e.id)));
+        const located = buildExampleWords(tokenizer, sentenceTokenizer, new Set(lookup.byWrittenForm.keys()), lookup, jp,
+            formationToLocate('n3-025', upstream, corrected), '～ずに (〜zu ni)', markerInflector(tokenizer));
+        expect(located.patternWordIndices.map(i => located.words[i].surface).join('')).toBe('ずに');
+        // A construction's corrected formation is still the one read: it fixes the anchor too.
+        expect(formationToLocate('n4-072', 'upstream', 'corrected')).toBe('corrected');
+        expect(formationToLocate('n4-072', 'upstream', undefined)).toBe('upstream');
     });
 });

@@ -13,10 +13,10 @@
 | Level | Chapters | Points |
 | --- | --- | --- |
 | N5 | 27 | 152 |
-| N4 | 19 | 120 |
+| N4 | 19 | 121 |
 | N3 | 23 | 103 |
 | N2 | 39 | 161 |
-| N1 | 40 | 205 |
+| N1 | 40 | 204 |
 
 A chapter's level is its POSITION in the curriculum, not a claim about every point in it: a chapter can hold harder points that are register siblings of something it already teaches.
 
@@ -425,10 +425,11 @@ Frequency and degree adverbs, including the あまり/ぜんぜん negatives.
 
 ### n4-c02 (N4) Potential, passive, causative
 
-られる, させる, させられる - the three derived voices.
+える／られる, られる, させる, させられる: can do, is done to, makes do, is made to do.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
+| `n4-906` | Potential: Verb える／られる | N4 | ability (register) | The everyday 'can': the verb itself changes (話せる), where ことができる adds a phrase and sounds more formal. |
 | `n4-063` | Verb られる | N4 | voice (constraint) | られる: passive, be done to (先生にほめられる); for ichidan verbs also 'can'. |
 | `n4-021` | Verb させる | N4 | voice (constraint) | させる: make or let someone do (子供に野菜を食べさせる). |
 | `n4-020` | Verb させられる | N4 | voice (constraint) | させられる: be made to do, against your will (待たせられる). |
@@ -2079,7 +2080,7 @@ The literary 'without' forms, ずじまい for a chance missed, and ともなく
 
 ### n1-t-not-impossible (N1) Not impossible, not unheard of
 
-The hedged double negatives that concede a possibility without endorsing it, the literary potential form, and べからず for a flat prohibition.
+The hedged double negatives that concede a possibility without endorsing it, and べからず for a flat prohibition.
 
 | Point | Form | Level | Family | Note |
 | --- | --- | --- | --- | --- |
@@ -2093,7 +2094,6 @@ The hedged double negatives that concede a possibility without endorsing it, the
 | `n1-147` | Verb よう | N1 | manner (constraint) | ます stem + よう: the way of doing (話しよう). |
 | `n1-157` | Verbる くらいなら | N1 | comparison (constraint) | くらいなら: rather than do X, I'd sooner (謝るくらいなら死ぬ). |
 | `n1-218` | ～なら～なりに | N1 |  |  |
-| `n1-178` | ～が Verb られる | N1 | ability (register) | Literary potential form - directly conjugates the verb rather than using ことができる; more natural in writing. |
 
 ### n1-t-worth-and-endurance (N1) Worth it, or unbearable
 
