@@ -4,7 +4,7 @@
 // (scripts/check-layout.ts), so the two cannot disagree about where a text belongs. No language
 // is named here.
 import type {
-    GrammarConjugations, GrammarContrastIndex, GrammarExample, GrammarFamilyIndex, GrammarPoint, GrammarSlot, GrammarTeachingOrder,
+    GrammarConjugations, GrammarContrastIndex, GrammarExample, GrammarFamilyIndex, GrammarPoint, GrammarReferenceCards, GrammarSlot, GrammarTeachingOrder,
 } from '../models/grammar.model';
 import type { MediaIndexEntry, MediaTitle } from '../models/media.model';
 import type { EntityKind, EntityText, LanguageTag, TextByLanguage } from '../models/text.model';
@@ -51,6 +51,7 @@ export const GRAMMAR_HOLDERS: readonly HolderSpec[] = [
         ...family.lessons.flatMap(lesson => lesson.cases.map(c => ({ id: contrastCaseId(familyId, lesson.id, c.focus, c.vs), holder: c }))),
     ])),
     spec<GrammarTeachingOrder>('grammar/index/teaching-order.json', 'chapter', order => order.chapters.map(c => ({ id: c.id, holder: c }))),
+    spec<GrammarReferenceCards>('grammar/index/reference-cards.json', 'chapter', cards => Object.entries(cards).map(([id, holder]) => ({ id, holder }))),
 ];
 
 /** Not pages: the media index lists every title, the library their word counts. */

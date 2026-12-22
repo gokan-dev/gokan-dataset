@@ -157,6 +157,17 @@ At N3 to N1, an authored theme that lists a point is that point's chapter, even 
 
 It used to be the other way round, and that was right while families covered a curated few hundred points. Once the family-coverage pass linked nearly every point, "family beats theme" re-cut the 42 themes into dozens of one- and two-point chapters (151 chapters became 197, median size 5 fell to 3), even though the themes already group those same siblings by meaning: "As if, seeming like, putting it on" is the resemblance and pretending families. A family still gives a themed point its related points, its differentiator and its lessons. It just no longer decides the chapter.
 
+### The reference card
+
+A chapter has one page that puts its points side by side: its **reference card** (`data/curriculum/reference-cards.json`), for the start of the chapter and for the chapter's page. A lesson explains one point. The card is where the learner compares them, and comes back to look something up. It is made of up to four kinds of section:
+
+- **`forms`**: a few verbs or adjectives in several forms, one column per conjugation point.
+- **`sounds`**: which sound of a godan verb each form uses (書か + ない, 書き + ます, 書け + ば).
+- **`choose`**: "Use it for...", one line per point, with a sentence. The sentences are as alike as they can be, so that only the point changes: 窓を開けておく, 窓が開けてある, 窓を開けてしまった.
+- **`dialogue`**: the same kind of exchange with a friend, then with a teacher, for the polite speech chapters.
+
+Written by hand, in the same plain words, except the forms, which the conjugator computes. The build refuses a card that names a point not taught yet, and a chapter of 3 points or more with neither a card nor a reason (D12).
+
 ## Family
 
 The near-synonym group: points a learner asking "how do I say X?" would be shown together. 123 families covering 668 points, hand-assigned in `data/raw/grammar/formality.json`. Of the 75 points with no family, 38 are conjugation drills and the rest are one-off constructions with no sibling a learner would confuse them with.
@@ -325,6 +336,16 @@ A family chapter's title and introduction were made by the build: "N2: Condition
 
 The level left the titles, because each chapter now has its own ("Instead of", "It depends"). The build stops when a family chapter has no words, or when words have no chapter, so a new upstream point that makes a new chapter needs its introduction in the same change.
 
+### D12. A chapter that compares has a reference card (2026-12-22)
+
+gokan-srs#361 asked for a card "for every chapter that inflects or contrasts". 114 of the 148 chapters have one.
+
+- **From 3 points on, a chapter has a card or a written reason not to.** With 2 points, each lesson's "how it differs" already puts the two side by side, so a card would repeat it. One chapter of 2 points has one all the same, because learners mix its two up so often (たことがある and ことがある). 4 larger chapters have none: their points have nothing in common.
+- **A card compares what a learner mixes up, not every point of the chapter.** A theme gathers points around a subject, so its card often has two or three small tables and leaves out a point that resembles none.
+- **No made-up differences.** The first draft said that ともなく is for the eyes and ともなしに for the ears. They mean the same. A table that puts points of axis `variant` side by side must now say in its note that they do not differ, or the build stops. For the points of one group in `same-meaning.json`, only how formal they are, or what they attach to, may differ: no check can tell, so a reviewer reads those rows.
+- **Most sentences are the lessons' own** (the example in each point's meaning). About 100 are new, written so that the lines of a table can be compared.
+- **The causative-passive is shown in its short form** (書かされる), the one people say, as Genki II lesson 23 does (待たされる). The note gives the long one.
+
 ## Where each thing is authored
 
 | File | Hand-written? | What it holds |
@@ -332,6 +353,7 @@ The level left the titles, because each chapter now has its own ("Instead of", "
 | `data/curriculum/chapters.json` | yes | The N5/N4 chapter spine |
 | `data/curriculum/themes.json` | yes | N3-N1 thematic chapters; a theme keeps every point it lists |
 | `data/curriculum/family-chapters.json` | yes | The title and introduction of each family chapter (D11) |
+| `data/curriculum/reference-cards.json` | yes | The reference card of each chapter (D12) |
 | `data/raw/grammar/formality.json` | yes | Family, axis, register and usage note per point |
 | `data/raw/grammar/contrasts.json` | yes | Lessons and cases |
 | `data/raw/grammar/variants.json` | yes | Which points are realizations of another |
@@ -345,10 +367,12 @@ The level left the titles, because each chapter now has its own ("Instead of", "
 | `src/utils/buildingBlocks.ts` | code | Checks the building blocks: ids, the teaching order, the examples' hosts |
 | `src/utils/conjugator.ts` | code | The conjugation engine: dictionary form + class -> any form |
 | `src/utils/lessonSteps.ts` | code | Computes what each word of a step becomes, and writes the formation from the steps |
+| `src/utils/referenceCards.ts` | code | Checks the reference cards and computes their forms |
 | `src/utils/plainFormation.ts` | code | A construction's formation in plain words, for a lesson to show |
 | `src/utils/plainWords.ts` | code | The words a lesson never uses, and what to write instead |
 | `src/utils/formationCheck.ts` | code | Checks every inflection formation's worked examples against the conjugator |
 | `compiled/grammar/index/teaching-order.json` | generated | The chapters and the flat order |
+| `compiled/grammar/index/reference-cards.json` | generated | The reference cards, their forms computed and their sentences split into words |
 | `compiled/grammar/conjugations.json` | generated | Drill items per inflection point, computed by the conjugator |
 | `compiled/grammar/index/contrasts.json` | generated | Lessons, validated and anchored |
 | `compiled/grammar/index/variant-groups.json` | generated | Each canonical's realizations, for card rotation |
