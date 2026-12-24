@@ -175,6 +175,13 @@ describe('conjugator', () => {
         it('ichidan', () => {
             expect(form('食べる', 'たべる', 'causative-passive')?.written).toBe('食べさせられる');
         });
+
+        it('a す-ending godan verb has only the full form', () => {
+            // The contraction would give 話さされる, which is not Japanese: two さ in a row.
+            const c = form('話す', 'はなす', 'causative-passive');
+            expect(c?.written).toBe('話させられる');
+            expect(c?.alternatives).toBeUndefined();
+        });
     });
 
     describe('たい uses the i-stem', () => {

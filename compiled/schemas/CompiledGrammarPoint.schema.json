@@ -125,6 +125,99 @@
     "variantRelation": {
       "type": "string"
     },
+    "builtOn": {
+      "type": "object",
+      "properties": {
+        "base": {
+          "anyOf": [
+            {
+              "type": "string",
+              "const": "dictionary"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "point": {
+                    "type": "string"
+                  },
+                  "takes": {
+                    "type": "string",
+                    "enum": [
+                      "form",
+                      "stem"
+                    ]
+                  }
+                },
+                "required": [
+                  "point",
+                  "takes"
+                ],
+                "additionalProperties": false
+              }
+            }
+          ]
+        },
+        "parts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "godan",
+              "ichidan",
+              "irregular",
+              "i-adjective",
+              "na-adjective"
+            ]
+          },
+          "pairs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "from": {
+                  "type": "string"
+                },
+                "fromReading": {
+                  "type": "string"
+                },
+                "to": {
+                  "type": "string"
+                },
+                "toReading": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "from",
+                "fromReading",
+                "to",
+                "toReading"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "kind",
+          "pairs"
+        ],
+        "additionalProperties": false
+      }
+    },
     "formalityLevel": {
       "type": "string",
       "enum": [
@@ -152,6 +245,12 @@
           "type": "string"
         },
         "relatedPoints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sameMeaning": {
           "type": "array",
           "items": {
             "type": "string"

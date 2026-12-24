@@ -24,6 +24,7 @@ export const RESOURCES: readonly Resource[] = [
     { pattern: 'grammar/index/families.json', type: 'CompiledGrammarFamilies' },
     { pattern: 'grammar/index/jlpt.json', type: 'CompiledGrammarJlpt' },
     { pattern: 'grammar/index/kinds.json', type: 'CompiledGrammarKinds' },
+    { pattern: 'grammar/index/reference-cards.json', type: 'CompiledGrammarReferenceCards' },
     { pattern: 'grammar/index/teaching-order.json', type: 'CompiledGrammarTeachingOrder' },
     { pattern: 'grammar/index/variant-groups.json', type: 'CompiledGrammarVariantGroups' },
     { pattern: 'media/index.json', type: 'CompiledMediaIndex' },

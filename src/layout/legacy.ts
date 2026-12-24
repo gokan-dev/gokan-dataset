@@ -3,8 +3,8 @@
 // was proven to change nothing for an app that reads English (docs/MULTILINGUAL.md, "Phases",
 // phase 2); scripts/check-english.ts now proves the view changes only on purpose.
 import type {
-    GrammarBrowseIndex, GrammarBrowseRow, GrammarBrowseText, GrammarBrowseTexts, GrammarChapter, GrammarConjugation, GrammarContrastCase,
-    GrammarContrastIndex, GrammarContrastLesson, GrammarExample, GrammarFamilyIndex, GrammarPoint, GrammarTeachingOrder, GrammarVariantGroups,
+    GrammarBrowseIndex, GrammarBrowseRow, GrammarBrowseText, GrammarBrowseTexts, GrammarCardSection, GrammarChapter, GrammarChapterCard, GrammarConjugation, GrammarContrastCase,
+    GrammarContrastIndex, GrammarContrastLesson, GrammarExample, GrammarFamilyIndex, GrammarPoint, GrammarStep, GrammarTeachingOrder, GrammarVariantGroups,
 } from '../models/grammar.model';
 import type { Kanji } from '../models/kanji.model';
 import type { MediaEpisode, MediaIndexEntry } from '../models/media.model';
@@ -12,7 +12,7 @@ import type { Sentence } from '../models/sentence.model';
 import type { EntityText, Label, TextByLanguage, TextFile, VocabSynonym } from '../models/text.model';
 import type { MergedVocabInfo, Sense, Vocabulary } from '../models/vocabulary.model';
 import { romajiIn, titleIn, type SlotLabels } from '../text/grammarSlots';
-import { contrastCaseId, grammarExampleId } from '../text/grammarText';
+import { cardField, contrastCaseId, grammarExampleId, stepField } from '../text/grammarText';
 import { jmdictDefinitions, jmdictSenses } from '../text/jmdict';
 import { episodeId, MEDIA_FIELDS } from '../text/media';
 import { labelsOf, proseOf, translationsOf, valueText } from '../text/renderings';
@@ -63,10 +63,18 @@ export type GrammarFamiliesCore = Record<string, Core<GrammarFamilyIndex[string]
 export type GrammarContrastLessonCore = Omit<GrammarContrastLesson, 'cases'> & { cases: Core<GrammarContrastCase>[] };
 export type GrammarContrastsCore = Record<string, Omit<GrammarContrastIndex[string], 'text' | 'lessons'> & { lessons: GrammarContrastLessonCore[] }>;
 export type GrammarTeachingOrderCore = Omit<GrammarTeachingOrder, 'chapters'> & { chapters: Core<GrammarChapter>[] };
+export type GrammarReferenceCardsCore = Record<string, Core<GrammarChapterCard>>;
 export type GrammarConjugationsCore = Record<string, Core<GrammarConjugation>>;
 
 export type LegacyGrammarExample = GrammarExampleCore & { en: string };
-export type LegacyGrammarPoint = Omit<GrammarPointCore, 'examples' | 'family'> & {
+export type LegacyGrammarStep = GrammarStep & { rule: string };
+export type LegacyGrammarPoint = Omit<GrammarPointCore, 'examples' | 'family' | 'steps'> & {
+    /** What a conjugation point's form is called ("Potential form"), apart from the title that carries it too. */
+    name?: string;
+    steps?: LegacyGrammarStep[];
+    stepNote?: string;
+    /** A construction's formation in plain words, what a lesson shows. `formation` is the template the build parses. */
+    plainFormation?: string;
     shortExplanation: string;
     longExplanation: string;
     formation: string;
@@ -83,6 +91,15 @@ export type LegacyGrammarContrasts = Record<string, Omit<GrammarContrastsCore[st
 export type LegacyGrammarTeachingOrder = Omit<GrammarTeachingOrder, 'chapters'> & {
     chapters: (Core<GrammarChapter> & { title: string; summary: string })[];
 };
+type CardSection<T extends GrammarCardSection['type']> = Extract<GrammarCardSection, { type: T }>;
+type Titled<T> = T & { title: string; note?: string };
+/** A card's section with its words in place: a column's `says`, a row's `use` and `en`, a line's `en`. */
+export type LegacyGrammarCardSection =
+    | Titled<Omit<CardSection<'forms'>, 'points'> & { columns: { point: string; says: string }[] }>
+    | Titled<CardSection<'sounds'>>
+    | Titled<Omit<CardSection<'choose'>, 'rows'> & { rows: (CardSection<'choose'>['rows'][number] & { use: string; en: string })[] }>
+    | Titled<Omit<CardSection<'dialogue'>, 'lines'> & { lines: (CardSection<'dialogue'>['lines'][number] & { en: string })[] }>;
+export type LegacyGrammarReferenceCards = Record<string, { sections: LegacyGrammarCardSection[] }>;
 export type LegacyGrammarBrowse = GrammarBrowseIndex<GrammarBrowseRow & GrammarBrowseText>;
 export type LegacyGrammarConjugations = Record<string, Omit<GrammarConjugationsCore[string], 'marker'> & { formLabel: string }>;
 
@@ -101,10 +118,13 @@ export function legacyGrammarExamples(pointId: string, cores: GrammarExampleCore
 
 /** A grammar point as it was: its title and romaji in English, its prose and labels as fields. */
 export function legacyGrammarPoint(core: GrammarPointCore, en: TextFile | undefined, slots: SlotLabels): LegacyGrammarPoint {
-    const { examples, family, ...rest } = core;
+    const { examples, family, steps, ...rest } = core;
     const text = englishOf(en, core.id);
     const usageNote = proseOf(text, 'en', 'usageNote');
     const derives = labelIn(text, 'derives');
+    const name = steps ? labelIn(text, 'name') : undefined;
+    const stepNote = proseOf(text, 'en', 'stepNote');
+    const plainFormation = proseOf(text, 'en', 'plainFormation');
     return {
         ...rest,
         title: titleIn({ title: core.title, text }, 'en', slots) ?? core.title,
@@ -114,6 +134,10 @@ export function legacyGrammarPoint(core: GrammarPointCore, en: TextFile | undefi
         formation: proseOf(text, 'en', 'formation') ?? '',
         ...(usageNote !== undefined ? { usageNote } : {}),
         ...(derives !== undefined ? { derives } : {}),
+        ...(name !== undefined ? { name } : {}),
+        ...(steps ? { steps: steps.map((s, i) => ({ ...s, rule: proseOf(text, 'en', stepField(i)) ?? '' })) } : {}),
+        ...(stepNote !== undefined ? { stepNote } : {}),
+        ...(plainFormation !== undefined ? { plainFormation } : {}),
         ...(family ? { family: { ...family, name: labelIn(text, 'family') ?? '' } } : {}),
         examples: legacyGrammarExamples(core.id, examples, en),
     };
@@ -145,6 +169,23 @@ export function legacyGrammarTeachingOrder(core: GrammarTeachingOrderCore, en: T
             return { ...chapter, title: labelIn(text, 'title') ?? '', summary: proseOf(text, 'en', 'summary') ?? '' };
         }),
     };
+}
+
+function legacyCardSection(section: GrammarCardSection, s: number, text: TextByLanguage): LegacyGrammarCardSection {
+    const prose = (part: 'Use' | 'En', item: number): string => proseOf(text, 'en', cardField(s, part, item)) ?? '';
+    const note = proseOf(text, 'en', cardField(s, 'Note'));
+    const words = { title: labelIn(text, cardField(s, 'Title')) ?? '', ...(note !== undefined ? { note } : {}) };
+    switch (section.type) {
+        case 'forms': return { type: 'forms', ...words, columns: section.points.map((point, i) => ({ point, says: labelIn(text, cardField(s, 'Says', i)) ?? '' })), rows: section.rows };
+        case 'sounds': return { ...section, ...words };
+        case 'choose': return { ...section, ...words, rows: section.rows.map((r, i) => ({ ...r, use: prose('Use', i), en: prose('En', i) })) };
+        case 'dialogue': return { ...section, ...words, lines: section.lines.map((l, i) => ({ ...l, en: prose('En', i) })) };
+    }
+}
+
+/** The chapters' reference cards with their English words in place. */
+export function legacyGrammarReferenceCards(core: GrammarReferenceCardsCore, en: TextFile | undefined): LegacyGrammarReferenceCards {
+    return Object.fromEntries(Object.entries(core).map(([id, card]) => [id, { sections: card.sections.map((section, s) => legacyCardSection(section, s, englishOf(en, id))) }]));
 }
 
 /** The variant groups with each realization's English title, which its point's text gives. */

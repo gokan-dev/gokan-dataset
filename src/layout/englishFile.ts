@@ -17,9 +17,9 @@ import type { Vocabulary } from '../models/vocabulary.model';
 import { slotLabelsIn, type SlotLabels } from '../text/grammarSlots';
 import {
     legacyGrammarBrowse, legacyGrammarConjugations, legacyGrammarContrasts, legacyGrammarExamples, legacyGrammarFamilies, legacyGrammarPoint,
-    legacyGrammarTeachingOrder, legacyGrammarVariantGroups, legacyKanji, legacyMediaEntry, legacyMediaTitle, legacySentence, legacyVocab,
+    legacyGrammarReferenceCards, legacyGrammarTeachingOrder, legacyGrammarVariantGroups, legacyKanji, legacyMediaEntry, legacyMediaTitle, legacySentence, legacyVocab,
     type GrammarContrastsCore, type GrammarConjugationsCore, type GrammarExampleCore, type GrammarFamiliesCore, type GrammarPointCore,
-    type GrammarTeachingOrderCore,
+    type GrammarReferenceCardsCore, type GrammarTeachingOrderCore,
 } from './legacy';
 
 /** A file's English text: under text/en/, at its core's path. */
@@ -83,6 +83,7 @@ const BY_PATH: Record<string, Projection> = {
     'grammar/index/families.json': withText((core, text) => legacyGrammarFamilies(core as GrammarFamiliesCore, asText(text))),
     'grammar/index/contrasts.json': withText((core, text) => legacyGrammarContrasts(core as GrammarContrastsCore, asText(text))),
     'grammar/index/teaching-order.json': withText((core, text) => legacyGrammarTeachingOrder(core as GrammarTeachingOrderCore, asText(text))),
+    'grammar/index/reference-cards.json': withText((core, text) => legacyGrammarReferenceCards(core as GrammarReferenceCardsCore, asText(text))),
     'grammar/index/browse.json': withText((core, text) => legacyGrammarBrowse(core as GrammarBrowseIndex, text as GrammarBrowseTexts | undefined)),
     // A realization's title is its point's English title, which the browse index's English text
     // carries for every point: one shared file, rather than every grammar point.

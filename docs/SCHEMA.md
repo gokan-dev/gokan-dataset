@@ -266,6 +266,18 @@ interface GrammarPoint {
     relatedPoints: string[]; // ids of the OTHER points in this family (derived at build time from every entry sharing this family.id, not hand-maintained)
     axis?: 'register' | 'constraint' | 'variant'; // WHAT this member adds over its siblings - see below
   };
+  name?: string;           // what a conjugation point's form is called ("Potential form"). A label; the title carries it too
+  steps?: {                // how a conjugation point's form is made, one step per kind of word. Every inflection point has it, no other point
+    kind: 'godan' | 'ichidan' | 'irregular' | 'i-adjective' | 'na-adjective';
+    rule: string;          // in words. Prose `step1`, `step2`... in the text files
+    pairs: { from: string; fromReading: string; to: string; toReading: string }[]; // 書く -> 書ける, computed by the conjugator
+  }[];
+  plainFormation?: string; // a construction's formation in plain words, what a lesson shows. `formation` is the template the build parses
+  stepNote?: string;       // the question a learner asks next ("Why not 書けられる?")
+  builtOn?: {               // what the point is made of: see "builtOn" below. Every inflection point has one
+    base?: 'dictionary' | { point: string; takes: 'form' | 'stem' }[]; // the form the point attaches to
+    parts?: string[];       // the points it is made of, beyond its base
+  };
 }
 
 interface GrammarExample {
@@ -301,6 +313,17 @@ A formation such as `Verb-て form + から` teaches two things: the marker and 
 - **`reading`** is the kana of those tokens as kuromoji reads them. Most hosts link to no vocab entry, so there is no other reading, and the answer is typed in kana.
 
 The last build marks 591 curated examples, on 154 construction points and 13 inflection points.
+
+### `builtOn`: the forms and points a point is made of
+
+Authored in `data/raw/grammar/building-blocks.json` (`{ [pointId]: { base?, parts?, note? } }`; `note` is for the reviewer and is not compiled), checked by `src/utils/buildingBlocks.ts`. So a page can say "you need the て-form first" and link it, and the teaching order can be held to it.
+
+- **`base`** is the form the point attaches to. `"dictionary"` marks a conjugation point made straight from the dictionary form (the て-form, the ない-form); only an `inflection` point may say it. Otherwise each entry names the point that teaches the form, and whether the point takes that form whole (`form`: 食べて + いる) or its stem (`stem`: 食べ + ながら from ます, 書か + ずに from ない, 書かせ + られる from the causative). Several entries mean any of them (ても after 食べて, 高くて, 書かなくて).
+- **`parts`** are the points it is made of beyond its base: てしまう for ちゃう, ば and いい for ばいい.
+
+Build checks: every `inflection` point has an entry; every id names a compiled point, never a variant (the canonical is the one taught) nor itself; and the teaching order (`build-curriculum.ts`) never introduces a point before anything it names. A test (`scripts/building-blocks.test.ts`) also holds the bases to the examples: where an example's host word is a verb or an い-adjective, the text from the host on must start with one of its bases (or a base of a verb derived from it: 行われている is the て-form of the passive of 行う).
+
+The last build: 143 entries, all 40 inflection points (19 from the dictionary form) and 103 constructions.
 
 ### `GrammarExample.ruledOut`: siblings the sentence excludes by connection
 
@@ -342,7 +365,7 @@ union of the above                    : 464 / 788  (59% - useless)
 
 Only explicit derivation language (`→`, `Replace`, `Group 1/2/3`, `godan`/`ichidan`) narrows it to a reviewable 40 candidates, of which 20 survive the answer-key test.
 
-Why it matters: `inflection` points cannot be tested by the cloze quiz, and the dataset proves it: `n1-178` (the potential form) is the **only** point in 828 with no locatable pattern, and it is a conjugation rule. The other 19 do get an anchor, but it is the wrong thing: `n5-046` (the て-form, presupposed by 74 later points) anchors on `て`, so the quiz blanks a fixed kana instead of asking for the conjugation.
+Why it matters: `inflection` points cannot be tested by the cloze quiz, and the dataset proves it: `n1-178` (the potential form, since retired onto the authored N4 point `n4-906`) is the **only** point in 828 with no locatable pattern, and it is a conjugation rule. The other 19 do get an anchor, but it is the wrong thing: `n5-046` (the て-form, presupposed by 74 later points) anchors on `て`, so the quiz blanks a fixed kana instead of asking for the conjugation.
 
 Authoring rules: only non-`construction` points appear in `kinds.json`; anything absent defaults to `construction`. An `inflection` entry **must** carry `derives` (the build fails otherwise), because that is what a transformation quiz keys off. An id in the file that no point was built for is also a build failure.
 
@@ -379,9 +402,12 @@ type GrammarConjugations = Record<string, {   // grammar point id
     targetReading: string;    // のんで  - accepted as an alternative answer
     alternatives?: string[];  // other correct answers, e.g. 書かされる for the causative-passive
     wordClass: 'godan' | 'ichidan' | 'irregular' | 'i-adjective' | 'na-adjective';
+    looksIchidan?: true;      // a godan verb ending in いる/える (帰る): see "trap verbs" below
   }[];
 }>;
 ```
+
+**Trap verbs.** 帰る, 入る, 走る, 知る and 切る are godan verbs that end in いる or える and so look ichidan: the conjugations learners get wrong most (帰ない for 帰らない). Every drill that asks godan verbs is given two of them, rotating over the drills, at fixed places among its first items. A drill may hold a third, which frequency put there anyway (知る often is). Each is marked `looksIchidan` so an app can say why the answer is what it is. The build fails if a given one does not make it in.
 
 **No authored Japanese.** Lemmas come from the frequency-ordered vocab index; targets are computed by `src/utils/conjugator.ts`, which is tested per form × class.
 
@@ -397,7 +423,7 @@ Four things it cannot do, handled explicitly:
 - **`する` comes back as 五段・ラ行**, colliding with 擦る (a real godan ラ行 verb also read する). Irregulars come from a hardcoded table. `する` is also *injected* into the inventory, since the vocab index carries it as 為る at position ~18,200.
 - **な-adjectives are 名詞 with `conjugated_type: '*'`**: detected from `pos_detail_1 === '形容動詞語幹'`.
 - **Passive and potential exclude ichidan verbs.** 食べられる is *both*, so an ichidan item cannot say which form was asked. Godan keeps them distinct (書かれる vs 書ける).
-- **Morphology cannot judge plausibility.** 見えたい is derivable and is not Japanese, because 見える is already stative. Stative verbs are excluded from the forms needing a volitional agent (たい, causative, causative-passive, potential). 分かる is also excluded from the potential, where 分かれる collides with 分かれる/別れる.
+- **Morphology cannot judge plausibility.** 見えたい is derivable and is not Japanese, because 見える is already stative. Stative verbs are excluded from the forms needing a volitional agent (たい, causative, causative-passive, potential). 分かる is also excluded from the potential, where 分かれる collides with 分かれる/別れる, and so are 知る (知れる means "to become known": a learner says 分かる) and 入る (はいれる is written like 入れる, いれる, "to put in").
 
 Build guards: every inflection point must have a form mapping and at least 6 items, and a target identical to its lemma fails the build.
 
@@ -466,7 +492,7 @@ Why this exists: `index/jlpt.json` follows the upstream files' alphabetical orde
 Two tiers, deliberately:
 
 - **N5 and N4 are hand-sequenced** in `chapters.json` (40 chapters), because at those levels points genuinely depend on each other - `Verb た ことがある` is unteachable before the た-form.
-- **N3/N2/N1 chapters are generated** from the authored **themes** at `data/curriculum/themes.json` (a theme keeps every point it lists, family or not) and from family clusters of whatever no theme lists. Above N3 the points are largely independent idiomatic expressions with no dependency chain. This tier is intentionally coarser: a theme does not sequence its points against each other, it only guarantees the chapter has a subject.
+- **N3/N2/N1 chapters are generated** from the authored **themes** at `data/curriculum/themes.json` (a theme keeps every point it lists, family or not) and from family clusters of whatever no theme lists (their titles and introductions are in `data/curriculum/family-chapters.json`). Above N3 the points are largely independent idiomatic expressions with no dependency chain. This tier is intentionally coarser: a theme does not sequence its points against each other, it only guarantees the chapter has a subject.
 
 Themes replaced an alphabetical dump that put 315 points (42% of the dataset) into 18 buckets of 20 named "Further N2 patterns (3 of 5)" - one bucket held `にほかならない`, `ということ`, "whenever", "before" and "based-on" side by side for no reason beyond adjacent ids. That fallback still exists in `build-curriculum.ts` and anything unthemed lands in it, but it is **empty** against the dataset as it stands, and the build names every unthemed point so a newly-added one is visible rather than silently dumped. Current shape: **145 chapters, median 5 points, max 12** (was 117 chapters, max 20).
 
@@ -475,11 +501,32 @@ A tier-1 chapter may declare `absorbRegisterFamilies`, which folds in the `axis:
 In tier 2 the same question is settled automatically, per family, by the **absorb-vs-level-gate rule**. A family spread across N3-N1 is taught either as one chapter holding the whole ladder, or as one chapter per level:
 
 - **Absorbed** when it is a *pure register ladder* (no `constraint` member) of **at most 6** members. The chapter is placed at its easiest member's level, easiest register first. This is the only way the ladder is ever visible whole.
-- **Level-gated** otherwise, and the chapter titles carry the level (`"N2: Concession (Even Though / Although / Despite)"`) so three chapters do not share one name. Cross-level relationships then live on the family page rather than in a chapter.
+- **Level-gated** otherwise, and the chapter titles carry the level (`"N2: Even Though (Although / Despite)"`) so three chapters do not share one name. Cross-level relationships then live on the family page rather than in a chapter.
 
 The size test is over the **whole** family, not just its register members: splitting a mixed family into an absorbed register half and a level-gated constraint half fragments it worse than either rule alone. Absorbing concession would mean 11 forms at once, which is why the cap exists. 12 ladders are absorbed and 35 families level-gated as of the last build.
 
 **Every surviving point appears in exactly one chapter, and the build fails if not** - a point missing from the order would simply never be introduced, with nothing erroring at runtime.
+
+## `compiled/grammar/index/reference-cards.json`: the chapters' reference cards
+
+A chapter's points side by side, to show at its start and on its page. Built by `scripts/build-reference-cards.ts` from `data/curriculum/reference-cards.json`. A chapter with nothing to compare has no entry.
+
+```ts
+type GrammarReferenceCards = Record<string, { sections: GrammarCardSection[] }>; // chapter id -> its card
+
+type GrammarCardSection =
+  // words in several forms: rows[i].forms[j] is words[i] in the form points[j] teaches
+  | { type: 'forms'; points: string[]; rows: { word: string; reading: string; forms: { written: string; reading: string }[] }[] }
+  // a godan verb, and which sound of its last kana each form uses, in the order か き く け こ
+  | { type: 'sounds'; word: string; reading: string; rows: { sound: string; forms: { point: string; written: string; reading: string }[] }[] }
+  // when to use each point, with a sentence. Highlight every place `target` occurs in `jp`.
+  | { type: 'choose'; rows: { point: string; jp: string; target: string; words: GrammarExampleWord[] }[] }
+  | { type: 'dialogue'; lines: { speaker: string; jp: string; words: GrammarExampleWord[] }[] };
+```
+
+Its words are the chapter's text (`compiled/text/<lang>/grammar/index/reference-cards.json`), named by place, counting from 1: `section1Title`, `section1Note` (optional), `section1Says2` (what the 2nd column says, "did"), `section1Use2` and `section1En2` (the 2nd row's use and translation, or a dialogue's 2nd line). The English view puts them back in place: `title`, `note`, `columns[].says`, `rows[].use`, `rows[].en`, `lines[].en`.
+
+Build checks: a card names only points its chapter or an earlier one teaches; a `choose` row's `target` is in its sentence; a table of interchangeable points says so in its note; and a chapter of 3 points or more has a card, or a reason under `without`.
 
 ## `compiled/grammar/index/jlpt.json`: grammar points by JLPT level
 

@@ -1,0 +1,271 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "sections": {
+        "type": "array",
+        "items": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "forms"
+                },
+                "points": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "rows": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "word": {
+                        "type": "string"
+                      },
+                      "reading": {
+                        "type": "string"
+                      },
+                      "forms": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "written": {
+                              "type": "string"
+                            },
+                            "reading": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "written",
+                            "reading"
+                          ],
+                          "additionalProperties": false
+                        }
+                      }
+                    },
+                    "required": [
+                      "word",
+                      "reading",
+                      "forms"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "type",
+                "points",
+                "rows"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "sounds"
+                },
+                "word": {
+                  "type": "string"
+                },
+                "reading": {
+                  "type": "string"
+                },
+                "rows": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "sound": {
+                        "type": "string"
+                      },
+                      "forms": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "point": {
+                              "type": "string"
+                            },
+                            "written": {
+                              "type": "string"
+                            },
+                            "reading": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "point",
+                            "reading",
+                            "written"
+                          ]
+                        }
+                      }
+                    },
+                    "required": [
+                      "sound",
+                      "forms"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "type",
+                "word",
+                "reading",
+                "rows"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "choose"
+                },
+                "rows": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "point": {
+                        "type": "string"
+                      },
+                      "jp": {
+                        "type": "string"
+                      },
+                      "target": {
+                        "type": "string"
+                      },
+                      "words": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "surface": {
+                              "type": "string"
+                            },
+                            "vocabId": {
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            },
+                            "reading": {
+                              "type": "string"
+                            },
+                            "baseForm": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "surface",
+                            "vocabId"
+                          ],
+                          "additionalProperties": false
+                        }
+                      }
+                    },
+                    "required": [
+                      "point",
+                      "jp",
+                      "target",
+                      "words"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "type",
+                "rows"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "dialogue"
+                },
+                "lines": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "speaker": {
+                        "type": "string"
+                      },
+                      "jp": {
+                        "type": "string"
+                      },
+                      "words": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "surface": {
+                              "type": "string"
+                            },
+                            "vocabId": {
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            },
+                            "reading": {
+                              "type": "string"
+                            },
+                            "baseForm": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "surface",
+                            "vocabId"
+                          ],
+                          "additionalProperties": false
+                        }
+                      }
+                    },
+                    "required": [
+                      "speaker",
+                      "jp",
+                      "words"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "type",
+                "lines"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      }
+    },
+    "required": [
+      "sections"
+    ],
+    "additionalProperties": false
+  },
+  "definitions": {},
+  "$id": "schemas/CompiledGrammarReferenceCards.schema.json"
+}

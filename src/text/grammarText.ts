@@ -15,6 +15,13 @@ export interface GrammarTextSource {
 /** Gokan's own hand-written text is reviewed (decision D4); imported text is not yet. */
 const statusOf = (source: SourceId): TextStatus => (source === 'gokan' ? 'reviewed' : 'imported');
 
+/** The field a step's rule is written under in its point's text: step1, step2... */
+export const stepField = (index: number): string => `step${index + 1}`;
+
+/** The field a reference card's words are written under in its chapter's text: section1Title, section1Use2... */
+export const cardField = (section: number, part: 'Title' | 'Note' | 'Says' | 'Use' | 'En', item?: number): string =>
+    `section${section + 1}${part}${item === undefined ? '' : item + 1}`;
+
 export function grammarLabel(kind: EntityKind, id: string, lang: LanguageTag, field: string | undefined, value: string, from: GrammarTextSource): Label {
     return rendering<Label>(kind, id, lang, {
         role: 'label',

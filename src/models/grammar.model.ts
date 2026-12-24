@@ -77,6 +77,45 @@ export interface GrammarExample {
 }
 
 /**
+ * A point whose form another attaches to, taken whole (`form`: 待って + から) or as its stem
+ * (`stem`: 書か + ずに, the ない-form without ない).
+ */
+export interface GrammarBase {
+    point: string;
+    takes: 'form' | 'stem';
+}
+
+/** One word a step shows, from its dictionary form to the form taught, each with its reading in kana. */
+export interface GrammarStepPair {
+    from: string;
+    fromReading: string;
+    to: string;
+    toReading: string;
+}
+
+/**
+ * One step of how a conjugation point's form is made, for one kind of word. Its rule in words is
+ * the point's prose `step1`, `step2`..., in the order of `steps`. Several steps may share a kind
+ * (the て-form of godan verbs has one per ending).
+ */
+export interface GrammarStep {
+    kind: 'godan' | 'ichidan' | 'irregular' | 'i-adjective' | 'na-adjective';
+    pairs: GrammarStepPair[];
+}
+
+/** What a grammar point is built on (GrammarPoint.builtOn). */
+export interface GrammarBuiltOn {
+    /**
+     * The forms it attaches to, one per kind of word it takes (〜ても: the て-form of a verb and
+     * of an い-adjective), or "dictionary" for a conjugation point that starts from the
+     * dictionary form. Absent when it attaches to no taught form.
+     */
+    base?: 'dictionary' | GrammarBase[];
+    /** The other points it is made of, besides its bases (〜てもらえませんか: 〜てもらう and the potential). */
+    parts?: string[];
+}
+
+/**
  * A single grammar point (e.g. "{a} が いちばん～"). Sourced from the
  * hanabira.org-japanese-content dataset (data/raw/grammar/*.json, CC BY 4.0,
  * attribution required - see the credit link on the gokan-srs About page).
@@ -85,7 +124,9 @@ export interface GrammarExample {
  * `derives`, `family` (the family's name, the family's own rendering), and
  * `title` / `romaji` (the source's spelling, only where rendering the core
  * would not give it back); prose `shortExplanation`, `longExplanation`,
- * `formation` and `usageNote`.
+ * `formation` and `usageNote`, and for a conjugation point `step1`, `step2`...
+ * (the rule of each of its `steps`) and `stepNote` (the question a learner asks next).
+ * A construction has `plainFormation`: its formation in plain words, for a learner to read.
  */
 export interface GrammarPoint {
     /** Stable id assigned at build time from this vendored snapshot (e.g. "n5-001") - the upstream dataset has no ids of its own. */
@@ -149,6 +190,18 @@ export interface GrammarPoint {
     variantOf?: string;
     /** The operation relating this point to its canonical: politeness, particle, contraction, or a combination. */
     variantRelation?: string;
+    /**
+     * What this point is built on: the forms it attaches to and the points it is made of
+     * (data/raw/grammar/building-blocks.json, gokan-dev/gokan-srs#360). Every conjugation point
+     * has it. A construction has it only when it attaches to a taught form or is made of other
+     * points. Never introduced before what it names (the teaching-order build fails otherwise).
+     */
+    builtOn?: GrammarBuiltOn;
+    /**
+     * How the form is made, one step per kind of word (data/raw/grammar/lessons.json), its results
+     * computed by the conjugator. Every conjugation point has it, and no other point.
+     */
+    steps?: GrammarStep[];
     examples: GrammarExample[];
     /**
      * Register/formality of this point, for points that have one (most don't -
@@ -185,6 +238,12 @@ export interface GrammarPoint {
         id: string;
         /** Ids of the OTHER points in this family (excludes this point's own id). */
         relatedPoints: string[];
+        /**
+         * The related points that mean the same as this one, so differ only in how formal they
+         * sound or not at all: the ones a lesson lists under "Grammar points with the same meaning".
+         * てください and ないでください are related and do not mean the same. Absent when there is none.
+         */
+        sameMeaning?: string[];
         /**
          * What this member adds over its siblings - the thing that decides
          * whether they may be taught adjacently. 70 of 84 families span more
@@ -258,6 +317,39 @@ export interface GrammarTeachingOrder {
     order: string[];
     chapters: GrammarChapter[];
 }
+
+/** One conjugated form a card shows, with its reading in kana. */
+export interface GrammarCardForm {
+    written: string;
+    reading: string;
+}
+
+/**
+ * One table of a chapter's reference card. Its words are the chapter's text, by the section's
+ * place (cardField): the label `section1Title`, the prose `section1Note` when it has one, and
+ * per column or row `section1Says1` (forms), `section1Use1` and `section1En1` (choose),
+ * `section1En1` (dialogue).
+ *
+ * - `forms`: words (rows) in several forms (columns, one per conjugation point).
+ * - `sounds`: which sound of a godan verb's last kana each form uses, か to こ.
+ * - `choose`: when to use each point, with a sentence. `target` is the part of the sentence that is
+ *   the point: every place it occurs is highlighted (にしろ in 行くにしろ行かないにしろ).
+ * - `dialogue`: a short exchange.
+ */
+export type GrammarCardSection =
+    | { type: 'forms'; points: string[]; rows: { word: string; reading: string; forms: GrammarCardForm[] }[] }
+    | { type: 'sounds'; word: string; reading: string; rows: { sound: string; forms: (GrammarCardForm & { point: string })[] }[] }
+    | { type: 'choose'; rows: { point: string; jp: string; target: string; words: GrammarExampleWord[] }[] }
+    | { type: 'dialogue'; lines: { speaker: string; jp: string; words: GrammarExampleWord[] }[] };
+
+/** A chapter's reference card: its points side by side, for the chapter's start and its page. */
+export interface GrammarChapterCard {
+    sections: GrammarCardSection[];
+    text: TextByLanguage;
+}
+
+/** Chapter id -> its card, from compiled/grammar/index/reference-cards.json. A chapter with nothing to compare has none. */
+export type GrammarReferenceCards = Record<string, GrammarChapterCard>;
 
 /**
  * One CASE inside a lesson: a concrete situation, plus which point to reach for
@@ -429,6 +521,11 @@ export interface GrammarDrillItem {
     /** Equally correct alternatives, e.g. 書かされる for the causative-passive. */
     alternatives?: string[];
     wordClass: 'godan' | 'ichidan' | 'irregular' | 'i-adjective' | 'na-adjective';
+    /**
+     * A godan verb that ends in いる or える and so looks ichidan (帰る gives 帰らない, never
+     * 帰ない): the verbs learners get wrong most. Every drill that asks godan verbs carries two.
+     */
+    looksIchidan?: true;
 }
 
 /**

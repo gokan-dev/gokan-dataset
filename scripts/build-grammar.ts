@@ -5,7 +5,7 @@ import type { GrammarContrastLesson, GrammarContrastIndex, GrammarExample, Gramm
 import type { SearchIndex } from '../src/models/index.model';
 import type { Label, LanguageTag, Rendering, TextByLanguage } from '../src/models/text.model';
 import { grammarSlots, neutralTitle } from '../src/text/grammarSlots';
-import { contrastCaseId, grammarExampleId, grammarLabel, grammarProse, grammarTranslation, type GrammarTextSource } from '../src/text/grammarText';
+import { contrastCaseId, grammarExampleId, grammarLabel, grammarProse, grammarTranslation, stepField, type GrammarTextSource } from '../src/text/grammarText';
 import { jmdictSenses } from '../src/text/jmdict';
 import { addRenderings, sharedFrom } from '../src/text/renderings';
 import { locatePattern } from './grammar-pattern-matcher';
@@ -16,6 +16,10 @@ import { POINT_FORMS } from './build-conjugations';
 import type { ConjugationForm } from '../src/utils/conjugator';
 import { toMorphToken } from '../src/utils/formationMiner';
 import { demandsHostForm, hostHead } from '../src/utils/hostWord';
+import { buildingBlockProblems, builtOnOf, type BuildingBlockEntry } from '../src/utils/buildingBlocks';
+import { kuromojiClassifier } from '../src/utils/formationCheck';
+import { plainFormation } from '../src/utils/plainFormation';
+import { compileSteps, formationText, type AuthoredLesson, type AuthoredLessonExample } from '../src/utils/lessonSteps';
 import { correctedTokenizer, SentenceTokenizer } from '../src/utils/tokenizer';
 import { occurrenceReading } from '../src/utils/sentenceReading';
 
@@ -37,7 +41,7 @@ import { occurrenceReading } from '../src/utils/sentenceReading';
  * run at least once, so compiled/index/search.json exists).
  */
 
-const RAW_DIR = './data/raw/grammar';
+export const RAW_DIR = './data/raw/grammar';
 const SEARCH_INDEX_PATH = './build/assembled/index/search.json';
 const VOCAB_DIR = './build/assembled/vocab';
 const OUTPUT_DIR = './build/assembled/grammar';
@@ -45,14 +49,18 @@ const FORMALITY_PATH = './data/raw/grammar/formality.json';
 const DUPLICATES_PATH = './data/raw/grammar/duplicates.json';
 const KINDS_PATH = './data/raw/grammar/kinds.json';
 const VARIANTS_PATH = './data/raw/grammar/variants.json';
-const OVERRIDES_PATH = './data/raw/grammar/overrides.json';
+export const OVERRIDES_PATH = './data/raw/grammar/overrides.json';
 const CONTRASTS_PATH = './data/raw/grammar/contrasts.json';
-const INFLECTION_POINTS_PATH = './data/raw/grammar/inflection-points.json';
+export const LESSONS_PATH = './data/raw/grammar/lessons.json';
+export const AUTHORED_POINTS_PATH = './data/raw/grammar/authored-points.json';
+export const SAME_MEANING_PATH = './data/raw/grammar/same-meaning.json';
+export const INFLECTION_POINTS_PATH = './data/raw/grammar/inflection-points.json';
+export const BUILDING_BLOCKS_PATH = './data/raw/grammar/building-blocks.json';
 
 /** The language hanabira's snapshot and Gokan's authored grammar files are written in. */
 const SOURCE_LANG: LanguageTag = 'en';
 
-const LEVEL_FILES: Record<number, string> = {
+export const LEVEL_FILES: Record<number, string> = {
     5: 'grammar_ja_N5_full_alphabetical_0001.json',
     4: 'grammar_ja_N4_full_alphabetical_0001.json',
     3: 'grammar_ja_N3_full_alphabetical_0001.json',
@@ -175,6 +183,13 @@ interface OverrideEntry {
     examples?: RawGrammarEntry['examples'];
     /** Replaces the upstream formation string. Must differ from it. */
     formation?: string;
+    /**
+     * Replace the upstream explanations, for a point whose explanation teaches something the
+     * rest of the dataset says it does not (n4-063's "passive or potential", when the potential is
+     * its own point). Each must differ from the upstream text.
+     */
+    shortExplanation?: string;
+    longExplanation?: string;
     /** Example `jp` values to drop, matched exactly. */
     removeExamples?: string[];
     note: string;
@@ -397,7 +412,7 @@ export function duplicateTopLevelKeys(text: string): string[] {
 }
 
 /** Reads a hand-authored grammar file, refusing one that repeats a top-level key. */
-function readAuthoredJson<T>(filePath: string): T {
+export function readAuthoredJson<T>(filePath: string): T {
     const text = fs.readFileSync(filePath, 'utf-8');
     const duplicates = duplicateTopLevelKeys(text);
     if (duplicates.length > 0) {
@@ -963,6 +978,19 @@ export function keptHost(
 }
 
 /**
+ * The formation an upstream point's examples are located against. A construction's corrected
+ * formation fixes its anchor too (a wrong attachment in `formation` is a wrong anchor), so it is
+ * the one read. An inflection point's is not: its blank is found by conjugating
+ * (inflectionBlank), and its corrected formation is written for a learner, with worked examples
+ * and the forms around it (書かずに, 高くなる and 高くする), each a literal the matcher would take
+ * for the pattern. Read, they moved n3-025's blank onto the ない of 良くない and n4-005's onto
+ * the し of 明るくします, so an inflection point keeps the formation upstream wrote.
+ */
+export function formationToLocate(id: string, upstream: string, corrected: string | undefined): string {
+    return POINT_FORMS[id] ? upstream : corrected ?? upstream;
+}
+
+/**
  * What a curated example of an inflection point asks for. In order:
  * 1. the word before a located ending, with it (笑わ + ずに): the matcher found
  *    the point's marker and a conjugated word in front of it;
@@ -1024,6 +1052,53 @@ export function inflectedWordIn(
     return { patternWordIndices: wordIndices, host: { wordIndices, lemma: found.lemma, reading } };
 }
 
+/**
+ * Each point's group in same-meaning.json, itself included. `familyIdOf` gives a canonical point's
+ * family, and undefined for an id that is not one: a group must sit in one family, where a lesson
+ * compares its points.
+ */
+export function sameMeaningGroupsOf(groups: { means: string; points: string[] }[], familyIdOf: (id: string) => string | undefined): Map<string, string[]> {
+    const groupOf = new Map<string, string[]>();
+    for (const { means, points } of groups) {
+        const families = new Set(points.map(familyIdOf));
+        if (points.length < 2 || families.size !== 1 || families.has(undefined)) {
+            throw new Error(`same-meaning.json: "${means}" must name two or more canonical points of one family: ${points.map(id => `${id} (${familyIdOf(id) ?? 'none'})`).join(', ')}`);
+        }
+        for (const id of points) {
+            if (groupOf.has(id)) throw new Error(`same-meaning.json: "${id}" is in two groups.`);
+            groupOf.set(id, points);
+        }
+    }
+    return groupOf;
+}
+
+/**
+ * The blank of a sentence a lesson gives its own point (lessons.json): the words of its `target`,
+ * and, when it names the word's dictionary form, the host a quiz asks to conjugate. `target` must
+ * then be exactly the form taught, or the quiz would ask for one form and expect another.
+ */
+export function lessonExampleBlank(
+    pointId: string,
+    example: Pick<AuthoredLessonExample, 'jp' | 'target' | 'lemma'>,
+    words: GrammarExampleWord[],
+    formsOf: (lemma: string) => { written: string; reading: string }[],
+): Pick<GrammarExample, 'patternWordIndices' | 'host'> {
+    const at = example.jp.indexOf(example.target);
+    if (at < 0) throw new Error(`lessons.json: ${pointId}: "${example.target}" is not in "${example.jp}".`);
+    const wordIndices: number[] = [];
+    let offset = 0;
+    for (const [i, w] of words.entries()) {
+        const end = offset + w.surface.length;
+        if (offset >= at && end <= at + example.target.length) wordIndices.push(i);
+        else if (offset < at + example.target.length && end > at) throw new Error(`lessons.json: ${pointId}: "${example.target}" cuts the word "${w.surface}" of "${example.jp}".`);
+        offset = end;
+    }
+    if (example.lemma === undefined) return { patternWordIndices: wordIndices };
+    const made = formsOf(example.lemma).find(f => f.written === example.target);
+    if (!made) throw new Error(`lessons.json: ${pointId}: "${example.target}" is not the point's form of ${example.lemma}.`);
+    return { patternWordIndices: wordIndices, host: { wordIndices, lemma: example.lemma, reading: made.reading } };
+}
+
 /** An example as the core keeps it: its translation is a rendering from wherever the example was read. */
 function assembledExample(
     pointId: string,
@@ -1051,13 +1126,15 @@ function pointTitleAndText(
     titleFrom: GrammarTextSource,
     prose: [field: string, value: string | undefined, from: GrammarTextSource][],
     labels: Label[],
+    lessonName?: string,
 ): { title: string; romaji?: string; text: TextByLanguage } {
     const neutral = neutralTitle(upstream.title, upstream.romaji, SOURCE_LANG);
     const titleLabel = (field: string, value: string | undefined): Label[] =>
         value === undefined ? [] : [grammarLabel('grammar', id, SOURCE_LANG, field, value, titleFrom)];
     const renderings: Rendering[] = [
-        ...titleLabel('name', neutral.name),
-        ...titleLabel('title', neutral.ownTitle),
+        ...(lessonName !== undefined ? [grammarLabel('grammar', id, SOURCE_LANG, 'name', lessonName, { source: 'gokan', ref: id })] : titleLabel('name', neutral.name)),
+        // A lesson's name replaces the source's, so its own spelling of the title goes with it.
+        ...titleLabel('title', lessonName !== undefined ? undefined : neutral.ownTitle),
         ...titleLabel('romaji', neutral.ownRomaji),
         ...prose.flatMap(([field, value, from]) => (value === undefined ? [] : [grammarProse('grammar', id, SOURCE_LANG, field, value, from)])),
         ...labels,
@@ -1098,6 +1175,14 @@ async function main() {
             readAuthoredJson<Record<string, OverrideEntry>>(OVERRIDES_PATH)
         ).filter(([id]) => !id.startsWith('_')))
         : {};
+
+    // What each point is built on (src/utils/buildingBlocks.ts). Required: every conjugation
+    // point needs an entry. Validated once every point is emitted, below.
+    const buildingBlocks: Record<string, BuildingBlockEntry> = Object.fromEntries(Object.entries(
+        readAuthoredJson<Record<string, BuildingBlockEntry>>(BUILDING_BLOCKS_PATH)
+    ).filter(([id]) => !id.startsWith('_')));
+    const builtOn = (id: string): Pick<GrammarPoint, 'builtOn'> => buildingBlocks[id] ? { builtOn: builtOnOf(buildingBlocks[id]) } : {};
+    const emittedPoints = new Map<string, { kind: string; variantOf?: string }>();
 
     const duplicateMap: DuplicateMap = fs.existsSync(DUPLICATES_PATH)
         ? readAuthoredJson(DUPLICATES_PATH)
@@ -1151,7 +1236,7 @@ async function main() {
     // share - those are a product question (one recognition set, or N cards?)
     // rather than a data error, and failing the build on them would force an
     // answer this check has no business forcing.
-    const REALIZATION_CLAIM = /contraction of|contraction \(|contracted form of|counterpart of|rendaku/i;
+    const REALIZATION_CLAIM = /contraction of|contraction \(|contracted form of|counterpart of|rendaku|short (?:for|form of)|softer sound/i;
     const exemptRaw = (variantMapRaw['_exempt'] ?? {}) as Record<string, string>;
     const exempt = new Set(Object.keys(exemptRaw).filter(key => !key.startsWith('_')));
     const canonicalIds = new Set(Object.values(variantMap).map(entry => entry.variantOf));
@@ -1240,6 +1325,25 @@ async function main() {
         }
     }
 
+    const familyIds = new Map([...familyMembers].flatMap(([familyId, { ids }]) => ids.map((id): [string, string] => [id, familyId])));
+    const sameMeaningGroups = sameMeaningGroupsOf(
+        readAuthoredJson<{ groups: { means: string; points: string[] }[] }>(SAME_MEANING_PATH).groups, id => familyIds.get(id));
+
+    /** A point's family as compiled (its id, its siblings, its axis), for upstream and authored points alike. */
+    const familyOf = (id: string): GrammarPoint['family'] => {
+        const formality = formalityMap[id];
+        if (!formality?.family) return undefined;
+        const familyEntry = familyMembers.get(formality.family.id);
+        if (!familyEntry) throw new Error(`formality.json: "${id}" declares family "${formality.family.id}", which has no members.`);
+        const sameMeaning = (sameMeaningGroups.get(id) ?? []).filter(memberId => memberId !== id);
+        return {
+            id: formality.family.id,
+            relatedPoints: familyEntry.ids.filter(memberId => memberId !== id),
+            ...(sameMeaning.length > 0 ? { sameMeaning } : {}),
+            ...(formality.axis ? { axis: formality.axis } : {}),
+        };
+    };
+
     // Pre-pass over the raw files, collecting what each 'contrast' merge donates
     // to its canonical. Separate from the emit loop below because a donor can sit
     // in a level file that is read AFTER its canonical's - N3 donates to N4 here.
@@ -1312,6 +1416,27 @@ async function main() {
     const sentenceTokenizer = new SentenceTokenizer(tokenizer);
     const inflect = markerInflector(tokenizer);
 
+    // The lesson of each conjugation point (lessons.json): its name, its words, its steps, whose
+    // results the conjugator computes, and the formation written from them.
+    const classifyWord = kuromojiClassifier(tokenizer);
+    const lessons = readAuthoredJson<Record<string, AuthoredLesson>>(LESSONS_PATH);
+    const lessonOf = (id: string) => {
+        const lesson = lessons[id];
+        const form = POINT_FORMS[id];
+        if (!lesson || !form) throw new Error(`lessons.json: the conjugation point "${id}" has no ${lesson ? 'form in POINT_FORMS' : 'lesson'}.`);
+        const steps = compileSteps(id, form, lesson.steps, classifyWord);
+        const prose: [string, string | undefined, GrammarTextSource][] = [
+            ...lesson.steps.map((s, i): [string, string, GrammarTextSource] => [stepField(i), s.rule, { source: 'gokan', ref: id }]),
+            ['stepNote', lesson.note, { source: 'gokan', ref: id }],
+        ];
+        return { lesson, form, steps, prose, formation: formationText(lesson.steps, steps, lesson.note) };
+    };
+    const unknownLessons = Object.keys(lessons).filter(id => !id.startsWith('_') && !POINT_FORMS[id]);
+    if (unknownLessons.length > 0) throw new Error(`lessons.json: not conjugation points: ${unknownLessons.join(', ')}`);
+
+    interface AuthoredPoint extends RawGrammarEntry { level: number; note: string }
+    const authoredPoints = Object.entries(readAuthoredJson<Record<string, AuthoredPoint>>(AUTHORED_POINTS_PATH)).filter(([id]) => !id.startsWith('_'));
+
     const pointsDir = path.join(OUTPUT_DIR, 'points');
     fs.rmSync(OUTPUT_DIR, { recursive: true, force: true });
     fs.mkdirSync(pointsDir, { recursive: true });
@@ -1344,8 +1469,11 @@ async function main() {
         const raw: RawGrammarEntry[] = JSON.parse(fs.readFileSync(path.join(RAW_DIR, filename), 'utf-8'));
         const levelSlug = `n${level}`;
 
-        raw.forEach((upstreamEntry, i) => {
-            const id = `${levelSlug}-${String(i + 1).padStart(3, '0')}`;
+        const entries: { id: string; upstreamEntry: RawGrammarEntry; authored?: true }[] = [
+            ...raw.map((upstreamEntry, i) => ({ id: `${levelSlug}-${String(i + 1).padStart(3, '0')}`, upstreamEntry })),
+            ...authoredPoints.filter(([, p]) => p.level === level).map(([id, upstreamEntry]) => ({ id, upstreamEntry, authored: true as const })),
+        ];
+        entries.forEach(({ id, upstreamEntry, authored }) => {
             allRawIds.add(id);
             const entry = adoptedContent(id, upstreamEntry);
 
@@ -1367,10 +1495,14 @@ async function main() {
             // lands on the same string either way, which is exactly why the two
             // points collapsed.
             // Upstream corrections. Applied to the raw entry before anything else
-            // reads it, so locatePattern sees the corrected formation too - a
-            // wrong attachment in `formation` is a wrong anchor waiting to happen.
+            // reads it, so locatePattern sees a construction's corrected formation
+            // too (formationToLocate).
             const override = overrideMap[id];
-            const entryFormation = override?.formation ?? entry.formation;
+            const lesson = kindMap[id]?.kind === 'inflection' ? lessonOf(id) : undefined;
+            if (lesson && (override?.formation || override?.shortExplanation || override?.longExplanation)) {
+                throw new Error(`overrides.json: "${id}" is a conjugation point, so its formation and explanations are its lesson's (lessons.json).`);
+            }
+            const entryFormation = lesson?.formation ?? override?.formation ?? entry.formation;
             const removed = new Set(override?.removeExamples ?? []);
             const keptExamples = entry.examples.filter(ex => !removed.has(ex.jp));
             if (removed.size > 0) {
@@ -1396,15 +1528,18 @@ async function main() {
                 }
                 overriddenFormations++;
             }
+            if (override?.shortExplanation === entry.short_explanation || override?.longExplanation === entry.long_explanation) {
+                throw new Error(`overrides.json: "${id}" restates an upstream explanation verbatim - drop that field.`);
+            }
 
             // Where each text was read from: the entry this point's content came from (its own, or
             // the one overrides.json adopts), or Gokan where an override wrote it.
-            const contentFrom: GrammarTextSource = { source: 'hanabira', ref: override?.adopt ?? id };
             const gokanFrom: GrammarTextSource = { source: 'gokan', ref: id };
+            const contentFrom: GrammarTextSource = authored ? gokanFrom : { source: 'hanabira', ref: override?.adopt ?? id };
 
             const donated = absorbed.get(id) ?? [];
             const sourceExamples: { ex: RawGrammarEntry['examples'][number]; formation: string; title: string; from: GrammarTextSource }[] = [
-                ...keptExamples.map(ex => ({ ex, formation: entryFormation, title: entry.title, from: override?.examples ? gokanFrom : contentFrom })),
+                ...keptExamples.map(ex => ({ ex, formation: formationToLocate(id, entry.formation, override?.formation), title: entry.title, from: override?.examples ? gokanFrom : contentFrom })),
                 ...donated.flatMap(d => d.examples.map(ex => ({
                     ex, formation: donorFormations[d.donorId], title: donorTitles[d.donorId], from: { source: 'hanabira', ref: d.donorId },
                 }))),
@@ -1438,14 +1573,7 @@ async function main() {
             if (formality) pointsWithFormality++;
 
             const familyEntry = formality?.family ? familyMembers.get(formality.family.id) : undefined;
-            if (formality?.family && !familyEntry) throw new Error(`formality.json: "${id}" declares family "${formality.family.id}", which has no members.`);
-            const family = formality?.family
-                ? {
-                    id: formality.family.id,
-                    relatedPoints: (familyEntry?.ids ?? []).filter(memberId => memberId !== id),
-                    ...(formality.axis ? { axis: formality.axis } : {}),
-                }
-                : undefined;
+            const family = familyOf(id);
 
             const upstream = splitTitle(sanitizeGlyphs(entry.title));
             if (!upstream.romaji) pointsWithNoTitleRomaji.push(`${id}: ${entry.title}`);
@@ -1457,11 +1585,14 @@ async function main() {
 
             const derives = kindMap[id]?.derives;
             const { title, romaji, text } = pointTitleAndText(id, upstream, override?.title ? gokanFrom : contentFrom, [
-                ['shortExplanation', sanitizeGlyphs(entry.short_explanation), contentFrom],
-                ['longExplanation', sanitizeGlyphs(entry.long_explanation), contentFrom],
-                ['formation', sanitizeGlyphs(entryFormation), override?.formation ? gokanFrom : contentFrom],
+                ['shortExplanation', sanitizeGlyphs(lesson?.lesson.meaning ?? override?.shortExplanation ?? entry.short_explanation), lesson || override?.shortExplanation ? gokanFrom : contentFrom],
+                ['longExplanation', sanitizeGlyphs(lesson?.lesson.more ?? override?.longExplanation ?? entry.long_explanation), lesson || override?.longExplanation ? gokanFrom : contentFrom],
+                ['formation', sanitizeGlyphs(entryFormation), lesson || override?.formation ? gokanFrom : contentFrom],
+                // What a lesson shows under "How to form it". `formation` stays as the miner parses it.
+                ['plainFormation', lesson ? undefined : sanitizeGlyphs(plainFormation(entryFormation)), gokanFrom],
                 ['usageNote', usageNote, gokanFrom],
-            ], derives ? [grammarLabel('grammar', id, SOURCE_LANG, 'derives', derives, gokanFrom)] : []);
+                ...(lesson?.prose ?? []),
+            ], derives ? [grammarLabel('grammar', id, SOURCE_LANG, 'derives', derives, gokanFrom)] : [], lesson?.lesson.name);
             for (const [lang, familyText] of Object.entries(familyEntry?.text ?? {})) addRenderings(text, lang, familyText.renderings.map(r => sharedFrom(r, 'family', formality?.family?.id ?? '')));
 
             const point: GrammarPoint = {
@@ -1478,12 +1609,15 @@ async function main() {
                 // requiring an entry for all 788 points.
                 kind: kindMap[id]?.kind ?? 'construction',
                 ...(variantMap[id] ? { variantOf: variantMap[id].variantOf, variantRelation: variantMap[id].relation } : {}),
+                ...builtOn(id),
+                ...(lesson ? { steps: lesson.steps } : {}),
                 text,
             };
 
             fs.writeFileSync(path.join(pointsDir, `${id}.json`), JSON.stringify(point));
             index[level].push(id);
             emittedIds.add(id);
+            emittedPoints.set(id, { kind: point.kind, variantOf: point.variantOf });
             totalPoints++;
         });
 
@@ -1493,19 +1627,15 @@ async function main() {
     // Authored inflection points: base-paradigm / mood / conditional forms that
     // have no upstream point to reclassify (the vendored snapshot only teaches
     // patterns built ON conjugation, never the conjugation itself - see
-    // docs/GRAMMAR_TEACHING_MODEL.md). They carry no examples: the drill is
-    // generated by build-conjugations.ts from the tested conjugator, so there is
-    // no authored Japanese to tokenize or pattern-match here. Ids use the
+    // docs/GRAMMAR_TEACHING_MODEL.md). What a learner reads, a few
+    // sentences included, is the point's lesson (lessons.json). The drill is
+    // generated by build-conjugations.ts from the tested conjugator. Ids use the
     // per-level 9xx range, which cannot collide with the upstream snapshot
     // (largest level is N1 at 245) and still carries the level in its prefix.
     interface AuthoredInflectionPoint {
         level: number;
         title: string;
-        shortExplanation: string;
-        longExplanation: string;
-        formation: string;
         derives: string;
-        examples?: (RawGrammarEntry['examples'][number] & Pick<GrammarExample, 'words' | 'patternWordIndices'>)[];
     }
     const inflectionPointsRaw: Record<string, AuthoredInflectionPoint> = fs.existsSync(INFLECTION_POINTS_PATH)
         ? Object.fromEntries(Object.entries(
@@ -1517,29 +1647,59 @@ async function main() {
         if (seenIds.has(id)) throw new Error(`inflection-points.json: "${id}" collides with an existing point id.`);
         if (!index[entry.level]) throw new Error(`inflection-points.json: "${id}" has an unknown level ${entry.level}.`);
         const from: GrammarTextSource = { source: 'gokan', ref: id };
+        // An authored point may have a family too (the potential, n4-906, is one way to say 'can').
+        const formality = formalityMap[id];
+        if (formality) pointsWithFormality++;
+        const family = familyOf(id);
+        const { lesson, form, steps, prose, formation } = lessonOf(id);
         const { title, romaji, text } = pointTitleAndText(id, splitTitle(sanitizeGlyphs(entry.title)), from, [
-            ['shortExplanation', sanitizeGlyphs(entry.shortExplanation), from],
-            ['longExplanation', sanitizeGlyphs(entry.longExplanation), from],
-            ['formation', sanitizeGlyphs(entry.formation), from],
-        ], [grammarLabel('grammar', id, SOURCE_LANG, 'derives', entry.derives, from)]);
+            ['shortExplanation', sanitizeGlyphs(lesson.meaning), from],
+            ['longExplanation', sanitizeGlyphs(lesson.more), from],
+            ['formation', sanitizeGlyphs(formation), from],
+            ['usageNote', formality?.usageNote ? sanitizeGlyphs(formality.usageNote) : undefined, from],
+            ...prose,
+        ], [grammarLabel('grammar', id, SOURCE_LANG, 'derives', entry.derives, from)], lesson.name);
+        const familyText = family ? familyMembers.get(family.id)?.text ?? {} : {};
+        for (const [lang, { renderings }] of Object.entries(familyText)) addRenderings(text, lang, renderings.map(r => sharedFrom(r, 'family', family?.id ?? '')));
         const exampleIds = new Set<string>();
+        const formsOf = (lemma: string): { written: string; reading: string }[] => {
+            const word = classifyWord(lemma);
+            const made = word && conjugate(lemma, word.reading, word.cls, form);
+            return made ? [made, ...(made.alternatives ?? [])] : [];
+        };
+        if ((lesson.examples ?? []).length < MIN_EXAMPLES_PER_POINT) throw new Error(`lessons.json: "${id}" has no upstream sentence, so its lesson needs at least ${MIN_EXAMPLES_PER_POINT}.`);
         const point: GrammarPoint = {
             id,
             title,
             ...(romaji !== undefined ? { romaji } : {}),
             jlptLevel: entry.level,
-            examples: (entry.examples ?? []).map(ex => assembledExample(id, ex, ex, from, exampleIds)),
+            examples: (lesson.examples ?? []).map(ex => {
+                const { words } = buildExampleWords(tokenizer, sentenceTokenizer, vocabSet, lookup, ex.jp, '', '', inflect);
+                return assembledExample(id, ex, { words, ...lessonExampleBlank(id, ex, words, formsOf) }, from, exampleIds);
+            }),
+            ...(formality?.formalityLevel ? { formalityLevel: formality.formalityLevel } : {}),
+            ...(formality?.slot ? { slot: formality.slot } : {}),
+            ...(family ? { family } : {}),
             kind: 'inflection',
+            ...builtOn(id),
+            steps,
             text,
         };
         fs.writeFileSync(path.join(pointsDir, `${id}.json`), JSON.stringify(point));
         index[entry.level].push(id);
         seenIds.add(id);
         emittedIds.add(id);
+        emittedPoints.set(id, { kind: point.kind });
         totalPoints++;
         authoredInflectionCount++;
     }
     if (authoredInflectionCount) console.log(`   - authored inflection points: ${authoredInflectionCount}`);
+
+    const blockProblems = buildingBlockProblems(buildingBlocks, emittedPoints);
+    if (blockProblems.length > 0) {
+        throw new Error(`${BUILDING_BLOCKS_PATH}:\n  ${blockProblems.join('\n  ')}`);
+    }
+    console.log(`   - building blocks: ${Object.keys(buildingBlocks).length} points name what they are built on (from ${BUILDING_BLOCKS_PATH})`);
 
     fs.mkdirSync(path.join(OUTPUT_DIR, 'index'), { recursive: true });
     fs.writeFileSync(path.join(OUTPUT_DIR, 'index', 'jlpt.json'), JSON.stringify(index));

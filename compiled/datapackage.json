@@ -205,6 +205,15 @@
       "gokan:files": 1
     },
     {
+      "name": "grammar-index-reference-cards",
+      "path": "grammar/index/reference-cards.json",
+      "gokan:pathPattern": "grammar/index/reference-cards.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/CompiledGrammarReferenceCards.schema.json",
+      "gokan:files": 1
+    },
+    {
       "name": "grammar-index-teaching-order",
       "path": "grammar/index/teaching-order.json",
       "gokan:pathPattern": "grammar/index/teaching-order.json",
@@ -229,7 +238,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/CompiledGrammarExamples.schema.json",
-      "gokan:files": 557
+      "gokan:files": 568
     },
     {
       "name": "grammar-points-pointid",
@@ -238,7 +247,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/CompiledGrammarPoint.schema.json",
-      "gokan:files": 766
+      "gokan:files": 768
     },
     {
       "name": "grammar-slots",
@@ -442,6 +451,18 @@
       ]
     },
     {
+      "name": "text-lang-grammar-index-reference-cards",
+      "path": "text/example/grammar/index/reference-cards.json",
+      "gokan:pathPattern": "text/{lang}/grammar/index/reference-cards.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schemas/CompiledTextFile.schema.json",
+      "gokan:files": 1,
+      "gokan:languages": [
+        "en"
+      ]
+    },
+    {
       "name": "text-lang-grammar-index-teaching-order",
       "path": "text/example/grammar/index/teaching-order.json",
       "gokan:pathPattern": "text/{lang}/grammar/index/teaching-order.json",
@@ -460,7 +481,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/CompiledTextFile.schema.json",
-      "gokan:files": 896,
+      "gokan:files": 925,
       "gokan:languages": [
         "en",
         "zh-hans",
@@ -474,7 +495,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/CompiledTextFile.schema.json",
-      "gokan:files": 766,
+      "gokan:files": 768,
       "gokan:languages": [
         "en"
       ]

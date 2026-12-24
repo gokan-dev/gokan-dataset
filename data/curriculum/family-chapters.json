@@ -1,0 +1,245 @@
+{
+  "_comment": "The title and introduction of every chapter scripts/build-curriculum.ts makes from a near-synonym family, by chapter id. The build decides which chapters exist and which points they hold. It stops when one has no text here, or when a text here has no chapter. Written in plain words, with an example (docs/GRAMMAR_TEACHING_MODEL.md, D11).",
+  "chapters": {
+    "n2-fam-before": {
+      "title": "Before it starts, and before anyone else",
+      "summary": "に先立ち is “before” an important event: 試合に先立ち, before the match. に先駆けて is doing something before anyone else: 他の店に先駆けて, before any other shop."
+    },
+    "n3-fam-capacity": {
+      "title": "As a doctor, as a friend",
+      "summary": "として says what role someone has: 医者として働く, work as a doctor. を～として says what you see someone as: 彼を友達として見ている, I see him as a friend."
+    },
+    "n3-fam-no-need-to": {
+      "title": "You don't need to",
+      "summary": "Four ways to say that something is not needed. Start with ことはない: 心配することはない, there is no need to worry. The others sound more serious, and you will mostly read them."
+    },
+    "n2-fam-occasion": {
+      "title": "When something important happens",
+      "summary": "The first four are formal ways to say “when”: 入国の際に, when you enter the country. がてら and かたがた are for doing two things at once: 散歩がてら, while out for a walk."
+    },
+    "n2-fam-starting-with": {
+      "title": "Starting with this one",
+      "summary": "をはじめ names the main one of a group: 母をはじめ、家族みんな, my whole family, starting with my mother. を皮切りに is the first of many: 東京を皮切りに, starting with Tokyo."
+    },
+    "n3-fam-causality": {
+      "title": "Thanks to you, and because I'm sleepy",
+      "summary": "Two reasons with a feeling in them. おかげで says thank you: 先生のおかげで合格した, I passed thanks to my teacher. んだもん gives an excuse, the way a child does."
+    },
+    "n3-fam-concession": {
+      "title": "Not what you would expect",
+      "summary": "Four ways to say that two things do not fit together. 値段のわりにはおいしい, it is good for the price. 知っているくせに教えてくれない, you know, but you won't tell me."
+    },
+    "n3-fam-conditional": {
+      "title": "“If”, with もし in front",
+      "summary": "もし tells the listener that an “if” is coming: もし雨が降ったなら, if it rained. もしも is for something you think is unlikely: もしも鳥なら, if I were a bird."
+    },
+    "n3-fam-even-if": {
+      "title": "Even if",
+      "summary": "How to say that something changes nothing: たとえ失敗しても、後悔しない, even if I fail, I won't regret it. Most of these end in ても, with a word in front to make it stronger."
+    },
+    "n3-fam-exclusivity": {
+      "title": "Only this, no other choice",
+      "summary": "しかない says that there is no other choice: 歩くしかない, there is no choice but to walk. だけしか is a very strong “only”: 一回だけしか会っていない, I have met them only once."
+    },
+    "n3-fam-inference": {
+      "title": "I heard, and maybe",
+      "summary": "らしい and ということだ pass on what you heard: 彼は病気らしい, I heard he is ill. もしかすると is a guess: もしかすると間違いかもしれない, it might just be a mistake."
+    },
+    "n3-fam-instead-of": {
+      "title": "Instead of",
+      "summary": "かわりに is one thing instead of another: 肉のかわりに魚を食べる, eat fish instead of meat. にかわって is mostly for people: 父にかわって私が話します, I will speak in place of my father."
+    },
+    "n3-fam-negation-intensity": {
+      "title": "Never, not even a little",
+      "summary": "Two words that make a “not” stronger: 決して忘れません, I will never forget. すこしも怖くない, I'm not scared in the least."
+    },
+    "n3-fam-should": {
+      "title": "You should, and it should be",
+      "summary": "English says “should” for both. ことだ gives advice: 早く寝ることだ, you should go to bed early. はずだ is what you expect: もう着いたはずだ, they should be there by now."
+    },
+    "n3-fam-topic-shift": {
+      "title": "By the way, and while you're at it",
+      "summary": "ところで changes the subject: ところで、お仕事は何ですか, by the way, what do you do for work? ついでに adds one more thing to do: 散歩のついでに, while out for a walk."
+    },
+    "n2-fam-as-long-as": {
+      "title": "As long as, and since this is so",
+      "summary": "限り means “as long as”: ここにいる限り、安全だ, as long as you stay here, you are safe. 以上 comes before a duty: お金をもらう以上、ちゃんと働く, since I am paid, I will work properly."
+    },
+    "n2-fam-as-soon-as": {
+      "title": "As soon as, just when",
+      "summary": "次第 is for what you will do next: 着き次第、電話します, I will call as soon as I arrive. The other two tell what happened, one thing right after another."
+    },
+    "n2-fam-cant-help-but": {
+      "title": "A feeling you can't hold back",
+      "summary": "How to say that a feeling is too strong: 暇でたまらない, I am so bored that I cannot stand it. 笑わずにはいられない, I cannot help laughing."
+    },
+    "n2-fam-causality": {
+      "title": "Just because, and other excuses",
+      "summary": "ばかりに is “just because”, before a bad result: 寝坊したばかりに, just because I overslept. だって and ものだから are for when you explain yourself."
+    },
+    "n2-fam-concession": {
+      "title": "In spite of that, and yet",
+      "summary": "How to say that it did not go as expected: 日曜日にもかかわらず, in spite of it being Sunday. 期待に反して、彼は負けた, against all hopes, he lost."
+    },
+    "n2-fam-conditional": {
+      "title": "And then, and now that",
+      "summary": "すると tells what happened next: 窓を開けた。すると、鳥が入ってきた, I opened the window, and then a bird came in. からには and 上は mean “now that”: 始めたからには, now that I have started."
+    },
+    "n2-fam-contradiction": {
+      "title": "It's just that, and even so",
+      "summary": "Four words that start a sentence and mean “but”, each in its own way: 行きたい。ただ、お金がない, I want to go. It's just that I have no money."
+    },
+    "n2-fam-depending-on": {
+      "title": "It depends",
+      "summary": "How to say that one thing decides another: 値段次第で, depending on the price. 成功は努力次第です, success depends on effort. 人数に応じて, to fit the number of people."
+    },
+    "n2-fam-emphasis-even": {
+      "title": "Going so far as to, and until",
+      "summary": "てまで means that someone goes very far for something: 仕事を休んでまで, even taking a day off work. まで～て is only “until”, then what comes next: 朝まで話して, we talked until morning."
+    },
+    "n2-fam-exclusivity": {
+      "title": "Only this, nothing more",
+      "summary": "に過ぎない says that it is not much: これは始まりに過ぎない, this is only the beginning. に限り is “only” in rules: 一回に限り, only once. ばかりだ is for what just keeps going."
+    },
+    "n2-fam-inevitable": {
+      "title": "There is no other way",
+      "summary": "How to say that you have to, even if you do not want to: 中止せざるを得ない, we have to cancel. 謝るよりほかない, all I can do is apologize."
+    },
+    "n2-fam-not-only-but-also": {
+      "title": "Not only that, but this too",
+      "summary": "国内のみならず、海外でも, not only in Japan but also abroad. のみならず is for writing. ばかりか adds something more surprising: 名前ばかりか顔も, not only the name, but even the face."
+    },
+    "n2-fam-perspective": {
+      "title": "Seen from this side",
+      "summary": "How to say whose side you are looking from: 子供から見ると、大人はとても大きい, to a child, adults look very big. Or what you are looking at: 地図の上では近い, it is close on the map."
+    },
+    "n2-fam-proportional-change": {
+      "title": "When one thing changes, so does another",
+      "summary": "暗くなるにつれて、寒くなった, as it got dark, it got cold. にともなって is for one change that brings another: 引っ越しにともなって, along with my move."
+    },
+    "n2-fam-regarding": {
+      "title": "A fight over money, a notice about rain",
+      "summary": "Three words that show what something is connected to. をめぐる is for what people fight about: お金をめぐる争い, a fight over money. につき gives the reason on a sign: 雨天につき, because of rain."
+    },
+    "n2-fam-regardless-a-or-b": {
+      "title": "A or B",
+      "summary": "あるいは is a formal “or”: 電話あるいはメールで, by phone or email. にしろ～にしろ says that it is the same either way: 勝つにしろ負けるにしろ, win or lose."
+    },
+    "n2-fam-regardless-of": {
+      "title": "It makes no difference",
+      "summary": "How to say that something does not matter: 値段にかかわらず, no matter the price. 経験を問わず、応募できます, you can apply with or without experience."
+    },
+    "n2-fam-risk-of": {
+      "title": "Something bad could happen",
+      "summary": "かねない is what someone says when they are worried: 倒れかねない, he might collapse. 恐れがある is for the news and warnings: 川があふれる恐れがある, there is a risk that the river will overflow."
+    },
+    "n2-fam-sequence-after": {
+      "title": "After all that",
+      "summary": "Five ways to say “after”, each with its own feeling. あげく has a bad ending, 末 comes after a long effort, and 以来 means “ever since”: 入社して以来, ever since I joined the company."
+    },
+    "n2-fam-therefore": {
+      "title": "So, and therefore",
+      "summary": "したがって is “therefore”, in writing: 安い。したがって、客が多い, it is cheap. Therefore, it has many customers. そこで is what someone did about it: そこで、バスで帰った, so I went home by bus."
+    },
+    "n2-fam-through": {
+      "title": "Through a friend, over three days",
+      "summary": "友達を通じて知り合った, we met through a friend. 三日にわたって続いた, it went on for three days. により gives a cause, in formal Japanese: 台風により, because of the typhoon."
+    },
+    "n2-fam-topic-shift": {
+      "title": "Now then, and come to think of it",
+      "summary": "Four words that move the conversation on: さて、始めましょうか, now then, shall we begin? そういえば is for what you just remembered, and ちなみに adds a small extra fact."
+    },
+    "n2-fam-unlikely-impossible": {
+      "title": "No way",
+      "summary": "How to say that something will not happen: 誰も信じっこない, there is no way anyone will believe it. Or that you will never do it: 二度と行くものか, I will never go there again."
+    },
+    "n2-fam-wish": {
+      "title": "If only this one thing",
+      "summary": "さえ～ば means that one thing is enough: 水さえあれば育つ, as long as there is water, it grows. ものなら is for what you can hardly do: 会えるものなら会いたい, if I could meet them, I would."
+    },
+    "n1-fam-as-soon-as": {
+      "title": "The very moment, and no way back",
+      "summary": "なり and や否や mean “the very moment”: 座るなり寝てしまった, he fell asleep the moment he sat down. たが最後 means that there is no way back once it happens."
+    },
+    "n1-fam-based-on": {
+      "title": "In line with the facts",
+      "summary": "に即して means that you follow something closely: 事実に即して書く, write in line with the facts. を前提として takes something as already decided: 結婚を前提として, with marriage in mind."
+    },
+    "n1-fam-cant-help-but": {
+      "title": "I can't get away without it, I never stop",
+      "summary": "ずにはすまない is a duty you can't escape: お金を返さずにはすまない, I can't get away without paying the money back. てやまない is a deep feeling that never stops."
+    },
+    "n1-fam-causality": {
+      "title": "Because, in serious writing",
+      "summary": "You will mostly read these: 若いがゆえに失敗した, they failed because they were young. がゆえの goes before a noun, and こととて asks people to understand."
+    },
+    "n1-fam-concession": {
+      "title": "Even a doctor, and that said",
+      "summary": "How to say “it is true, but”: 夏とはいえ、夜は寒い, it is summer, but the nights are cold. 医者といえども、病気になる, even a doctor gets sick."
+    },
+    "n1-fam-conditional": {
+      "title": "If that is so, then of course",
+      "summary": "Three kinds of “if”: 全員来るとすると, if everyone comes. 子どものためとあれば、何でもする, if it is for my child, I will do anything."
+    },
+    "n1-fam-emphasis-even": {
+      "title": "Not even one, not even you",
+      "summary": "How to say “even” with more force: 一秒たりとも休まない, they don't rest for even one second. 親にすら言えない, I can't tell even my parents."
+    },
+    "n1-fam-even-if": {
+      "title": "Even if not that much",
+      "summary": "ないまでも asks for a little less: 走れないまでも、歩きたい, even if I can't run, I want at least to walk. としたところで says that it would change nothing."
+    },
+    "n1-fam-extremity": {
+      "title": "So much that I can't describe it",
+      "summary": "How to say that something is extreme: 失礼極まりない, extremely rude. 寒さといったらありはしない, I can't tell you how cold it is."
+    },
+    "n1-fam-formal-location": {
+      "title": "As of today, and after today",
+      "summary": "Two formal ways to say when something ends: 本日をもって閉店します, as of today, this shop is closed for good. 今日を限りに酒をやめる, after today, no more alcohol for me."
+    },
+    "n1-fam-inevitable": {
+      "title": "I have to, and it is sure to",
+      "summary": "How to say that there is no way around it: 中止せざるを得ない, we have no choice but to cancel. ずにはおかない is different: 人を泣かせずにはおかない, it never fails to make people cry."
+    },
+    "n1-fam-inference": {
+      "title": "I was told, and it seems",
+      "summary": "とのことだ passes on a message: 少し遅れるとのことです, they say they will be a little late. とみえて is a guess from what you see: 疲れたとみえて, they must have been tired."
+    },
+    "n1-fam-not-only-but-also": {
+      "title": "It does not stop there",
+      "summary": "にとどまらず means “not only that”: 国内にとどまらず、海外でも, not only here, but also abroad. もさることながら says that the second thing is even better."
+    },
+    "n1-fam-not-only-limited": {
+      "title": "It is not only this one",
+      "summary": "Two ways to say almost the same thing: 遅刻は今日に限ったことではない, being late is not only a thing of today. The one with でも is a little softer."
+    },
+    "n1-fam-purpose": {
+      "title": "In order to win",
+      "summary": "Two strong ways to say why someone does something: 優勝するべく、毎日練習している, they practice every day in order to win. んがために is stronger still, and you will mostly read it."
+    },
+    "n1-fam-regardless-a-or-b": {
+      "title": "Whether A or B",
+      "summary": "Ten patterns that name two things. Many say that it makes no difference: 犬であれ猫であれ, dog or cat. Others say “both”: 色といい形といい, the color, the shape. Learn a few well, and just recognize the rest."
+    },
+    "n1-fam-regardless-of": {
+      "title": "Whatever it may be",
+      "summary": "How to say that something changes nothing: 天気によらず毎日走る, I run every day, whatever the weather. The ones with のいかん are for rules and official letters."
+    },
+    "n1-fam-totality": {
+      "title": "Nothing but this, nothing beats this",
+      "summary": "ずくめ means “nothing but”: 黒ずくめの人, a person dressed all in black. に限る means that it is the best: 夏はビールに限る, in summer, nothing beats beer."
+    },
+    "n1-fam-whether-or-not": {
+      "title": "Should I or not, and whether I do or not",
+      "summary": "か and が change everything here. 行こうか行くまいか, should I go or not? 笑おうが笑うまいが、私はやる, laugh or don't, I will do it."
+    },
+    "n1-fam-widely-believed": {
+      "title": "People say, and people expect",
+      "summary": "Both are for the news and for reports. とされる is what people hold to be true: お茶は体にいいとされる, tea is said to be good for you. とみられる is a guess about what will happen or what happened."
+    },
+    "n1-fam-without-x": {
+      "title": "Not without this",
+      "summary": "How to say that you need something: 眼鏡なしでは読めない, I can't read without my glasses. なくして is for big ideas: 信頼なくして友情はない, without trust, there is no friendship."
+    }
+  }
+}

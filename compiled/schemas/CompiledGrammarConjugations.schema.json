@@ -45,6 +45,10 @@
                 "i-adjective",
                 "na-adjective"
               ]
+            },
+            "looksIchidan": {
+              "type": "boolean",
+              "const": true
             }
           },
           "required": [

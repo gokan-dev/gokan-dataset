@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { splitTitle, compileContrasts, duplicateTopLevelKeys, type AuthoredContrastLesson } from './build-grammar';
+import { splitTitle, compileContrasts, duplicateTopLevelKeys, sameMeaningGroupsOf, type AuthoredContrastLesson } from './build-grammar';
 import type { TextByLanguage } from '../src/models/text.model';
 import { contrastCaseId, grammarLabel } from '../src/text/grammarText';
 import { labelsOf, proseOf } from '../src/text/renderings';
@@ -12,6 +12,22 @@ describe('duplicateTopLevelKeys', () => {
     it('ignores nested keys that repeat across entries', () => {
         const text = '{\n  "a": { "note": "x" },\n  "b": {\n    "note": "y"\n  }\n}\n';
         expect(duplicateTopLevelKeys(text)).toEqual([]);
+    });
+});
+
+describe('sameMeaningGroupsOf', () => {
+    const family = (id: string) => ({ a: 'ask', b: 'ask', c: 'guess' } as Record<string, string | undefined>)[id];
+    const group = (...points: string[]) => ({ means: 'please', points });
+
+    it('gives each point its whole group', () => {
+        expect(sameMeaningGroupsOf([group('a', 'b')], family)).toEqual(new Map([['a', ['a', 'b']], ['b', ['a', 'b']]]));
+    });
+
+    it('refuses points of two families, an unknown point, a lone point, and a point in two groups', () => {
+        expect(() => sameMeaningGroupsOf([group('a', 'c')], family)).toThrow('one family');
+        expect(() => sameMeaningGroupsOf([group('a', 'z')], family)).toThrow('z (none)');
+        expect(() => sameMeaningGroupsOf([group('a')], family)).toThrow('two or more');
+        expect(() => sameMeaningGroupsOf([group('a', 'b'), group('b', 'a')], family)).toThrow('two groups');
     });
 });
 

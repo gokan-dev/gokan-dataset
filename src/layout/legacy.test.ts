@@ -9,7 +9,7 @@ import { grammarSlots, slotLabelsIn } from '../text/grammarSlots';
 import { contrastCaseId, grammarExampleId, grammarLabel, grammarProse, grammarTranslation } from '../text/grammarText';
 import {
     legacyGrammarBrowse, legacyGrammarConjugations, legacyGrammarContrasts, legacyGrammarExamples, legacyGrammarFamilies, legacyGrammarPoint,
-    legacyGrammarTeachingOrder, legacyGrammarVariantGroups, legacyKanji, legacyMediaEntry, legacyMediaTitle, legacySentence, legacyVocab, type GrammarPointCore,
+    legacyGrammarReferenceCards, legacyGrammarTeachingOrder, legacyGrammarVariantGroups, legacyKanji, legacyMediaEntry, legacyMediaTitle, legacySentence, legacyVocab, type GrammarPointCore,
 } from './legacy';
 
 const misc = { isAbbreviation: false, isSuffix: false, isPrefix: false, isArchaic: false, isRare: false, rawTags: [] };
@@ -143,6 +143,28 @@ describe('legacy grammar', () => {
         const label = grammarLabel('conjugation', 'n5-016', 'en', 'formLabel', 'negative polite (くないです)', gokan);
         expect(legacyGrammarConjugations({ 'n5-016': { form: 'i-adj-negative-polite', marker: 'くないです', items: [] } }, file('conjugation', { 'n5-016': { renderings: [label] } })))
             .toStrictEqual({ 'n5-016': { form: 'i-adj-negative-polite', formLabel: 'negative polite (くないです)', items: [] } });
+    });
+
+    it("puts a reference card's words back on its columns, rows and lines", () => {
+        const from = { source: 'gokan', ref: 'n5-c25' };
+        const label = (field: string, value: string) => grammarLabel('chapter', 'n5-c25', 'en', field, value, from);
+        const prose = (field: string, value: string) => grammarProse('chapter', 'n5-c25', 'en', field, value, from);
+        const row = { word: '書く', reading: 'かく', forms: [{ written: '書きます', reading: 'かきます' }] };
+        const sounds = { type: 'sounds' as const, word: '書く', reading: 'かく', rows: [{ sound: 'き', forms: [{ point: 'n5-901', written: '書きます', reading: 'かきます' }] }] };
+        const choice = { point: 'n5-901', jp: '書きます。', target: 'ます', words: [] };
+        const line = { speaker: 'A', jp: '書きます。', words: [] };
+        expect(legacyGrammarReferenceCards(
+            { 'n5-c25': { sections: [{ type: 'forms', points: ['n5-901'], rows: [row] }, sounds, { type: 'choose', rows: [choice] }, { type: 'dialogue', lines: [line] }] } },
+            file('chapter', { 'n5-c25': { renderings: [
+                label('section1Title', 'Forms'), prose('section1Note', 'N.'), label('section1Says1', 'do'), label('section2Title', 'Sounds'),
+                label('section3Title', 'Which?'), prose('section3Use1', 'U'), prose('section3En1', 'E'), label('section4Title', 'Talk'), prose('section4En1', 'L'),
+            ] } }),
+        )).toStrictEqual({ 'n5-c25': { sections: [
+            { type: 'forms', title: 'Forms', note: 'N.', columns: [{ point: 'n5-901', says: 'do' }], rows: [row] },
+            { ...sounds, title: 'Sounds' },
+            { type: 'choose', title: 'Which?', rows: [{ ...choice, use: 'U', en: 'E' }] },
+            { type: 'dialogue', title: 'Talk', lines: [{ ...line, en: 'L' }] },
+        ] } });
     });
 
     it("gives variant groups and browse rows their points' English titles and text", () => {
